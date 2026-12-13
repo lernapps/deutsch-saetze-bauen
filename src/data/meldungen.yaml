@@ -244,16 +244,20 @@
   text: Grenze am Pfosten, steht schon
 - id: sk.hilfe.umstellen.wort
   text: >-
-    Tipp ein oder mehrere Wörter an. Dann tippst du auf ▾ vor der Stelle, an die sie sollen. Oder du nimmst die Knöpfe
-    oder die Pfeiltasten. Der Pfosten bleibt stehen.
+    Tipp ein oder mehrere Wörter an (noch einmal tippen hebt die Wahl auf). Dann tippst du auf ▾ an der Stelle, an die
+    sie sollen. Oder du nimmst die Knöpfe „nach vorn“ und „nach hinten“, mit der Tastatur die Pfeiltasten. Den Pfosten
+    kannst du nicht verschieben.
 - id: sk.hilfe.umstellen.karte
   text: >-
-    Tipp eine Karte an. Dann tippst du auf ▾ vor der Stelle, an die sie soll. Oder du nimmst die Knöpfe oder die
-    Pfeiltasten. Der Pfosten bleibt stehen.
+    Tipp eine Karte an (noch einmal tippen hebt die Wahl auf). Dann tippst du auf ▾ an der Stelle, an die sie soll. Oder
+    du nimmst die Knöpfe „nach vorn“ und „nach hinten“, mit der Tastatur die Pfeiltasten. Den Pfosten kannst du nicht
+    verschieben.
 - id: sk.hilfe.schneiden
   text: Tipp zwischen zwei Wörter, um eine Grenze zu setzen. Noch einmal tippen nimmt sie wieder weg.
 - id: sk.auftrag.umstellen.wort
-  text: Hol „{ziel}“ vor den Pfosten „{pfosten}“. Was muss mitkommen, damit der Satz stimmt?
+  text: >-
+    Hol „{ziel}“ vor den Pfosten „{pfosten}“. Was muss mitkommen, damit der Satz stimmt? Was vorher vor dem Pfosten
+    stand, kommt dahinter.
 - id: sk.auftrag.umstellen.karte
   text: Stell „{ziel}“ an den Anfang. Der Pfosten „{pfosten}“ bleibt an zweiter Stelle.
 - id: sk.auftrag.schneiden
@@ -262,11 +266,11 @@
   text: „{ziel}“ steht noch nicht vor dem Pfosten „{pfosten}“. Hol es nach vorn.
 - id: sk.umstellen.zuviel
   text: >-
-    Vor dem Pfosten „{pfosten}“ stehen jetzt Wörter aus mehr als einem Satzglied. Im Aussagesatz hat davor nur ein
-    Satzglied Platz. Welche Wörter gehören nicht zu „{ziel}“?
+    Vor dem Pfosten „{pfosten}“ stehen jetzt zwei Wortgruppen. Davor hat nur eine Platz. Was vorher vorn stand, gehört
+    jetzt hinter den Pfosten.
 - id: sk.umstellen.zerrissen
   text: >-
-    Lies den Satz laut: Stimmt er noch? Ein Satzglied wandert als Ganzes. Welche Wörter gehören zu „{ziel}“ und müssen
+    Lies den Satz laut: Stimmt er noch, und sagt er dasselbe wie vorher? Welche Wörter gehören zu „{ziel}“ und müssen
     mit vor den Pfosten?
 - id: sk.umstellen.rest-zerrissen
   text: >-
@@ -277,6 +281,8 @@
   text: >-
     Prüf diese Stelle mit der Umstellprobe: {stellen}. Wandern die Wörter links und rechts davon zusammen vor den
     Pfosten „{pfosten}“ oder getrennt?
+- id: sk.umstellen.leer
+  text: Vor dem Pfosten „{pfosten}“ steht jetzt nichts mehr. Hol „{ziel}“ davor.
 - id: sk.unanswered.umstellen
   text: Wähl zuerst ein Wort oder eine Karte und leg sie an eine neue Stelle.
 - id: sk.unanswered.schneiden

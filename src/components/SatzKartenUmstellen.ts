@@ -114,6 +114,7 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): st
   const vorn = vorfeld(answer, task.pfosten);
   const pfosten = task.einheiten[task.pfosten]?.text ?? "";
   const ziel = task.einheiten[task.ziel]?.text ?? "";
+  if (vorn.length === 0) return t(d, "sk.umstellen.leer", { ziel, pfosten });
   if (!vorn.includes(task.ziel)) return t(d, "sk.umstellen.ziel-fehlt", { ziel, pfosten });
   const karten = new Set(vorn.map((e) => task.einheiten[e]?.karte));
   if (karten.size > 1) return t(d, "sk.umstellen.zuviel", { ziel, pfosten });

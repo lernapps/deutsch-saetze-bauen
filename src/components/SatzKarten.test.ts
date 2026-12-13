@@ -71,7 +71,7 @@ test("umstellen: Pfosten bleibt, die übrigen Karten dürfen in anderer Reihenfo
     const zwei = [...soll, ...(rest[0]?.einheiten ?? []), task.pfosten, ...rest.slice(1).flatMap((k) => k.einheiten)];
     expect(check(task, zwei)).toBe(false);
     fertig(reason(task, zwei, props));
-    expect(reason(task, zwei, props)).toContain("mehr als einem Satzglied");
+    expect(reason(task, zwei, props)).toContain("zwei Wortgruppen");
   }
 });
 

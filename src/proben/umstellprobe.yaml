@@ -12,9 +12,12 @@ blocks:
           Auf dieser Seite lernst du die **Umstellprobe**. Mit ihr findest du heraus, welche Wörter in einem Satz
           zusammengehören.
 
-          Im Satz unten hat ein Wort einen dicken Rahmen. Das ist das gebeugte Verb, der **Pfosten**. Er bleibt
-          stehen. Probier es gleich aus: Hol das genannte Wort vor den Pfosten. Bleibt der Satz richtig? Wenn nicht,
-          hol noch mehr Wörter dazu.
+          Im Satz unten hat ein Wort einen dicken Rahmen. Das ist das **gebeugte Verb**: die Form, die zu „er“, „sie“
+          oder „wir“ passt, zum Beispiel „gehört“ oder „kaufen“. In dieser App heißt es **Pfosten**. Ihn kannst du nicht
+          verschieben.
+
+          Probier es gleich aus: Hol das genannte Wort vor den Pfosten. Was vorher davor stand, kommt dahinter. Lies den
+          Satz dann laut: Stimmt er noch? Wenn nicht, hol noch mehr Wörter dazu.
       - type: vue-component
         id: umstellen-einstieg
         component: SatzKarten
@@ -32,10 +35,10 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 3, 1, 0], seed: 1 }
+            - { answer: [3, 4, 2, 0, 1], seed: 1 }
           rejected:
-            - { answer: [3, 1, 0, 2], seed: 1 }
-            - { answer: [0, 2, 3, 1], seed: 1 }
+            - { answer: [4, 2, 0, 1, 3], seed: 1 }
+            - { answer: [0, 1, 3, 4, 2], seed: 1 }
   - type: section
     id: erklaerung
     title: Was zusammen wandert, ist ein Satzglied
@@ -43,10 +46,11 @@ blocks:
       - type: text
         text: |
           Manche Wörter kannst du nicht allein umstellen. „Buch“ allein vor dem Pfosten ergibt keinen richtigen Satz.
-          „ein schönes Buch“ wandert nur als Ganzes. So eine Gruppe ist ein **Satzglied**. In dieser App wird jedes
-          Satzglied zu einer **Karte**.
+          „ein schönes Buch“ wandert nur als Ganzes. In der Übung siehst du einzelne Wörter. Was davon zusammen
+          wandert, ist ein **Satzglied**. In dieser App wird jedes Satzglied zu einer **Karte**.
 
-          Vor dem Pfosten hat im Aussagesatz ein Satzglied Platz. Was vorher vorn stand, rückt nach hinten.
+          In einem Satz, der etwas mitteilt, hat vor dem Pfosten genau eine Karte Platz. Was vorher vorn stand, rückt
+          nach hinten.
 
           Auch der Pfosten ist ein Satzglied, aber ein besonderes: Er wandert nie. Er ist das **Prädikat**. Um ihn
           ordnen sich die anderen Satzglieder.
@@ -64,12 +68,12 @@ blocks:
         title: Die Umstellprobe am Satz „Der Bruder leiht dem Opa ein schönes Buch.“
         blocks:
           - type: table
-            caption: Drei Fassungen desselben Satzes. Der Pfosten „leiht“ steht immer an zweiter Stelle.
+            caption: Drei Fassungen desselben Satzes. Vor dem Pfosten „leiht“ steht immer genau eine Karte.
             header: [Vor dem Pfosten, Pfosten, Danach]
             rows:
-              - [Der Bruder, leiht, dem Opa ein schönes Buch.]
-              - [Ein schönes Buch, leiht, der Bruder dem Opa.]
-              - [Dem Opa, leiht, der Bruder ein schönes Buch.]
+              - [Der Bruder, leiht, dem Opa | ein schönes Buch.]
+              - [Ein schönes Buch, leiht, der Bruder | dem Opa.]
+              - [Dem Opa, leiht, der Bruder | ein schönes Buch.]
           - type: text
             text: |
               Der Satz hat also vier Satzglieder, also vier Karten: Der Bruder | leiht | dem Opa | ein schönes Buch.
@@ -82,10 +86,11 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ein Satzglied kann lang sein. In „die Kissen des Pinguins“ gehören alle vier Wörter zusammen. Holst du nur
-              „Kissen“ nach vorn, ist der Satz kaputt.
+              Ein Satzglied kann lang sein. In „Der Onkel wirft die Kissen des Hundes.“ gehören „die Kissen des Hundes“
+              zusammen. Holst du nur „die Kissen“ nach vorn, klingt „Die Kissen wirft der Onkel des Hundes.“ zwar
+              richtig. Aber jetzt gehört der Hund zum Onkel, nicht zu den Kissen. Der Satz sagt etwas anderes.
 
-              Die Probe prüft den Bau eines Satzes, nicht seinen Sinn. Auch ein verrückter Satz hat Satzglieder.
+              Ein umgestellter Satz muss also richtig klingen **und** dasselbe sagen wie vorher.
   - type: section
     id: uebung
     title: Übung
@@ -109,10 +114,10 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 3, 4, 5, 1, 0], seed: 1 }
+            - { answer: [3, 4, 5, 6, 2, 0, 1], seed: 1 }
           rejected:
-            - { answer: [3, 1, 0, 2, 4, 5], seed: 1 }
-            - { answer: [2, 3, 1, 0, 4, 5], seed: 1 }
+            - { answer: [4, 2, 0, 1, 3, 5, 6], seed: 1 }
+            - { answer: [3, 4, 2, 0, 1, 5, 6], seed: 1 }
       - type: single-choice
         id: fehler-finden
         text: "Lena sagt: In „Am Montag schenkt der Pinguin dem Kaktus einen Wollschal.“ ist „dem Kaktus einen Wollschal“ ein Satzglied, denn die Wörter stehen nebeneinander. Was zeigt die Umstellprobe?"

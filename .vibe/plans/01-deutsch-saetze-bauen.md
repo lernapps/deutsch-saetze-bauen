@@ -75,6 +75,26 @@ Voraussetzungen außerhalb der App, alle aus E01 (Wortarten): `verb-konjugieren`
   („hat … gegessen“), erlaubte Stellungen je Karte. Das sind Erweiterungen (neue Baupläne, Wörter, Werte); die
   Verberststellung braucht eine Zeile in `baueTeil`, die dem Orchestrator gemeldet wird.
 
+### Prüfung der Musterseite (2026-12-13)
+
+Lernender (Klasse 5-6) und Fachprüfung (Deutsch, VGGF). Behoben:
+- Generator: Nach während, wegen, trotz nur Singular („während der Sommer“ las sich als Subjekt); Subjekt im
+  Kapitel 2 nur im Singular (keine Plurale ohne Artikel). Modi, die Karten bewegen, meiden Sätze, in denen Subjekt und
+  Akkusativobjekt gleich aussehen, Genitivattribute und Dativobjekte mit „der“/„einer“ (nach dem Umstellen lesbar als
+  Genitivattribut: „… der Bruder der Schwester“) und doppelte Nomen. Sonst wies `check` richtige Antworten ab.
+- Prädikat: Der Pfosten ist ein Satzglied, das nie wandert (Regeln des Epics); Definition und Zählung passen jetzt.
+- Einstieg sagt jetzt, dass das alte Vorfeld hinter den Pfosten kommt; „gebeugtes Verb“ erklärt; Tabelle zeigt
+  Kartengrenzen; Merke zeigt, dass ein umgestellter Satz auch dasselbe sagen muss (Genitiv bleibt sonst am falschen
+  Nomen hängen).
+- Übungen: „richtig-umgestellt“ (nach Gehör lösbar) → „fehler-finden“; „ein-satzglied“ mit echten Fehlvorstellungen;
+  „unsinn“ (wiederholte das Merke) → Zahlfrage „karten-zaehlen“ mit Meldungen für 4, 9 und 3.
+- SatzKarten: Nach dem Ablegen ist nichts mehr gewählt; Ablagestelle am Ende immer da; gewählte Wörter gefüllt statt
+  gestrichelt (sahen aus wie Ablagestellen); Hilfe nennt Abwählen, Knöpfe und Pfeiltasten; Meldung, wenn vor dem
+  Pfosten nichts mehr steht.
+Offen gelassen: Nach „Prüfen“ verschmelzen richtige Wörter nicht zu einer Karte (die Komponente darf `check` nicht
+aufrufen). Die Rückmeldung der Runtime bleibt nach „Zurücksetzen“ stehen (Runtime, gemeldet). Muttersprachler lösen
+manche Aufgabe nach Gehör – das ist die Umstellprobe selbst.
+
 ### Quellen (geöffnet)
 
 - Karte: https://lernapps.net/apps/map/deutsch.json; Recherche der Karte: `.vibe/research-deutsch.md` in
@@ -357,8 +377,8 @@ page, which a link. -->
 - [x] SatzKarten (K-04) bauen: Vue, Verteiler SatzKarten.ts, Modi umstellen und schneiden als SatzKarten<Modus>.ts, Test; Bauplan proben-einfach mit Karte.stellungen; zeigt: Karte antippen, Ziel antippen, Knöpfe, Pfeiltasten, Live-Region
 - [x] Musterseite proben/umstellprobe mit app.yaml und chapter.yaml Kapitel 2: Einstieg, Erklärung, Merke, Übung (SatzKarten umstellen und schneiden, feste Fragen); zeigt: Größe gzip gemessen, lernapps check grün
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 2 fertig: Modi ersetzen, weglassen, erweitern; Seiten satzglieder-schneiden, ersatzprobe, weglassprobe, erweiterungsprobe; zeigt: alle vier Proben

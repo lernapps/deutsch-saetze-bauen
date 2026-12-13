@@ -146,6 +146,8 @@ function lege(vorPos: number): void {
 function ablegen(pos: number): void {
   const davor = reihe.value.slice(0, pos).filter((x) => !auswahl.value.includes(x)).length;
   lege(davor);
+  // Nach dem Ablegen ist nichts mehr gewählt: Ein neues Antippen beginnt eine neue Wahl.
+  auswahl.value = [];
 }
 
 function schiebe(richtung: -1 | 1): void {
@@ -214,16 +216,12 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
           >
             <span v-if="auswahl.includes(id)" aria-hidden="true">➜ </span>{{ anzeige(id, pos) }}
           </button>
-          <button
-            v-if="pos === reihe.length - 1 && auswahl.length > 0 && !auswahl.includes(id)"
-            type="button"
-            class="sk-ablage"
-            :aria-label="t('sk.ablegen.ende')"
-            @click="ablegen(reihe.length)"
-          >
+          <span v-if="pos === reihe.length - 1" class="sk-ende">{{ task.ende }}</span>
+        </li>
+        <li v-if="auswahl.length > 0" class="sk-platz">
+          <button type="button" class="sk-ablage" :aria-label="t('sk.ablegen.ende')" @click="ablegen(reihe.length)">
             <span aria-hidden="true">▾</span>
           </button>
-          <span v-if="pos === reihe.length - 1" class="sk-ende">{{ task.ende }}</span>
         </li>
       </ol>
       <div class="sk-knoepfe">
@@ -320,7 +318,9 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
   cursor: default;
 }
 .sk-gewaehlt {
-  border: 3px dashed var(--page-accent);
+  color: var(--page-on-accent);
+  background: var(--page-accent);
+  border: 3px solid var(--page-text);
   font-weight: 700;
 }
 .sk-karte:focus-visible,
