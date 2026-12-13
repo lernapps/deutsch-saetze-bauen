@@ -87,7 +87,85 @@ Voraussetzungen außerhalb der App, alle aus E01 (Wortarten): `verb-konjugieren`
 - Vorlage: lernapps/deutsch-wortarten, Branch `work` (Satzbaukasten, WortProbe, Daten, Plan).
 - Wörterbücher für neue Wörter, erreichbar: de.wiktionary.org, grammis (Wörterbuch zur Verbvalenz). Amtliches
   Regelwerk: rechtschreibrat.com. Noch nicht geprüft: Issue #1478 selbst, Beschreibung von #488 und die
-  „Gemeinsamen Regeln“ (kein Zugriff auf lernapps/apps über die API; beim Orchestrator angefragt).
+  „Gemeinsamen Regeln“ lagen erst nicht vor (kein API-Zugriff auf lernapps/apps); der Orchestrator hat sie wörtlich
+  gespiegelt: `docs/konzepte/epic/issues/1478.md`, `epic/488-ueberblick.md`, `epic/regeln.md` im Branch
+  `konzepte/deutsch` von lernapps/app-templates. Gelesen. Maßgeblich bleibt GitHub.
+
+### Seiten und Kapitel (Vorschlag)
+
+Kapitel wie im Issue. Mehrere Seiten je Baustein (Regeln, Nachtrag 2). Jede Seite: `competencies` mit genau einer id,
+eine feste Pflichtfrage zur Probe oder zum typischen Fehler, dazu `SatzKarten` (oder `WortProbe`) mit generierten
+Aufgaben. Wiederholungen (`recap`) am Kapitelanfang, eine je Kapitel („Das brauchst du hier“), wie im Issue.
+
+| Kap. | Seite (Datei) | id | neu auf der Seite | Modus |
+|---|---|---|---|---|
+| 1 Satzarten | `satzarten/pfosten` | satzarten | Pfosten = gebeugtes Verb; Aussagesatz: Pfosten an 2. Stelle | satzart |
+| | `satzarten/fragen-und-aufforderungen` | satzarten | Entscheidungsfrage, Ergänzungsfrage, Aufforderung | satzart |
+| | `satzarten/umbauen` | satzarten | Satz in andere Satzart umbauen; Grenzfall Bitte als Frage | satzart (umbauen) |
+| 2 Proben | `proben/umstellprobe` | grammatische-proben | Karte nach vorn holen, Pfosten bleibt | umstellen |
+| | `proben/satzglieder-schneiden` | grammatische-proben | Grenzen setzen; lange Satzglieder | schneiden |
+| | `proben/ersatzprobe` | grammatische-proben | Pronomen oder Fragewort statt Karte | ersetzen |
+| | `proben/weglassprobe` | grammatische-proben | weglassen, bis der Satz gerade noch vollständig ist | weglassen |
+| | `proben/erweiterungsprobe` | grammatische-proben | Karte einfügen, Stelle finden | erweitern |
+| 3 Subjekt und Prädikat | `subjekt-praedikat/wiederholung` | recap: verb-konjugieren | – | – |
+| | `subjekt-praedikat/praedikat` | subjekt-und-praedikat | Konjugationsprobe findet den Pfosten | WortProbe konjugation |
+| | `subjekt-praedikat/subjekt` | subjekt-und-praedikat | „Wer oder was?“; Subjekt nicht vorn | rolle |
+| | `subjekt-praedikat/uebereinstimmung` | subjekt-und-praedikat | Plural → Pfosten ändert sich | rolle |
+| | `subjekt-praedikat/mehrteilig` | subjekt-und-praedikat | „hat … geübt“, „ruft … an“ | rolle |
+| 4 Objekte und Adverbiale | `objekte-adverbiale/wiederholung` | recap: kasus | – | – |
+| | `objekte-adverbiale/akkusativ-dativ` | objekte | Wen oder was? Wem? | rolle, ersetzen |
+| | `objekte-adverbiale/genitivobjekt` | objekte | Wessen? (wenige Verben) | rolle |
+| | `objekte-adverbiale/adverbiale` | adverbiale | Wann? Wo? Wie? Warum? | rolle |
+| | `objekte-adverbiale/objekt-oder-adverbiale` | adverbiale | Weglassprobe; „jeden Morgen“ | weglassen, rolle |
+| 5 Haupt- und Nebensatz | `teilsaetze/wiederholung` | recap: konjunktionen | – | – |
+| | `teilsaetze/pfosten-zaehlen` | hauptsatz-und-nebensatz | zwei Pfosten, zwei Sätze; Pfosten am Ende = Nebensatz | rolle |
+| | `teilsaetze/satzreihe-satzgefuege` | satzreihe-und-satzgefuege | sortieren | satzart (verbindung) |
+| | `teilsaetze/verbinden` | satzreihe-und-satzgefuege | zwei Hauptsätze verbinden | bauen |
+| | `teilsaetze/nebensatz-umstellen` | satzreihe-und-satzgefuege | Nebensatz vorn, hinten, in der Mitte | umstellen |
+| 6 Attribute und Relativsatz | `attribute/wiederholung` | recap: adjektiv-und-steigerung, pronomen | – | – |
+| | `attribute/attribute-finden` | attribut | Adjektiv-, Genitiv-, Präpositionalattribut als Unterkarte | umstellen, rolle |
+| | `attribute/attribute-ergaenzen` | attribut | Nomen mit Attribut erweitern | erweitern |
+| | `attribute/relativsatz` | relativsatz | Relativpronomen → Nomen, Genus und Numerus | rolle |
+| | `attribute/relativsatz-bilden` | relativsatz | Nomen mit Relativsatz beschreiben | bauen |
+
+Reihenfolge erfüllt `prerequisites-in-order` (Kap. 4 objekte vor adverbiale ist erlaubt: adverbiale braucht nur
+subjekt-und-praedikat). Voraussetzungen außerhalb: nur E01, je als Wiederholung am Kapitelanfang.
+
+### Wie die Kinder hinkommen, und welcher Fehler abgefangen wird
+
+- `satzarten`: Sie suchen den Pfosten und sehen, wo er steht. Fehler: Satzart nach dem Sinn („Kannst du …?“ als
+  Aufforderung) oder nach dem Satzzeichen statt nach dem Bau.
+- `grammatische-proben`: Sie schieben Wörter und sehen, was zusammenbleibt und ob der Satz noch stimmt. Fehler:
+  Wortgruppe zerrissen („dem“ allein vorn), Probe für Sinn statt für Bau gehalten (absurde Sätze bestehen sie).
+- `subjekt-und-praedikat`: Konjugationsprobe findet den Pfosten, „Wer oder was?“ das Subjekt, die
+  Übereinstimmungsprobe bestätigt es. Fehler: Subjekt = erste Karte; Prädikat nur ein Wort bei „hat … geübt“.
+- `objekte`: Sie fragen mit dem Verb „Wen oder was?“, „Wem?“, „Wessen?“. Fehler: Dativ und Akkusativ vertauscht;
+  Objekt nach der Stellung bestimmt.
+- `adverbiale`: Sie fragen „Wann? Wo? Wie? Warum?“ und lassen weg. Fehler: Akkusativ-Adverbiale („jeden Morgen“)
+  als Akkusativobjekt; Ort als Objekt.
+- `hauptsatz-und-nebensatz`: Sie zählen Pfosten und schauen, ob einer am Ende steht. Fehler: Nebensatz am Komma
+  oder an der Länge erkennen; „denn“ wie „weil“.
+- `satzreihe-und-satzgefuege`: Sie bestimmen beide Teilsätze und ordnen zu. Fehler: jede Verbindung mit „und“ als
+  Satzreihe; Nebensatz vorn nicht erkannt.
+- `attribut`: Die Umstellprobe zeigt, dass das Attribut mit dem Nomen wandert. Fehler: Attribut als eigenes
+  Satzglied; Präpositionalattribut als Adverbiale.
+- `relativsatz`: Pfeil vom Relativpronomen zum Nomen; Genus und Numerus prüfen. Fehler: „das“ als Artikel gelesen;
+  Relativpronomen nach dem nächsten Nomen statt nach dem Bezugswort.
+
+### Umfang
+
+- Drin: die 9 Bausteine wie im Issue; Aussage-, Frage-, Aufforderungssatz; Satzglieder Subjekt, Prädikat, Akkusativ-,
+  Dativ-, Genitivobjekt, Adverbiale der Zeit, des Ortes, der Art und Weise, des Grundes; Adjektiv-, Genitiv-,
+  Präpositionalattribut; Satzreihe, Satzgefüge mit weil, dass, wenn, ob, obwohl, als; Relativsatz direkt nach dem
+  Nomen. Zeitform meist Präsens; Perfekt und trennbare Verben nur für mehrteilige Prädikate (Kap. 3).
+- Nicht drin: Wortarten und Formen (E01, nur Wiederholung), Satzzeichen und Komma (E04), Feldermodell,
+  Adverbialsätze als Begriff, Subjekt- und Objektsätze, Infinitivgruppen (E17), Präpositionalobjekte (kein Baustein;
+  Baupläne meiden sie), Prädikativ (keine Rolle in K-04; Kopulasätze gemieden).
+- Daten: Wortlisten aus E01 (99 Nomen, 56 Verben, 33 Adjektive, 16 Adverbien, 24 Präpositionen, 13 Konjunktionen),
+  ergänzt um Verben mit Genitiv (bedürfen, gedenken), trennbare Verben und Partizip II für das Perfekt,
+  Fragewörter, Imperativ. Jedes neue Wort am Wörterbuch geprüft (Wiktionary, grammis-Verbvalenz).
+- Sprache: nur Deutsch. Keine Klassenstufe in Texten (Nachtrag 1). Keine Geschichte: Die Sprache ist der Gegenstand
+  (Prämisse 3), absurde Sätze lockern auf.
 
 
 ## Explore
@@ -113,16 +191,16 @@ Voraussetzungen außerhalb der App, alle aus E01 (Wortarten): `verb-konjugieren`
       skills and adds the archetype's tasks to this plan.
 - [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -132,17 +210,21 @@ Voraussetzungen außerhalb der App, alle aus E01 (Wortarten): `verb-konjugieren`
 
 <!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
+Die Antworten stehen im Auftrag (Issue #1478 und Regeln des Epics #488), den der Orchestrator für den Creator vertritt.
+
+- Goal: → Issue: „Ich zerlege einen Satz mit Proben in Satzglieder, bestimme ihre Rollen und erkenne am Verb, welche
+  Art Satz vor mir liegt.“
+- Learners: → Deutsch (Muttersprache, Gymnasium), Richtstufe 5-6, Wortarten aus E01 bekannt.
+- Model and focus: → Issue „Didaktik“: Satzglied-Karten mit Pfosten (K-04), Proben (K-03); generierte Aufgaben.
+- Hurdles: → Issue „Falsche Antwort“ je Kapitel (Bitte als Frage, „jeden Morgen“, Attribut wandert mit).
+- Content: → schreibe ich nach Issue, Karte, VGGF und Regelwerk; kein Material des Creators.
+- Amount: → 6 Kapitel, 9 Bausteine, alle Aufgaben generiert.
+- Languages: → nur Deutsch (Regeln 2).
 - Look and feel: fixed by the archetype (das Aussehen der Runtime, ruhig wie ein Arbeitsblatt; Dunkelmodus folgt dem Gerät).
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Terms: → Regeln 2 (KMK-Fachausdrücke): Subjekt, Prädikat, Objekt, adverbiale Bestimmung, Attribut
+  (Satzgliedteil); Modellwörter aus K-04: Karte, Pfosten, Unterkarte.
+- Finding the app: → (guess) Satzglieder bestimmen, Umstellprobe, Subjekt Prädikat Objekt, Satzarten, Satzgefüge,
+  Relativsatz; kommt mit dem Katalogeintrag, den Mensch und Orchestrator machen.
 
 ## Plan
 
