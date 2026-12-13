@@ -102,6 +102,7 @@ Jetzt sind die Satzglieder länger. Prüf jede Stelle, bei der du unsicher bist,
   - F4: Beim Ersetzen den Fall verwechselt, zum Beispiel „ihn“ statt „ihm“ oder „wen“ statt „wem“.
   - F5: Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.
   - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
+  - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
 - Link zu Nummer n: `../?schneiden-einstieg=n&via=tutor#schneiden-einstieg`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -189,6 +190,7 @@ Nr. | Satz | Pfosten | Lösung | F3
   - F4: Beim Ersetzen den Fall verwechselt, zum Beispiel „ihn“ statt „ihm“ oder „wen“ statt „wem“.
   - F5: Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.
   - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
+  - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
 - Link zu Nummer n: `../?schneiden-lang=n&via=tutor#schneiden-lang`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 

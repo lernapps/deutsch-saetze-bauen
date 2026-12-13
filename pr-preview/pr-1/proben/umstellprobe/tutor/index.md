@@ -54,8 +54,7 @@ Wörter umstellen und sehen, was zusammenbleibt: So findest du die Satzglieder.
 Auf dieser Seite lernst du die **Umstellprobe**. Mit ihr findest du heraus, welche Wörter in einem Satz
 zusammengehören.
 
-Im Satz unten hat ein Wort einen dicken Rahmen. Das ist das **gebeugte Verb**: die Form, die zu „er“, „sie“
-oder „wir“ passt, zum Beispiel „gehört“ oder „kaufen“. In dieser App heißt es **Pfosten**. Ihn kannst du nicht
+Aus dem ersten Kapitel kennst du den **Pfosten**: das gebeugte Verb mit dem dicken Rahmen. Ihn kannst du nicht
 verschieben.
 
 Probier es gleich aus: Hol das genannte Wort vor den Pfosten. Was vorher davor stand, kommt dahinter. Lies den
@@ -124,6 +123,7 @@ Jetzt werden die Satzglieder länger. Hol jedes Mal das ganze Satzglied vor den 
   - F4: Beim Ersetzen den Fall verwechselt, zum Beispiel „ihn“ statt „ihm“ oder „wen“ statt „wem“.
   - F5: Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.
   - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
+  - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
 - Link zu Nummer n: `../?umstellen-einstieg=n&via=tutor#umstellen-einstieg`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -211,6 +211,7 @@ Nr. | Satz | Ziel | Pfosten | Lösung | F1 | F2
   - F4: Beim Ersetzen den Fall verwechselt, zum Beispiel „ihn“ statt „ihm“ oder „wen“ statt „wem“.
   - F5: Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.
   - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
+  - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
 - Link zu Nummer n: `../?umstellen-lang=n&via=tutor#umstellen-lang`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
