@@ -214,3 +214,70 @@
 - { id: schluss.falsch, text: Die Probe stimmt. Was folgt daraus? }
 - { id: probe.fehlt, text: Mach zuerst die Probe. }
 - { id: schluss.fehlt, text: Zieh jetzt den Schluss. }
+
+# ---------- E02: SatzKarten (K-04). Platzhalter: {ziel}, {pfosten}, {satz}, {wort}, {a}, {b}, {n}, {m}, {stellen}
+- id: sk.liste
+  text: Satz als Karten
+- id: sk.schnitt
+  text: Satz zum Schneiden
+- id: sk.pfosten
+  text: Pfosten, fest
+- id: sk.stelle.wort
+  text: Wort {n} von {m}
+- id: sk.stelle.karte
+  text: Karte {n} von {m}
+- id: sk.nach-vorn
+  text: nach vorn
+- id: sk.nach-hinten
+  text: nach hinten
+- id: sk.zuruecksetzen
+  text: Zurücksetzen
+- id: sk.ablegen.vor
+  text: "Hierhin legen: vor „{wort}“"
+- id: sk.ablegen.ende
+  text: "Hierhin legen: ans Ende"
+- id: sk.ansage
+  text: "Der Satz heißt jetzt: {satz}"
+- id: sk.grenze
+  text: Grenze zwischen „{a}“ und „{b}“
+- id: sk.grenze.fest
+  text: Grenze am Pfosten, steht schon
+- id: sk.hilfe.umstellen.wort
+  text: >-
+    Tipp ein oder mehrere Wörter an. Dann tippst du auf ▾ vor der Stelle, an die sie sollen. Oder du nimmst die Knöpfe
+    oder die Pfeiltasten. Der Pfosten bleibt stehen.
+- id: sk.hilfe.umstellen.karte
+  text: >-
+    Tipp eine Karte an. Dann tippst du auf ▾ vor der Stelle, an die sie soll. Oder du nimmst die Knöpfe oder die
+    Pfeiltasten. Der Pfosten bleibt stehen.
+- id: sk.hilfe.schneiden
+  text: Tipp zwischen zwei Wörter, um eine Grenze zu setzen. Noch einmal tippen nimmt sie wieder weg.
+- id: sk.auftrag.umstellen.wort
+  text: Hol „{ziel}“ vor den Pfosten „{pfosten}“. Was muss mitkommen, damit der Satz stimmt?
+- id: sk.auftrag.umstellen.karte
+  text: Stell „{ziel}“ an den Anfang. Der Pfosten „{pfosten}“ bleibt an zweiter Stelle.
+- id: sk.auftrag.schneiden
+  text: Setz die Grenzen zwischen den Satzgliedern. Am Pfosten „{pfosten}“ stehen sie schon.
+- id: sk.umstellen.ziel-fehlt
+  text: „{ziel}“ steht noch nicht vor dem Pfosten „{pfosten}“. Hol es nach vorn.
+- id: sk.umstellen.zuviel
+  text: >-
+    Vor dem Pfosten „{pfosten}“ stehen jetzt Wörter aus mehr als einem Satzglied. Im Aussagesatz hat davor nur ein
+    Satzglied Platz. Welche Wörter gehören nicht zu „{ziel}“?
+- id: sk.umstellen.zerrissen
+  text: >-
+    Lies den Satz laut: Stimmt er noch? Ein Satzglied wandert als Ganzes. Welche Wörter gehören zu „{ziel}“ und müssen
+    mit vor den Pfosten?
+- id: sk.umstellen.rest-zerrissen
+  text: >-
+    Hinter dem Pfosten „{pfosten}“ ist eine Wortgruppe auseinandergerissen. Lies den Satz laut: Wo klingt er falsch?
+- id: sk.schneiden.stelle
+  text: zwischen „{a}“ und „{b}“
+- id: sk.schneiden.pruefen
+  text: >-
+    Prüf diese Stelle mit der Umstellprobe: {stellen}. Wandern die Wörter links und rechts davon zusammen vor den
+    Pfosten „{pfosten}“ oder getrennt?
+- id: sk.unanswered.umstellen
+  text: Wähl zuerst ein Wort oder eine Karte und leg sie an eine neue Stelle.
+- id: sk.unanswered.schneiden
+  text: Setz zuerst eine Grenze.

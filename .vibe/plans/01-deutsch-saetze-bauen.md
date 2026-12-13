@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: deutsch-saetze-bauen, first version
@@ -353,9 +353,9 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Satzbaukasten, WortProbe und Daten aus deutsch-wortarten@work kopieren (Herkunft im Dateikopf), Test mit 1000 Seeds grün; zeigt: dieselben Sätze wie E01
-- [ ] SatzKarten (K-04) bauen: Vue, Verteiler SatzKarten.ts, Modi umstellen und schneiden als SatzKarten<Modus>.ts, Test; Bauplan proben-einfach mit Karte.stellungen; zeigt: Karte antippen, Ziel antippen, Knöpfe, Pfeiltasten, Live-Region
-- [ ] Musterseite proben/umstellprobe mit app.yaml und chapter.yaml Kapitel 2: Einstieg, Erklärung, Merke, Übung (SatzKarten umstellen und schneiden, feste Fragen); zeigt: Größe gzip gemessen, lernapps check grün
+- [x] Satzbaukasten, WortProbe und Daten aus deutsch-wortarten@work kopieren (Herkunft im Dateikopf), Test mit 1000 Seeds grün; zeigt: dieselben Sätze wie E01
+- [x] SatzKarten (K-04) bauen: Vue, Verteiler SatzKarten.ts, Modi umstellen und schneiden als SatzKarten<Modus>.ts, Test; Bauplan proben-einfach mit Karte.stellungen; zeigt: Karte antippen, Ziel antippen, Knöpfe, Pfeiltasten, Live-Region
+- [x] Musterseite proben/umstellprobe mit app.yaml und chapter.yaml Kapitel 2: Einstieg, Erklärung, Merke, Übung (SatzKarten umstellen und schneiden, feste Fragen); zeigt: Größe gzip gemessen, lernapps check grün
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.

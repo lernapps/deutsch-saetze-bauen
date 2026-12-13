@@ -288,3 +288,49 @@
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [demonstrativ, bestimmt] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [possessiv, bestimmt] }
+
+# ---------- E02 Sätze bauen ----------
+# Kapitel 2 (Proben): ein Aussagesatz mit drei bis fünf Satzgliedern, oft eines aus mehreren Wörtern.
+- id: proben
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], adverbart: [zeit, ort], vielleicht: 0.6 }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        vielleicht: 0.85,
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.3,
+        genitiv: 0.2,
+      }
+# Kapitel 2, am Ende: längere Satzglieder (Adjektiv, Genitivattribut), die als Ganzes wandern.
+- id: proben-lang
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [gen], vielleicht: 0.5 }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], adjektiv: 0.6, genitiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: dat,
+        vielleicht: 0.4,
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.5,
+      }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.6,
+        genitiv: 0.6,
+      }

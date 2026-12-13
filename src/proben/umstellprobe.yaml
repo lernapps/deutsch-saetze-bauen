@@ -1,31 +1,27 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die Umstellprobe
+description: "Wörter umstellen und sehen, was zusammenbleibt: So findest du die Satzglieder."
 competencies: [grammatische-proben]
 blocks:
   - type: section
-    id: uebung
-    title: Übung
+    id: einstieg
+    title: Was wandert mit?
     blocks:
-      - type: single-choice
-        id: platzhalter
-        text: Was bleibt beim Umstellen fest?
-        options:
-          - text: Das gebeugte Verb
-            correct: true
-            info: Es steht im Aussagesatz an zweiter Stelle.
-          - text: Das Subjekt
-            correct: false
-            info: Das Subjekt kann wandern.
-          - text: Das erste Wort
-            correct: false
-            info: Das erste Wort kann wechseln.
-        explanation: Das gebeugte Verb bleibt an zweiter Stelle.
+      - type: text
+        text: |
+          Auf dieser Seite lernst du die **Umstellprobe**. Mit ihr findest du heraus, welche Wörter in einem Satz
+          zusammengehören.
+
+          Im Satz unten hat ein Wort einen dicken Rahmen. Das ist das gebeugte Verb, der **Pfosten**. Er bleibt
+          stehen. Probier es gleich aus: Hol das genannte Wort vor den Pfosten. Bleibt der Satz richtig? Wenn nicht,
+          hol noch mehr Wörter dazu.
       - type: vue-component
-        id: probe-konjugation
-        component: WortProbe
+        id: umstellen-einstieg
+        component: SatzKarten
         props:
-          probe: konjugation
-          plaene: [konjugation]
+          modus: umstellen
+          einheit: wort
+          plaene: [proben]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -36,6 +32,123 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: { ergebnis: "nein", schluss: "nomen" }, seed: 1 }
+            - { answer: [5, 6, 7, 2, 0, 1, 3, 4], seed: 1 }
+            - { answer: [5, 6, 7, 2, 3, 4, 0, 1], seed: 1 }
           rejected:
-            - { answer: { ergebnis: "nein", schluss: "verb" }, seed: 1 }
+            - { answer: [7, 2, 0, 1, 3, 4, 5, 6], seed: 1 }
+            - { answer: [0, 1, 5, 6, 7, 2, 3, 4], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Was zusammen wandert, ist ein Satzglied
+    blocks:
+      - type: text
+        text: |
+          Manche Wörter kannst du nicht allein umstellen. „Buch“ allein vor dem Pfosten ergibt keinen richtigen Satz.
+          „ein schönes Buch“ wandert nur als Ganzes. So eine Gruppe ist ein **Satzglied**. In dieser App wird jedes
+          Satzglied zu einer **Karte**.
+
+          Vor dem Pfosten hat im Aussagesatz genau ein Satzglied Platz. Was vorher vorn stand, rückt nach hinten.
+      - type: definition
+        term: Umstellprobe
+        explanation: |
+          Bei der Umstellprobe stellst du einen Satz um, ohne Wörter wegzulassen oder neue dazuzunehmen. Wörter, die
+          dabei immer zusammenbleiben, bilden ein Satzglied.
+      - type: definition
+        term: Satzglied
+        explanation: |
+          Ein Satzglied ist ein Wort oder eine Wortgruppe, die du beim Umstellen nur als Ganzes verschieben kannst.
+          Ein Satzglied kann allein vor dem gebeugten Verb stehen.
+      - type: example
+        title: Die Umstellprobe am Satz „Der Bruder leiht der Schwester ein schönes Buch.“
+        blocks:
+          - type: table
+            caption: Drei Fassungen desselben Satzes. Der Pfosten „leiht“ steht immer an zweiter Stelle.
+            header: [Vor dem Pfosten, Pfosten, Danach]
+            rows:
+              - [Der Bruder, leiht, der Schwester ein schönes Buch.]
+              - [Ein schönes Buch, leiht, der Bruder der Schwester.]
+              - [Der Schwester, leiht, der Bruder ein schönes Buch.]
+          - type: text
+            text: |
+              Der Satz hat also vier Karten: Der Bruder | leiht | der Schwester | ein schönes Buch.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Satzglied kann lang sein. In „die Kissen des Pinguins“ gehören alle vier Wörter zusammen. Holst du nur
+              „Kissen“ nach vorn, ist der Satz kaputt.
+
+              Die Probe prüft den Bau eines Satzes, nicht seinen Sinn. Auch ein verrückter Satz hat Satzglieder.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Jetzt werden die Satzglieder länger. Hol jedes Mal das ganze Satzglied vor den Pfosten.
+      - type: vue-component
+        id: umstellen-lang
+        component: SatzKarten
+        props:
+          modus: umstellen
+          einheit: wort
+          plaene: [proben-lang]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [7, 8, 9, 10, 11, 3, 0, 1, 2, 4, 5, 6], seed: 1 }
+          rejected:
+            - { answer: [9, 3, 0, 1, 2, 4, 5, 6, 7, 8, 10, 11], seed: 1 }
+            - { answer: [7, 8, 9, 3, 0, 1, 2, 4, 5, 6, 10, 11], seed: 1 }
+      - type: single-choice
+        id: richtig-umgestellt
+        text: "Der Satz heißt „Der Igel schenkt dem Kaktus einen Wollschal.“ Bei welcher Fassung ist die Umstellprobe richtig gemacht?"
+        options:
+          - text: Einen Wollschal schenkt der Igel dem Kaktus.
+            correct: true
+            info: "„einen Wollschal“ ist als Ganzes nach vorn gewandert. Der Pfosten „schenkt“ steht an zweiter Stelle."
+          - text: Wollschal schenkt der Igel dem Kaktus einen.
+            correct: false
+            info: "Hier ist „Wollschal“ ohne „einen“ gewandert. Die Karte ist zerrissen, der Satz stimmt nicht mehr."
+          - text: Dem Kaktus einen Wollschal schenkt der Igel.
+            correct: false
+            info: Vor dem Pfosten stehen hier zwei Satzglieder. Im Aussagesatz hat dort nur eines Platz.
+          - text: Der Igel dem Kaktus schenkt einen Wollschal.
+            correct: false
+            info: "Hier steht der Pfosten „schenkt“ an dritter Stelle. Der Pfosten bleibt aber an zweiter Stelle."
+        explanation: Bei der Umstellprobe wandert genau ein ganzes Satzglied vor den Pfosten. Der Rest rückt nach hinten.
+      - type: multiple-choice
+        id: ein-satzglied
+        text: "Satz: „Während des Winters bringt die kleine Maus der Oma ein Buch.“ Welche Wortgruppen sind je ein ganzes Satzglied?"
+        options:
+          - text: während des Winters
+            correct: true
+            info: "„Während des Winters bringt …“: Die drei Wörter wandern zusammen vor den Pfosten."
+          - text: die kleine Maus
+            correct: true
+            info: "„Die kleine Maus bringt …“: Die drei Wörter stehen gut zusammen vor dem Pfosten."
+          - text: kleine Maus der
+            correct: false
+            info: "„die“ gehört zu „kleine Maus“, „der“ gehört zu „Oma“. Diese Gruppe reißt zwei Satzglieder auseinander."
+          - text: des Winters bringt
+            correct: false
+            info: "„bringt“ ist der Pfosten, er wandert nie mit. „des Winters“ gehört zu „während“."
+        explanation: Satzglieder sind Gruppen, die du als Ganzes vor den Pfosten stellen kannst.
+      - type: true-false
+        id: unsinn
+        text: "„Am Montag schenkt der Pinguin dem Kaktus einen Wollschal.“ Der Satz ist Unsinn. Deshalb kannst du mit ihm keine Umstellprobe machen."
+        answer: false
+        explanation: >-
+          Die Probe prüft den Bau, nicht den Sinn. „Dem Kaktus schenkt am Montag der Pinguin einen Wollschal.“ ist
+          genauso richtig gebaut. Der Satz hat fünf Satzglieder.
