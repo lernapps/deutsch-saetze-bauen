@@ -7,6 +7,7 @@
 import { t } from "./SatzKartenKern.ts";
 import * as ersetzen from "./SatzKartenErsetzen.ts";
 import * as erweitern from "./SatzKartenErweitern.ts";
+import * as satzart from "./SatzKartenSatzart.ts";
 import * as schneiden from "./SatzKartenSchneiden.ts";
 import * as umstellen from "./SatzKartenUmstellen.ts";
 import * as weglassen from "./SatzKartenWeglassen.ts";
@@ -17,8 +18,18 @@ import type { Props as KernProps } from "./SatzKartenKern.ts";
 export interface Props extends KernProps {
   /** ersetzen: pronomen (Standard) oder fragewort. */
   ersatz?: string | undefined;
+  /** satzart: erkennen (Standard) oder umbauen. */
+  variante?: string | undefined;
+  /** satzart: die Satzarten zur Wahl. */
+  arten?: string[] | undefined;
 }
-export type Task = umstellen.Aufgabe | schneiden.Aufgabe | ersetzen.Aufgabe | weglassen.Aufgabe | erweitern.Aufgabe;
+export type Task =
+  | umstellen.Aufgabe
+  | schneiden.Aufgabe
+  | ersetzen.Aufgabe
+  | weglassen.Aufgabe
+  | erweitern.Aufgabe
+  | satzart.Aufgabe;
 export type Answer = number[];
 
 interface Modus {
@@ -27,8 +38,8 @@ interface Modus {
   solution(task: Task): Answer;
   wrong(task: Task): Answer;
   reason(task: Task, answer: Answer | undefined, d: Props): string | undefined;
-  describe(task: Task): { task: string; solution: string };
-  show(answer: Answer, task: Task): string;
+  describe(task: Task, d: Props): { task: string; solution: string };
+  show(answer: Answer, task: Task, d: Props): string;
   template(d: Props): string;
   params(task: Task): Record<string, string>;
   mistakes(task: Task): (Answer | undefined)[];
@@ -40,6 +51,7 @@ const MODI: Record<string, Modus> = {
   ersetzen: ersetzen as unknown as Modus,
   weglassen: weglassen as unknown as Modus,
   erweitern: erweitern as unknown as Modus,
+  satzart: satzart as unknown as Modus,
 };
 
 function modus(name: string): Modus {
@@ -55,8 +67,9 @@ export const wrong = (task: Task): Answer => modus(task.modus).wrong(task);
 export const reason = (task: Task, answer: Answer | undefined, props: Props, _lang?: string) =>
   modus(task.modus).reason(task, answer, props);
 export const unanswered = (props: Props, _lang?: string): string => t(props, `sk.unanswered.${props.modus}`);
-export const describe = (task: Task, _props: Props, _lang: string) => modus(task.modus).describe(task);
-export const show = (answer: Answer, task: Task, _props: Props, _lang: string) => modus(task.modus).show(answer, task);
+export const describe = (task: Task, props: Props, _lang: string) => modus(task.modus).describe(task, props);
+export const show = (answer: Answer, task: Task, props: Props, _lang: string) =>
+  modus(task.modus).show(answer, task, props);
 
 export const template = (props: Props, _lang: string) => modus(props.modus).template(props);
 export const params = (task: Task, _props: Props, _lang: string) => modus(task.modus).params(task);
@@ -78,5 +91,6 @@ export const about = {
     "Beim Ersetzen den Fall verwechselt, zum Beispiel „ihn“ statt „ihm“ oder „wen“ statt „wem“.",
     "Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.",
     "Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.",
+    "Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.",
   ],
 };

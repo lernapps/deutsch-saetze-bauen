@@ -334,6 +334,48 @@
   text: Hak zuerst eine Karte an, die weg soll.
 - id: sk.unanswered.erweitern
   text: Wähl zuerst eine Stelle für die neue Karte.
+- id: sk.art.aussage
+  text: Aussagesatz
+- id: sk.art.entscheidungsfrage
+  text: Fragesatz (Entscheidungsfrage)
+- id: sk.art.ergaenzungsfrage
+  text: Fragesatz (Ergänzungsfrage)
+- id: sk.art.aufforderung
+  text: Aufforderungssatz
+- id: sk.satzarten
+  text: Welche Satzart ist es?
+- id: sk.fassungen
+  text: Welche Fassung ist richtig gebaut?
+- id: sk.auftrag.satzart.erkennen
+  text: Das Satzzeichen am Ende fehlt. Welche Satzart ist es? Schau, wo der Pfosten steht.
+- id: sk.auftrag.satzart.umbauen.entscheidungsfrage
+  text: Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut?
+- id: sk.auftrag.satzart.umbauen.frage
+  text: Bau den Satz in eine Ergänzungsfrage um, die nach „{karte}“ fragt. Welche Fassung ist richtig gebaut?
+- id: sk.auftrag.satzart.umbauen.aufforderung
+  text: Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut?
+- id: sk.satzart.vorn
+  text: >-
+    Der Pfosten „{pfosten}“ steht vorn. Will der Satz etwas wissen, oder fordert er auf? Schau, ob es ein Subjekt gibt
+    und ob der Pfosten in der Befehlsform steht.
+- id: sk.satzart.zweit
+  text: >-
+    Der Pfosten „{pfosten}“ steht an zweiter Stelle. Was steht davor: ein Fragewort wie „wer“, „wann“, „wem“ oder ein
+    anderes Satzglied? Teilt der Satz etwas mit, oder will er etwas wissen?
+- id: sk.satzart.umbauen.entscheidungsfrage
+  text: >-
+    Ein Satzzeichen allein macht noch keine Frage. Wo steht der Pfosten in einer Entscheidungsfrage, die man mit „ja“
+    oder „nein“ beantwortet?
+- id: sk.satzart.umbauen.ergaenzungsfrage
+  text: >-
+    Ein Satzzeichen allein macht noch keine Frage. In der Ergänzungsfrage steht das Fragewort vorn. Wo steht dann der
+    Pfosten?
+- id: sk.satzart.umbauen.aufforderung
+  text: >-
+    In der Aufforderung steht der Pfosten vorn, in der Befehlsform. Die Befehlsform hat keine Endung „-st“: nicht „du
+    gibst“, sondern „gib“.
+- id: sk.unanswered.satzart
+  text: Wähl zuerst eine Antwort.
 - id: sk.unanswered.umstellen
   text: Wähl zuerst ein Wort oder eine Karte und leg sie an eine neue Stelle.
 - id: sk.unanswered.schneiden

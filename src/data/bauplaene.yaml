@@ -393,3 +393,58 @@
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }
+# Kapitel 1 (Satzarten): ein Aussagesatz, den SatzbaukastenSatzarten.ts in Frage oder Aufforderung umbaut. Nur
+# Verben mit Befehlsform (Feld imperativ).
+- id: satzarten
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb:
+    ids:
+      [
+        bringen,
+        geben,
+        zeigen,
+        schenken,
+        holen,
+        suchen,
+        putzen,
+        malen,
+        lesen,
+        essen,
+        finden,
+        werfen,
+        helfen,
+        kaufen,
+        tragen,
+        fuettern,
+        giessen,
+        streicheln,
+        leihen,
+        schicken,
+        waschen,
+        kochen,
+        bauen,
+        reparieren,
+        fangen,
+        winken,
+        lachen,
+        singen,
+        tanzen,
+        spielen,
+        schwimmen,
+        warten,
+      ]
+  glieder:
+    - {
+        rolle: adverbiale,
+        form: [adverb, praepositionalgruppe],
+        praep: [gen],
+        numerus: [sg],
+        adverbart: [zeit],
+        vielleicht: 0.5,
+      }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.2 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.4, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.8, begleiter: [bestimmt, unbestimmt] }

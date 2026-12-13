@@ -17,6 +17,7 @@ import { satzFuer } from "./Wortarten.ts";
 import type { Aufgabe as Umstellen } from "./SatzKartenUmstellen.ts";
 import type { Aufgabe as Ersetzen } from "./SatzKartenErsetzen.ts";
 import type { Aufgabe as Erweitern } from "./SatzKartenErweitern.ts";
+import type { Aufgabe as Satzart } from "./SatzKartenSatzart.ts";
 import type { Aufgabe as Schneiden } from "./SatzKartenSchneiden.ts";
 import type { Aufgabe as Weglassen } from "./SatzKartenWeglassen.ts";
 
@@ -43,24 +44,29 @@ const FAELLE: Props[] = [
   { ...basis, modus: "ersetzen", ersatz: "fragewort", plaene: ["proben"] },
   { ...basis, modus: "weglassen", plaene: ["weglassen-akk", "weglassen-dat", "weglassen-ort"] },
   { ...basis, modus: "erweitern", plaene: ["erweitern"] },
+  { ...basis, modus: "satzart", plaene: ["satzarten"] },
+  { ...basis, modus: "satzart", variante: "umbauen", plaene: ["satzarten"] },
 ];
 
-test.each(FAELLE.map((p) => [`${p.modus} ${p.einheit ?? p.ersatz ?? ""}`, p] as const))("%s: 300 Seeds", (_, props) => {
-  for (let seed = 1; seed <= 300; seed++) {
-    const task = generate(seed, props);
-    expect(generate(seed, props)).toEqual(task);
-    expect(check(task, solution(task))).toBe(true);
-    expect(check(task, wrong(task))).toBe(false);
-    expect(reason(task, solution(task), props)).toBeUndefined();
-    fertig(reason(task, wrong(task), props));
-    fertig(task.auftrag);
-    const d = describe(task, props, "de");
-    fertig(d.task);
-    fertig(d.solution);
-    expect(show(solution(task), task, props, "de")).toMatch(/^[A-ZÄÖÜ]/);
-  }
-  fertig(unanswered(props));
-});
+test.each(FAELLE.map((p) => [`${p.modus} ${p.einheit ?? p.ersatz ?? p.variante ?? ""}`, p] as const))(
+  "%s: 300 Seeds",
+  (_, props) => {
+    for (let seed = 1; seed <= 300; seed++) {
+      const task = generate(seed, props);
+      expect(generate(seed, props)).toEqual(task);
+      expect(check(task, solution(task))).toBe(true);
+      expect(check(task, wrong(task))).toBe(false);
+      expect(reason(task, solution(task), props)).toBeUndefined();
+      fertig(reason(task, wrong(task), props));
+      fertig(task.auftrag);
+      const d = describe(task, props, "de");
+      fertig(d.task);
+      fertig(d.solution);
+      expect(show(solution(task), task, props, "de")).toMatch(/^[A-ZÄÖÜ]/);
+    }
+    fertig(unanswered(props));
+  },
+);
 
 test("umstellen: Pfosten bleibt, die übrigen Karten dürfen in anderer Reihenfolge stehen", () => {
   const props = FAELLE[0] as Props;
@@ -179,5 +185,15 @@ test("erweitern: vor dem Pfosten ist falsch, direkt hinter dem Pfosten richtig",
     expect(check(task, [0])).toBe(false);
     expect(check(task, [1])).toBe(false);
     expect(check(task, [2])).toBe(true);
+  }
+});
+
+test("satzart umbauen: drei verschiedene Fassungen, die richtige hat den Pfosten am richtigen Platz", () => {
+  const props = FAELLE.find((p) => p.variante === "umbauen") as Props;
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, props) as Satzart;
+    expect(new Set(task.optionen).size, task.optionen.join(" | ")).toBe(3);
+    const r = task.optionen[task.richtig] ?? "";
+    expect(r).toMatch(task.art === "aufforderung" ? /!$/ : /\?$/);
   }
 });

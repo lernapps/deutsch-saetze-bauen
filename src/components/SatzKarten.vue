@@ -20,6 +20,10 @@ const props = defineProps<{
   rollen?: string[];
   /** ersetzen: pronomen (Standard) oder fragewort. @verbatim */
   ersatz?: string;
+  /** satzart: erkennen (Standard) oder umbauen. @verbatim */
+  variante?: string;
+  /** satzart: die Satzarten zur Wahl. @verbatim */
+  arten?: string[];
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
@@ -36,6 +40,8 @@ const props = defineProps<{
     dat?: string[];
     lage?: string;
     satz?: string;
+    /** Befehlsform (du), für Aufforderungssätze. */
+    imperativ?: string;
   }[];
   adjektive: {
     id: string;
@@ -365,6 +371,25 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
       <p class="sk-vorschau">{{ wahl === undefined ? "" : mitNeu(task, wahl) }}</p>
     </template>
 
+    <template v-else-if="task.modus === 'satzart'">
+      <ol class="sk-reihe" :aria-label="t('sk.liste')">
+        <li v-for="(_, i) in task.karten" :key="i" class="sk-platz">
+          <span class="sk-karte sk-fest" :class="{ 'sk-pfosten': istPfostenKarte(i) }"
+            >{{ karteText(i) }}<span v-if="istPfostenKarte(i)" class="sk-sr">, {{ t("sk.pfosten") }}</span></span
+          ><span v-if="i === task.karten.length - 1 && task.ende" class="sk-ende">{{ task.ende }}</span>
+        </li>
+      </ol>
+      <fieldset class="sk-feld">
+        <legend>{{ t(task.variante === "erkennen" ? "sk.satzarten" : "sk.fassungen") }}</legend>
+        <div class="sk-wahl" :class="{ 'sk-wahl-spalte': task.variante === 'umbauen' }">
+          <label v-for="(o, i) in task.optionen" :key="o" class="sk-option">
+            <input type="radio" :name="name" :checked="wahl === i" @change="waehleAngebot(i)" />
+            <span>{{ task.variante === "erkennen" ? t(`sk.art.${o}`) : o }}</span>
+          </label>
+        </div>
+      </fieldset>
+    </template>
+
     <p class="sk-sr" aria-live="polite">{{ ansage }}</p>
   </div>
 </template>
@@ -515,6 +540,10 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
+}
+.sk-wahl-spalte {
+  flex-direction: column;
+  align-items: flex-start;
 }
 .sk-option,
 .sk-stelle {
