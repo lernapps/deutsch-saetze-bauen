@@ -190,7 +190,7 @@ export function describe(task: Aufgabe): { task: string; solution: string } {
   const r = task.angebote[solution(task)[0] ?? -1] ?? "";
   return {
     task: `${task.auftrag}\n\nSatz: „${satzText(
-      task,
+      { ...task, ende: "." },
       task.einheiten.map((_, i) => i),
     )}“\n\nAngebote: ${task.angebote.join(" · ")}`,
     solution: `„${mitAngebot(task, r)}“ – „${r}“ steht wie „${karteText(task, task.ziel)}“ im ${{ nom: "Nominativ", gen: "Genitiv", dat: "Dativ", akk: "Akkusativ" }[task.fall]}.`,
@@ -203,7 +203,7 @@ export const template = (d: ErsetzenProps) =>
   `Satz: „{Satz}“. ${t(d, d.ersatz === "fragewort" ? "sk.auftrag.ersetzen.fragewort" : "sk.auftrag.ersetzen.pronomen", { ziel: "{Karte}" })}`;
 export const params = (task: Aufgabe) => ({
   Satz: satzText(
-    task,
+    { ...task, ende: "." },
     task.einheiten.map((_, i) => i),
   ),
   Karte: karteText(task, task.ziel),

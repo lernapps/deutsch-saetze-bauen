@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Erweiterungsprobe
+description: "Eine neue Karte in den Satz legen und die Stellen finden, an denen sie Platz hat."
+competencies: [grammatische-proben]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wo ist noch Platz?
+    blocks:
+      - type: text
+        text: |
+          Ein Satz kann wachsen. Über dem Satz liegt eine neue Karte. Leg sie an eine Stelle, an der sie gut passt.
+          Unter dem Satz steht, wie er dann heißt.
+      - type: vue-component
+        id: erweitern-einstieg
+        component: SatzKarten
+        props:
+          modus: erweitern
+          plaene: [erweitern]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2], seed: 1 }
+            - { answer: [3], seed: 1 }
+          rejected:
+            - { answer: [0], seed: 1 }
+            - { answer: [1], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Platz hinter dem Pfosten
+    blocks:
+      - type: text
+        text: |
+          Vor dem Pfosten hat nur eine Karte Platz, und dort steht schon eine. Hinter dem Pfosten ist mehr Platz.
+          Eine Angabe wie „heute“ passt dort zwischen fast alle Karten. Ganz am Ende hinter einem Objekt klingt sie
+          meist ungewohnt.
+      - type: definition
+        term: Erweiterungsprobe
+        explanation: |
+          Bei der Erweiterungsprobe fügst du ein neues Satzglied in einen Satz ein. So siehst du, an welchen Stellen
+          der Satz wachsen kann.
+      - type: example
+        title: "„heute“ im Satz „Der Opa kauft dem Kind ein Eis.“"
+        blocks:
+          - type: table
+            caption: Drei Stellen für die neue Karte „heute“.
+            header: [Satz, passt?]
+            rows:
+              - ["Der Opa kauft heute dem Kind ein Eis.", ja]
+              - ["Der Opa kauft dem Kind heute ein Eis.", ja]
+              - ["Heute der Opa kauft dem Kind ein Eis.", "nein: zwei Karten vor dem Pfosten"]
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Willst du die neue Karte doch nach vorn stellen, muss die alte nach hinten: „Heute kauft der Opa dem
+              Kind ein Eis.“ Das ist die Umstellprobe.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: erweitern-ueben
+        component: SatzKarten
+        props:
+          modus: erweitern
+          plaene: [erweitern]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2], seed: 1 }
+          rejected:
+            - { answer: [0], seed: 1 }
+            - { answer: [1], seed: 1 }
+      - type: single-choice
+        id: neue-karte-vorn
+        text: "Ben legt „morgen“ in den Satz „Die Ziege bringt dem Bauern einen Hut.“ und schreibt: „Morgen die Ziege bringt dem Bauern einen Hut.“ Was ist falsch?"
+        options:
+          - text: Vor dem Pfosten stehen jetzt zwei Karten. Eine muss hinter den Pfosten.
+            correct: true
+            info: "Richtig wäre „Morgen bringt die Ziege …“ oder „Die Ziege bringt morgen …“."
+          - text: „morgen“ darf nie am Satzanfang stehen.
+            correct: false
+            info: "„Morgen bringt die Ziege dem Bauern einen Hut.“ ist richtig. Dann muss „die Ziege“ nach hinten."
+          - text: Der Satz hat jetzt zu viele Wörter.
+            correct: false
+            info: Ein Satz darf wachsen. Es kommt auf die Stellen an, nicht auf die Zahl der Wörter.
+        explanation: Vor dem Pfosten hat genau eine Karte Platz.
+      - type: ordering
+        id: proben-ordnen
+        text: "Bring die Proben in die Reihenfolge dieses Kapitels."
+        items:
+          - "Umstellprobe: Was wandert zusammen?"
+          - "Grenzen setzen: Wo endet ein Satzglied?"
+          - "Ersatzprobe: Welches Wort steht für die Karte?"
+          - "Weglassprobe: Was braucht der Satz?"
+          - "Erweiterungsprobe: Wo kann der Satz wachsen?"
+        explanation: Die Umstellprobe findet die Karten. Die anderen Proben untersuchen sie.
+  - type: section
+    id: rueckblick
+    title: Rückblick
+    blocks:
+      - type: text
+        text: |
+          Du hast jetzt vier Werkzeuge. Mit der **Umstellprobe** findest du die Karten eines Satzes. Mit der
+          **Ersatzprobe** zeigst du, dass eine Gruppe ein Satzglied ist, und fragst nach ihr. Die **Weglassprobe**
+          zeigt, was der Pfosten braucht. Die **Erweiterungsprobe** zeigt, wo der Satz wachsen kann. Im nächsten
+          Kapitel bekommen die Karten Namen: Subjekt und Prädikat.
