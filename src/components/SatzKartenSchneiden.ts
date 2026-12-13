@@ -7,6 +7,7 @@ import {
   einheitenAus,
   endeVon,
   type Grundaufgabe,
+  genDatMehrdeutig,
   nomAkkMehrdeutig,
   type Props,
   satzDerAufgabe,
@@ -33,7 +34,9 @@ export function generate(seed: number, d: Props): Aufgabe {
     const ohnePfosten = k.filter((x) => x && !x.woerter.includes(t0.finit));
     // zwei Karten nebeneinander, keine davon der Pfosten: Dann gibt es eine Grenze zu finden.
     const nachbarn = k.some((x, i) => i > 0 && ohnePfosten.includes(x) && ohnePfosten.includes(k[i - 1]));
-    return nachbarn && ohnePfosten.some((x) => (x?.woerter.length ?? 0) > 1) && !nomAkkMehrdeutig(s);
+    return (
+      nachbarn && ohnePfosten.some((x) => (x?.woerter.length ?? 0) > 1) && !nomAkkMehrdeutig(s) && !genDatMehrdeutig(s)
+    );
   });
   const g = einheitenAus(satz, "wort");
   const n = g.einheiten.length;

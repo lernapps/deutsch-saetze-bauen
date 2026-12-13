@@ -128,3 +128,20 @@ test("nomAkkMehrdeutig erkennt Sätze, in denen die Umstellprobe den Sinn änder
   expect(ja).toBeGreaterThan(0);
   expect(nein).toBeGreaterThan(0);
 });
+
+test("genDatMehrdeutig: Genitivattribut und Dativobjekt mit „der“/„einer“ und doppelte Nomen kommen nicht vor", () => {
+  for (const props of FAELLE) {
+    for (let seed = 1; seed <= 200; seed++) {
+      const task = generate(seed, props);
+      const w = task.einheiten.map((e) => e.text);
+      const text = w.join(" ");
+      // kein „<Nomen> der/einer …“ (Nomen: großgeschrieben, nicht am Satzanfang)
+      const treffer = w.some(
+        (x, i) => i > 0 && /^[A-ZÄÖÜ]/.test(w[i - 1] ?? "") && i - 1 > 0 && /^(der|einer)$/.test(x),
+      );
+      expect(treffer, text).toBe(false);
+      const nomen = w.filter((x, i) => i > 0 && /^[A-ZÄÖÜ]/.test(x));
+      expect(new Set(nomen).size, text).toBe(nomen.length);
+    }
+  }
+});

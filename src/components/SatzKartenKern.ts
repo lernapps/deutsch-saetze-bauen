@@ -90,6 +90,32 @@ export function nomAkkMehrdeutig(satz: Satz): boolean {
   return gleich("subjekt", "nom") && gleich("objekt", "akk");
 }
 
+/**
+ * Mehrdeutig zwischen Genitivattribut und Dativobjekt: „der Tante“, „einer Freundin“, „der Kinder“ sehen im Genitiv
+ * und im Dativ (Femininum Singular) gleich aus. „Der Brief der Tante hilft …“ wäre dann auch richtig umgestellt. Solche
+ * Sätze meiden die Modi, die Karten bewegen: kein Genitivattribut und kein Dativobjekt mit „der“ oder „einer“ (nach dem
+ * Umstellen kann jede Nominalgruppe davor stehen). Dazu kein Nomen zweimal im Satz.
+ */
+export function genDatMehrdeutig(satz: Satz): boolean {
+  const zweideutig = (i: number) => /^(der|einer)$/i.test(satz.woerter[i]?.text ?? "");
+  const t0 = satz.teilsaetze[0]?.karten ?? [];
+  for (const ki of t0) {
+    const k = satz.karten[ki];
+    if (!k) continue;
+    if (k.form === "nominalgruppe") {
+      for (const wi of k.woerter.slice(1)) {
+        const w = satz.woerter[wi];
+        if (w?.merkmale.kasus === "gen" && (w.wortart === "artikel" || w.wortart === "pronomen") && zweideutig(wi))
+          return true;
+      }
+    }
+    // Nach dem Umstellen kann jede Nominalgruppe davor stehen: kein Dativobjekt mit „der“ oder „einer“.
+    if (k.rolle === "objekt" && k.fall === "dat" && zweideutig(k.woerter[0] ?? -1)) return true;
+  }
+  const nomen = satz.woerter.filter((w) => w.wortart === "nomen").map((w) => w.lex ?? w.grund);
+  return new Set(nomen).size < nomen.length;
+}
+
 /** Die Karten des Hauptsatzes (Teilsatz 0) als Einheiten: je Wort oder je Karte. */
 export function einheitenAus(
   satz: Satz,

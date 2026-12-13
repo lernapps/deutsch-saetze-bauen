@@ -9,6 +9,7 @@ import {
   endeVon,
   type Grundaufgabe,
   karteText,
+  genDatMehrdeutig,
   nomAkkMehrdeutig,
   type Props,
   satzDerAufgabe,
@@ -33,7 +34,13 @@ export function generate(seed: number, d: Props): Aufgabe {
   const satz = satzDerAufgabe(seed, d, (s) => {
     const k = s.teilsaetze[0]?.karten.length ?? 0;
     const mehrwort = s.teilsaetze[0]?.karten.some((ki, i) => i > 0 && (s.karten[ki]?.woerter.length ?? 0) > 1);
-    return s.teilsaetze.length === 1 && k >= 3 && (einheit === "karte" || !!mehrwort) && !nomAkkMehrdeutig(s);
+    return (
+      s.teilsaetze.length === 1 &&
+      k >= 3 &&
+      (einheit === "karte" || !!mehrwort) &&
+      !nomAkkMehrdeutig(s) &&
+      !genDatMehrdeutig(s)
+    );
   });
   const g = einheitenAus(satz, einheit);
   const z = wahlFuer(seed);

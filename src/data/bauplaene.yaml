@@ -291,12 +291,20 @@
 
 # ---------- E02 Sätze bauen ----------
 # Kapitel 2 (Proben): ein Aussagesatz mit drei bis fünf Satzgliedern, oft eines aus mehreren Wörtern.
+# Nach während, wegen, trotz nur Singular: „während der Sommer“ läse ein Kind als Subjekt.
 - id: proben
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
   glieder:
-    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], adverbart: [zeit, ort], vielleicht: 0.6 }
+    - {
+        rolle: adverbiale,
+        form: [adverb, praepositionalgruppe],
+        praep: [gen],
+        numerus: [sg],
+        adverbart: [zeit, ort],
+        vielleicht: 0.6,
+      }
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
@@ -315,7 +323,7 @@
   verbstellung: zweit
   zeitform: praesens
   glieder:
-    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [gen], vielleicht: 0.5 }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [gen], numerus: [sg], vielleicht: 0.5 }
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], adjektiv: 0.6, genitiv: 0.3 }
     - { rolle: praedikat, form: [verb] }
     - {
