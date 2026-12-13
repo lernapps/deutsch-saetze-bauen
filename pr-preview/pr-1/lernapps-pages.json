@@ -9,6 +9,34 @@
       "competencies": [
         "grammatische-proben"
       ]
+    },
+    {
+      "path": "proben/satzglieder-schneiden/",
+      "title": "Satzglieder abgrenzen",
+      "competencies": [
+        "grammatische-proben"
+      ]
+    },
+    {
+      "path": "proben/ersatzprobe/",
+      "title": "Die Ersatzprobe",
+      "competencies": [
+        "grammatische-proben"
+      ]
+    },
+    {
+      "path": "proben/weglassprobe/",
+      "title": "Die Weglassprobe",
+      "competencies": [
+        "grammatische-proben"
+      ]
+    },
+    {
+      "path": "proben/erweiterungsprobe/",
+      "title": "Die Erweiterungsprobe",
+      "competencies": [
+        "grammatische-proben"
+      ]
     }
   ]
 }
