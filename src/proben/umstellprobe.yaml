@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Umstellprobe
+competencies: [grammatische-proben]
+blocks:
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: platzhalter
+        text: Was bleibt beim Umstellen fest?
+        options:
+          - text: Das gebeugte Verb
+            correct: true
+            info: Es steht im Aussagesatz an zweiter Stelle.
+          - text: Das Subjekt
+            correct: false
+            info: Das Subjekt kann wandern.
+          - text: Das erste Wort
+            correct: false
+            info: Das erste Wort kann wechseln.
+        explanation: Das gebeugte Verb bleibt an zweiter Stelle.
+      - type: vue-component
+        id: probe-konjugation
+        component: WortProbe
+        props:
+          probe: konjugation
+          plaene: [konjugation]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: { ergebnis: "nein", schluss: "nomen" }, seed: 1 }
+          rejected:
+            - { answer: { ergebnis: "nein", schluss: "verb" }, seed: 1 }

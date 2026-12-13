@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Grammatische Proben
+summary: Mit vier Proben schneidest du einen Satz in Karten. Was beim Umstellen zusammenbleibt, ist ein Satzglied.
+pages: [umstellprobe]

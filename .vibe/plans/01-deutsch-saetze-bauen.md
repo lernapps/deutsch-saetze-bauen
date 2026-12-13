@@ -28,6 +28,7 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
   lernapps/apps#1478, Epic #488). Lernende brauchen Erklärung und Modell (Karten, Pfosten) vor dem Üben.
 - K-04 `SatzKarten` mit den Satzproben baut diese App zuerst; K-15 `Satzbaukasten` und `WortProbe` (K-03) kopiert
   sie von lernapps/deutsch-wortarten (Branch `work`) mit Herkunft im Dateikopf.
+- Kein `scope`: keine offene Aufgabe (`open-task`), kein Material des Creators; alle Aufgaben prüft die App selbst.
 
 ## Notes
 
@@ -345,12 +346,12 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Satzbaukasten, WortProbe und Daten aus deutsch-wortarten@work kopieren (Herkunft im Dateikopf), Test mit 1000 Seeds grün; zeigt: dieselben Sätze wie E01
 - [ ] SatzKarten (K-04) bauen: Vue, Verteiler SatzKarten.ts, Modi umstellen und schneiden als SatzKarten<Modus>.ts, Test; Bauplan proben-einfach mit Karte.stellungen; zeigt: Karte antippen, Ziel antippen, Knöpfe, Pfeiltasten, Live-Region
