@@ -4,13 +4,21 @@
 // SatzKarten<Modus>.ts mit generate, check, solution, wrong, reason, describe, show und eine Zeile in MODI.
 // Props (mit dem Orchestrator entschieden, 2026-12-13): modus, einheit, rollen, plaene, Daten-Props, texte; den Satz
 // baut generate aus dem Seed, weil ein YAML-Block keinen gebauten Satz übergeben kann.
-import type { Props } from "./SatzKartenKern.ts";
 import { t } from "./SatzKartenKern.ts";
+import * as ersetzen from "./SatzKartenErsetzen.ts";
+import * as erweitern from "./SatzKartenErweitern.ts";
 import * as schneiden from "./SatzKartenSchneiden.ts";
 import * as umstellen from "./SatzKartenUmstellen.ts";
+import * as weglassen from "./SatzKartenWeglassen.ts";
 
-export type { Props } from "./SatzKartenKern.ts";
-export type Task = umstellen.Aufgabe | schneiden.Aufgabe;
+import type { Props as KernProps } from "./SatzKartenKern.ts";
+
+/** Die Props aller Modi: der Kern und die Props einzelner Modi. */
+export interface Props extends KernProps {
+  /** ersetzen: pronomen (Standard) oder fragewort. */
+  ersatz?: string | undefined;
+}
+export type Task = umstellen.Aufgabe | schneiden.Aufgabe | ersetzen.Aufgabe | weglassen.Aufgabe | erweitern.Aufgabe;
 export type Answer = number[];
 
 interface Modus {
@@ -29,6 +37,9 @@ interface Modus {
 const MODI: Record<string, Modus> = {
   umstellen: umstellen as unknown as Modus,
   schneiden: schneiden as unknown as Modus,
+  ersetzen: ersetzen as unknown as Modus,
+  weglassen: weglassen as unknown as Modus,
+  erweitern: erweitern as unknown as Modus,
 };
 
 function modus(name: string): Modus {
@@ -49,16 +60,23 @@ export const show = (answer: Answer, task: Task, _props: Props, _lang: string) =
 
 export const template = (props: Props, _lang: string) => modus(props.modus).template(props);
 export const params = (task: Task, _props: Props, _lang: string) => modus(task.modus).params(task);
-export const mistakes = (task: Task, _props: Props) => modus(task.modus).mistakes(task);
+export const mistakes = (task: Task, _props: Props) => {
+  const m = modus(task.modus).mistakes(task);
+  return about.mistakes.map((_, i) => m[i]);
+};
 
 export const about = {
-  task: "Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe) oder setzt Grenzen zwischen die Satzglieder. Danach drückt es „Prüfen“.",
-  answer: "Die neue Reihenfolge der Wörter oder Karten (umstellen) oder die gesetzten Grenzen (schneiden).",
+  task: "Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.",
+  answer:
+    "Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.",
   correct:
-    "Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder.",
+    "Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht hinter dem Pfosten, nicht hinter dem letzten Objekt.",
   mistakes: [
     "Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).",
     "Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.",
     "Beim Schneiden eine Wortgruppe getrennt, die beim Umstellen zusammen wandert.",
+    "Beim Ersetzen den Fall verwechselt, zum Beispiel „ihn“ statt „ihm“ oder „wen“ statt „wem“.",
+    "Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.",
+    "Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.",
   ],
 };

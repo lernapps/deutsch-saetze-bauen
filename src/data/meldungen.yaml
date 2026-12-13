@@ -283,6 +283,57 @@
     Pfosten „{pfosten}“ oder getrennt?
 - id: sk.umstellen.leer
   text: Vor dem Pfosten „{pfosten}“ steht jetzt nichts mehr. Hol „{ziel}“ davor.
+- id: sk.markiert
+  text: markierte Karte
+- id: sk.angebote.pronomen
+  text: Welches Pronomen passt?
+- id: sk.angebote.fragewort
+  text: Welches Fragewort passt?
+- id: sk.auftrag.ersetzen.pronomen
+  text: Ersetz „{ziel}“ durch ein Pronomen.
+- id: sk.auftrag.ersetzen.fragewort
+  text: Frag nach „{ziel}“. Das Fragewort kommt an den Anfang.
+- id: sk.ersetzen.pronomen
+  text: >-
+    „{wahl}“ passt nicht für „{ziel}“. Frag mit dem Pfosten nach „{ziel}“: Wer oder was? Wem? Wen oder was? Das
+    Pronomen steht im selben Fall. Und es passt zu „{ziel}“: männlich, weiblich, sächlich oder Plural.
+- id: sk.ersetzen.fragewort
+  text: >-
+    „{wahl}“ fragt nicht nach „{ziel}“. Prüf deine Frage: Ist „{ziel}“ die Antwort darauf? Achte auf den Fall (wer,
+    wem, wen, wessen) und darauf, ob nach einem Menschen oder Tier (wer) oder nach einer Sache (was) gefragt wird.
+- id: sk.auftrag.weglassen
+  text: Lass so viele Karten weg wie möglich. Der Satz muss gerade noch vollständig sein.
+- id: sk.hilfe.weglassen
+  text: Hak die Karten an, die weg sollen. Unter dem Satz steht, was übrig bleibt. Lies es laut.
+- id: sk.weg
+  text: weg
+- id: sk.weglassen.pflicht
+  text: >-
+    Lies den Satz ohne „{karte}“: Fehlt dann etwas? Der Pfosten „{pfosten}“ braucht diese Karte. Sie muss bleiben.
+- id: sk.weglassen.kann-weg
+  text: Lies den Satz ohne „{karte}“. Ist er dann immer noch vollständig? Dann kann die Karte weg.
+- id: sk.neue-karte
+  text: "Neue Karte:"
+- id: sk.hilfe.erweitern
+  text: Tipp auf ▾ an der Stelle, an die die neue Karte soll. Unter dem Satz steht, wie er dann heißt.
+- id: sk.stelle.neu
+  text: Stelle {n} von {m} für die neue Karte
+- id: sk.auftrag.erweitern
+  text: Leg die Karte „{neu}“ in den Satz. Wo hat sie Platz?
+- id: sk.erweitern.vorfeld
+  text: >-
+    Vor dem Pfosten „{pfosten}“ steht schon „{erste}“. Dort hat nur eine Karte Platz. Such eine Stelle hinter dem
+    Pfosten.
+- id: sk.erweitern.ende
+  text: >-
+    Lies den Satz laut: „{neu}“ ganz am Ende, hinter „{letzte}“, klingt ungewohnt. Such eine Stelle hinter dem Pfosten,
+    aber weiter vorn.
+- id: sk.unanswered.ersetzen
+  text: Wähl zuerst ein Wort aus den Angeboten.
+- id: sk.unanswered.weglassen
+  text: Hak zuerst eine Karte an, die weg soll.
+- id: sk.unanswered.erweitern
+  text: Wähl zuerst eine Stelle für die neue Karte.
 - id: sk.unanswered.umstellen
   text: Wähl zuerst ein Wort oder eine Karte und leg sie an eine neue Stelle.
 - id: sk.unanswered.schneiden

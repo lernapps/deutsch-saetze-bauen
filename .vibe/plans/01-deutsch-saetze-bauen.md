@@ -379,8 +379,9 @@ page, which a link. -->
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator für den Creator, 2026-12-13: Fachlich und didaktisch gut. Die übrigen 26 Seiten dürfen dem Muster folgen. Aussehen und Ton prüft der Mensch bei der Freigabe. SatzKartenKern.ts stabil halten (E04 kopiert von work), neue Modi als eigene Module.
 - [ ] Kapitel 2 fertig: Modi ersetzen, weglassen, erweitern; Seiten satzglieder-schneiden, ersatzprobe, weglassprobe, erweiterungsprobe; zeigt: alle vier Proben
 - [ ] Kapitel 1: Satzbaukasten verbstellung erst, Imperativ, Fragewörter; Modus satzart (erkennen, umbauen); Seiten pfosten, fragen-und-aufforderungen, umbauen; Erweiterung an Orchestrator melden
 - [ ] Kapitel 3: trennbare Verben im Satzbaukasten; Modus rolle; WortProbe konjugation; Wiederholung verb-konjugieren; Seiten praedikat, subjekt, uebereinstimmung, mehrteilig

@@ -15,7 +15,10 @@ import { check, describe, generate, type Props, reason, show, solution, unanswer
 import { nomAkkMehrdeutig } from "./SatzKartenKern.ts";
 import { satzFuer } from "./Wortarten.ts";
 import type { Aufgabe as Umstellen } from "./SatzKartenUmstellen.ts";
+import type { Aufgabe as Ersetzen } from "./SatzKartenErsetzen.ts";
+import type { Aufgabe as Erweitern } from "./SatzKartenErweitern.ts";
 import type { Aufgabe as Schneiden } from "./SatzKartenSchneiden.ts";
+import type { Aufgabe as Weglassen } from "./SatzKartenWeglassen.ts";
 
 const basis = {
   nomen: parse(nomen),
@@ -36,9 +39,13 @@ const FAELLE: Props[] = [
   { ...basis, modus: "umstellen", einheit: "wort", plaene: ["proben"] },
   { ...basis, modus: "umstellen", plaene: ["proben"] },
   { ...basis, modus: "schneiden", plaene: ["proben"] },
+  { ...basis, modus: "ersetzen", plaene: ["proben"] },
+  { ...basis, modus: "ersetzen", ersatz: "fragewort", plaene: ["proben"] },
+  { ...basis, modus: "weglassen", plaene: ["weglassen-akk", "weglassen-dat", "weglassen-ort"] },
+  { ...basis, modus: "erweitern", plaene: ["erweitern"] },
 ];
 
-test.each(FAELLE.map((p) => [`${p.modus} ${p.einheit ?? ""}`, p] as const))("%s: 300 Seeds", (_, props) => {
+test.each(FAELLE.map((p) => [`${p.modus} ${p.einheit ?? p.ersatz ?? ""}`, p] as const))("%s: 300 Seeds", (_, props) => {
   for (let seed = 1; seed <= 300; seed++) {
     const task = generate(seed, props);
     expect(generate(seed, props)).toEqual(task);
@@ -143,5 +150,34 @@ test("genDatMehrdeutig: Genitivattribut und Dativobjekt mit „der“/„einer�
       const nomen = w.filter((x, i) => i > 0 && /^[A-ZÄÖÜ]/.test(x));
       expect(new Set(nomen).size, text).toBe(nomen.length);
     }
+  }
+});
+
+test("weglassen: ein freies Objekt darf bleiben oder weg, der Rest rückt vor den Pfosten", () => {
+  const props = FAELLE.find((p) => p.modus === "weglassen") as Props;
+  for (let seed = 1; seed <= 100; seed++) {
+    const task = generate(seed, props) as Weglassen;
+    expect(task.weg.length).toBeGreaterThan(0);
+    expect(check(task, task.weg)).toBe(true);
+    expect(show(task.weg, task, props, "de")).not.toMatch(new RegExp(`^${task.einheiten[task.pfosten]?.gross} `));
+  }
+});
+
+test("ersetzen: Dativ und Akkusativ vertauscht ist falsch und die Meldung nennt die Fragen", () => {
+  const props = FAELLE.find((p) => p.modus === "ersetzen") as Props;
+  for (let seed = 1; seed <= 100; seed++) {
+    const task = generate(seed, props) as Ersetzen;
+    const r = reason(task, wrong(task), props);
+    expect(r).toContain("Wen oder was?");
+  }
+});
+
+test("erweitern: vor dem Pfosten ist falsch, direkt hinter dem Pfosten richtig", () => {
+  const props = FAELLE.find((p) => p.modus === "erweitern") as Props;
+  for (let seed = 1; seed <= 100; seed++) {
+    const task = generate(seed, props) as Erweitern;
+    expect(check(task, [0])).toBe(false);
+    expect(check(task, [1])).toBe(false);
+    expect(check(task, [2])).toBe(true);
   }
 });

@@ -349,3 +349,47 @@
         adjektiv: 0.6,
         genitiv: 0.6,
       }
+# Kapitel 2, Weglassprobe (auch Kapitel 4): nur Verben, deren Ergänzung wirklich Pflicht ist („Der Opa liest.“ ist
+# vollständig, „Der Opa findet.“ nicht). Dazu freie Angaben der Zeit und des Ortes.
+- id: weglassen-akk
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { ids: [finden, holen, reparieren] }
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [ort], vielleicht: 0.5 }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }
+- id: weglassen-dat
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { ids: [gehoeren] }
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+- id: weglassen-ort
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { ids: [legen, stellen], lage: wohin }
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+# Kapitel 2, Erweiterungsprobe: ein Satz ohne Angaben, mit zwei Objekten hinter dem Pfosten.
+- id: erweitern
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }

@@ -7,6 +7,9 @@
 import { computed, nextTick, ref, watch } from "vue";
 import { generate, type Answer } from "./SatzKarten.ts";
 import { satzText } from "./SatzKartenKern.ts";
+import { mitAngebot } from "./SatzKartenErsetzen.ts";
+import { mitNeu } from "./SatzKartenErweitern.ts";
+import { ohne } from "./SatzKartenWeglassen.ts";
 
 const props = defineProps<{
   /** Der Modus: umstellen, schneiden. @verbatim */
@@ -15,6 +18,8 @@ const props = defineProps<{
   einheit?: string;
   /** Die Rollen, die in diesem Kapitel zur Wahl stehen. @verbatim */
   rollen?: string[];
+  /** ersetzen: pronomen (Standard) oder fragewort. @verbatim */
+  ersatz?: string;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
@@ -101,11 +106,17 @@ const wurzel = ref<HTMLElement | null>(null);
 
 // ---------- schneiden: gesetzte Grenzen ----------
 const grenzen = ref<number[]>([]);
+// ---------- ersetzen, erweitern: eine Wahl; weglassen: weggelassene Karten ----------
+const wahl = ref<number | undefined>(undefined);
+const weg = ref<number[]>([]);
+const name = `sk-${Math.round(props.seed)}-${props.modus}`;
 
 function zuruecksetzen(): void {
   reihe.value = task.value.einheiten.map((_, i) => i);
   auswahl.value = [];
   grenzen.value = [];
+  wahl.value = undefined;
+  weg.value = [];
   ansage.value = "";
 }
 zuruecksetzen();
@@ -173,6 +184,27 @@ function schalte(i: number): void {
     : [...grenzen.value, i].sort((a, b) => a - b);
   emit("answer", [...grenzen.value]);
 }
+function waehleAngebot(i: number): void {
+  wahl.value = i;
+  const tk = task.value;
+  if (tk.modus === "ersetzen") ansage.value = t("sk.ansage", { satz: mitAngebot(tk, tk.angebote[i]) });
+  if (tk.modus === "erweitern") ansage.value = t("sk.ansage", { satz: mitNeu(tk, i) });
+  emit("answer", [i]);
+}
+function schalteWeg(k: number): void {
+  weg.value = weg.value.includes(k) ? weg.value.filter((x) => x !== k) : [...weg.value, k].sort((a, b) => a - b);
+  const tk = task.value;
+  if (tk.modus === "weglassen") ansage.value = t("sk.ansage", { satz: ohne(tk, weg.value) });
+  emit("answer", [...weg.value]);
+}
+/** Text einer Karte; am Satzanfang groß, außer etwas Neues steht davor (`klein`). */
+const karteText = (k: number, klein = false) => {
+  const tk = task.value;
+  const ids = tk.karten[k]?.einheiten ?? [];
+  return ids.map((id) => (id === 0 && !klein ? tk.einheiten[id]?.gross : tk.einheiten[id]?.text) ?? "").join(" ");
+};
+const istPfostenKarte = (k: number) => task.value.karten[k]?.einheiten.includes(task.value.pfosten) ?? false;
+
 const grenzeName = (i: number) =>
   t("sk.grenze", { a: task.value.einheiten[i]?.text ?? "", b: task.value.einheiten[i + 1]?.text ?? "" });
 const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.value.pfosten;
@@ -271,6 +303,66 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
           <span v-else class="sk-ende">{{ task.ende }}</span>
         </template>
       </div>
+    </template>
+
+    <template v-else-if="task.modus === 'ersetzen'">
+      <ol class="sk-reihe" :aria-label="t('sk.liste')">
+        <li v-for="(_, i) in task.karten" :key="i" class="sk-platz">
+          <span class="sk-karte sk-fest" :class="{ 'sk-pfosten': istPfostenKarte(i), 'sk-markiert': i === task.ziel }"
+            ><span v-if="i === task.ziel" class="sk-sr">{{ t("sk.markiert") }}: </span>{{ karteText(i) }}</span
+          ><span v-if="i === task.karten.length - 1" class="sk-ende">{{ task.ende === "?" ? "." : task.ende }}</span>
+        </li>
+      </ol>
+      <fieldset class="sk-feld">
+        <legend>{{ t(task.ersatz === "fragewort" ? "sk.angebote.fragewort" : "sk.angebote.pronomen") }}</legend>
+        <div class="sk-wahl">
+          <label v-for="(a, i) in task.angebote" :key="a" class="sk-option">
+            <input type="radio" :name="name" :checked="wahl === i" @change="waehleAngebot(i)" />
+            <span>{{ a }}</span>
+          </label>
+        </div>
+      </fieldset>
+      <p class="sk-vorschau">{{ mitAngebot(task, wahl === undefined ? undefined : task.angebote[wahl]) }}</p>
+    </template>
+
+    <template v-else-if="task.modus === 'weglassen'">
+      <p class="sk-hilfe">{{ t("sk.hilfe.weglassen") }}</p>
+      <ul class="sk-reihe" :aria-label="t('sk.liste')">
+        <li v-for="(_, i) in task.karten" :key="i" class="sk-platz">
+          <span v-if="istPfostenKarte(i)" class="sk-karte sk-fest sk-pfosten"
+            >{{ karteText(i) }}<span class="sk-sr">, {{ t("sk.pfosten") }}</span></span
+          >
+          <label v-else class="sk-karte sk-weg-wahl" :class="{ 'sk-ist-weg': weg.includes(i) }">
+            <input type="checkbox" :checked="weg.includes(i)" @change="schalteWeg(i)" />
+            <span>{{ karteText(i) }}</span>
+            <span v-if="weg.includes(i)" class="sk-weg-text">({{ t("sk.weg") }})</span>
+          </label>
+        </li>
+      </ul>
+      <p class="sk-vorschau">{{ ohne(task, weg) }}</p>
+    </template>
+
+    <template v-else-if="task.modus === 'erweitern'">
+      <p class="sk-neu">
+        {{ t("sk.neue-karte") }} <span class="sk-karte sk-fest sk-markiert">{{ task.neu }}</span>
+      </p>
+      <p class="sk-hilfe">{{ t("sk.hilfe.erweitern") }}</p>
+      <ol class="sk-reihe" :aria-label="t('sk.liste')">
+        <li v-for="s in task.karten.length + 1" :key="s" class="sk-platz">
+          <label class="sk-stelle" :class="{ 'sk-stelle-an': wahl === s - 1 }">
+            <input type="radio" :name="name" :checked="wahl === s - 1" @change="waehleAngebot(s - 1)" />
+            <span aria-hidden="true">{{ wahl === s - 1 ? task.neu : "▾" }}</span>
+            <span class="sk-sr">{{ t("sk.stelle.neu", { n: String(s), m: String(task.karten.length + 1) }) }}</span>
+          </label>
+          <span
+            v-if="s <= task.karten.length"
+            class="sk-karte sk-fest"
+            :class="{ 'sk-pfosten': istPfostenKarte(s - 1) }"
+            >{{ karteText(s - 1, wahl === 0) }}</span
+          ><span v-else class="sk-ende">{{ task.ende }}</span>
+        </li>
+      </ol>
+      <p class="sk-vorschau">{{ wahl === undefined ? "" : mitNeu(task, wahl) }}</p>
     </template>
 
     <p class="sk-sr" aria-live="polite">{{ ansage }}</p>
@@ -400,6 +492,76 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
   border: none;
   color: var(--page-text);
   cursor: default;
+}
+.sk-fest {
+  cursor: default;
+}
+.sk-markiert {
+  border: 3px solid var(--page-accent);
+  font-weight: 700;
+}
+.sk-feld {
+  border: 1px solid var(--page-border);
+  border-radius: 0.4rem;
+  margin: 0.5rem 0;
+  padding: 0.5rem 0.7rem 0.7rem;
+  min-width: 0;
+}
+.sk-feld legend {
+  font-weight: 700;
+  padding: 0 0.3rem;
+}
+.sk-wahl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.sk-option,
+.sk-stelle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0 0.6rem;
+  border: 2px solid var(--page-border);
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+.sk-stelle {
+  border: 2px dashed var(--page-accent);
+  color: var(--page-accent);
+  padding: 0 0.4rem;
+}
+.sk-stelle-an {
+  border: 3px solid var(--page-accent);
+  color: var(--page-text);
+  font-weight: 700;
+}
+.sk-option:has(input:checked) {
+  border-color: var(--page-accent);
+  font-weight: 700;
+}
+.sk-option input:focus-visible,
+.sk-stelle input:focus-visible,
+.sk-weg-wahl input:focus-visible {
+  outline: 3px solid var(--page-text);
+  outline-offset: 2px;
+}
+.sk-weg-wahl {
+  gap: 0.4rem;
+  cursor: pointer;
+}
+.sk-ist-weg span:not(.sk-weg-text) {
+  text-decoration: line-through;
+  color: var(--page-muted);
+}
+.sk-weg-text {
+  color: var(--page-muted);
+  font-size: 0.9rem;
+}
+.sk-vorschau {
+  font-size: 1.1rem;
+  min-height: 1.5rem;
 }
 .sk-sr {
   position: absolute;
