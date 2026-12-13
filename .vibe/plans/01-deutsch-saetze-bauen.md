@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -202,9 +202,10 @@ subjekt-und-praedikat). Voraussetzungen außerhalb: nur E01, je als Wiederholung
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator für den Creator, 2026-12-13: Schnitt (6 Kapitel, 27 Seiten), Didaktik und Umfang einverstanden. Modus satzart mit Variante umbauen; Kap. 5 Verbindungen einfach, Satzreihe, Satzgefüge. Sätze bauen als Modus bauen von SatzKarten. Nebensatz ist eine Karte des Hauptsatzes. Kern-Erweiterungen in der Kopie bauen und melden (erst, Imperativ, Fragewörter, Nebensatz vorn, trennbare Verben, Adverbiale als Akk.-Nominalgruppe und Adjektiv, Präpositionalattribut, Karte.stellungen); Perfekt nicht: kommt aus E03 (SatzbaukastenZeitformen.ts), bis dahin trennbare Verben. Genitivobjekt nur bedürfen, gedenken, nur erkennen. leider und gern meiden. Prädikativ und Präpositionalobjekt meiden.
 
 ### Answers
 
@@ -235,15 +236,15 @@ Die Antworten stehen im Auftrag (Issue #1478 und Regeln des Epics #488), den der
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -252,8 +253,82 @@ Die Antworten stehen im Auftrag (Issue #1478 und Regeln des Epics #488), den der
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
+**Bausteine der App**
+- `Satzbaukasten.ts` (K-15): Kopie aus lernapps/deutsch-wortarten@work mit Herkunft im Dateikopf, Daten
+  `src/data/*.yaml` (nomen, verben, adjektive, adverbien, praepositionen, konjunktionen, meldungen) kopiert und
+  ergänzt; eigene Baupläne in `src/data/bauplaene.yaml`. Erweiterungen hier (vom Orchestrator freigegeben, gelten
+  danach als Kern): `verbstellung: erst`, Imperativ, Fragewörter (Ergänzungsfrage), Nebensatz vorn (`verbunden` mit
+  Reihenfolge), trennbare Verben (Prädikatsrest am Ende), Adverbiale als Nominalgruppe im Akkusativ („jeden Morgen“)
+  und als Adjektiv („laut“), Präpositionalattribut, `Karte.stellungen` (erlaubte Stellungen für umstellen, erweitern,
+  bauen). Perfekt nicht: kommt aus E03 (`SatzbaukastenZeitformen.ts`). Test mit 1000 Seeds je Bauplan.
+- `SatzKarten` (K-04, zuerst hier gebaut): `SatzKarten.vue`, `SatzKarten.ts` (verteilt nach `modus`) und je Modus ein
+  Hilfsmodul `SatzKarten<Modus>.ts`, damit E04 `zeichen` und E17 `felder` ohne Kernänderung ergänzen. Kernmodi
+  `schneiden`, `umstellen`, `rolle`, `ersetzen`, `weglassen`, `erweitern`; dazu `satzart` (erkennen, umbauen; in Kap. 5
+  Verbindung einfach/Satzreihe/Satzgefüge) und `bauen` (lose Karten zu einem Satz). Props wie bei WortProbe:
+  `modus`, `rollen`, `plaene` (ids der Baupläne), Daten-Props, `texte`; den `Satz` baut `generate` aus dem Seed, weil
+  ein YAML-Block keinen gebauten Satz übergeben kann (Abweichung von K-04 „Prop `satz`“, wie bei K-03 entschieden;
+  wird gemeldet). Prüft gegen Rolle, Pflicht und Stellungen aus dem `Satz`. Kann nicht: freie Sätze des Kindes,
+  Präpositionalobjekte, Prädikativ.
+- `WortProbe` (K-03): Kopie aus E01, nur Probe `konjugation` (Kap. 3).
+- Warum Komponenten (`prefer-built-in-block`): Karten verschieben, schneiden und Rollen geben kann kein Block; die
+  Sätze müssen aus dem Satzbaukasten kommen, damit die Lösung feststeht.
+- Pflichtübung je Seite: eine oder zwei feste Fragen (single-choice, multiple-choice, true-false, matching, ordering)
+  zur Probe oder zum typischen Fehler, mit `info` je Option. Je Seite mindestens vier Übungen
+  (`explainer-interaction`): zwei bis drei SatzKarten-Blöcke und eine bis zwei Fragen, nicht alle von einer Art.
+- Figuren: das Kartenmodell selbst (Komponente) und statische Kartenreihen als Tabelle (Karte | Karte | …) für Lesende
+  ohne JavaScript; keine Bilder.
+
+**Muster (exercise-patterns)**
+- Erkennen (zuordnen): `rolle`, `satzart`, Schluss der WortProbe.
+- Ordnen: `umstellen`, `bauen`, `erweitern` (Stelle finden).
+- Zerlegen: `schneiden` (Grenzen setzen).
+- Entscheiden mit Grund: `weglassen`, `ersetzen`; feste Frage mit `info` je Option.
+- Falsche Antwort: `reason` nennt Karte, Probe und die Frage, die das Kind stellen soll (Issue „Falsche Antwort“; K-03
+  „Rückmeldung“: nicht das Ergebnis, das zeigt „Lösung zeigen“).
+
+**Je Seite (Engagement):** Einstieg = erste Kartenaufgabe vor der Erklärung; Wechsel = schieben/lesen/fragen; Lohn =
+ein Werkzeug (Probe) oder eine Rolle mehr; Geschichte = keine (Prämisse 3), absurde Sätze zur Auflockerung; jedes
+Kapitel endet mit „Rückblick“ (was das Modell jetzt kann).
+- satzarten/pfosten: Einstieg Karte nach vorn holen – was bleibt fest? Pfosten = gebeugtes Verb; satzart erkennen
+  (nur Aussage vs. andere); Frage „Welche Karte ist der Pfosten?“.
+- satzarten/fragen-und-aufforderungen: Einstieg drei Sätze gleicher Wörter; satzart erkennen (vier Antworten);
+  matching Satz → Satzart.
+- satzarten/umbauen: satzart umbauen; Merke Bitte als Frage; true-false Grenzfälle; Rückblick Kap. 1.
+- proben/umstellprobe (Muster): Einstieg umstellen; Erklärung Satzglied = was zusammen wandert; umstellen mit
+  langen Gliedern; single-choice zerrissene Karte.
+- proben/satzglieder-schneiden: schneiden; multiple-choice Grenzen.
+- proben/ersatzprobe: ersetzen (Pronomen, Fragewort); matching Karte → Fragewort.
+- proben/weglassprobe: weglassen (frei/Pflicht); true-false absurder Satz.
+- proben/erweiterungsprobe: erweitern; ordering; Rückblick: vier Proben als Werkzeugkasten.
+- subjekt-praedikat/wiederholung: recap verb-konjugieren (Personalform, Infinitiv), höchstens zwei Fragen.
+- subjekt-praedikat/praedikat: WortProbe konjugation; rolle (nur Prädikat); single-choice Infinitiv vs. Personalform.
+- subjekt-praedikat/subjekt: rolle Subjekt+Prädikat; Subjekt nicht vorn; single-choice „Subjekt = erste Karte?“.
+- subjekt-praedikat/uebereinstimmung: Übereinstimmungsprobe (Plural setzen, Pfosten ändert sich); rolle;
+  multiple-choice.
+- subjekt-praedikat/mehrteilig: trennbare Verben, Pfosten + Rest am Ende; rolle; true-false; Rückblick Kap. 3.
+- objekte-adverbiale/wiederholung: recap kasus (vier Fragen).
+- objekte-adverbiale/akkusativ-dativ: rolle mit Akk./Dat.; ersetzen (ihn/ihm); matching Frage → Objekt.
+- objekte-adverbiale/genitivobjekt: rolle (bedürfen, gedenken); single-choice „Wessen?“.
+- objekte-adverbiale/adverbiale: rolle mit vier Adverbialen; matching Frage → Adverbiale.
+- objekte-adverbiale/objekt-oder-adverbiale: weglassen; rolle gemischt; Merke „jeden Morgen“; true-false;
+  Rückblick Kap. 4.
+- teilsaetze/wiederholung: recap konjunktionen (neben- und unterordnend).
+- teilsaetze/pfosten-zaehlen: rolle mit Nebensatz-Karte; satzart Verbindung; single-choice „Komma = Nebensatz?“.
+- teilsaetze/satzreihe-satzgefuege: satzart Verbindung; matching; multiple-choice „denn“/„weil“.
+- teilsaetze/verbinden: bauen (zwei Teilsätze + Konjunktion); ordering.
+- teilsaetze/nebensatz-umstellen: umstellen mit Nebensatz-Karte vorn/hinten/Mitte; true-false; Rückblick Kap. 5.
+- attribute/wiederholung: recap adjektiv-und-steigerung, pronomen (Relativpronomen).
+- attribute/attribute-finden: umstellen (Attribut wandert mit); rolle Attribut (Unterkarte); matching Attributart.
+- attribute/attribute-ergaenzen: erweitern (Unterkarte an ein Nomen); single-choice Präpositionalattribut vs.
+  Adverbiale (Umstellprobe).
+- attribute/relativsatz: rolle (Relativsatz an Nomen, Pfeil); multiple-choice Genus/Numerus.
+- attribute/relativsatz-bilden: bauen (Relativsatz an Nomen hängen); single-choice „das“ Artikel/Relativpronomen;
+  Rückblick der App: das ganze Kartenmodell.
+
+**Später ergänzen:** ein neuer Bauplan in `src/data/bauplaene.yaml` und in die Liste des Tests; ein neues Wort mit
+allen Merkmalen in der passenden YAML, am Wörterbuch geprüft; ein neuer Modus als `SatzKarten<Modus>.ts` und eine
+Zeile im Verteiler von `SatzKarten.ts`.
+
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
@@ -276,12 +351,22 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Satzbaukasten, WortProbe und Daten aus deutsch-wortarten@work kopieren (Herkunft im Dateikopf), Test mit 1000 Seeds grün; zeigt: dieselben Sätze wie E01
+- [ ] SatzKarten (K-04) bauen: Vue, Verteiler SatzKarten.ts, Modi umstellen und schneiden als SatzKarten<Modus>.ts, Test; Bauplan proben-einfach mit Karte.stellungen; zeigt: Karte antippen, Ziel antippen, Knöpfe, Pfeiltasten, Live-Region
+- [ ] Musterseite proben/umstellprobe mit app.yaml und chapter.yaml Kapitel 2: Einstieg, Erklärung, Merke, Übung (SatzKarten umstellen und schneiden, feste Fragen); zeigt: Größe gzip gemessen, lernapps check grün
+<!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 2 fertig: Modi ersetzen, weglassen, erweitern; Seiten satzglieder-schneiden, ersatzprobe, weglassprobe, erweiterungsprobe; zeigt: alle vier Proben
+- [ ] Kapitel 1: Satzbaukasten verbstellung erst, Imperativ, Fragewörter; Modus satzart (erkennen, umbauen); Seiten pfosten, fragen-und-aufforderungen, umbauen; Erweiterung an Orchestrator melden
+- [ ] Kapitel 3: trennbare Verben im Satzbaukasten; Modus rolle; WortProbe konjugation; Wiederholung verb-konjugieren; Seiten praedikat, subjekt, uebereinstimmung, mehrteilig
+- [ ] Kapitel 4: Verben bedürfen, gedenken; Adverbiale als Akk.-Nominalgruppe und Adjektiv; Wiederholung kasus; Seiten akkusativ-dativ, genitivobjekt, adverbiale, objekt-oder-adverbiale
+- [ ] Kapitel 5: Nebensatz vorn und in der Mitte (verbunden mit Reihenfolge), satzart Verbindung, Modus bauen; Wiederholung konjunktionen; Seiten pfosten-zaehlen, satzreihe-satzgefuege, verbinden, nebensatz-umstellen
+- [ ] Kapitel 6: Präpositionalattribut, Unterkarten, Relativsatz-Karte mit Pfeil nach Prüfen; Wiederholung adjektiv-und-steigerung und pronomen; Seiten attribute-finden, attribute-ergaenzen, relativsatz, relativsatz-bilden
+- [ ] Startseite, Glossar und Rückblicke; alle Erweiterungen von K-04 und K-15 an den Orchestrator melden
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
