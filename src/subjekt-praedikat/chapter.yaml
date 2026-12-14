@@ -4,3 +4,11 @@ summary: |
   Die Karten bekommen Namen. Der Pfosten ist das Prädikat. Das Subjekt ist die Karte, nach der sich der Pfosten
   richtet.
 pages: [wiederholung, praedikat, subjekt, uebereinstimmung, mehrteilig]
+selfAssessment:
+  pages:
+    - exercises:
+        - /subjekt-praedikat/subjekt/#rolle-subjekt-hinten
+        - /subjekt-praedikat/subjekt/#rolle-subjekt-hinten
+    - exercises:
+        - /subjekt-praedikat/mehrteilig/#rolle-mehrteilig-ueben
+        - /subjekt-praedikat/mehrteilig/#rolle-mehrteilig-ueben

@@ -2,3 +2,11 @@
 title: Grammatische Proben
 summary: Mit vier Proben schneidest du einen Satz in Karten. Was beim Umstellen zusammenbleibt, ist ein Satzglied.
 pages: [umstellprobe, satzglieder-schneiden, ersatzprobe, weglassprobe, erweiterungsprobe]
+selfAssessment:
+  pages:
+    - exercises:
+        - /proben/umstellprobe/#umstellen-lang
+        - /proben/umstellprobe/#umstellen-lang
+    - exercises:
+        - /proben/weglassprobe/#weglassen-ort
+        - /proben/weglassprobe/#weglassen-ort

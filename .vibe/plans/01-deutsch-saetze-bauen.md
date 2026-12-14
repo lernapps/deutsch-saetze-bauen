@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 3 }
 ---
@@ -211,6 +211,34 @@ Befunde und was geändert ist (Commit 1d866ea):
   denn auf dieser Seite darf der Nebensatz an jeder Stelle stehen. Das Auswahlfeld des KI-Tutors ragt bei 360 px
   13 px heraus; das kommt aus der Vorlage und ist dem Orchestrator gemeldet.
 
+### Fachprüfung (Unteragent als Deutschlehrkraft) und Fund aus E04
+
+Geändert in Commit 0cba94f:
+- Fund aus E04: Ergänzungsfragen nach dem Subjekt behielten den Plural („Wer tragen die Eier?“). Der Pfosten steht
+  jetzt nach „wer“/„was“ in der 3. Person Singular. Neuer Test in SatzbaukastenSatzarten.test.ts.
+- Falsche Fakten:
+  - Das Prädikat ist nicht nur das gebeugte Verb. Die Texte sagen jetzt: Sein gebeugtes Verb ist der Pfosten.
+  - Zwei Pronomen stehen im Akkusativ vor dem Dativ: „Er leiht ihn ihm.“
+  - „sächlich (Neutrum)“ statt „neutral“.
+  - Der Pfosten wandert „beim Umstellen“ nie (er wandert aber zwischen den Satzarten).
+- Generierte Aufgaben:
+  - Relativpronomen: keine Lücke mehr, in die „der“ und „den“ beide passen.
+  - Formvarianten wie „Freundes|Freunds“ erscheinen nicht mehr auf dem Bildschirm.
+  - „leise“ und Ähnliches steht vor dem Akkusativobjekt, nicht mehr hinter allen Objekten.
+- Übungen:
+  - „Welche Probe hilft dir?“ ersetzt das Ordnen der Proben in der Reihenfolge des Kapitels.
+  - Die Zuordnung der Adverbiale nutzt gleiche Präpositionen in verschiedenen Rollen („in der Pause“ / „in der Küche“,
+    „vor Freude“ / „mit Freude“).
+- Schon vorher behoben (Lernprüfung): Dativobjekt ohne Knopf, Ende bei der Erweiterungsprobe, „um es“, das Adverbiale,
+  Fall des Relativpronomens, isst/esst, Pronomen-Vorschau.
+- Nicht geändert, als Idee für eine spätere Runde:
+  - Die Konjugationsprobe (WortProbe aus E01) fragt meist nach Nomen.
+  - Die Satzart-Übungen zeigen den Pfosten mit Rahmen.
+  - Beim Genitivobjekt ist immer die Karte mit „des“ gesucht.
+  - Die Übereinstimmung übt die Plural-Probe nicht selbst.
+  - Bei Satzreihe/Satzgefüge entscheidet die Konjunktion allein.
+  - Etwa 69 % der Übungen gehen über das Wiederholen hinaus, echtes Deuten gibt es etwa einmal je Seite.
+
 
 ## Explore
 
@@ -417,8 +445,8 @@ page, which a link. -->
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 

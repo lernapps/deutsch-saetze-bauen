@@ -4,3 +4,11 @@ summary: |
   Die übrigen Karten bekommen Namen. Jede Rolle hat eine Frage. Objekte verlangt das Verb, Adverbiale sagen, wann,
   wo, wie und warum.
 pages: [wiederholung, akkusativ-dativ, genitivobjekt, adverbiale, objekt-oder-adverbiale]
+selfAssessment:
+  pages:
+    - exercises:
+        - /objekte-adverbiale/akkusativ-dativ/#rolle-objekte
+        - /objekte-adverbiale/akkusativ-dativ/#rolle-objekte
+    - exercises:
+        - /objekte-adverbiale/adverbiale/#rolle-adverbiale-art
+        - /objekte-adverbiale/adverbiale/#rolle-adverbiale-art

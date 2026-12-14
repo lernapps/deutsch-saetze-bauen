@@ -136,7 +136,10 @@ kann den Satzbaukasten nicht laden. Jeder Modus steht in `src/components/SatzKar
    Komponentenblock. Nach jeder Änderung an Daten oder Bauplänen die `examples` neu ausrechnen (Seed 1); ein
    veraltetes Beispiel lässt den Build scheitern. Jeder neue Fall kommt in `FAELLE` von `SatzKarten.test.ts`
    (300 Seeds).
-5. `npx --no -- lernapps check`, dann Commit.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. Bisher
+   je Kapitel zwei Seiten mit je einem SatzKarten-Block der Übung, zweimal gelistet (jede Nennung zieht einen eigenen
+   Satz).
+6. `npx --no -- lernapps check`, dann Commit.
 - Neuer Modus von `SatzKarten`: Datei `SatzKarten<Modus>.ts`, eine Zeile im Verteiler `SatzKarten.ts`, Test;
   Meldung an den Orchestrator (K-04).
 
