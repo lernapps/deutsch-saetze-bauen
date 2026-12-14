@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fragen und Aufforderungen
+description: "Ergänzungsfrage, Entscheidungsfrage und Aufforderung an der Stellung des Pfostens erkennen."
+competencies: [satzarten]
+blocks:
+  - type: section
+    id: einstieg
+    title: Vier Satzarten
+    blocks:
+      - type: text
+        text: |
+          Du kennst jetzt den Aussagesatz und die Entscheidungsfrage. Es gibt noch zwei Satzarten. Probier, ob du sie
+          schon erkennst: Welche Satzart ist es? Achte auf den Pfosten und auf das, was vor ihm steht.
+      - type: vue-component
+        id: satzart-alle
+        component: SatzKarten
+        props:
+          runde: 3
+          modus: satzart
+          plaene: [satzarten]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0], seed: 1 }
+          rejected:
+            - { answer: [1], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Fragewort vorn, Befehlsform vorn
+    blocks:
+      - type: text
+        text: |
+          Eine **Ergänzungsfrage** beginnt mit einem Fragewort wie „wer“, „was“, „wann“ oder „wem“. Der Pfosten steht
+          an zweiter Stelle, direkt hinter dem Fragewort. Die Antwort ist nicht „ja“ oder „nein“, sondern ergänzt
+          etwas: „Wann kommt der Bus?“ – „Um acht.“
+
+          Ein **Aufforderungssatz** fordert jemanden auf, etwas zu tun. Der Pfosten steht vorn, in der
+          **Befehlsform**: „Gib mir den Ball!“ „du“ steht nicht im Satz, denn du wirst angesprochen.
+      - type: example
+        title: Vier Satzarten mit dem Pfosten
+        blocks:
+          - type: table
+            caption: Der Pfosten ist fett.
+            header: [Satz, Satzart]
+            rows:
+              - ["Der Hund **holt** den Ball.", Aussagesatz]
+              - ["**Holt** der Hund den Ball?", Entscheidungsfrage]
+              - ["Was **holt** der Hund?", Ergänzungsfrage]
+              - ["**Hol** den Ball!", Aufforderungssatz]
+      - type: definition
+        term: Ergänzungsfrage
+        explanation: Eine Frage mit einem Fragewort am Anfang. Der Pfosten steht an zweiter Stelle.
+      - type: definition
+        term: Aufforderungssatz
+        explanation: Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein Ausrufezeichen.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Pfosten vorn heißt: Entscheidungsfrage oder Aufforderung. Den Unterschied zeigt die Form. „Holst du …?“
+              fragt, „Hol …!“ fordert auf. Die Befehlsform hat kein „-st“ am Ende.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: satzart-alle-ueben
+        component: SatzKarten
+        props:
+          runde: 4
+          modus: satzart
+          plaene: [satzarten]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1], seed: 1 }
+          rejected:
+            - { answer: [2], seed: 1 }
+      - type: matching
+        id: satzart-zuordnen
+        text: Ordne jedem Satz seine Satzart zu. Die Satzzeichen fehlen absichtlich.
+        pairs:
+          - left: Wem schenkt die Oma ein Buch
+            right: Ergänzungsfrage
+          - left: Schenkt die Oma dem Kind ein Buch
+            right: Entscheidungsfrage
+          - left: Schenk dem Kind ein Buch
+            right: Aufforderungssatz
+          - left: Die Oma schenkt dem Kind ein Buch
+            right: Aussagesatz
+        explanation: "Steht der Pfosten vorn und dahinter „du“ oder jemand anderes, ist es eine Frage. Steht der Pfosten vorn in der Befehlsform, fordert der Satz auf. Ein Fragewort vorn macht eine Ergänzungsfrage."
+      - type: multiple-choice
+        id: befehlsform
+        text: Welche Sätze sind richtig gebaute Aufforderungen an „du“?
+        options:
+          - text: Lies das Buch!
+            correct: true
+            info: "„lies“ ist die Befehlsform von „lesen“. Sie steht vorn."
+          - text: Iss den Apfel!
+            correct: true
+            info: "„iss“ ist die Befehlsform von „essen“."
+          - text: Liest das Buch!
+            correct: false
+            info: "„liest“ ist keine Befehlsform. Mit „du“ heißt es „Liest du das Buch?“, eine Frage."
+          - text: Du isst den Apfel!
+            correct: false
+            info: Hier steht der Pfosten an zweiter Stelle. Das ist ein Aussagesatz, auch mit Ausrufezeichen.
+        explanation: In der Aufforderung steht die Befehlsform vorn, ohne „du“.

@@ -1,0 +1,116 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Satzglieder abgrenzen
+description: "Mit der Umstellprobe die Grenzen zwischen den Satzgliedern finden."
+competencies: [grammatische-proben]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wo endet ein Satzglied?
+    blocks:
+      - type: text
+        text: |
+          Auf der letzten Seite hast du Satzglieder vor den Pfosten geholt. Jetzt schneidest du einen ganzen Satz in
+          seine Satzglieder. Die Grenzen am Pfosten stehen schon. Setz die anderen: Tipp zwischen zwei Wörter.
+      - type: vue-component
+        id: schneiden-einstieg
+        component: SatzKarten
+        props:
+          runde: 9
+          modus: schneiden
+          plaene: [proben]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [6, 8], seed: 1 }
+          rejected:
+            - { answer: [0, 6, 8], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Die Umstellprobe zeigt die Grenzen
+    blocks:
+      - type: text
+        text: |
+          Bist du unsicher, ob zwischen zwei Wörtern eine Grenze liegt? Dann stell um. Wandern die beiden Wörter
+          getrennt vor den Pfosten, liegt eine Grenze zwischen ihnen. Wandern sie nur zusammen, gehören sie zu einem
+          Satzglied.
+      - type: example
+        title: Grenzen im Satz „Der Esel bringt dem Onkel ein Buch.“
+        blocks:
+          - type: table
+            caption: Zwei Proben für die Stelle zwischen „Onkel“ und „ein“.
+            header: [Probe, Ergebnis]
+            rows:
+              - ["Dem Onkel bringt der Esel ein Buch.", "„dem Onkel“ wandert allein: Grenze nach „Onkel“."]
+              - ["Ein Buch bringt der Esel dem Onkel.", "„ein Buch“ wandert allein: Grenze vor „ein“."]
+          - type: text
+            text: "Der Satz hat also diese Satzglieder: Der Esel | bringt | dem Onkel | ein Buch."
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Artikel gehört immer zu seinem Nomen. Zwischen „der“ und „Esel“ liegt nie eine Grenze. Auch ein
+              Wort wie „des Lehrers“ hinter einem Nomen gehört meist noch dazu: „die Lampen des Lehrers“ wandert als
+              Ganzes.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Jetzt sind die Satzglieder länger. Prüf jede Stelle, bei der du unsicher bist, mit der Umstellprobe.
+      - type: vue-component
+        id: schneiden-lang
+        component: SatzKarten
+        props:
+          runde: 10
+          modus: schneiden
+          plaene: [proben-lang]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [7], seed: 1 }
+          rejected:
+            - { answer: [0, 7], seed: 1 }
+      - type: single-choice
+        id: grenze-pruefen
+        text: "Satz: „Wegen des Regens trägt der Opa einen Schirm.“ Liegt eine Grenze zwischen „Regens“ und „trägt“?"
+        options:
+          - text: Ja. „trägt“ ist der Pfosten, und am Pfosten liegt immer eine Grenze.
+            correct: true
+            info: Der Pfosten ist ein Satzglied für sich. Vor und hinter ihm liegt immer eine Grenze.
+          - text: Nein. „wegen des Regens trägt“ ist eine Wortgruppe.
+            correct: false
+            info: "Der Pfosten wandert nie mit einer anderen Gruppe. „Wegen des Regens“ ist ein eigenes Satzglied."
+          - text: Nein. Eine Grenze liegt nur zwischen zwei Nomen.
+            correct: false
+            info: Grenzen hängen nicht an der Wortart. Die Umstellprobe zeigt sie.
+        explanation: Am Pfosten liegt immer eine Grenze. Der Satz hat vier Satzglieder.
+      - type: matching
+        id: grenze-oder-nicht
+        text: "Satz: „Die kleine Maus zeigt dem Hund einen Käse.“ Ordne jeder Stelle zu: Grenze oder keine Grenze?"
+        pairs:
+          - left: zwischen „kleine“ und „Maus“
+            right: keine Grenze
+          - left: zwischen „Hund“ und „einen“
+            right: Grenze
+          - left: zwischen „Maus“ und „zeigt“
+            right: Grenze am Pfosten
+        explanation: Die kleine Maus | zeigt | dem Hund | einen Käse. „kleine Maus“ wandert nur mit „die“.

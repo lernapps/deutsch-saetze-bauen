@@ -1,0 +1,158 @@
+---
+name: app-content
+description: Use for any content work in this app - researching, writing, extending, correcting or reviewing its competencies, chapters, pages, rounds, questions, exercises, figures, terms or sources. This app's own content decisions; they take precedence over the generic lernapps content skills. Load it before you change any content.
+---
+
+# Content guide of this app
+
+„Sätze bauen“: ein Explainer (Format 2, `strand: deutsch/sprache`) im Epic „Explainer Deutsch“ (lernapps/apps#488),
+Auftrag lernapps/apps#1478 (E02). Gemeinsame Konzepte K-03, K-04, K-15: Branch `konzepte/deutsch` von
+lernapps/app-templates, `docs/konzepte/`. Die Regeln des Epics (`docs/konzepte/epic/regeln.md` dort) gehen vor.
+
+## Curriculum
+
+- Deutsch als Muttersprache, Gymnasium, Richtstufe 5-6 (nur intern; Titel und Texte nennen keine Klassenstufe,
+  Regeln Nachtrag 1).
+- Orientierung: die Lernlandkarte Deutsch (https://lernapps.net/apps/map/deutsch.json) und ihre Recherche
+  (`.vibe/research-deutsch.md` in lernapps/apps, Zeilen 228–236): KMK-Bildungsstandards Deutsch ESA/MSA i. d. F.
+  23.06.2022, Kap. 4.5, S. 41 f.; HE G9 5.3/6.3; BY LehrplanPLUS D5/D6 4.2; NRW KLP 2019 E IF1. Alle stimmen für 5-6.
+- Kein Material des Creators. Der Auftrag (Issue #1478) legt Kapitel und Didaktik fest.
+
+## Competencies
+
+Alle aus dem Strang `deutsch/sprache` der Karte, Wortlaut der Karte. Mehrere Seiten je Baustein.
+
+| Kap. | Ordner | id | „Ich kann …“ | Seiten |
+|---|---|---|---|---|
+| 1 | `satzarten` | satzarten | Aussage-, Frage- und Aufforderungssätze unterscheiden. | pfosten, fragen-und-aufforderungen, umbauen |
+| 2 | `proben` | grammatische-proben | mit Umstell-, Ersatz-, Weglass- und Erweiterungsprobe Sätze untersuchen. | umstellprobe, satzglieder-schneiden, ersatzprobe, weglassprobe, erweiterungsprobe |
+| 3 | `subjekt-praedikat` | subjekt-und-praedikat | in einem Satz Subjekt und Prädikat bestimmen. | wiederholung (recap verb-konjugieren), praedikat, subjekt, uebereinstimmung, mehrteilig |
+| 4 | `objekte-adverbiale` | objekte | Akkusativ-, Dativ- und Genitivobjekt bestimmen. | wiederholung (recap kasus), akkusativ-dativ, genitivobjekt |
+| 4 | | adverbiale | adverbiale Bestimmungen der Zeit, des Ortes, der Art und Weise und des Grundes bestimmen. | adverbiale, objekt-oder-adverbiale |
+| 5 | `teilsaetze` | hauptsatz-und-nebensatz | Hauptsätze und Nebensätze an der Stellung des Verbs unterscheiden. | wiederholung (recap konjunktionen), pfosten-zaehlen |
+| 5 | | satzreihe-und-satzgefuege | Satzreihen und Satzgefüge unterscheiden und selbst bilden. | satzreihe-satzgefuege, verbinden, nebensatz-umstellen |
+| 6 | `attribute` | attribut | Attribute als Teil eines Satzglieds erkennen, zum Beispiel Adjektiv-, Genitiv- und Präpositionalattribut. | wiederholung (recap adjektiv-und-steigerung, pronomen), attribute-finden, attribute-ergaenzen |
+| 6 | | relativsatz | Relativsätze erkennen und mit ihnen ein Nomen genauer beschreiben. | relativsatz, relativsatz-bilden |
+
+Voraussetzungen außerhalb (E01 Wortarten): je eine Wiederholungsseite `wiederholung` am Kapitelanfang, mit `recap`.
+
+## Content structure
+
+- Seite: Abschnitte mit festen ids in dieser Reihenfolge, Titel passend zur Seite:
+  1. `einstieg`: ein Satz, was du danach kannst, dann sofort eine SatzKarten-Aufgabe (vor der Erklärung).
+  2. `erklaerung`: höchstens zwei Textblöcke, eine Definition, ein Beispiel als Tabelle mit Kartengrenzen.
+  3. `merke`: ein `note` „Merke“ mit dem typischen Fehler der Seite.
+  4. `uebung`: zwei SatzKarten-Blöcke (vom Erkennen zum Anwenden) und eine bis zwei feste Fragen mit `info` je
+     Option (Pflichtübung, Regeln Nachtrag 2). Mindestens vier Übungen je Seite, nicht alle einer Art.
+  5. `rueckblick` (nur letzte Seite eines Kapitels): was das Kartenmodell jetzt kann, was als Nächstes kommt.
+- Wiederholungsseite: `recap: deutsch/<id>`, kein `competencies`, höchstens zwei Fragen, nur Wiederholtes.
+- Länge: höchstens 350 Wörter Lesetext und 350 in Aufgaben je Seite.
+- Keine Geschichte, keine Figuren (Prämisse 3 des Epics). Die Sätze sind generiert, meist alltagsnah, manchmal absurd
+  („Am Montag schenkt der Pinguin dem Kaktus einen Wollschal.“). Der Text sagt einmal (Startseite, Kap. 2), dass die
+  Proben den Bau prüfen, nicht den Sinn.
+
+## Terminology
+
+- Anrede „du“, einfache Sprache (kurze Sätze, ein Gedanke je Satz).
+- Fachwörter wie in den KMK-Fachausdrücken (Regeln 2): Subjekt, Prädikat, Objekt (Akkusativ-, Dativ-,
+  Genitivobjekt), adverbiale Bestimmung (kurz: Adverbiale) der Zeit, des Ortes, der Art und Weise, des Grundes;
+  Attribut (Adjektiv-, Genitiv-, Präpositionalattribut) als Satzgliedteil; Hauptsatz, Nebensatz, Satzreihe,
+  Satzgefüge, Relativsatz, Relativpronomen; Aussagesatz, Fragesatz (Entscheidungsfrage, Ergänzungsfrage),
+  Aufforderungssatz; Umstellprobe, Ersatzprobe, Weglassprobe, Erweiterungsprobe, Konjugationsprobe.
+- Modellwörter (K-04): **Karte** (ein Satzglied), **Pfosten** (das gebeugte Verb, fest), **Unterkarte** (Attribut),
+  **Rest des Prädikats** (Verbteil am Satzende).
+- Das Prädikat ist ein Satzglied (Regeln) und zugleich der Pfosten: „Das Prädikat ist der Pfosten, um den sich die
+  anderen Satzglieder ordnen.“ (VGGF zählt es nicht zu den Satzgliedern; der Text widerspricht dem nicht.)
+- Gemieden: Substantiv, Satzaussage/Satzgegenstand ohne Fachwort, Präpositionalobjekt und Prädikativ (nicht in diesem
+  Explainer), Klassenstufen.
+- Glossar (`definition`-Blöcke, je Begriff genau einer, auf der Seite, die ihn einführt): Pfosten, Aussagesatz,
+  Entscheidungsfrage (`satzarten/pfosten`); Ergänzungsfrage, Aufforderungssatz; Satzglied, Karte, Umstellprobe;
+  Ersatzprobe; Weglassprobe; Erweiterungsprobe; Prädikat, Konjugationsprobe; Subjekt; Übereinstimmungsprobe; Objekt;
+  Adverbiale; Hauptsatz, Nebensatz; Satzreihe, Satzgefüge; Attribut; Relativsatz, Relativpronomen.
+
+## Exercise patterns
+
+Alle generierten Aufgaben kommen aus der Komponente `SatzKarten` (K-04) oder `WortProbe` (K-03); ein `generated`-Block
+kann den Satzbaukasten nicht laden. Jeder Modus steht in `src/components/SatzKarten<Modus>.ts`, der Verteiler ist
+`SatzKarten.ts`, gemeinsame Teile in `SatzKartenKern.ts` (stabil halten, E04 kopiert ihn).
+
+| Modus (Prop `modus`) | weitere Props | Was das Kind tut | Seiten |
+|---|---|---|---|
+| `umstellen` | `einheit: wort\|karte`, `nebensatz: karte` | ein Wort oder eine Karte vor den Pfosten ziehen | proben/umstellprobe, attribute/attribute-finden, teilsaetze/nebensatz-umstellen |
+| `schneiden` | | Kartengrenzen setzen | proben/satzglieder-schneiden |
+| `ersetzen` | `ersatz: pronomen\|fragewort` | für die markierte Karte das passende Pronomen oder Fragewort wählen | proben/ersatzprobe, objekte-adverbiale/akkusativ-dativ, genitivobjekt |
+| `weglassen` | | Karten weglassen, bis der Satz gerade noch stimmt | proben/weglassprobe, objekte-adverbiale/objekt-oder-adverbiale |
+| `erweitern` | | eine neue Zeit- oder Ortskarte an eine erlaubte Stelle legen | proben/erweiterungsprobe |
+| `satzart` | `variante: erkennen\|umbauen\|verbindung`, `arten` | Satzart erkennen; aus drei Fassungen die richtige wählen; Satzreihe/Satzgefüge erkennen | satzarten/*, teilsaetze/satzreihe-satzgefuege |
+| `rolle` | `rollen`, `mehrteilig: trennbar\|perfekt\|beide`, `angabe: zeit-akk\|art` | Karten Rollen zuordnen | subjekt-praedikat/*, objekte-adverbiale/* |
+| `pfosten` | | alle gebeugten Verben eines Satzes antippen (zwei Pfosten: zwei Teilsätze) | teilsaetze/pfosten-zaehlen |
+| `bauen` | | aus Karten einen Satz legen (Regeln statt einer Lösung) | teilsaetze/verbinden, nebensatz-umstellen, attribute/relativsatz-bilden |
+| `attribut` | `variante: markieren\|ergaenzen\|relativpronomen`, `praep` | Unterkarten markieren, Attribut einsetzen, Relativpronomen wählen | attribute/* |
+
+- `zeichen` (E04) und `felder` (E17) sind nicht gebaut; der Verteiler hat für sie Platz.
+- **Prädikat finden**: `WortProbe` `probe: konjugation` (subjekt-praedikat/praedikat).
+- Satzbaukasten (K-15): Kern `Satzbaukasten.ts`, `Wortarten.ts` und `WortProbe` unverändert aus E01 (Kopfzeile nennt
+  den Commit). Erweiterungen nur als eigene Module, die den Satz über `zusammen`/`teileVon` neu bauen:
+  `SatzbaukastenSatzarten.ts` (Fragen, Aufforderung), `SatzbaukastenNebensatz.ts` (Stellung des Nebensatzes),
+  `SatzbaukastenTrennbar.ts` (Partikel am Ende), `SatzbaukastenAngaben.ts` (Zeit im Akkusativ, Art und Weise),
+  `SatzbaukastenAttribute.ts` (Attribute finden, Präpositionalattribut), `SatzbaukastenZeitformen.ts` (Perfekt, aus E03).
+- Eindeutigkeit: Eine Aufgabe darf nur eine richtige Lösung haben. `satzDerAufgabe` würfelt neu (Seed + k·7919), bis
+  die Filter `nomAkkMehrdeutig`, `nomAkkIrgendwo` (Subjekt und Akkusativobjekt sehen gleich aus) und `genDatMehrdeutig`
+  („der“/„einer“ als Genitiv oder Dativ, gleiches Nomen doppelt) nichts finden.
+- **Entscheiden mit Grund** (Pflichtübung): feste `single-choice`, `multiple-choice`, `true-false`, `matching` oder
+  `ordering` zum typischen Fehler, mit `info` je Option.
+- Daten: Wortlisten `src/data/{nomen,verben,adjektive,adverbien,praepositionen,konjunktionen}.yaml`, Baupläne
+  `src/data/bauplaene.yaml`, Texte und `reason`-Vorlagen `src/data/meldungen.yaml`. Jeder Block reicht sie als
+  Daten-Props durch (`nomen: { data: nomen }` …, `texte: { data: meldungen }`), dazu `plaene: [<ids>]`.
+- Rückmeldung: `reason` nennt Karte, Probe und die Frage, die das Kind stellen soll, nicht die Lösung (die zeigt
+  „Lösung zeigen“).
+
+## Figures
+
+- Die Figur ist das Kartenmodell (Komponente). Pfosten: dicker Rahmen und fett. Rollen: Farbe **und** Rahmenmuster
+  (Subjekt durchgezogen, Objekt gestrichelt, Adverbiale gepunktet, Attribut doppelt) und Etikett. Nie nur Farbe.
+- Statische Beispiele als `table`: eine Zeile je Fassung, Kartengrenzen als „|“, Pfosten fett.
+- Keine Bilder. Alles Eigenes, keine Lizenzfragen.
+
+## Sources
+
+- Lernlandkarte Deutsch und ihre Recherche (oben, Curriculum).
+- VGGF, https://grammis.ids-mannheim.de/vggf, Einträge 2252–2281 (Satzglied, Prädikat, Satzart, Objekt, Adverbial,
+  Attribut, Prädikativ, Valenz, Haupt-/Nebensatz, Satzreihe, Satzgefüge), geöffnet am 2026-12-13.
+- Amtliches Regelwerk (rechtschreibrat.com) für die Schreibung der Beispielsätze.
+- Wörter: Wiktionary und grammis-Wörterbuch zur Verbvalenz für Valenz und Formen jedes neuen Verbs.
+- Wortlisten und Kern von E01 (lernapps/deutsch-wortarten), dort am Wörterbuch geprüft.
+
+## Adding a chapter or round
+
+1. Baustein auf der Karte suchen (`deutsch/sprache`), id und „Ich kann …“ übernehmen; fehlt einer: Issue in
+   lernapps/apps, nicht erfinden.
+2. Ordner `src/<kapitel>/` mit `chapter.yaml`, in `src/app.yaml` unter `chapters` eintragen; braucht das Kapitel
+   etwas von außen, eine Seite `wiederholung.yaml` mit `recap`.
+3. Baupläne in `src/data/bauplaene.yaml` ergänzen, neue Wörter mit allen Merkmalen in den Wortlisten; jeder Bauplan
+   läuft im Test `Satzbaukasten.test.ts` mit 1000 Seeds. Ein neues Feld in den Wortlisten auch in der passenden Prop
+   von `SatzKarten.vue` deklarieren, sonst schneidet der Build es still weg.
+4. Seiten nach „Content structure“, Übungen nach „Exercise patterns“, mit `examples` (accepted, rejected) je
+   Komponentenblock. Nach jeder Änderung an Daten oder Bauplänen die `examples` neu ausrechnen (Seed 1); ein
+   veraltetes Beispiel lässt den Build scheitern. Jeder neue Fall kommt in `FAELLE` von `SatzKarten.test.ts`
+   (300 Seeds).
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. Bisher
+   je Kapitel zwei Seiten mit je einem SatzKarten-Block der Übung, zweimal gelistet (jede Nennung zieht einen eigenen
+   Satz).
+6. `npx --no -- lernapps check`, dann Commit.
+- Neuer Modus von `SatzKarten`: Datei `SatzKarten<Modus>.ts`, eine Zeile im Verteiler `SatzKarten.ts`, Test;
+  Meldung an den Orchestrator (K-04).
+
+## Rules learned from mistakes
+
+- Gleich aussehende Fälle machen eine richtige Antwort „falsch“: Subjekt und Akkusativobjekt im Femininum/Neutrum,
+  „der“/„einer“ als Genitiv oder Dativ, Plural nach „während/wegen/trotz“. Baupläne dann im Singular halten oder
+  filtern (siehe Eindeutigkeit).
+- Ein Relativsatz-Bauplan mit beliebigen Verben ergibt zu viele ungewollt unsinnige Sätze (Grenze im Kerntest 30 %):
+  `verb.ids` auf Verben mit belebtem Objekt beschränken, Bezugsnomen `gruppe: [person, tier]`.
+- „leider“ ist ein Kommentaradverb, keine Art und Weise; „gern“ ebenfalls meiden.
+- Das Prädikat ist ein Satzglied, das nie wandert: so in Text und Merke sagen, sonst denken Kinder, der Pfosten sei
+  kein Satzglied (Lernprüfung der Musterseite).
+- Die Wahl des Kindes leert nur `watch(() => props.seed, …)`, nie `watch(task, …)`: Sonst kann „Prüfen“ die Antwort
+  löschen (Fund aus E04, Regel im README der Konzepte). `generate` liest kein `checked`.
+- Auswahl nie mit „✓“ markieren (Rahmen oder „➜“); `reason` verrät die Lösung nicht.

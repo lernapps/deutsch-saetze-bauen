@@ -1,0 +1,105 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nomen mit Attributen erweitern
+description: "Eine Nominalgruppe um ein Attribut erweitern und die richtige Stelle finden."
+competencies: [attribut]
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine Unterkarte dazulegen
+    blocks:
+      - type: text
+        text: |
+          Du kannst ein Nomen genauer beschreiben, indem du eine Unterkarte dazulegst. Probier: Wo hat die neue
+          Unterkarte Platz?
+      - type: vue-component
+        id: ergaenzen-einstieg
+        component: SatzKarten
+        props:
+          runde: 42
+          modus: attribut
+          variante: ergaenzen
+          plaene: [attribute-ohne]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2], seed: 1 }
+          rejected:
+            - { answer: [1], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Vor oder hinter dem Nomen
+    blocks:
+      - type: text
+        text: |
+          Ein Adjektivattribut steht zwischen Begleiter (Artikel wie „der“ oder „ein“) und Nomen: „der **kleine** Onkel“. Ein Genitivattribut und ein
+          Präpositionalattribut stehen hinter dem Nomen: „der Onkel **des Babys**“, „der Onkel **mit dem Hut**“. Die
+          Karte wird länger, bleibt aber ein Satzglied.
+      - type: example
+        title: Eine Karte wächst
+        blocks:
+          - type: table
+            caption: Die Unterkarten sind fett.
+            header: [Schritt, Karte]
+            rows:
+              - [ohne Attribut, der Onkel]
+              - [mit Adjektiv, "der **kleine** Onkel"]
+              - [mit Adjektiv und Genitiv, "der **kleine** Onkel **des Babys**"]
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Auch mit vielen Unterkarten bleibt vor dem Pfosten nur eine Karte: „Der kleine Onkel des Babys lacht.“
+              Das sind zwei Satzglieder, nicht fünf.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: ergaenzen-ueben
+        component: SatzKarten
+        props:
+          runde: 43
+          modus: attribut
+          variante: ergaenzen
+          plaene: [attribute-ohne]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2], seed: 1 }
+          rejected:
+            - { answer: [1], seed: 1 }
+      - type: number
+        id: satzglieder-mit-attribut
+        text: "Wie viele Satzglieder hat der Satz „Der freche Hamster des Lehrers frisst die süßen Möhren.“? Zähl den Pfosten mit."
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 5
+            message: "Attribute sind keine eigenen Satzglieder. „der freche Hamster des Lehrers“ ist eine Karte."
+          - answer: 4
+            message: "„des Lehrers“ gehört zu „der freche Hamster“. Es wandert mit."
+        explanation: "Der freche Hamster des Lehrers | frisst | die süßen Möhren: drei Satzglieder."
+      - type: true-false
+        id: attribut-satzglied
+        text: Ein Attribut ist ein eigenes Satzglied, weil es eine eigene Frage hat.
+        answer: false
+        explanation: Ein Attribut ist ein Teil eines Satzglieds. Es wandert immer mit seinem Nomen und steht nie allein vor dem Pfosten.

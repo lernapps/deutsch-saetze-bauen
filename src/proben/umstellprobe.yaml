@@ -1,0 +1,174 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Umstellprobe
+description: "Wörter umstellen und sehen, was zusammenbleibt: So findest du die Satzglieder."
+competencies: [grammatische-proben]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was wandert mit?
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du die **Umstellprobe**. Mit ihr findest du heraus, welche Wörter in einem Satz
+          zusammengehören.
+
+          Aus dem ersten Kapitel kennst du den **Pfosten**: das gebeugte Verb mit dem dicken Rahmen. Ihn kannst du nicht
+          verschieben.
+
+          Probier es gleich aus: Hol das genannte Wort vor den Pfosten. Was vorher davor stand, kommt dahinter. Lies den
+          Satz dann laut: Stimmt er noch? Wenn nicht, hol noch mehr Wörter dazu.
+      - type: vue-component
+        id: umstellen-einstieg
+        component: SatzKarten
+        props:
+          runde: 7
+          modus: umstellen
+          einheit: wort
+          plaene: [proben]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [3, 4, 2, 0, 1], seed: 1 }
+          rejected:
+            - { answer: [4, 2, 0, 1, 3], seed: 1 }
+            - { answer: [3, 4, 0, 1, 2], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Was zusammen wandert, ist ein Satzglied
+    blocks:
+      - type: text
+        text: |
+          Manche Wörter kannst du nicht allein umstellen. „Buch“ allein vor dem Pfosten ergibt keinen richtigen Satz.
+          „ein schönes Buch“ wandert nur als Ganzes. In der Übung siehst du einzelne Wörter. Was davon zusammen
+          wandert, ist ein **Satzglied**. In dieser App wird jedes Satzglied zu einer **Karte**.
+
+          In einem Satz, der etwas mitteilt, hat vor dem Pfosten genau eine Karte Platz. Was vorher vorn stand, rückt
+          nach hinten.
+
+          Auch der Pfosten ist ein Satzglied, aber ein besonderes: Beim Umstellen wandert er nie. Er
+          gehört zum **Prädikat**, oft ist er das ganze Prädikat. Um ihn ordnen sich die anderen Satzglieder.
+      - type: definition
+        term: Umstellprobe
+        explanation: |
+          Bei der Umstellprobe stellst du einen Satz um, ohne Wörter wegzulassen oder neue dazuzunehmen. Wörter, die
+          dabei immer zusammenbleiben, bilden ein Satzglied.
+      - type: definition
+        term: Satzglied
+        explanation: |
+          Ein Satzglied ist ein Wort oder eine Wortgruppe, die du beim Umstellen nur als Ganzes verschieben kannst.
+          Jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen.
+      - type: definition
+        term: Karte
+        explanation: |
+          So heißt in dieser App ein Satzglied. Eine Karte kann aus einem Wort oder aus mehreren Wörtern bestehen. Beim
+          Umstellen wandert sie als Ganzes.
+      - type: example
+        title: Die Umstellprobe am Satz „Der Bruder leiht dem Opa ein schönes Buch.“
+        blocks:
+          - type: table
+            caption: Drei Fassungen desselben Satzes. Vor dem Pfosten „leiht“ steht immer genau eine Karte.
+            header: [Vor dem Pfosten, Pfosten, Danach]
+            rows:
+              - [Der Bruder, leiht, dem Opa | ein schönes Buch.]
+              - [Ein schönes Buch, leiht, der Bruder | dem Opa.]
+              - [Dem Opa, leiht, der Bruder | ein schönes Buch.]
+          - type: text
+            text: |
+              Der Satz hat also vier Satzglieder, also vier Karten: Der Bruder | leiht | dem Opa | ein schönes Buch.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Satzglied kann lang sein. In „Der Onkel wirft die Kissen des Hundes.“ gehören „die Kissen des Hundes“
+              zusammen. Holst du nur „die Kissen“ nach vorn, klingt „Die Kissen wirft der Onkel des Hundes.“ zwar
+              richtig. Aber jetzt gehört der Hund zum Onkel, nicht zu den Kissen. Der Satz sagt etwas anderes.
+
+              Ein umgestellter Satz muss also richtig klingen **und** dasselbe sagen wie vorher.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Jetzt werden die Satzglieder länger. Hol jedes Mal das ganze Satzglied vor den Pfosten.
+      - type: vue-component
+        id: umstellen-lang
+        component: SatzKarten
+        props:
+          runde: 8
+          modus: umstellen
+          einheit: wort
+          plaene: [proben-lang]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [12, 13, 3, 0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11], seed: 1 }
+            - { answer: [12, 13, 3, 9, 10, 11, 4, 5, 6, 7, 8, 0, 1, 2], seed: 1 }
+          rejected:
+            - { answer: [13, 3, 0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12], seed: 1 }
+            - { answer: [12, 13, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], seed: 1 }
+      - type: single-choice
+        id: fehler-finden
+        text: "Lena sagt: In „Am Montag schenkt der Pinguin dem Kaktus einen Wollschal.“ ist „dem Kaktus einen Wollschal“ ein Satzglied, denn die Wörter stehen nebeneinander. Was zeigt die Umstellprobe?"
+        options:
+          - text: Lena irrt. „Dem Kaktus einen Wollschal schenkt …“ ist kein richtiger Satz. Es sind zwei Satzglieder.
+            correct: true
+            info: "„Dem Kaktus schenkt …“ und „Einen Wollschal schenkt …“ gehen beide. Die zwei Gruppen wandern getrennt."
+          - text: Lena hat recht. Wörter, die im Satz nebeneinanderstehen, bilden ein Satzglied.
+            correct: false
+            info: "Nebeneinander heißt nicht zusammen. Nur was beim Umstellen zusammen wandert, ist ein Satzglied."
+          - text: Lena hat recht. Beide Wortgruppen stehen hinter dem Pfosten, also gehören sie zusammen.
+            correct: false
+            info: Hinter dem Pfosten stehen oft mehrere Satzglieder. Ob sie zusammengehören, zeigt erst die Umstellprobe.
+          - text: Lena irrt. Nur „Wollschal“ ist ein Satzglied, „dem Kaktus einen“ gehört zum Pfosten.
+            correct: false
+            info: "„einen“ gehört zu „Wollschal“, nicht zum Pfosten. Und „Wollschal schenkt …“ allein klingt falsch."
+        explanation: Die Umstellprobe zeigt es. „Dem Kaktus“ und „einen Wollschal“ wandern getrennt vor den Pfosten.
+      - type: multiple-choice
+        id: ein-satzglied
+        text: "Satz: „Während des Winters bringt der kleine Igel dem Opa ein Buch.“ Welche Wortgruppen sind je ein ganzes Satzglied?"
+        options:
+          - text: während des Winters
+            correct: true
+            info: "„Während des Winters bringt …“: Die drei Wörter wandern zusammen vor den Pfosten."
+          - text: der kleine Igel
+            correct: true
+            info: "„Der kleine Igel bringt …“: Die drei Wörter stehen zusammen vor dem Pfosten."
+          - text: dem Opa ein Buch
+            correct: false
+            info: "„Dem Opa ein Buch bringt …“ ist kein richtiger Satz. „dem Opa“ und „ein Buch“ sind zwei Satzglieder."
+          - text: kleine Igel
+            correct: false
+            info: "„Kleine Igel bringt …“ klingt falsch. „der“ gehört dazu: „der kleine Igel“ wandert nur als Ganzes."
+        explanation: Satzglieder sind Gruppen, die du als Ganzes vor den Pfosten stellen kannst.
+      - type: number
+        id: karten-zaehlen
+        text: "Wie viele Satzglieder hat der Satz „Während des Winters bringt der kleine Igel dem Opa ein Buch.“? Zähl den Pfosten mit."
+        answer: 5
+        tolerance: 0
+        mistakes:
+          - answer: 4
+            message: Hast du den Pfosten „bringt“ vergessen? Er ist auch ein Satzglied, nur ein festes.
+          - answer: 9
+            message: Du hast die Wörter gezählt. Zähl die Gruppen, die beim Umstellen zusammen wandern.
+          - answer: 3
+            message: "„dem Opa“ und „ein Buch“ wandern getrennt. Probier: „Dem Opa bringt …“ und „Ein Buch bringt …“."
+        explanation: "Während des Winters | bringt | der kleine Igel | dem Opa | ein Buch: Das sind fünf Satzglieder."

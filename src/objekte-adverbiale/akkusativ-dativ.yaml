@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Akkusativobjekt und Dativobjekt
+description: "Mit „Wen oder was?“ und „Wem?“ die Objekte bestimmen."
+competencies: [objekte]
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Karten hinter dem Pfosten
+    blocks:
+      - type: text
+        text: |
+          Subjekt und Prädikat kennst du. Jetzt bekommen weitere Karten Namen. Probier: Welche Rolle hat jede Karte?
+          Frag mit dem Prädikat.
+      - type: vue-component
+        id: rolle-objekte
+        component: SatzKarten
+        props:
+          runde: 24
+          modus: rolle
+          rollen: [subjekt, praedikat, akkusativobjekt, dativobjekt]
+          plaene: [rollen-objekte, rollen-dativ]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 3, 2], seed: 1 }
+          rejected:
+            - { answer: [1, 1, 3, 2], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Jedes Objekt hat seine Frage
+    blocks:
+      - type: text
+        text: |
+          Viele Verben brauchen außer dem Subjekt noch eine Karte, ein **Objekt**. Es heißt nach seinem Fall. Frag mit
+          Prädikat und Subjekt: „Wen oder was gibt der Lehrer?“ – „ein Fahrrad“: **Akkusativobjekt**. „Wem gibt der
+          Lehrer ein Fahrrad?“ – „den Kindern“: **Dativobjekt**.
+      - type: definition
+        term: Objekt
+        explanation: |
+          Ein Objekt ist ein Satzglied, das das Verb verlangt. Es heißt nach seinem Fall: Akkusativobjekt (Wen oder
+          was?), Dativobjekt (Wem?), Genitivobjekt (Wessen?).
+      - type: example
+        title: "Fragen an den Satz „Der Lehrer gibt den Kindern ein Fahrrad.“"
+        blocks:
+          - type: table
+            caption: Jede Frage findet eine Karte.
+            header: [Frage, Karte, Rolle]
+            rows:
+              - [Wer oder was gibt?, der Lehrer, Subjekt]
+              - [Wem gibt er etwas?, den Kindern, Dativobjekt]
+              - [Wen oder was gibt er?, ein Fahrrad, Akkusativobjekt]
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              „Wem?“ und „Wen?“ klingen ähnlich. Ersetz die Karte durch ein Pronomen: „ihm“ steht für ein Dativobjekt,
+              „ihn“ für ein Akkusativobjekt. So hörst du den Unterschied.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Ersetz die markierte Karte durch ein Pronomen. Der Fall hilft dir.
+      - type: vue-component
+        id: ersetzen-objekt
+        component: SatzKarten
+        props:
+          runde: 25
+          modus: ersetzen
+          plaene: [rollen-objekte, rollen-dativ]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [3], seed: 1 }
+          rejected:
+            - { answer: [2], seed: 1 }
+      - type: single-choice
+        id: wem-oder-wen
+        text: "Satz: „Die Oma zeigt dem Kind einen Vogel.“ Welche Rolle hat „dem Kind“?"
+        options:
+          - text: Dativobjekt
+            correct: true
+            info: "„Wem zeigt die Oma einen Vogel?“ – „dem Kind“. Das ist der Dativ."
+          - text: Akkusativobjekt
+            correct: false
+            info: "„Wen oder was zeigt die Oma?“ – „einen Vogel“. Das Akkusativobjekt ist eine andere Karte."
+          - text: Subjekt
+            correct: false
+            info: "„Wer oder was zeigt?“ – „die Oma“. Das Kind zeigt nichts."
+        explanation: Die Frage „Wem?“ führt zum Dativobjekt.
+      - type: matching
+        id: frage-objekt
+        text: "Satz: „Der Bruder leiht der Nachbarin den Rucksack.“ Welche Frage findet welche Karte?"
+        pairs:
+          - left: Wer oder was leiht?
+            right: der Bruder
+          - left: Wem leiht der Bruder etwas?
+            right: der Nachbarin
+          - left: Wen oder was leiht der Bruder?
+            right: den Rucksack
+        explanation: Subjekt, Dativobjekt und Akkusativobjekt haben jedes ihre eigene Frage.

@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Verben konjugieren, Grundform und Personalform."
+recap: deutsch/verb-konjugieren
+blocks:
+  - type: text
+    text: |
+      In diesem Kapitel brauchst du etwas aus der Wortarten-Lehre: **Ich kann Verben konjugieren und Grundform
+      (Infinitiv) und Personalform unterscheiden.**
+
+      Die Grundform eines Verbs steht im Wörterbuch: „spielen“. Im Satz steht das Verb meist in einer Personalform.
+      Sie passt zur Person: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen.
+  - type: table
+    caption: Grundform und Personalformen von „helfen“
+    header: [Person, Form]
+    rows:
+      - [ich, helfe]
+      - [du, hilfst]
+      - ["er, sie, es", hilft]
+      - [wir, helfen]
+  - type: single-choice
+    id: personalform-finden
+    text: "Welches Wort ist im Satz „Die Kinder lesen ein Buch.“ eine Personalform?"
+    options:
+      - text: lesen
+        correct: true
+        info: "„lesen“ sieht aus wie die Grundform, passt hier aber zu „die Kinder“ (sie lesen). Es ist eine Personalform."
+      - text: Kinder
+        correct: false
+        info: "„Kinder“ ist ein Nomen. Es lässt sich nicht konjugieren."
+      - text: Buch
+        correct: false
+        info: "„Buch“ ist ein Nomen."
+    explanation: "„lesen“ passt hier zu „sie“ (die Kinder). Darum ist es eine Personalform, auch wenn es wie die Grundform aussieht."

@@ -1,0 +1,118 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Mit Relativsätzen beschreiben
+description: "Ein Nomen mit einem Relativsatz genauer beschreiben: den Satz selbst bauen."
+competencies: [relativsatz]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Nomen genauer beschreiben
+    blocks:
+      - type: text
+        text: |
+          Jetzt baust du selbst einen Satz mit Relativsatz. Leg die Karten so, dass der Relativsatz das richtige Nomen
+          beschreibt.
+      - type: vue-component
+        id: bauen-relativ
+        component: SatzKarten
+        props:
+          runde: 46
+          modus: bauen
+          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 3, 4, 5], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 2, 3, 5, 4], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Direkt hinter dem Nomen
+    blocks:
+      - type: text
+        text: |
+          Der Relativsatz steht direkt hinter dem Nomen, das er beschreibt. Sonst bezieht er sich auf ein falsches Nomen.
+          Wie in jedem Nebensatz steht sein Pfosten am Ende.
+      - type: example
+        title: Aus zwei Sätzen wird einer
+        blocks:
+          - type: table
+            caption: Der zweite Satz wird zum Relativsatz.
+            header: [vorher, nachher]
+            rows:
+              - ["Der Opa malt den Hund. Der Hund schläft.", "Der Opa malt den Hund, der schläft."]
+              - ["Die Kuh sucht die Brille. Die Brille ist rund.", "Die Kuh sucht die Brille, die rund ist."]
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Der Relativsatz ist ein Attribut. Wanderst du mit dem Nomen, wandert er mit: „Den Hund, der schläft,
+              malt der Opa.“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: bauen-relativ-ueben
+        component: SatzKarten
+        props:
+          runde: 47
+          modus: bauen
+          plaene: [relativsatz-objekt, relativsatz-akk]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 3, 4, 5], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 2, 3, 5, 4], seed: 1 }
+      - type: single-choice
+        id: relativ-stelle
+        text: "Welcher Satz beschreibt den Ball mit einem Relativsatz?"
+        options:
+          - text: "Der Junge holt den Ball, der im Garten liegt."
+            correct: true
+            info: "„der“ steht direkt hinter „den Ball“ und bezieht sich auf ihn."
+          - text: "Der Junge, der im Garten liegt, holt den Ball."
+            correct: false
+            info: "Hier beschreibt der Relativsatz „der Junge“, nicht den Ball."
+          - text: "Der Junge holt den Ball, weil er im Garten liegt."
+            correct: false
+            info: "„weil“ leitet keinen Relativsatz ein, sondern einen Grund."
+        explanation: Der Relativsatz steht direkt hinter dem Nomen, das er beschreibt.
+      - type: ordering
+        id: relativ-ordnen
+        text: "Bring den Relativsatz in die richtige Reihenfolge: „Ich kenne das Mädchen, …“"
+        items:
+          - das
+          - dort
+          - Gitarre
+          - spielt
+        explanation: "„…, das dort Gitarre spielt.“ Das Relativpronomen vorn, der Pfosten am Ende."
+  - type: section
+    id: rueckblick
+    title: Rückblick
+    blocks:
+      - type: text
+        text: |
+          Du kennst jetzt das ganze Kartenmodell: Der Pfosten zeigt die Satzart und trennt Haupt- und Nebensatz. Mit
+          den Proben schneidest du einen Satz in Karten. Jede Karte hat eine Rolle, und manche Karten tragen
+          Unterkarten: Attribute und Relativsätze. Damit kannst du jeden Satz dieser App auseinandernehmen und neu
+          bauen.

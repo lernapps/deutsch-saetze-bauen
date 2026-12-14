@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sätze verbinden
+description: "Aus Karten selbst eine Satzreihe und ein Satzgefüge bauen."
+competencies: [satzreihe-und-satzgefuege]
+blocks:
+  - type: section
+    id: einstieg
+    title: Baumeister für Sätze
+    blocks:
+      - type: text
+        text: |
+          Jetzt baust du selbst. Die Karten liegen gemischt. Leg sie in eine Reihe, sodass ein richtiger Satz entsteht.
+      - type: vue-component
+        id: bauen-reihe
+        component: SatzKarten
+        props:
+          runde: 36
+          modus: bauen
+          plaene: [satzreihe]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 3, 4, 5], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 2, 4, 3, 5], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Wo der Pfosten hinkommt
+    blocks:
+      - type: text
+        text: |
+          In einer Satzreihe baust du zwei Hauptsätze: In jedem steht genau eine Karte vor dem Pfosten. Das
+          Verbindungswort steht dazwischen und zählt nicht mit.
+
+          In einem Satzgefüge beginnt der Nebensatz mit der Konjunktion, und sein Pfosten kommt ans Ende.
+      - type: example
+        title: Zwei Sätze aus denselben Teilen
+        blocks:
+          - type: table
+            caption: Die Pfosten sind fett.
+            header: [gebaut mit, Satz]
+            rows:
+              - [aber, "Die Kuh **liest**, aber das Sofa **schnarcht**."]
+              - [obwohl, "Die Kuh **liest**, obwohl das Sofa **schnarcht**."]
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Das Komma setzt die App beim Bauen selbst. Es steht immer zwischen Hauptsatz und Nebensatz und vor „aber“
+              und „denn“.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: bauen-gefuege
+        component: SatzKarten
+        props:
+          runde: 37
+          modus: bauen
+          plaene: [satzgefuege]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 3, 4], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 2, 4, 3], seed: 1 }
+      - type: single-choice
+        id: nebensatz-fehler
+        text: "Tom baut: „Die Ziege lacht, weil tanzt der Igel.“ Was stimmt nicht?"
+        options:
+          - text: "Nach „weil“ gehört der Pfosten ans Ende: „weil der Igel tanzt“."
+            correct: true
+            info: Im Nebensatz steht der Pfosten am Ende.
+          - text: "„weil“ muss am Satzanfang stehen."
+            correct: false
+            info: "Der Nebensatz darf hinten stehen. Falsch ist nur die Stelle von „tanzt“."
+          - text: Es fehlt ein „und“ vor „weil“.
+            correct: false
+            info: "„weil“ verbindet die beiden Teilsätze schon. Ein „und“ braucht es nicht."
+        explanation: Nach „weil“ wandert der Pfosten ans Ende.
+      - type: ordering
+        id: nebensatz-ordnen
+        text: "Bring die Karten des Nebensatzes in die richtige Reihenfolge: „…, dass …“"
+        items:
+          - dass
+          - der Pinguin
+          - einen Hut
+          - trägt
+        explanation: "„dass der Pinguin einen Hut trägt“: die Konjunktion vorn, der Pfosten am Ende."

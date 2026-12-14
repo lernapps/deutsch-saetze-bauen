@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: die vier Fälle und ihre Fragen."
+recap: deutsch/kasus
+blocks:
+  - type: text
+    text: |
+      In diesem Kapitel heißen die Objekte nach ihrem Fall. Das brauchst du aus der Wortarten-Lehre: **Ich kann die
+      vier Fälle mit der Frageprobe bestimmen und Nomen richtig deklinieren.**
+  - type: table
+    caption: Die vier Fälle und ihre Fragen
+    header: [Fall, Frage, Beispiel]
+    rows:
+      - [Nominativ, Wer oder was?, der Hund]
+      - [Genitiv, Wessen?, des Hundes]
+      - [Dativ, Wem?, dem Hund]
+      - [Akkusativ, Wen oder was?, den Hund]
+  - type: single-choice
+    id: fall-frage
+    text: "Mit welcher Frage findest du den Dativ?"
+    options:
+      - text: Wem?
+        correct: true
+        info: "„Wem?“ fragt nach dem Dativ: dem Hund."
+      - text: Wen oder was?
+        correct: false
+        info: "„Wen oder was?“ fragt nach dem Akkusativ: den Hund."
+      - text: Wessen?
+        correct: false
+        info: "„Wessen?“ fragt nach dem Genitiv: des Hundes."
+    explanation: Der Dativ antwortet auf „Wem?“.

@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Adverbiale Bestimmungen
+description: "Wann? Wo? Wie? Warum? Mit vier Fragen die Adverbiale bestimmen."
+competencies: [adverbiale]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wann, wo und warum?
+    blocks:
+      - type: text
+        text: |
+          Manche Karten sagen, wann, wo, wie oder warum etwas geschieht. Probier: Welche Rolle hat jede Karte?
+      - type: vue-component
+        id: rolle-adverbiale
+        component: SatzKarten
+        props:
+          runde: 28
+          modus: rolle
+          rollen:
+            [subjekt, praedikat, akkusativobjekt, adverbiale-zeit, adverbiale-ort, adverbiale-art, adverbiale-grund]
+          plaene: [rollen-adverbiale]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [6, 1, 0, 4], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 6, 4], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Vier Fragen, vier Adverbiale
+    blocks:
+      - type: text
+        text: |
+          Karten, die sagen, unter welchen Umständen etwas geschieht, heißen **adverbiale Bestimmungen**, kurz
+          **Adverbiale**. Du kennst sie schon: Die freien Angaben aus der Weglassprobe, etwa „heute“ oder „dort“, sind
+          Adverbiale. Du findest sie mit vier Fragen.
+      - type: table
+        caption: Die Adverbiale und ihre Fragen
+        header: [Frage, Adverbiale, Beispiel]
+        rows:
+          - ["Wann? Wie lange?", der Zeit, "heute, während des Spiels"]
+          - ["Wo? Wohin? Woher?", des Ortes, "dort, unter dem Tisch"]
+          - [Wie?, der Art und Weise, "laut, schnell"]
+          - [Warum?, des Grundes, "wegen des Regens"]
+      - type: definition
+        term: Adverbiale
+        explanation: |
+          Eine adverbiale Bestimmung (kurz Adverbiale) sagt, wann, wo, wie oder warum etwas geschieht. Meist kannst du
+          sie weglassen, ohne dass dem Satz etwas fehlt.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Adverbiale kann ein Wort sein („dort“) oder eine Wortgruppe („wegen des Regens“). Die ganze Gruppe
+              ist eine Karte. Das Nomen darin bestimmt nicht die Rolle, die Frage tut es.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Jetzt kommt manchmal eine Karte dazu, die sagt, wie etwas geschieht.
+      - type: vue-component
+        id: rolle-adverbiale-art
+        component: SatzKarten
+        props:
+          runde: 29
+          modus: rolle
+          rollen:
+            [subjekt, praedikat, akkusativobjekt, adverbiale-zeit, adverbiale-ort, adverbiale-art, adverbiale-grund]
+          angabe: art
+          plaene: [rollen-adverbiale, rollen-objekte]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 5, 2], seed: 1 }
+          rejected:
+            - { answer: [1, 1, 5, 2], seed: 1 }
+      - type: matching
+        id: adverbiale-zuordnen
+        text: Welche Art von Adverbiale ist jede Karte?
+        pairs:
+          - left: in der Pause
+            right: der Zeit
+          - left: in der Küche
+            right: des Ortes
+          - left: vor Freude
+            right: des Grundes
+          - left: mit Freude
+            right: der Art und Weise
+        explanation: "Die Präposition allein verrät es nicht. Die Frage entscheidet: Wann? Wo? Warum? Wie?"
+      - type: single-choice
+        id: frage-adverbiale
+        text: "Satz: „Wegen des Regens spielen die Kinder drinnen.“ Mit welcher Frage findest du „drinnen“?"
+        options:
+          - text: Wo spielen die Kinder?
+            correct: true
+            info: "„drinnen“ sagt, wo: Adverbiale des Ortes."
+          - text: Warum spielen die Kinder?
+            correct: false
+            info: "Auf „Warum?“ antwortet „wegen des Regens“, nicht „drinnen“."
+          - text: Wen oder was spielen die Kinder?
+            correct: false
+            info: "„Wen oder was?“ fragt nach einem Akkusativobjekt. „drinnen“ ist kein Objekt."
+        explanation: "„drinnen“ antwortet auf „Wo?“. Es ist ein Adverbiale des Ortes."

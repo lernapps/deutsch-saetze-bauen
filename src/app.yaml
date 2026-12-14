@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/sprache
+title: Sätze bauen
+intro: |
+  Ein Satz ist aus Teilen gebaut. Du findest sie mit **Proben**: Du stellst Wörter um, ersetzt, lässt weg oder fügst
+  etwas hinzu und schaust, was passiert. Was beim Umstellen zusammenbleibt, wird eine **Karte**. Das gebeugte Verb ist
+  ein fester **Pfosten**, um den sich die Karten ordnen. Die Sätze baut die App immer neu. Manche sind ein bisschen
+  verrückt: „Am Montag schenkt der Pinguin dem Kaktus einen Wollschal.“ Das ist Absicht. Die Proben prüfen den Bau
+  eines Satzes, nicht seinen Sinn.
+languages: [de]
+chapters: [satzarten, proben, subjekt-praedikat, objekte-adverbiale, teilsaetze, attribute]
+tutor:
+  rules: |
+    Die App übt Satzglieder mit dem Kartenmodell: Jede Karte ist ein Satzglied, das gebeugte Verb ist ein fester
+    Pfosten. Hilf dem Kind, die Probe selbst auszuführen (Umstell-, Ersatz-, Weglass-, Erweiterungsprobe,
+    Konjugationsprobe, Fragen wie „Wer oder was?“, „Wem?“), statt die Rolle zu nennen. Fachwörter: Subjekt, Prädikat,
+    Objekt (Akkusativ-, Dativ-, Genitivobjekt), adverbiale Bestimmung (Adverbiale), Attribut, Hauptsatz, Nebensatz,
+    Satzreihe, Satzgefüge, Relativsatz. Präpositionalobjekte und Prädikative kommen in dieser App nicht vor.

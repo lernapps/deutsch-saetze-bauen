@@ -1,0 +1,119 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Pfosten zählen
+description: "Gebeugte Verben zählen und an ihrer Stelle Hauptsatz und Nebensatz unterscheiden."
+competencies: [hauptsatz-und-nebensatz]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie viele Pfosten?
+    blocks:
+      - type: text
+        text: |
+          Manche Sätze haben mehr als einen Pfosten. Probier: Tipp jedes gebeugte Verb an. Die Konjugationsprobe hilft
+          dir.
+      - type: vue-component
+        id: pfosten-einstieg
+        component: SatzKarten
+        props:
+          runde: 32
+          modus: pfosten
+          plaene: [satzreihe, satzgefuege, rollen-objekte]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2, 8], seed: 1 }
+          rejected:
+            - { answer: [2], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Zwei Pfosten, zwei Sätze
+    blocks:
+      - type: text
+        text: |
+          Jeder Pfosten gehört zu einem eigenen Satz, einem **Teilsatz**. Zwei Pfosten bedeuten zwei Teilsätze.
+
+          Steht der Pfosten an zweiter Stelle, ist der Teilsatz ein **Hauptsatz**. Er kann allein stehen. Steht der
+          Pfosten am Ende, ist der Teilsatz ein **Nebensatz**. Er beginnt meist mit einer Konjunktion wie „weil“ oder
+          „wenn“ und kann nicht allein stehen.
+      - type: example
+        title: "Der Satz „Die Katze schläft, weil der Hund bellt.“"
+        blocks:
+          - type: table
+            caption: Die Pfosten sind fett.
+            header: [Teilsatz, Stelle des Pfostens]
+            rows:
+              - ["Die Katze **schläft**", "zweite Stelle: Hauptsatz"]
+              - ["weil der Hund **bellt**", "am Ende: Nebensatz"]
+      - type: definition
+        term: Hauptsatz
+        explanation: Ein Teilsatz, in dem der Pfosten an zweiter Stelle steht (in Fragen und Aufforderungen vorn). Er kann allein stehen.
+      - type: definition
+        term: Nebensatz
+        explanation: Ein Teilsatz, in dem der Pfosten am Ende steht. Er beginnt oft mit einer Konjunktion wie „weil“ und kann nicht allein stehen.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Komma allein macht noch keinen Nebensatz. In „Die Kuh liest, denn das Sofa schnarcht.“ stehen beide
+              Pfosten an zweiter Stelle: zwei Hauptsätze. Entscheidend ist, wo der Pfosten steht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: pfosten-ueben
+        component: SatzKarten
+        props:
+          runde: 33
+          modus: pfosten
+          plaene: [satzgefuege, satzreihe]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2, 6], seed: 1 }
+          rejected:
+            - { answer: [2], seed: 1 }
+      - type: single-choice
+        id: welcher-nebensatz
+        text: "Satz: „Der Opa lacht, wenn die Ziege tanzt.“ Welcher Teil ist der Nebensatz?"
+        options:
+          - text: wenn die Ziege tanzt
+            correct: true
+            info: "Der Pfosten „tanzt“ steht am Ende. Das ist ein Nebensatz."
+          - text: Der Opa lacht
+            correct: false
+            info: "Der Pfosten „lacht“ steht an zweiter Stelle. Das ist ein Hauptsatz."
+          - text: Beide Teile, weil ein Komma dazwischen steht
+            correct: false
+            info: Das Komma trennt die Teilsätze, sagt aber nicht, welcher ein Nebensatz ist. Das zeigt der Pfosten.
+        explanation: Im Nebensatz steht der Pfosten am Ende.
+      - type: number
+        id: pfosten-anzahl
+        text: "Wie viele Pfosten hat der Satz „Die Oma glaubt, dass der Kaktus singt, und der Opa lacht.“?"
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 2
+            message: Zähl noch einmal alle gebeugten Verben. Auch hinter „und“ steht ein Teilsatz.
+          - answer: 1
+            message: "Nicht nur „glaubt“ ist ein gebeugtes Verb. Mach die Konjugationsprobe mit jedem Verb."
+        explanation: "glaubt, singt und lacht: drei Pfosten, drei Teilsätze."

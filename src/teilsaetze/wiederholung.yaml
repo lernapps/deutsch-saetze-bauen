@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: nebenordnende und unterordnende Konjunktionen."
+recap: deutsch/konjunktionen
+blocks:
+  - type: text
+    text: |
+      In diesem Kapitel verbindest du Sätze. Das brauchst du aus der Wortarten-Lehre: **Ich kann nebenordnende und
+      unterordnende Konjunktionen unterscheiden und Sätze damit verbinden.**
+
+      Nach „und“, „oder“, „aber“ und „denn“ bleibt das gebeugte Verb an zweiter Stelle. Nach „weil“, „dass“, „wenn“,
+      „ob“, „obwohl“ und „bevor“ wandert es ans Ende.
+  - type: table
+    caption: Zwei Arten von Konjunktionen
+    header: [Konjunktion, Beispiel]
+    rows:
+      - [nebenordnend, "Die Kuh liest, **denn** das Sofa schnarcht."]
+      - [unterordnend, "Die Kuh liest, **weil** das Sofa schnarcht."]
+  - type: single-choice
+    id: konjunktion-art
+    text: "Nach welcher Konjunktion wandert das gebeugte Verb ans Ende?"
+    options:
+      - text: weil
+        correct: true
+        info: "„weil“ ist unterordnend: „…, weil das Sofa schnarcht.“"
+      - text: denn
+        correct: false
+        info: "„denn“ ist nebenordnend: „…, denn das Sofa schnarcht.“ Das Verb bleibt an zweiter Stelle."
+      - text: und
+        correct: false
+        info: "„und“ ist nebenordnend. Das Verb bleibt an zweiter Stelle."
+    explanation: Nach unterordnenden Konjunktionen wie „weil“ steht das gebeugte Verb am Ende.

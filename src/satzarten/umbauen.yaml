@@ -1,0 +1,119 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Satzarten umbauen
+description: "Einen Aussagesatz in eine Frage oder eine Aufforderung umbauen, indem du den Pfosten versetzt."
+competencies: [satzarten]
+blocks:
+  - type: section
+    id: einstieg
+    title: Aus einer Aussage wird eine Frage
+    blocks:
+      - type: text
+        text: |
+          Du kannst einen Satz in eine andere Satzart umbauen. Dafür versetzt du vor allem den Pfosten. Probier: Welche
+          Fassung ist richtig gebaut?
+      - type: vue-component
+        id: umbauen-einstieg
+        component: SatzKarten
+        props:
+          runde: 5
+          modus: satzart
+          variante: umbauen
+          plaene: [satzarten]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1], seed: 1 }
+          rejected:
+            - { answer: [2], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Den Pfosten versetzen
+    blocks:
+      - type: text
+        text: |
+          Für eine Entscheidungsfrage holst du den Pfosten nach vorn. Für eine Ergänzungsfrage ersetzt du eine Karte
+          durch ein Fragewort und stellst es vor den Pfosten. Für eine Aufforderung setzt du den Pfosten in die
+          Befehlsform, stellst ihn nach vorn und lässt „du“ weg. Ein anderes Satzzeichen allein reicht nie.
+      - type: example
+        title: Ein Satz, vier Satzarten
+        blocks:
+          - type: table
+            caption: Ausgangssatz „Die Katze fängt eine Maus.“
+            header: [Satzart, Satz]
+            rows:
+              - [Entscheidungsfrage, "**Fängt** die Katze eine Maus?"]
+              - [Ergänzungsfrage, "Was **fängt** die Katze?"]
+              - [Aufforderung, "**Fang** eine Maus!"]
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              „Kannst du das Fenster schließen?“ ist eine Bitte. Gebaut ist der Satz aber als Frage: Der Pfosten
+              „kannst“ steht vorn, und „du“ steht im Satz. Für die Satzart zählt der Bau, nicht die Absicht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: umbauen-fragen
+        component: SatzKarten
+        props:
+          runde: 6
+          modus: satzart
+          variante: umbauen
+          arten: [entscheidungsfrage, ergaenzungsfrage]
+          plaene: [satzarten]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1], seed: 1 }
+          rejected:
+            - { answer: [2], seed: 1 }
+      - type: true-false
+        id: bitte-als-frage
+        text: "„Hilfst du mir beim Tragen?“ Weil der Satz um Hilfe bittet, ist er ein Aufforderungssatz."
+        answer: false
+        explanation: >-
+          Der Satz bittet, ist aber als Frage gebaut: Der Pfosten „hilfst“ steht vorn, und „du“ steht im Satz. Es ist eine Entscheidungsfrage.
+      - type: single-choice
+        id: nur-zeichen
+        text: "Mia baut „Der Hund schläft.“ in eine Entscheidungsfrage um und schreibt: „Der Hund schläft?“ Was sagst du ihr?"
+        options:
+          - text: Das Fragezeichen reicht nicht. Der Pfosten muss nach vorn – „Schläft der Hund?“
+            correct: true
+            info: In der Entscheidungsfrage steht der Pfosten vorn.
+          - text: Das ist richtig, denn am Ende steht ein Fragezeichen.
+            correct: false
+            info: Das Satzzeichen zeigt die Satzart nur an. Gebaut wird sie mit dem Pfosten.
+          - text: Sie muss „Schlaf, Hund!“ schreiben.
+            correct: false
+            info: Das ist eine Aufforderung, keine Frage.
+        explanation: Satzarten baut man mit dem Pfosten. Das Satzzeichen kommt dazu.
+  - type: section
+    id: rueckblick
+    title: Rückblick
+    blocks:
+      - type: text
+        text: |
+          Du kennst jetzt den Pfosten und weißt: Wo er steht, zeigt die Satzart. An zweiter Stelle steht er im
+          Aussagesatz und in der Ergänzungsfrage, vorn in der Entscheidungsfrage und in der Aufforderung. Im nächsten
+          Kapitel lernst du, wie du die anderen Karten eines Satzes findest.
