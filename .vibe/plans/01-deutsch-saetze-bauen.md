@@ -188,6 +188,29 @@ subjekt-und-praedikat). Voraussetzungen außerhalb: nur E01, je als Wiederholung
 - Sprache: nur Deutsch. Keine Klassenstufe in Texten (Nachtrag 1). Keine Geschichte: Die Sprache ist der Gegenstand
   (Prämisse 3), absurde Sätze lockern auf.
 
+### Lernprüfung der ganzen App (Unteragent als Kind, 360 px und Desktop)
+
+Befunde und was geändert ist (Commit 1d866ea):
+- Falsch bewertet: Beim Bauen wurden richtige Sätze abgelehnt. Das betraf einen Relativsatz mit seinem Nomen vor dem
+  Pfosten (wie im Merke), einen Nebensatz mitten im Hauptsatz (wie auf der Seite) und vertauschte Hauptsätze einer
+  Satzreihe. Falsche Reihenfolgen im Relativsatz wurden dagegen angenommen. Die Regeln sind neu geschrieben, mit Tests.
+  Bei der Erweiterungsprobe ist „ganz am Ende“ jetzt richtig. Rollen-Aufgaben nehmen nur noch Sätze, in denen jede
+  Karte einen Knopf hat: Auf der Seite Adverbiale gab es Dativobjekte ohne Knopf.
+- Begriffe vor ihrer Seite: Karte wird jetzt auf Seite 1 kurz erklärt; Kapitel 1 sagt „du“ statt „Subjekt“; die
+  Rollen-Hinweise nennen nur die Fragen der Rollen, die zur Wahl stehen, und die Plural-Probe erst ab Kapitel 4; auf
+  der Seite Prädikat heißt der Hinweis Konjugationsprobe.
+- Widersprüche: Ein Adverbiale kann Pflicht sein („legt … auf den Stuhl“), die Frage entscheidet; freie Angabe und
+  Adverbiale sind verbunden; „das Adverbiale“ überall; das Prädikat wird nicht zweimal als neu eingeführt;
+  Ersatzprobe fragt „Wen oder was?“.
+- Relativpronomen: Die Seite erklärt jetzt den Fall aus dem Relativsatz und „denen“.
+- Wiederholung: Gleiche Sätze in verschiedenen Blöcken. Neuer Prop `runde` verschiebt den Seed, jeder Block hat
+  seine eigene Nummer.
+- Kleines: Ersatzprobe-Vorschau stellt das Pronomen hinter den Pfosten; Komma in der Bau-Vorschau nur am Nebensatz;
+  „um es“; „einfacher Satz“ und „Begleiter“ erklärt; Zuordnung isst/essen/esst.
+- Nicht geändert: Die Übung „Den Nebensatz umstellen“ baut wie „Sätze verbinden“ ein Satzgefüge. Das bleibt so,
+  denn auf dieser Seite darf der Nebensatz an jeder Stelle stehen. Das Auswahlfeld des KI-Tutors ragt bei 360 px
+  13 px heraus; das kommt aus der Vorlage und ist dem Orchestrator gemeldet.
+
 
 ## Explore
 
