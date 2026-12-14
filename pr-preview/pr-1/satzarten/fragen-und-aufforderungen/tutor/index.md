@@ -108,6 +108,8 @@ fragt, „Hol …!“ fordert auf. Die Befehlsform hat kein „-st“ am Ende.
   - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
   - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
   - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
+  - F9: Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.
+  - F10: Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.
 - Link zu Nummer n: `../?satzart-alle=n&via=tutor#satzart-alle`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -197,6 +199,8 @@ Nr. | Karten | Lösung | F7
   - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
   - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
   - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
+  - F9: Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.
+  - F10: Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.
 - Link zu Nummer n: `../?satzart-alle-ueben=n&via=tutor#satzart-alle-ueben`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 

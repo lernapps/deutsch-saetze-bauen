@@ -124,6 +124,39 @@
       "competencies": [
         "adverbiale"
       ]
+    },
+    {
+      "path": "teilsaetze/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/konjunktionen"
+    },
+    {
+      "path": "teilsaetze/pfosten-zaehlen/",
+      "title": "Pfosten zählen",
+      "competencies": [
+        "hauptsatz-und-nebensatz"
+      ]
+    },
+    {
+      "path": "teilsaetze/satzreihe-satzgefuege/",
+      "title": "Satzreihe und Satzgefüge",
+      "competencies": [
+        "satzreihe-und-satzgefuege"
+      ]
+    },
+    {
+      "path": "teilsaetze/verbinden/",
+      "title": "Sätze verbinden",
+      "competencies": [
+        "satzreihe-und-satzgefuege"
+      ]
+    },
+    {
+      "path": "teilsaetze/nebensatz-umstellen/",
+      "title": "Den Nebensatz umstellen",
+      "competencies": [
+        "satzreihe-und-satzgefuege"
+      ]
     }
   ]
 }
