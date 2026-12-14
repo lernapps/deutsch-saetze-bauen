@@ -72,7 +72,7 @@ Nur „hilft“ lässt sich konjugieren.:
 - Toaster | ich toaster: geht nicht
 - warme | ich warme: geht nicht
 
-- **Prädikat**: Das Prädikat ist das gebeugte Verb eines Satzes, der Pfosten. Es sagt, was geschieht oder was jemand tut. Du findest es mit der Konjugationsprobe.
+- **Prädikat**: Das Prädikat sagt, was geschieht oder was jemand tut. Sein gebeugtes Verb ist der Pfosten. Hat das Prädikat mehrere Teile, steht der Rest am Satzende. Du findest es mit der Konjugationsprobe.
 
 - **Konjugationsprobe**: Bei der Konjugationsprobe setzt du „ich“, „du“ oder „wir“ vor ein Wort. Lässt es sich passend verändern (ich helfe, du hilfst), ist es ein Verb.
 

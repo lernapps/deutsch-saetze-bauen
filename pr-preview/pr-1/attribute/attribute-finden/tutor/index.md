@@ -270,9 +270,9 @@ Nr. | Satz | Auftrag | Lösung | F11
 
 ### Aufgabe attribut-art
 
-- Aufgabe: Welche Art von Attribut ist fett gedruckt?
+- Aufgabe: Welche Art von Attribut ist das Wort oder die Wortgruppe hinter dem Doppelpunkt?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: die Lampe **des Lehrers** – Genitivattribut; die **helle** Lampe – Adjektivattribut; die Lampe **mit dem Schirm** – Präpositionalattribut
+- Lösung: die Lampe des Lehrers: des Lehrers – Genitivattribut; die helle Lampe: helle – Adjektivattribut; die Lampe mit dem Schirm: mit dem Schirm – Präpositionalattribut
 - Erklärung: Adjektiv vor dem Nomen, Genitiv oder Präposition dahinter.
 - Link: [../?via=tutor#attribut-art](../?via=tutor#attribut-art)
 
