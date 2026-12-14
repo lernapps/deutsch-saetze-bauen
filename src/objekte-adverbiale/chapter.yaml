@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Objekte und Adverbiale
+summary: |
+  Die übrigen Karten bekommen Namen. Jede Rolle hat eine Frage. Objekte verlangt das Verb, Adverbiale sagen, wann,
+  wo, wie und warum.
+pages: [wiederholung, akkusativ-dativ, genitivobjekt, adverbiale, objekt-oder-adverbiale]

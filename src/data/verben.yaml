@@ -952,3 +952,28 @@
     hilfsverb: "sein",
     klasse: schwach,
   }
+# E02 Sätze bauen: Verben mit Genitivobjekt (die Sachgruppen des Genitivobjekts stehen unter akk, weil der Kern dort
+# nachschaut). Nur für Erkennen-Aufgaben; an Wiktionary geprüft.
+- {
+    id: beduerfen,
+    inf: bedürfen,
+    praesens: [bedarf, bedarfst, bedarf, bedürfen, bedürft, bedürfen],
+    valenz: [gen],
+    subjekt: [pflanze, tier],
+    akk: [bedarf],
+    praet: bedurfte,
+    partizip2: bedurft,
+    hilfsverb: haben,
+    klasse: unregelmaessig,
+  }
+- {
+    id: gedenken,
+    inf: gedenken,
+    valenz: [gen],
+    subjekt: [person],
+    akk: [zeit],
+    praet: gedachte,
+    partizip2: gedacht,
+    hilfsverb: haben,
+    klasse: gemischt,
+  }

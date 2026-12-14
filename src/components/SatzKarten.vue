@@ -26,6 +26,8 @@ const props = defineProps<{
   arten?: string[];
   /** rolle: mehrteiliges Prädikat: trennbar, perfekt oder beide. @verbatim */
   mehrteilig?: string;
+  /** rolle: eine freie Angabe dazu: zeit-akk, art oder beide. @verbatim */
+  angabe?: string;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */

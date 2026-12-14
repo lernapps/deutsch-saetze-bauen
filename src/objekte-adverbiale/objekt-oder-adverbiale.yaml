@@ -1,0 +1,128 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Objekt oder Adverbiale?
+description: "Mit der Weglassprobe Objekte und Adverbiale unterscheiden, auch bei „jeden Morgen“."
+competencies: [adverbiale]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was braucht der Satz?
+    blocks:
+      - type: text
+        text: |
+          Objekte und Adverbiale stehen beide hinter dem Pfosten. Wie unterscheidest du sie? Probier die Weglassprobe
+          aus dem zweiten Kapitel: Lass so viele Karten weg wie möglich.
+      - type: vue-component
+        id: weglassen-objekt-adverbiale
+        component: SatzKarten
+        props:
+          modus: weglassen
+          plaene: [weglassen-akk, weglassen-dat, weglassen-ort]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0], seed: 1 }
+          rejected:
+            - { answer: [0, 2], seed: 1 }
+            - { answer: [], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Das Verb verlangt Objekte
+    blocks:
+      - type: text
+        text: |
+          Objekte verlangt das Verb: Ohne sie fehlt dem Satz etwas. „Der Onkel findet.“ ist nicht vollständig.
+          Adverbiale kannst du meist weglassen: „Der Onkel findet heute einen Schlüssel.“ wird zu „Der Onkel findet
+          einen Schlüssel.“
+
+          Bist du unsicher, stell beide Fragen: „Wen oder was?“ und „Wann?“. Die passende Frage zeigt die Rolle.
+      - type: example
+        title: "Ein Grenzfall: „jeden Abend“"
+        blocks:
+          - type: table
+            caption: "Beide Karten stehen im Akkusativ."
+            header: [Karte, Frage, Rolle]
+            rows:
+              - [jeden Abend, Wann liest der Opa?, Adverbiale der Zeit]
+              - [ein Buch, Wen oder was liest der Opa?, Akkusativobjekt]
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              „jeden Abend“ steht im Akkusativ, ist aber kein Objekt. Es antwortet auf „Wann?“. Die Frage entscheidet,
+              nicht der Fall.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: rolle-grenzfall
+        component: SatzKarten
+        props:
+          modus: rolle
+          rollen:
+            [
+              subjekt,
+              praedikat,
+              akkusativobjekt,
+              dativobjekt,
+              adverbiale-zeit,
+              adverbiale-ort,
+              adverbiale-art,
+              adverbiale-grund,
+            ]
+          angabe: zeit-akk
+          plaene: [rollen-objekte, rollen-adverbiale]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [7, 1, 4, 0], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 4, 7], seed: 1 }
+      - type: single-choice
+        id: jeden-morgen
+        text: "Satz: „Jeden Morgen füttert die Oma den Hund.“ Welche Rolle hat „jeden Morgen“?"
+        options:
+          - text: Adverbiale der Zeit
+            correct: true
+            info: "„Wann füttert die Oma den Hund?“ – „jeden Morgen“."
+          - text: Akkusativobjekt
+            correct: false
+            info: "„jeden Morgen“ steht im Akkusativ. Aber „Wen oder was füttert die Oma?“ – „den Hund“."
+          - text: Subjekt
+            correct: false
+            info: "„Wer oder was füttert?“ – „die Oma“. Das Subjekt ist eine andere Karte."
+        explanation: Die Frage „Wann?“ entscheidet. „jeden Morgen“ ist eine Adverbiale der Zeit.
+      - type: true-false
+        id: weglassen-objekt
+        text: "„Der Igel bringt der Maus jeden Tag einen Apfel.“ Ohne „jeden Tag“ ist der Satz nicht mehr vollständig."
+        answer: false
+        explanation: >-
+          „Der Igel bringt der Maus einen Apfel.“ ist vollständig. „jeden Tag“ ist eine Adverbiale, die man weglassen kann.
+  - type: section
+    id: rueckblick
+    title: Rückblick
+    blocks:
+      - type: text
+        text: |
+          Jetzt kennst du alle Rollen der Karten in einem einfachen Satz: Subjekt, Prädikat, Objekte und Adverbiale.
+          Objekte verlangt das Verb, Adverbiale sagen, wann, wo, wie und warum. Im nächsten Kapitel stehen zwei Pfosten
+          in einem Satz.

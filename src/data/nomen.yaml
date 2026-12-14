@@ -126,3 +126,7 @@
 - { id: abend, grund: Abend, genus: m, plural: Abende, genSg: Abends, gruppe: zeit }
 - { id: laerm, grund: Lärm, genus: m, genSg: Lärms|Lärmes, gruppe: wetter }
 - { id: fruehstueck, grund: Frühstück, genus: n, plural: Frühstücke, genSg: Frühstücks, gruppe: zeit }
+# E02 Sätze bauen: Nomen für das Genitivobjekt nach „bedürfen“ (Sachgruppe bedarf), nur im Singular; an Wiktionary geprüft.
+- { id: wasser, grund: Wasser, genus: n, genSg: Wassers, gruppe: bedarf }
+- { id: licht, grund: Licht, genus: n, plural: Lichter, genSg: Lichts|Lichtes, gruppe: bedarf }
+- { id: schutz, grund: Schutz, genus: m, genSg: Schutzes, gruppe: bedarf }

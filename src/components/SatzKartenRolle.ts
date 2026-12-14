@@ -7,6 +7,7 @@
 // Probe, mit der das Kind die Rolle findet, nicht die Rolle selbst.
 import type { Lexikon, Satz } from "./Satzbaukasten.ts";
 import { mitPartikel } from "./SatzbaukastenTrennbar.ts";
+import { mitAngabe } from "./SatzbaukastenAngaben.ts";
 import { inZeitform } from "./SatzbaukastenZeitformen.ts";
 import {
   einheitenAus,
@@ -43,6 +44,8 @@ export const ROLLEN = [
 export interface RolleProps extends Props {
   /** Mehrteiliges Prädikat (Rest am Satzende): trennbar („holt … ab“), perfekt („hat … geholt“), beide; ohne: nie. */
   mehrteilig?: string | undefined;
+  /** Eine freie Angabe dazu: zeit-akk („jeden Abend“), art („laut“) oder beide; ohne: keine. */
+  angabe?: string | undefined;
 }
 
 /** Der Satz mit mehrteiligem Prädikat, oder undefined, wenn das bei diesem Verb nicht geht. */
@@ -109,8 +112,11 @@ export function generate(seed: number, d: RolleProps): Aufgabe {
     !genDatMehrdeutig(s) &&
     s.karten.every((_, i) => rolleVon(s, i) !== undefined) &&
     (!art || mehrteiligVon(s, art, seed, lex) !== undefined);
-  let satz = satzDerAufgabe(seed, d, passt);
+  const angabe = d.angabe === "beide" ? (wahlFuer(seed + 1).zahl() < 0.5 ? "zeit-akk" : "art") : d.angabe;
+  const mitA = (s: Satz) => (angabe === "zeit-akk" || angabe === "art" ? mitAngabe(s, angabe, seed, lex) : s);
+  let satz = satzDerAufgabe(seed, d, (s) => passt(s) && mitA(s) !== undefined);
   if (art) satz = mehrteiligVon(satz, art, seed, lex) ?? satz;
+  satz = mitA(satz) ?? satz;
   const g = einheitenAus(satz, "karte");
   const echt = satz.teilsaetze[0]?.karten.map((ki) => rolleVon(satz, ki) ?? "anderes") ?? [];
   const soll = echt.map((r) => (rollen.includes(r) ? rollen.indexOf(r) : rollen.indexOf("anderes")));

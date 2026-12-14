@@ -110,7 +110,7 @@ export function genDatMehrdeutig(satz: Satz): boolean {
       }
     }
     // Nach dem Umstellen kann jede Nominalgruppe davor stehen: kein Dativobjekt mit „der“ oder „einer“.
-    if (k.rolle === "objekt" && k.fall === "dat" && zweideutig(k.woerter[0] ?? -1)) return true;
+    if (k.rolle === "objekt" && (k.fall === "dat" || k.fall === "gen") && zweideutig(k.woerter[0] ?? -1)) return true;
   }
   // kein Nomen und kein Adjektiv zweimal („die laute Katze … einen lauten Pinguin“)
   const doppelt = satz.woerter

@@ -60,27 +60,55 @@ const FAELLE: Props[] = [
     mehrteilig: "beide",
     plaene: ["rollen-subjekt-vorn", "rollen-subjekt-hinten"],
   },
+  {
+    ...basis,
+    modus: "rolle",
+    rollen: [
+      "subjekt",
+      "praedikat",
+      "akkusativobjekt",
+      "dativobjekt",
+      "adverbiale-zeit",
+      "adverbiale-ort",
+      "adverbiale-art",
+      "adverbiale-grund",
+    ],
+    angabe: "beide",
+    plaene: ["rollen-objekte", "rollen-dativ", "rollen-adverbiale"],
+  },
+  {
+    ...basis,
+    modus: "rolle",
+    rollen: ["subjekt", "praedikat", "genitivobjekt", "anderes"],
+    plaene: ["rollen-genitiv"],
+  },
+  { ...basis, modus: "ersetzen", ersatz: "fragewort", plaene: ["rollen-genitiv"] },
 ];
 
-test.each(FAELLE.map((p) => [`${p.modus} ${p.einheit ?? p.ersatz ?? p.variante ?? p.mehrteilig ?? ""}`, p] as const))(
-  "%s: 300 Seeds",
-  (_, props) => {
-    for (let seed = 1; seed <= 300; seed++) {
-      const task = generate(seed, props);
-      expect(generate(seed, props)).toEqual(task);
-      expect(check(task, solution(task))).toBe(true);
-      expect(check(task, wrong(task))).toBe(false);
-      expect(reason(task, solution(task), props)).toBeUndefined();
-      fertig(reason(task, wrong(task), props));
-      fertig(task.auftrag);
-      const d = describe(task, props, "de");
-      fertig(d.task);
-      fertig(d.solution);
-      expect(show(solution(task), task, props, "de")).toMatch(/^[A-ZÄÖÜ]/);
-    }
-    fertig(unanswered(props));
-  },
-);
+test.each(
+  FAELLE.map(
+    (p) =>
+      [
+        `${p.modus} ${p.einheit ?? p.ersatz ?? p.variante ?? p.mehrteilig ?? p.angabe ?? p.plaene.join("+")}`,
+        p,
+      ] as const,
+  ),
+)("%s: 300 Seeds", (_, props) => {
+  for (let seed = 1; seed <= 300; seed++) {
+    const task = generate(seed, props);
+    expect(generate(seed, props)).toEqual(task);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    expect(reason(task, solution(task), props)).toBeUndefined();
+    fertig(reason(task, wrong(task), props));
+    fertig(task.auftrag);
+    const d = describe(task, props, "de");
+    fertig(d.task);
+    fertig(d.solution);
+    expect(show(solution(task), task, props, "de")).toMatch(/^[A-ZÄÖÜ]/);
+  }
+  fertig(unanswered(props));
+});
 
 test("umstellen: Pfosten bleibt, die übrigen Karten dürfen in anderer Reihenfolge stehen", () => {
   const props = FAELLE[0] as Props;

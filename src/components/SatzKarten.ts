@@ -25,6 +25,8 @@ export interface Props extends KernProps {
   arten?: string[] | undefined;
   /** rolle: mehrteiliges Prädikat (trennbar, perfekt, beide). */
   mehrteilig?: string | undefined;
+  /** rolle: eine freie Angabe dazu (zeit-akk, art, beide). */
+  angabe?: string | undefined;
 }
 export type Task =
   | umstellen.Aufgabe
