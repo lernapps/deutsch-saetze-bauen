@@ -106,7 +106,7 @@ blocks:
           - left: einen Hut
             right: ihn
         distractors: [es]
-        explanation: "„Er leiht ihm ihn.“ klingt holprig, zeigt aber: Jede Karte lässt sich durch ein Wort ersetzen."
+        explanation: "Zusammen heißt es „Er leiht ihn ihm.“: Zwei Pronomen stehen im Akkusativ vor dem Dativ. Jede Karte lässt sich durch ein Wort ersetzen."
       - type: single-choice
         id: fehler-ihm
         text: "Tim ersetzt in „Der Igel sucht den Schlüssel.“ die Karte „den Schlüssel“ und schreibt: „Der Igel sucht ihm.“ Was stimmt?"

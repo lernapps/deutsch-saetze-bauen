@@ -91,22 +91,22 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 1, 2, 5], seed: 1 }
+            - { answer: [0, 1, 5, 2], seed: 1 }
           rejected:
-            - { answer: [1, 1, 2, 5], seed: 1 }
+            - { answer: [1, 1, 5, 2], seed: 1 }
       - type: matching
         id: adverbiale-zuordnen
         text: Welche Art von Adverbiale ist jede Karte?
         pairs:
-          - left: wegen des Gewitters
-            right: des Grundes
-          - left: im Keller
-            right: des Ortes
-          - left: während der Pause
+          - left: in der Pause
             right: der Zeit
-          - left: leise
+          - left: in der Küche
+            right: des Ortes
+          - left: vor Freude
+            right: des Grundes
+          - left: mit Freude
             right: der Art und Weise
-        explanation: "Die Frage entscheidet: Warum? Wo? Wann? Wie?"
+        explanation: "Die Präposition allein verrät es nicht. Die Frage entscheidet: Wann? Wo? Warum? Wie?"
       - type: single-choice
         id: frage-adverbiale
         text: "Satz: „Wegen des Regens spielen die Kinder drinnen.“ Mit welcher Frage findest du „drinnen“?"

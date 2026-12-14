@@ -370,3 +370,18 @@ test("rolle: jede Karte hat einen passenden Knopf (ihre Rolle oder „anderes“
     }
   }
 });
+
+test("attribut relativpronomen: nie eine Lücke, in die „der“ und „den“ beide passen", () => {
+  const props = FAELLE.find((p) => p.modus === "attribut" && p.variante === "relativpronomen") as Props;
+  for (let seed = 1; seed <= 300; seed++) {
+    const task = generate(seed, props) as Attribut;
+    const satz = describe(task, props, "de").task;
+    // im Relativsatz keine Nominalgruppe mit „eine“/„die“/„das“/„ein“, wenn die Lücke „der“ oder „den“ sein kann
+    if (["der", "den"].includes(task.angebote[task.richtig] ?? "") && /, ___ /.test(satz)) {
+      const rel = satz.split(", ___ ")[1] ?? "";
+      expect(/\b(eine|die|das|unsere|eure|meine|deine|ihre)\s+[A-ZÄÖÜ]/.test(rel.split(/[.?!]/)[0] ?? ""), satz).toBe(
+        false,
+      );
+    }
+  }
+});

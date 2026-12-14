@@ -73,6 +73,23 @@ function mitRelativsatzInKarte(satz: Satz, g: Gefuege): Gefuege {
   return { ...g, karten, einheiten, pfostenAlle: [g.pfosten] };
 }
 
+/**
+ * Ob „der“ und „den“ beide passen: Das Bezugsnomen ist maskulin im Singular, und im Relativsatz steht eine
+ * Nominalgruppe, die im Nominativ und Akkusativ gleich aussieht („den Esel, der/den eine Lehrerin findet“).
+ */
+export function relativMehrdeutig(satz: Satz): boolean {
+  const ti = satz.teilsaetze.findIndex((t) => t.bezug !== undefined);
+  const bezug = satz.woerter[satz.teilsaetze[ti]?.bezug ?? -1];
+  if (ti < 0 || !bezug || bezug.merkmale.genus !== "m" || bezug.merkmale.numerus !== "sg") return false;
+  return satz.karten.some((k) => {
+    if (k.teilsatz !== ti || k.form !== "nominalgruppe") return false;
+    const nomen = k.woerter.map((i) => satz.woerter[i]).find((w) => w?.wortart === "nomen");
+    if (!nomen || nomen.merkmale.pronomenart === "relativ") return false;
+    const fall = nomen.merkmale.kasus;
+    return (fall === "nom" || fall === "akk") && !(nomen.merkmale.genus === "m" && nomen.merkmale.numerus === "sg");
+  });
+}
+
 export function generate(seed: number, d: AttributProps): Aufgabe {
   const lex = lexikon(d);
   const variante =
@@ -102,7 +119,7 @@ export function generate(seed: number, d: AttributProps): Aufgabe {
     };
   }
   if (variante === "relativpronomen") {
-    const satz = satzDerAufgabe(seed, d, (s) => ok(s) && s.teilsaetze[1]?.bezug !== undefined);
+    const satz = satzDerAufgabe(seed, d, (s) => ok(s) && s.teilsaetze[1]?.bezug !== undefined && !relativMehrdeutig(s));
     const g = gefuege(satz, "wort");
     const p = satz.woerter.findIndex((w) => w.merkmale.pronomenart === "relativ");
     const richtig = RELATIV.indexOf(satz.woerter[p]?.text ?? "");
@@ -148,13 +165,16 @@ export function generate(seed: number, d: AttributProps): Aufgabe {
     const adj = lex.adjektive.filter((a) => a.attributiv !== false && a.id !== "viel");
     const a = z.wahl(adj);
     const beugung = artikel?.merkmale.artikelart === "unbestimmt" ? "gemischt" : "schwach";
-    neu = a ? adjektivForm(a, beugung, kasus, genus, "sg") : "kleine";
+    neu = a ? (adjektivForm(a, beugung, kasus, genus, "sg").split("|")[0] ?? "kleine") : "kleine";
     richtig = 1;
   } else {
     const benutzt = new Set(satz.woerter.map((w) => w.lex));
     const kandidat = lex.nomen.filter((n) => n.gruppe === "person" && !benutzt.has(n.id) && n.genus !== "f");
     const n = z.wahl(kandidat);
-    neu = n ? `${artikelForm("bestimmt", "gen", n.genus as "m" | "n", "sg")} ${nomenForm(n, "gen", "sg")}` : "des Opas";
+    // nomenForm kann Varianten liefern („Freundes|Freunds“): die erste nehmen
+    neu = n
+      ? `${artikelForm("bestimmt", "gen", n.genus as "m" | "n", "sg")} ${nomenForm(n, "gen", "sg").split("|")[0] ?? ""}`
+      : "des Opas";
     richtig = 2;
   }
   const stellen = [

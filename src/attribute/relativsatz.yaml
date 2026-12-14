@@ -110,7 +110,7 @@ blocks:
             info: "„Hund“ ist maskulin: der Hund, der …"
           - text: "das Pferd, der läuft"
             correct: false
-            info: "„Pferd“ ist neutral. Es heißt: das Pferd, das läuft."
+            info: "„Pferd“ ist sächlich (Neutrum). Es heißt: das Pferd, das läuft."
           - text: "die Kinder, das spielen"
             correct: false
             info: "„Kinder“ steht im Plural. Es heißt: die Kinder, die spielen."

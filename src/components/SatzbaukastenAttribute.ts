@@ -64,7 +64,7 @@ export function mitPraepAttribut(satz: Satz, seed: number, lex: Lexikon): Satz |
         extra: attr,
       },
       {
-        text: nomenForm(n, "dat", "sg"),
+        text: nomenForm(n, "dat", "sg").split("|")[0] ?? "",
         grund: n.grund,
         wortart: "nomen",
         lex: n.id,

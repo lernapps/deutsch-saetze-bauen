@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Satzarten
 summary: |
-  Im Satz gibt es ein Wort, das nie wandert: das gebeugte Verb, der Pfosten. Wo er steht, zeigt dir, ob ein Satz
-  etwas mitteilt, etwas wissen will oder zu etwas auffordert.
+  Im Satz gibt es ein Wort, das beim Umstellen nie wandert: das gebeugte Verb, der Pfosten. Wo er steht, zeigt dir,
+  ob ein Satz etwas mitteilt, etwas wissen will oder zu etwas auffordert.
 pages: [pfosten, fragen-und-aufforderungen, umbauen]

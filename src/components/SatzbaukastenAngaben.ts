@@ -4,7 +4,8 @@
 //
 // - zeit-akk: „jeden Abend“, „jede Woche“ (Nominalgruppe im Akkusativ, Adverbiale der Zeit). Sie steht direkt hinter
 //   dem Pfosten. Grenzfall für Kinder: Akkusativ, aber kein Objekt; die Frage „Wann?“ entscheidet.
-// - art: ein Adjektiv ohne Endung („laut“, „schnell“), Adverbiale der Art und Weise. Es steht am Satzende.
+// - art: ein Adjektiv ohne Endung („laut“, „schnell“), Adverbiale der Art und Weise. Es steht vor dem
+//   Akkusativobjekt, sonst am Satzende.
 import { nomenForm, type Lexikon, type Satz, zufall } from "./Satzbaukasten.ts";
 import { type Teil, teileVon, zusammen } from "./SatzbaukastenSatzarten.ts";
 
@@ -53,7 +54,7 @@ export function mitAngabe(satz: Satz, art: Angabe, seed: number, lex: Lexikon): 
           merkmale: { kasus: "akk", genus, numerus: "sg", begleiter: true },
         },
         {
-          text: nomenForm(n, "akk", "sg"),
+          text: nomenForm(n, "akk", "sg").split("|")[0] ?? "",
           grund: n.grund,
           wortart: "nomen",
           lex: n.id,
@@ -73,9 +74,14 @@ export function mitAngabe(satz: Satz, art: Angabe, seed: number, lex: Lexikon): 
     pflicht: false,
     woerter: [{ text: a.grund, grund: a.grund, wortart: "adjektiv", lex: a.id, merkmale: { stufe: "positiv" } }],
   };
-  // vor einem Prädikatsrest (trennbares Verb, Partizip) bleibt der Rest am Ende
+  // vor dem Akkusativobjekt („schenkt den Mädchen leise einen Schuh“), sonst am Ende; ein Prädikatsrest (trennbares
+  // Verb, Partizip) bleibt hinter der Angabe
+  const akk = teile.findIndex(
+    (t, i) => i > p && t.rolle === "objekt" && t.fall === "akk" && t.form === "nominalgruppe",
+  );
   const letzte = teile[teile.length - 1];
   const rest = letzte && letzte.rolle === "praedikat" && teile.length - 1 !== p ? 1 : 0;
-  const neu = [...teile.slice(0, teile.length - rest), angabe, ...teile.slice(teile.length - rest)];
+  const stelle = akk >= 0 ? akk : teile.length - rest;
+  const neu = [...teile.slice(0, stelle), angabe, ...teile.slice(stelle)];
   return zusammen(satz, neu, ende, { angabe: art });
 }

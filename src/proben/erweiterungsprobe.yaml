@@ -105,16 +105,19 @@ blocks:
             correct: false
             info: Ein Satz darf wachsen. Es kommt auf die Stellen an, nicht auf die Zahl der Wörter.
         explanation: Vor dem Pfosten hat genau eine Karte Platz.
-      - type: ordering
-        id: proben-ordnen
-        text: "Bring die Proben in die Reihenfolge dieses Kapitels."
-        items:
-          - "Umstellprobe: Was wandert zusammen?"
-          - "Grenzen setzen: Wo endet ein Satzglied?"
-          - "Ersatzprobe: Welches Wort steht für die Karte?"
-          - "Weglassprobe: Was braucht der Satz?"
-          - "Erweiterungsprobe: Wo kann der Satz wachsen?"
-        explanation: Die Umstellprobe findet die Karten. Die anderen Proben untersuchen sie.
+      - type: matching
+        id: probe-waehlen
+        text: Welche Probe hilft dir bei dieser Frage?
+        pairs:
+          - left: "Gehört „des Lehrers“ zu „die Lampe“ oder ist es eine eigene Karte?"
+            right: Umstellprobe
+          - left: "Kann „am Abend“ aus dem Satz weg?"
+            right: Weglassprobe
+          - left: "Welche Frage passt zu „dem Hund“: Wem? oder Wen?"
+            right: Ersatzprobe
+          - left: "Wo im Satz hat „morgen“ noch Platz?"
+            right: Erweiterungsprobe
+        explanation: Jede Probe beantwortet eine andere Frage. Wähl das Werkzeug nach der Frage.
   - type: section
     id: rueckblick
     title: Rückblick
