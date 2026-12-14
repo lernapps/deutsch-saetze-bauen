@@ -71,8 +71,8 @@ wandert, ist ein **Satzglied**. In dieser App wird jedes Satzglied zu einer **Ka
 In einem Satz, der etwas mitteilt, hat vor dem Pfosten genau eine Karte Platz. Was vorher vorn stand, rückt
 nach hinten.
 
-Auch der Pfosten ist ein Satzglied, aber ein besonderes: Er wandert nie. Er ist das **Prädikat**. Um ihn
-ordnen sich die anderen Satzglieder.
+Auch der Pfosten ist ein Satzglied, aber ein besonderes: Beim Umstellen wandert er nie. Er
+gehört zum **Prädikat**, oft ist er das ganze Prädikat. Um ihn ordnen sich die anderen Satzglieder.
 
 - **Umstellprobe**: Bei der Umstellprobe stellst du einen Satz um, ohne Wörter wegzulassen oder neue dazuzunehmen. Wörter, die dabei immer zusammenbleiben, bilden ein Satzglied.
 

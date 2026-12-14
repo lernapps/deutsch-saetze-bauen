@@ -84,7 +84,7 @@ Kind ein Eis.“ Das ist die Umstellprobe.
 
 - Aufgabe `neue-karte-vorn` (unten)
 
-- Aufgabe `proben-ordnen` (unten)
+- Aufgabe `probe-waehlen` (unten)
 
 ### Rückblick
 
@@ -289,10 +289,10 @@ Nr. | Satz | Neu | Pfosten (verdeckt) | Lösung | F2
 - Erklärung: Vor dem Pfosten hat genau eine Karte Platz.
 - Link: [../?via=tutor#neue-karte-vorn](../?via=tutor#neue-karte-vorn)
 
-### Aufgabe proben-ordnen
+### Aufgabe probe-waehlen
 
-- Aufgabe: Bring die Proben in die Reihenfolge dieses Kapitels.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Umstellprobe: Was wandert zusammen?, 2. Grenzen setzen: Wo endet ein Satzglied?, 3. Ersatzprobe: Welches Wort steht für die Karte?, 4. Weglassprobe: Was braucht der Satz?, 5. Erweiterungsprobe: Wo kann der Satz wachsen?
-- Erklärung: Die Umstellprobe findet die Karten. Die anderen Proben untersuchen sie.
-- Link: [../?via=tutor#proben-ordnen](../?via=tutor#proben-ordnen)
+- Aufgabe: Welche Probe hilft dir bei dieser Frage?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Gehört „des Lehrers“ zu „die Lampe“ oder ist es eine eigene Karte? – Umstellprobe; Kann „am Abend“ aus dem Satz weg? – Weglassprobe; Welche Frage passt zu „dem Hund“: Wem? oder Wen? – Ersatzprobe; Wo im Satz hat „morgen“ noch Platz? – Erweiterungsprobe
+- Erklärung: Jede Probe beantwortet eine andere Frage. Wähl das Werkzeug nach der Frage.
+- Link: [../?via=tutor#probe-waehlen](../?via=tutor#probe-waehlen)

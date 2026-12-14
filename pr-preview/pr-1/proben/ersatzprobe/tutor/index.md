@@ -280,7 +280,7 @@ Nr. | Satz | Karte | Lösung | F4
 - Aufgabe: Satz: „Der Opa leiht dem Bruder einen Hut.“ Welches Pronomen ersetzt welche Karte?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: der Opa – er; dem Bruder – ihm; einen Hut – ihn
-- Erklärung: „Er leiht ihm ihn.“ klingt holprig, zeigt aber: Jede Karte lässt sich durch ein Wort ersetzen.
+- Erklärung: Zusammen heißt es „Er leiht ihn ihm.“: Zwei Pronomen stehen im Akkusativ vor dem Dativ. Jede Karte lässt sich durch ein Wort ersetzen.
 - Link: [../?via=tutor#pronomen-zuordnen](../?via=tutor#pronomen-zuordnen)
 
 ### Aufgabe fehler-ihm

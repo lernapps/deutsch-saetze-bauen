@@ -47,7 +47,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Das Prädikat finden“
 
-Mit der Konjugationsprobe das Prädikat finden: Es ist der Pfosten des Satzes.
+Mit der Konjugationsprobe das Prädikat finden: Sein gebeugtes Verb ist der Pfosten des Satzes.
 
 ### Welches Wort lässt sich konjugieren?
 
@@ -58,9 +58,10 @@ Wort: Kannst du „ich“ davorsetzen und es passend verändern? Dann ist es ein
 
 ### Der Pfosten ist das Prädikat
 
-Das gebeugte Verb eines Satzes heißt **Prädikat**. Es ist der Pfosten. Du findest es mit der
-**Konjugationsprobe**: Setz „ich“, „du“ oder „wir“ davor. Ändert sich das Wort passend, ist es ein Verb.
-Das Verb, das zur Person im Satz passt, ist das Prädikat.
+Das **Prädikat** sagt, was geschieht. Sein gebeugtes Verb ist der Pfosten. Oft ist das Prädikat nur dieses eine
+Wort. Ein zweiter Teil am Satzende kommt auf der Seite „Prädikate aus zwei Teilen“. Den Pfosten findest du mit
+der **Konjugationsprobe**: Setz „ich“, „du“ oder „wir“ davor. Ändert sich das Wort passend, ist es ein Verb.
+Das Verb, das zur Person im Satz passt, ist der Pfosten.
 
 Das Prädikat ist ein Satzglied, aber ein besonderes: Um es ordnen sich alle anderen Karten.
 
