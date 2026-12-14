@@ -1,4 +1,4 @@
-// Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit 516b450, src/components/WortProbe.ts. Erweiterungen dieser App (E02) sind markiert.
+// Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/components/WortProbe.ts. Erweiterungen dieser App (E02) sind markiert.
 // K-03 Proben: die Logik von WortProbe.vue. Zuerst gebaut in lernapps/deutsch-wortarten
 // (src/components/WortProbe.ts), nach docs/konzepte/K-03-proben.md im Branch konzepte/deutsch von
 // lernapps/app-templates. Kopien nennen diese Herkunft. Neue Proben kommen als neuer Zweig in `probeBauen` dazu;
@@ -10,6 +10,7 @@ import { adjektivForm, haupt, type Satz, type Wort, zufall } from "./Satzbaukast
 import {
   artikelVon,
   type Daten,
+  fallEindeutig,
   finitVon,
   fragbar,
   gruppenIndizes,
@@ -46,6 +47,8 @@ export interface Task {
   schluss: string;
   /** Die richtig ausgeführte Probe mit dem Schluss, als Text. */
   erklaerung: string;
+  /** Die Frage an das Wort, ohne Ergebnis und Schluss: die Meldung, wenn die Probe nicht stimmt. */
+  hinweis: string;
   /** Der Satz wird klein geschrieben gezeigt. */
   klein?: boolean;
   /** Sonderfall: Die Steigerungsprobe gelingt, das Wort ist trotzdem ein Adverb. */
@@ -72,19 +75,26 @@ function befragbar(probe: string, satz: Satz, w: Wort, d: Props): boolean {
   if (probe === "fall") {
     const k = satz.karten[w.karte];
     if (w.wortart !== "nomen" || !k || k.form !== "nominalgruppe") return false;
-    return k.rolle === "subjekt" || k.rolle === "objekt";
+    // nicht an einem Genitivattribut: dessen Frage („Wessen Kiste?“) geht vom Nomen aus, nicht vom Verb
+    const erstes = k.woerter.find((i) => satz.woerter[i]?.wortart === "nomen");
+    return (k.rolle === "subjekt" || k.rolle === "objekt") && erstes === w.i && fallEindeutig(satz, w, lex);
   }
   if (probe === "beugen") {
     if (w.wortart === "adverb") return !lex.adverbien.find((a) => a.id === w.lex)?.verwandt;
-    return w.wortart === "adjektiv" && w.merkmale.stufe === "positiv";
+    // nur Adjektive, die nicht schon zwischen Artikel und Nomen stehen: sonst zeigt der Satz die Probe schon
+    return w.wortart === "adjektiv" && w.merkmale.stufe === "positiv" && satz.karten[w.karte]?.rolle === "praedikativ";
   }
   if (probe === "steigerung" && w.wortart === "adjektiv") return w.merkmale.stufe === "positiv";
+  // „sein“ befragt die Steigerungsprobe nicht („seiner, am seinsten“ verwirrt)
+  if (probe === "steigerung" && w.wortart === "verb" && w.lex === "sein") return false;
   if (probe === "artikel") {
     // Nomen: nur in der Grundform oder im Plural (Nominativ, Akkusativ), damit der Artikel eindeutig ist
     if (w.wortart === "nomen")
       return w.merkmale.numerus === "pl"
         ? w.merkmale.kasus === "nom" || w.merkmale.kasus === "akk"
         : w.text === w.grund;
+    // Verben nicht in der Form des Infinitivs: „das Putzen“ ist eine echte Nominalisierung
+    if (w.wortart === "verb" && w.text.toLowerCase() === lex.verben.find((v) => v.id === w.lex)?.inf) return false;
     // andere Wörter: nie direkt hinter einem Begleiter („die kalten Suppen“) und nie großgeschrieben am Satzanfang
     const vorher = satz.woerter[w.i - 1];
     if (vorher && (vorher.wortart === "artikel" || vorher.merkmale.begleiter)) return false;
@@ -130,6 +140,7 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
   let erklaerung = "";
   let frage = t(`frage.probe.${d.probe}`, { wort: klein });
   let adverbSteigerbar = false;
+  const hinweisWerte: Record<string, string> = { wort: klein };
   const schluss = d.probe === "fall" ? (w.merkmale.kasus ?? "nom") : schluesse.includes(w.wortart) ? w.wortart : "rest";
 
   if (d.probe === "artikel") {
@@ -165,12 +176,14 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
     if (formen) {
       const komp = haupt(formen.komp);
       const sup = haupt(formen.sup);
+      // Ablenker: ein typischer Fehler (ohne Umlaut, regelmäßig statt unregelmäßig, falsches -esten)
       const regel = `${formen.grund}er, am ${formen.grund}sten`;
+      const alt = /(d|t|s|ß|x|z)$/.test(formen.grund)
+        ? `${komp}, am ${formen.grund}sten`
+        : `${komp}, am ${formen.grund}esten`;
       ergebnisse = [{ id: "ja", text: `${komp}, ${sup}` }];
-      ergebnisse.push({
-        id: "x",
-        text: regel !== `${komp}, ${sup}` ? regel : `${formen.grund}iger, am ${formen.grund}igsten`,
-      });
+      const ablenker = [regel, alt].find((x) => x !== `${komp}, ${sup}` && !x.includes(sup.replace("am ", "")));
+      if (ablenker) ergebnisse.push({ id: "x", text: ablenker });
       ergebnis = "ja";
       erklaerung = t("ergebnis.steigerung.ja", { grund: formen.grund, komp, sup });
       if (adv) {
@@ -178,7 +191,8 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
         erklaerung = `${erklaerung} ${t("ergebnis.steigerung.adverb", { wort: klein })}`;
       }
     } else {
-      ergebnisse = [{ id: "x", text: `${klein}er, am ${klein}sten` }];
+      const g = w.grund.toLowerCase().replace(/e$/, "");
+      ergebnisse = [{ id: "x", text: `${g}er, am ${g}sten` }];
       erklaerung = t("ergebnis.steigerung.nein", { wort: klein });
     }
     ergebnisse.push(nein);
@@ -191,6 +205,7 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
     const artikel = { m: "der", f: "die", n: "das" }[genus];
     const nomenText = n?.grund ?? "Katze";
     frage = t("frage.probe.beugen", { wort: klein, artikel, nomen: nomenText });
+    Object.assign(hinweisWerte, { artikel, nomen: nomenText });
     const adj = w.wortart === "adjektiv" ? lex.adjektive.find((a) => a.id === w.lex) : undefined;
     if (adj) {
       const gebeugt = `${artikel} ${adjektivForm(adj, "schwach", "nom", genus, "sg")} ${nomenText}`;
@@ -208,6 +223,7 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
     ergebnisse = ["nom", "gen", "dat", "akk"].map((f) => ({ id: f, text: t(FALL_FRAGE[f] ?? f) }));
     ergebnis = schluss;
     const verb = finitVon(satz, w)?.text.toLowerCase() ?? "";
+    Object.assign(hinweisWerte, { verb, gruppe });
     erklaerung = t("ergebnis.fall", {
       frage: t(FALL_FRAGE[schluss] ?? "").replace("?", ""),
       verb,
@@ -231,6 +247,7 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
     ergebnis,
     schluss,
     erklaerung,
+    hinweis: t(`hinweis.probe.${d.probe}`, hinweisWerte),
     ...(adverbSteigerbar ? { adverbSteigerbar } : {}),
     ...(d.klein ? { klein: true } : {}),
   };
@@ -250,13 +267,16 @@ export function wrong(task: Task): Answer {
   return { ergebnis: task.ergebnis, schluss: anderer };
 }
 
-/** Die Meldung zu einer falschen Antwort: die richtig ausgeführte Probe, oder „Die Probe stimmt …“. */
+/**
+ * Die Meldung zu einer falschen Antwort: die Frage an das Wort (nicht ihr Ergebnis), oder „Die Probe stimmt …“.
+ * Die ausgeführte Probe mit dem Schluss zeigt erst „Lösung zeigen“ (Orchestrator, 2026-12-13).
+ */
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
   if (!answer?.ergebnis) return text(props, "probe.fehlt");
   if (!answer.schluss) return text(props, "schluss.fehlt");
-  if (answer.ergebnis !== task.ergebnis) return task.erklaerung;
+  if (answer.ergebnis !== task.ergebnis) return task.hinweis;
   if (answer.schluss !== task.schluss) {
-    if (task.adverbSteigerbar && answer.schluss === "adjektiv") return task.erklaerung;
+    if (task.adverbSteigerbar && answer.schluss === "adjektiv") return text(props, "hinweis.steigerung.adverb");
     return text(props, "schluss.falsch");
   }
   return undefined;
@@ -285,7 +305,7 @@ export function describe(task: Task, _props: Props, _lang: string): { task: stri
   const schluss = task.schluesse.find((o) => o.id === task.schluss)?.text ?? "";
   return {
     task: `${task.auftrag}\n\n${satzMitMarke(task)}\n\n${task.frage} (${angebote})\n\nSchluss: ${schluesse}`,
-    solution: `Probe: ${richtig}. Schluss: ${schluss}. ${task.erklaerung}`,
+    solution: `Probe: ${richtig}${/[?!.]$/.test(richtig) ? "" : "."} Schluss: ${schluss}. ${task.erklaerung}`,
   };
 }
 

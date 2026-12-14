@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit 516b450, src/components/WortProbe.vue.
+// Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/components/WortProbe.vue.
 // K-03 Proben: WortProbe. Zuerst gebaut in lernapps/deutsch-wortarten (src/components/WortProbe.vue), nach
 // docs/konzepte/K-03-proben.md im Branch konzepte/deutsch von lernapps/app-templates. Kopien nennen diese Herkunft.
 // Oben der Satz mit dem befragten Wort (Rahmen und fett), darunter erst die Probe, dann der Schluss. Die Logik ist

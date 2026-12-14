@@ -1,4 +1,4 @@
-// Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit 516b450, src/components/WortProbe.test.ts. Erweiterungen dieser App (E02) sind markiert.
+// Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/components/WortProbe.test.ts. Erweiterungen dieser App (E02) sind markiert.
 // Test von WortProbe (K-03): jede Probe mit vielen Seeds. Die Lösung besteht, ein falscher Schluss nicht; jede
 // Meldung ist ein fertiger Text aus den Daten (kein Platzhalter, keine fehlende id).
 import { expect, test } from "vite-plus/test";
@@ -18,7 +18,7 @@ const faelle: Props[] = [
   { ...basis, probe: "artikel", plaene: ["nominal", "adjektiv-attribut", "adverb"] },
   { ...basis, probe: "konjugation", plaene: ["konjugation", "adjektiv-attribut"] },
   { ...basis, probe: "steigerung", plaene: ["adjektiv-attribut", "adverb", "adjektiv-sein"] },
-  { ...basis, probe: "beugen", plaene: ["adverb", "adverb-mitte", "adjektiv-attribut"] },
+  { ...basis, probe: "beugen", plaene: ["adverb", "adverb-mitte", "adjektiv-sein"] },
   { ...basis, probe: "fall", plaene: ["faelle", "nominal"] },
 ];
 
@@ -71,6 +71,9 @@ test("Steigerungsprobe an „gern“: gelingt, der Schluss Adjektiv bekommt den 
     if (!task.adverbSteigerbar) continue;
     gefunden = true;
     expect(reason(task, { ergebnis: "ja", schluss: "adjektiv" }, props)).toContain("Beugeprobe");
+    expect(reason(task, { ergebnis: "nein", schluss: "adverb" }, props)).not.toContain(
+      task.ergebnisse.find((o) => o.id === "ja")?.text ?? "x",
+    );
   }
   expect(gefunden).toBe(true);
 });
