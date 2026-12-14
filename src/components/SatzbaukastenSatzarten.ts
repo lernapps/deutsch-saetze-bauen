@@ -46,7 +46,7 @@ export function fragewortFuer(satz: Satz, karte: number, lex: Lexikon): string |
   return undefined;
 }
 
-interface Teil {
+export interface Teil {
   rolle: Karte["rolle"];
   form: Karte["form"];
   pflicht: boolean;
@@ -55,8 +55,8 @@ interface Teil {
   finit?: boolean;
 }
 
-/** Setzt Karten (in neuer Reihenfolge) wieder zu einem Satz zusammen. */
-function zusammen(alt: Satz, teile: Teil[], ende: string, extra: Record<string, unknown>): Satz {
+/** Setzt Karten (in neuer Reihenfolge) wieder zu einem Satz mit einem Teilsatz zusammen. */
+export function zusammen(alt: Satz, teile: Teil[], ende: string, extra: Record<string, unknown>): Satz {
   const woerter: Wort[] = [];
   const karten: Karte[] = [];
   const luecken: Luecke[] = [];
@@ -99,7 +99,7 @@ function zusammen(alt: Satz, teile: Teil[], ende: string, extra: Record<string, 
 }
 
 /** Die Karten eines Satzes als Teile, das erste Wort klein (außer Nomen). */
-function teileVon(satz: Satz): Teil[] {
+export function teileVon(satz: Satz): Teil[] {
   return satz.karten.map((k) => ({
     rolle: k.rolle,
     form: k.form,
