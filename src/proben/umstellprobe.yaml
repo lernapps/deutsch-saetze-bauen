@@ -63,6 +63,11 @@ blocks:
         explanation: |
           Ein Satzglied ist ein Wort oder eine Wortgruppe, die du beim Umstellen nur als Ganzes verschieben kannst.
           Jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen.
+      - type: definition
+        term: Karte
+        explanation: |
+          So heißt in dieser App ein Satzglied. Eine Karte kann aus einem Wort oder aus mehreren Wörtern bestehen. Beim
+          Umstellen wandert sie als Ganzes.
       - type: example
         title: Die Umstellprobe am Satz „Der Bruder leiht dem Opa ein schönes Buch.“
         blocks:

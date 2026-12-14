@@ -54,6 +54,11 @@ blocks:
       - type: definition
         term: Relativsatz
         explanation: Ein Nebensatz, der ein Nomen genauer beschreibt. Er beginnt mit einem Relativpronomen und ist ein Attribut.
+      - type: definition
+        term: Relativpronomen
+        explanation: |
+          Das erste Wort eines Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt auf das Nomen
+          davor und richtet sich nach ihm.
   - type: section
     id: merke
     title: Worauf du achten musst

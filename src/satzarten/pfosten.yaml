@@ -52,6 +52,9 @@ blocks:
       - type: definition
         term: Aussagesatz
         explanation: Ein Aussagesatz teilt etwas mit. Der Pfosten steht an zweiter Stelle. Am Ende steht ein Punkt.
+      - type: definition
+        term: Entscheidungsfrage
+        explanation: Eine Frage ohne Fragewort, auf die du mit „ja“ oder „nein“ antwortest. Der Pfosten steht vorn.
       - type: example
         title: Dieselben Karten, zwei Satzarten
         blocks:
