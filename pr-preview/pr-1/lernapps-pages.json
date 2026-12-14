@@ -91,6 +91,39 @@
       "competencies": [
         "subjekt-und-praedikat"
       ]
+    },
+    {
+      "path": "objekte-adverbiale/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/kasus"
+    },
+    {
+      "path": "objekte-adverbiale/akkusativ-dativ/",
+      "title": "Akkusativobjekt und Dativobjekt",
+      "competencies": [
+        "objekte"
+      ]
+    },
+    {
+      "path": "objekte-adverbiale/genitivobjekt/",
+      "title": "Das Genitivobjekt",
+      "competencies": [
+        "objekte"
+      ]
+    },
+    {
+      "path": "objekte-adverbiale/adverbiale/",
+      "title": "Adverbiale Bestimmungen",
+      "competencies": [
+        "adverbiale"
+      ]
+    },
+    {
+      "path": "objekte-adverbiale/objekt-oder-adverbiale/",
+      "title": "Objekt oder Adverbiale?",
+      "competencies": [
+        "adverbiale"
+      ]
     }
   ]
 }
