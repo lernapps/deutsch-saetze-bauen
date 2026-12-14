@@ -640,3 +640,65 @@
   zeitform: praesens
   verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [teil-kurz, teil-kurz] }
   glieder: []
+# Kapitel 6 (Attribute und Relativsatz). Relativsatz mit Subjekt-Relativpronomen: Bezugsnomen Mensch oder Tier, sonst
+# passt fast kein Verb, und der Satz wird ungewollt absurd.
+- id: attribute
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - {
+        rolle: subjekt,
+        form: [nominalgruppe],
+        begleiter: [bestimmt, unbestimmt],
+        numerus: [sg],
+        adjektiv: 0.5,
+        genitiv: 0.4,
+      }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        vielleicht: 0.8,
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.5,
+        genitiv: 0.4,
+      }
+- id: attribute-ohne
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+- id: relativsatz-akk
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  relativ: { an: objekt, teil: relativ-nom }
+  verb: { ids: [suchen, malen, fuettern, finden, sehen, streicheln, rufen] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt], gruppe: [person, tier] }
+- id: relativsatz-dat
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  relativ: { an: objekt, teil: relativ-nom }
+  verb: { ids: [helfen, danken, winken] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt], gruppe: [person, tier] }
+- id: relativsatz-objekt
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  relativ: { an: objekt, teil: relativ-akk }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt] }

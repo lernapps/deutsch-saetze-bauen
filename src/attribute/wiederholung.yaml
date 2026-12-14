@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Adjektive und Pronomen, vor allem das Relativpronomen."
+recap: [deutsch/adjektiv-und-steigerung, deutsch/pronomen]
+blocks:
+  - type: text
+    text: |
+      In diesem Kapitel brauchst du zwei Dinge aus der Wortarten-Lehre: **Ich kann Adjektive erkennen und mit Positiv,
+      Komparativ und Superlativ steigern.** Und: **Ich kann Personal-, Possessiv-, Demonstrativ- und Relativpronomen
+      unterscheiden.**
+
+      Ein Adjektiv sagt, wie etwas ist: der **gelbe** Hut. Ein Relativpronomen wie „der“, „die“ oder „das“ leitet
+      einen Nebensatz ein und steht für ein Nomen davor: der Hut, **der** auf dem Tisch liegt.
+  - type: single-choice
+    id: relativpronomen-erkennen
+    text: "Welches Wort ist im Satz „Ich sehe den Hund, der bellt.“ ein Relativpronomen?"
+    options:
+      - text: der
+        correct: true
+        info: "„der“ steht für „den Hund“ und leitet den Nebensatz ein."
+      - text: den
+        correct: false
+        info: "„den“ ist hier der Artikel von „Hund“."
+      - text: Ich
+        correct: false
+        info: "„Ich“ ist ein Personalpronomen."
+    explanation: "„der“ leitet den Nebensatz ein und bezieht sich auf „Hund“."

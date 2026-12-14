@@ -11,6 +11,7 @@ import { mitAngebot } from "./SatzKartenErsetzen.ts";
 import { mitNeu } from "./SatzKartenErweitern.ts";
 import { ohne } from "./SatzKartenWeglassen.ts";
 import { satzAus } from "./SatzKartenBauen.ts";
+import { mitUnterkarte, satzText as attributSatz } from "./SatzKartenAttribut.ts";
 
 const props = defineProps<{
   /** Der Modus: umstellen, schneiden. @verbatim */
@@ -31,6 +32,8 @@ const props = defineProps<{
   angabe?: string;
   /** umstellen: karte (der Nebensatz ist eine Karte des Hauptsatzes). @verbatim */
   nebensatz?: string;
+  /** attribut: ja setzt manchmal ein Präpositionalattribut an das Subjekt. @verbatim */
+  praep?: string;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
@@ -589,6 +592,58 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
       <p class="sk-vorschau">{{ gelegt.length === task.karten.length ? satzAus(task, gelegt) : "" }}</p>
     </template>
 
+    <template v-else-if="task.modus === 'attribut'">
+      <template v-if="task.variante === 'markieren'">
+        <p class="sk-hilfe">{{ t("sk.hilfe.attribut") }}</p>
+        <ul class="sk-reihe" :aria-label="t('sk.liste')">
+          <li v-for="(k, ki) in task.karten" :key="ki" class="sk-platz">
+            <span class="sk-karte sk-fest sk-gruppe" :class="{ 'sk-pfosten': istPfostenKarte(ki) }">
+              <button
+                v-for="e in k.einheiten"
+                :key="e"
+                type="button"
+                class="sk-wortknopf"
+                :class="{ 'sk-gewaehlt': weg.includes(e) }"
+                :aria-pressed="weg.includes(e)"
+                @click="schalteWeg(e)"
+              >
+                <span v-if="weg.includes(e)" aria-hidden="true">➜ </span
+                >{{ e === 0 ? task.einheiten[e]?.gross : task.einheiten[e]?.text }}
+              </button>
+            </span>
+            <span v-if="ki === task.karten.length - 1" class="sk-ende">{{ task.ende }}</span>
+          </li>
+        </ul>
+      </template>
+      <template v-else>
+        <p class="sk-vorschau">
+          {{
+            task.variante === "relativpronomen"
+              ? attributSatz(task, {
+                  an: task.ziel[0] ?? -1,
+                  text: wahl === undefined ? "___" : (task.angebote[wahl] ?? "___"),
+                })
+              : attributSatz(task)
+          }}
+        </p>
+        <fieldset class="sk-feld">
+          <legend>{{ t(task.variante === "relativpronomen" ? "sk.angebote.relativ" : "sk.stellen") }}</legend>
+          <div class="sk-wahl">
+            <label v-for="(a, i) in task.angebote" :key="a" class="sk-option">
+              <input type="radio" :name="name" :checked="wahl === i" @change="waehleAngebot(i)" />
+              <span>{{ a }}</span>
+            </label>
+          </div>
+        </fieldset>
+        <p v-if="task.variante === 'ergaenzen' && wahl !== undefined" class="sk-vorschau">
+          {{ mitUnterkarte(task, wahl) }}
+        </p>
+      </template>
+      <p v-if="checked && task.pfeil" class="sk-pfeil">
+        {{ t("sk.pfeil", { von: task.pfeil.von, zu: task.pfeil.zu }) }}
+      </p>
+    </template>
+
     <p class="sk-sr" aria-live="polite">{{ ansage }}</p>
   </div>
 </template>
@@ -842,6 +897,31 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
   color: var(--page-muted);
   border-style: dotted;
   cursor: default;
+}
+.sk-gruppe {
+  gap: 0.25rem;
+  flex-wrap: wrap;
+  padding: 0.25rem;
+}
+.sk-wortknopf {
+  min-height: 44px;
+  padding: 0 0.4rem;
+  font: inherit;
+  color: var(--page-text);
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 0.3rem;
+  cursor: pointer;
+}
+.sk-wortknopf.sk-gewaehlt {
+  border: 3px double var(--page-text);
+}
+.sk-wortknopf:focus-visible {
+  outline: 3px solid var(--page-text);
+  outline-offset: 2px;
+}
+.sk-pfeil {
+  font-weight: 700;
 }
 .sk-sr {
   position: absolute;

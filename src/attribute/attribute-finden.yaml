@@ -1,0 +1,114 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Attribute finden
+description: "Adjektiv-, Genitiv- und Präpositionalattribut als Unterkarten einer Karte erkennen."
+competencies: [attribut]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was wandert mit dem Nomen?
+    blocks:
+      - type: text
+        text: |
+          Manche Karten sind lang, weil ein Nomen genauer beschrieben wird. Probier: Hol das Nomen vor den Pfosten.
+          Welche Wörter müssen mit?
+      - type: vue-component
+        id: umstellen-attribut
+        component: SatzKarten
+        props:
+          modus: umstellen
+          einheit: wort
+          plaene: [attribute]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [4, 5, 6, 7, 3, 0, 1, 2], seed: 1 }
+          rejected:
+            - { answer: [5, 3, 0, 1, 2, 4, 6, 7], seed: 1 }
+            - { answer: [4, 5, 6, 7, 0, 1, 2, 3], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Unterkarten
+    blocks:
+      - type: text
+        text: |
+          Ein **Attribut** beschreibt ein Nomen genauer. Es ist kein eigenes Satzglied, sondern ein Teil davon: eine
+          **Unterkarte** in der Karte. Darum wandert es immer mit seinem Nomen.
+      - type: table
+        caption: Drei Arten von Attributen. Das Attribut ist fett.
+        header: [Art, Beispiel]
+        rows:
+          - [Adjektivattribut, "der **grüne** Hut"]
+          - [Genitivattribut, "der Hut **des Igels**"]
+          - [Präpositionalattribut, "der Hut **mit der Feder**"]
+      - type: definition
+        term: Attribut
+        explanation: |
+          Ein Attribut beschreibt ein Nomen genauer. Es ist ein Teil eines Satzglieds und wandert beim Umstellen mit
+          seinem Nomen.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              „mit der Feder“ kann ein Attribut oder ein eigenes Satzglied sein. Die Umstellprobe entscheidet: In „Der
+              Hut mit der Feder liegt dort.“ steht es mit „der Hut“ vor dem Pfosten. Es wandert mit: ein Attribut.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: attribut-markieren
+        component: SatzKarten
+        props:
+          modus: attribut
+          praep: ja
+          plaene: [attribute]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1, 6, 7], seed: 1 }
+          rejected:
+            - { answer: [1, 6], seed: 1 }
+      - type: matching
+        id: attribut-art
+        text: Welche Art von Attribut ist fett gedruckt?
+        pairs:
+          - left: "die Lampe **des Lehrers**"
+            right: Genitivattribut
+          - left: "die **helle** Lampe"
+            right: Adjektivattribut
+          - left: "die Lampe **mit dem Schirm**"
+            right: Präpositionalattribut
+        explanation: Adjektiv vor dem Nomen, Genitiv oder Präposition dahinter.
+      - type: single-choice
+        id: attribut-umstellen
+        text: "Satz: „Der Hund des Nachbarn bellt laut.“ Welche Umstellung zeigt, dass „des Nachbarn“ ein Attribut ist?"
+        options:
+          - text: "Laut bellt der Hund des Nachbarn."
+            correct: true
+            info: "„des Nachbarn“ bleibt bei „der Hund“. Es wandert mit."
+          - text: "Des Nachbarn bellt der Hund laut."
+            correct: false
+            info: Allein vor dem Pfosten klingt „des Nachbarn“ falsch. Es kann nicht allein wandern.
+          - text: "Der Hund bellt laut des Nachbarn."
+            correct: false
+            info: "Hier ist „des Nachbarn“ vom Nomen getrennt. Der Satz klingt falsch."
+        explanation: Ein Attribut wandert immer mit seinem Nomen.

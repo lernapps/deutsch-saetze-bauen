@@ -15,6 +15,7 @@ import { check, describe, generate, type Props, reason, show, solution, unanswer
 import { nomAkkMehrdeutig } from "./SatzKartenKern.ts";
 import { satzFuer } from "./Wortarten.ts";
 import type { Aufgabe as Umstellen } from "./SatzKartenUmstellen.ts";
+import type { Aufgabe as Attribut } from "./SatzKartenAttribut.ts";
 import type { Aufgabe as Bauen } from "./SatzKartenBauen.ts";
 import type { Aufgabe as Ersetzen } from "./SatzKartenErsetzen.ts";
 import type { Aufgabe as Erweitern } from "./SatzKartenErweitern.ts";
@@ -88,13 +89,23 @@ const FAELLE: Props[] = [
   { ...basis, modus: "satzart", variante: "verbindung", plaene: ["satzreihe", "satzgefuege", "rollen-objekte"] },
   { ...basis, modus: "bauen", plaene: ["satzreihe", "satzgefuege"] },
   { ...basis, modus: "umstellen", nebensatz: "karte", plaene: ["satzgefuege"] },
+  { ...basis, modus: "attribut", praep: "ja", plaene: ["attribute"] },
+  { ...basis, modus: "attribut", plaene: ["relativsatz-akk", "relativsatz-dat", "relativsatz-objekt"] },
+  { ...basis, modus: "attribut", variante: "ergaenzen", plaene: ["attribute-ohne"] },
+  {
+    ...basis,
+    modus: "attribut",
+    variante: "relativpronomen",
+    plaene: ["relativsatz-akk", "relativsatz-dat", "relativsatz-objekt"],
+  },
+  { ...basis, modus: "bauen", plaene: ["relativsatz-akk", "relativsatz-dat", "relativsatz-objekt"] },
 ];
 
 test.each(
   FAELLE.map(
     (p) =>
       [
-        `${p.modus} ${p.einheit ?? p.ersatz ?? p.variante ?? p.mehrteilig ?? p.angabe ?? p.nebensatz ?? p.plaene.join("+")}`,
+        `${p.modus} ${p.einheit ?? p.ersatz ?? p.variante ?? p.mehrteilig ?? p.angabe ?? p.nebensatz ?? p.praep ?? p.plaene.join("+")}`,
         p,
       ] as const,
   ),
@@ -197,7 +208,12 @@ test("genDatMehrdeutig: Genitivattribut und Dativobjekt mit „der“/„einer�
       const text = w.join(" ");
       // kein „<Nomen> der/einer …“ (Nomen: großgeschrieben, nicht am Satzanfang)
       const treffer = w.some(
-        (x, i) => i > 0 && /^[A-ZÄÖÜ]/.test(w[i - 1] ?? "") && i - 1 > 0 && /^(der|einer)$/.test(x),
+        (x, i) =>
+          i > 1 &&
+          /^[A-ZÄÖÜ]/.test(w[i - 1] ?? "") &&
+          !(w[i - 1] ?? "").endsWith(",") &&
+          /^(der|einer)$/.test(x) &&
+          task.einheiten[i]?.wortart !== "pronomen",
       );
       expect(treffer, text).toBe(false);
       const nomen = w.filter((x, i) => i > 0 && /^[A-ZÄÖÜ]/.test(x));
@@ -273,4 +289,19 @@ test("bauen: im Satzgefüge darf der Nebensatz auch vorn stehen, im Nebensatz st
     vorn++;
   }
   expect(vorn).toBeGreaterThan(50);
+});
+
+test("attribut: Relativsatz zeigt den Pfeil; bauen: Relativsatz nur direkt hinter seinem Nomen", () => {
+  const props = FAELLE.find((p) => p.modus === "attribut" && p.variante === "relativpronomen") as Props;
+  for (let seed = 1; seed <= 100; seed++) {
+    const task = generate(seed, props) as Attribut;
+    expect(task.pfeil?.zu).toBeTruthy();
+  }
+  const b = FAELLE.find((p) => p.modus === "bauen" && p.plaene.includes("relativsatz-akk")) as Props;
+  for (let seed = 1; seed <= 100; seed++) {
+    const task = generate(seed, b) as Bauen;
+    const neben = task.loesung.filter((k) => task.karten[k]?.teilsatz === 1);
+    const haupt = task.loesung.filter((k) => task.karten[k]?.teilsatz === 0);
+    expect(check(task, [...neben, ...haupt])).toBe(false);
+  }
 });

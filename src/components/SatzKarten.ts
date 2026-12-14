@@ -6,6 +6,7 @@
 // baut generate aus dem Seed, weil ein YAML-Block keinen gebauten Satz übergeben kann.
 import { t } from "./SatzKartenKern.ts";
 import * as ersetzen from "./SatzKartenErsetzen.ts";
+import * as attribut from "./SatzKartenAttribut.ts";
 import * as bauen from "./SatzKartenBauen.ts";
 import * as erweitern from "./SatzKartenErweitern.ts";
 import * as pfosten from "./SatzKartenPfosten.ts";
@@ -31,6 +32,8 @@ export interface Props extends KernProps {
   angabe?: string | undefined;
   /** umstellen: karte (der Nebensatz eines Satzgefüges ist eine Karte des Hauptsatzes). */
   nebensatz?: string | undefined;
+  /** attribut: ja setzt manchmal ein Präpositionalattribut an das Subjekt. */
+  praep?: string | undefined;
 }
 export type Task =
   | umstellen.Aufgabe
@@ -41,7 +44,8 @@ export type Task =
   | satzart.Aufgabe
   | rolle.Aufgabe
   | pfosten.Aufgabe
-  | bauen.Aufgabe;
+  | bauen.Aufgabe
+  | attribut.Aufgabe;
 export type Answer = number[];
 
 interface Modus {
@@ -67,6 +71,7 @@ const MODI: Record<string, Modus> = {
   rolle: rolle as unknown as Modus,
   pfosten: pfosten as unknown as Modus,
   bauen: bauen as unknown as Modus,
+  attribut: attribut as unknown as Modus,
 };
 
 function modus(name: string): Modus {
@@ -110,5 +115,6 @@ export const about = {
     "Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.",
     "Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.",
     "Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.",
+    "Ein Attribut für ein eigenes Satzglied gehalten oder übersehen; es wandert immer mit seinem Nomen.",
   ],
 };

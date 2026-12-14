@@ -537,6 +537,44 @@
   text: Leg zuerst alle Karten in die Reihe.
 - id: sk.auftrag.umstellen.nebensatz
   text: Stell den Nebensatz „{ziel}“ an den Anfang. Wo steht dann der Pfosten „{pfosten}“?
+- id: sk.auftrag.attribut.markieren
+  text: Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm.
+- id: sk.auftrag.attribut.ergaenzen
+  text: Erweitere „{gruppe}“ um die Unterkarte „{neu}“. Wo steht sie?
+- id: sk.auftrag.attribut.relativpronomen
+  text: Welches Relativpronomen gehört in die Lücke?
+- id: sk.hilfe.attribut
+  text: Jede Karte ist ein Satzglied. Tipp darin die Wörter an, die ein Nomen genauer beschreiben. Noch einmal tippen nimmt die Wahl zurück.
+- id: sk.stellen
+  text: Wo steht die neue Unterkarte?
+- id: sk.angebote.relativ
+  text: Welches Relativpronomen passt?
+- id: sk.stelle.vor
+  text: vor
+- id: sk.stelle.zwischen
+  text: zwischen
+- id: sk.stelle.hinter
+  text: hinter
+- id: sk.pfeil
+  text: "„{von}“ → „{zu}“: Das Relativpronomen bezieht sich auf dieses Nomen."
+- id: sk.attribut.zuviel
+  text: >-
+    Prüf „{woerter}“: Beschreibt es ein Nomen genauer? Oder ist es der Kern einer Karte, ein Begleiter oder ein eigenes
+    Satzglied? Mach die Umstellprobe.
+- id: sk.attribut.fehlt
+  text: >-
+    Es fehlt noch ein Attribut. Schau in jede Karte: Steht vor oder hinter einem Nomen noch etwas, das es genauer
+    beschreibt? Auch ein ganzer Nebensatz kann ein Attribut sein.
+- id: sk.attribut.stelle
+  text: >-
+    Lies die Nominalgruppe laut: Klingt sie mit „{neu}“ an dieser Stelle richtig? Probier die anderen Stellen und hör
+    genau hin.
+- id: sk.attribut.relativpronomen
+  text: >-
+    Das Relativpronomen bezieht sich auf „{nomen}“: Es hat dasselbe Genus und denselben Numerus. Den Fall zeigt seine
+    Rolle im Relativsatz: Ist es das Subjekt (Wer oder was?) oder ein Objekt (Wen oder was? Wem?)?
+- id: sk.unanswered.attribut
+  text: Wähl zuerst etwas aus.
 - id: sk.unanswered.umstellen
   text: Wähl zuerst ein Wort oder eine Karte und leg sie an eine neue Stelle.
 - id: sk.unanswered.schneiden
