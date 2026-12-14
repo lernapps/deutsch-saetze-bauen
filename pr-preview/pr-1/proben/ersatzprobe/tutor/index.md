@@ -111,16 +111,16 @@ Jetzt fragst du nach der Karte. Das Fragewort kommt an den Anfang.
 ```
 Nr. | Satz | Karte | Lösung | F4
 1 | Ein Baby repariert den Regenschirm. | den Regenschirm | Ein Baby repariert ihn. | Ein Baby repariert ihm.
-2 | Oben lächelt der Lehrer. | der Lehrer | Oben lächelt er. | Oben lächelt ihn.
+2 | Oben tanzt der Lehrer. | der Lehrer | Oben tanzt er. | Oben tanzt ihn.
 3 | Ein Freund leiht den Babys das harte Fahrrad. | den Babys | Ein Freund leiht ihnen das harte Fahrrad. | Ein Freund leiht sie das harte Fahrrad.
 4 | Bald holt ein junger Lehrer Eier. | Eier | Bald holt ein junger Lehrer sie. | Bald holt ein junger Lehrer es.
-5 | Ein langer Regenschirm gießt einen Kaktus des Hundes. | einen Kaktus des Hundes | Ein langer Regenschirm gießt ihn. | Ein langer Regenschirm gießt ihm.
+5 | Ein langer Regenschirm gießt einen Kaktus des Pferdes. | einen Kaktus des Pferdes | Ein langer Regenschirm gießt ihn. | Ein langer Regenschirm gießt ihm.
 6 | Der Onkel trägt das Fahrrad. | das Fahrrad | Der Onkel trägt es. | Der Onkel trägt ihm.
 7 | Heute winkt ein Kind dem Krokodil. | dem Krokodil | Heute winkt ein Kind ihm. | Heute winkt ein Kind es.
-8 | Drinnen wartet die freche Ziege. | die freche Ziege | Drinnen wartet sie. | Drinnen wartet ihr.
+8 | Drinnen schläft die freche Ziege. | die freche Ziege | Drinnen schläft sie. | Drinnen schläft ihr.
 9 | Der Esel trägt Brote. | Brote | Der Esel trägt sie. | Der Esel trägt es.
 10 | Wegen eines Windes winkt der Opa dem Lehrer. | dem Lehrer | Wegen eines Windes winkt der Opa ihm. | Wegen eines Windes winkt der Opa ihn.
-11 | Manchmal träumt der laute Hamster. | der laute Hamster | Manchmal träumt er. | Manchmal träumt ihn.
+11 | Manchmal schwimmt der laute Hamster. | der laute Hamster | Manchmal schwimmt er. | Manchmal schwimmt ihn.
 12 | Der kleine Onkel schenkt dem Mädchen ein warmes Brot. | ein warmes Brot | Der kleine Onkel schenkt dem Mädchen es. | Der kleine Onkel schenkt dem Mädchen ihm.
 13 | Manchmal gibt der Ball dem Pferd einen weichen Rucksack. | einen weichen Rucksack | Manchmal gibt der Ball dem Pferd ihn. | Manchmal gibt der Ball dem Pferd ihm.
 14 | Ein starker Opa gießt eine Blume. | eine Blume | Ein starker Opa gießt sie. | Ein starker Opa gießt ihr.
@@ -140,7 +140,7 @@ Nr. | Satz | Karte | Lösung | F4
 28 | Trotz des Lärms putzt der leise Hund eine Badewanne. | der leise Hund | Trotz des Lärms putzt er eine Badewanne. | Trotz des Lärms putzt ihn eine Badewanne.
 29 | Wegen der Wolke zeigt ein Onkel einem Freund den Affen. | einem Freund | Wegen der Wolke zeigt ein Onkel ihm den Affen. | Wegen der Wolke zeigt ein Onkel ihn den Affen.
 30 | Eine Lehrerin schenkt den Freunden den großen Schuh. | den Freunden | Eine Lehrerin schenkt ihnen den großen Schuh. | Eine Lehrerin schenkt sie den großen Schuh.
-31 | Heute zeigt der Onkel den Nachbarn einen Ball. | einen Ball | Heute zeigt der Onkel den Nachbarn ihn. | Heute zeigt der Onkel den Nachbarn ihm.
+31 | Immer schenkt die Oma dem Nachbarn einen Kuchen des Bruders. | einen Kuchen des Bruders | Immer schenkt die Oma dem Nachbarn ihn. | Immer schenkt die Oma dem Nachbarn ihm.
 32 | Bald bringt das Kind dem Baby den langen Schuh. | den langen Schuh | Bald bringt das Kind dem Baby ihn. | Bald bringt das Kind dem Baby ihm.
 33 | Der alte Nachbar schickt einem Bruder eine leise Tasse. | eine leise Tasse | Der alte Nachbar schickt einem Bruder sie. | Der alte Nachbar schickt einem Bruder ihr.
 34 | Das starke Kind wäscht einen Rucksack. | einen Rucksack | Das starke Kind wäscht ihn. | Das starke Kind wäscht ihm.
@@ -150,15 +150,15 @@ Nr. | Satz | Karte | Lösung | F4
 38 | Trotz des Gewitters trägt ein müder Freund eine Möhre. | eine Möhre | Trotz des Gewitters trägt ein müder Freund sie. | Trotz des Gewitters trägt ein müder Freund ihr.
 39 | Hier gehört das saubere Bild einem Kind. | einem Kind | Hier gehört das saubere Bild ihm. | Hier gehört das saubere Bild es.
 40 | Während eines Spieles sucht ein junger Elefant Igel. | Igel | Während eines Spieles sucht ein junger Elefant sie. | Während eines Spieles sucht ein junger Elefant es.
-41 | Der leise Elefant bringt dem Lehrer den Hut des Igels. | den Hut des Igels | Der leise Elefant bringt dem Lehrer ihn. | Der leise Elefant bringt dem Lehrer ihm.
-42 | Manchmal träumt das Mädchen. | das Mädchen | Manchmal träumt es. | Manchmal träumt ihm.
+41 | Der Lehrer gießt Blumen. | Blumen | Der Lehrer gießt sie. | Der Lehrer gießt es.
+42 | Manchmal schwimmt das Mädchen. | das Mädchen | Manchmal schwimmt es. | Manchmal schwimmt ihm.
 43 | Ein Hamster findet einen Bruder. | einen Bruder | Ein Hamster findet ihn. | Ein Hamster findet ihm.
 44 | Wegen des Lärms trägt die Nachbarin den Schuh. | die Nachbarin | Wegen des Lärms trägt sie den Schuh. | Wegen des Lärms trägt ihr den Schuh.
 45 | Hier malt ein Buch den Hut des Hamsters. | den Hut des Hamsters | Hier malt ein Buch ihn. | Hier malt ein Buch ihm.
 46 | Trotz des Windes zeigt der Opa einem Lehrer den Pinguin. | einem Lehrer | Trotz des Windes zeigt der Opa ihm den Pinguin. | Trotz des Windes zeigt der Opa ihn den Pinguin.
 47 | Während einer Woche leiht der Bruder einem Onkel einen Hut. | einen Hut | Während einer Woche leiht der Bruder einem Onkel ihn. | Während einer Woche leiht der Bruder einem Onkel ihm.
 48 | Der hohe Baum dankt einem Mädchen. | einem Mädchen | Der hohe Baum dankt ihm. | Der hohe Baum dankt es.
-49 | Während des Sommers lächelt die Nachbarin. | die Nachbarin | Während des Sommers lächelt sie. | Während des Sommers lächelt ihr.
+49 | Während des Sommers tanzt die Nachbarin. | die Nachbarin | Während des Sommers tanzt sie. | Während des Sommers tanzt ihr.
 50 | Oft putzt der Pinguin ein buntes Bild. | ein buntes Bild | Oft putzt der Pinguin es. | Oft putzt der Pinguin ihm.
 51 | Trotz des Regens fängt der Opa einen sauberen Toaster. | einen sauberen Toaster | Trotz des Regens fängt der Opa ihn. | Trotz des Regens fängt der Opa ihm.
 52 | Während des Abends zeigt ein lustiges Baby den Lehrerinnen den frechen Löwen. | den frechen Löwen | Während des Abends zeigt ein lustiges Baby den Lehrerinnen ihn. | Während des Abends zeigt ein lustiges Baby den Lehrerinnen ihm.
@@ -170,7 +170,7 @@ Nr. | Satz | Karte | Lösung | F4
 58 | Trotz einer Wolke sieht ein Igel einen Hund. | einen Hund | Trotz einer Wolke sieht ein Igel ihn. | Trotz einer Wolke sieht ein Igel ihm.
 59 | Ein kluger Elefant holt ein Buch des Affen. | ein Buch des Affen | Ein kluger Elefant holt es. | Ein kluger Elefant holt ihm.
 60 | Ein Lehrer baut einen Tisch. | einen Tisch | Ein Lehrer baut ihn. | Ein Lehrer baut ihm.
-61 | Ein Lehrer kocht die Bananen des Bruders. | die Bananen des Bruders | Ein Lehrer kocht sie. | Ein Lehrer kocht es.
+61 | Ein Lehrer kocht die Bananen. | die Bananen | Ein Lehrer kocht sie. | Ein Lehrer kocht es.
 62 | Trotz des Schnees repariert der Affe Mützen. | Mützen | Trotz des Schnees repariert der Affe sie. | Trotz des Schnees repariert der Affe es.
 63 | Oft winkt der Opa den Fröschen. | der Opa | Oft winkt er den Fröschen. | Oft winkt ihn den Fröschen.
 64 | Eine Tante schenkt einem Kind einen kleinen Kuchen. | eine Tante | Sie schenkt einem Kind einen kleinen Kuchen. | Ihr schenkt einem Kind einen kleinen Kuchen.
@@ -199,16 +199,16 @@ Nr. | Satz | Karte | Lösung | F4
 ```
 Nr. | Satz | Karte | Lösung | F4
 1 | Ein Baby repariert den Regenschirm. | den Regenschirm | Was repariert ein Baby? | Wem repariert ein Baby?
-2 | Oben lächelt der Lehrer. | der Lehrer | Wer lächelt oben? | Wen lächelt oben?
+2 | Oben tanzt der Lehrer. | der Lehrer | Wer tanzt oben? | Wen tanzt oben?
 3 | Ein Freund leiht den Babys das harte Fahrrad. | den Babys | Wem leiht ein Freund das harte Fahrrad? | Wen leiht ein Freund das harte Fahrrad?
 4 | Bald holt ein junger Lehrer Eier. | Eier | Was holt bald ein junger Lehrer? | Wem holt bald ein junger Lehrer?
-5 | Ein langer Regenschirm gießt einen Kaktus des Hundes. | einen Kaktus des Hundes | Was gießt ein langer Regenschirm? | Wem gießt ein langer Regenschirm?
+5 | Ein langer Regenschirm gießt einen Kaktus des Pferdes. | einen Kaktus des Pferdes | Was gießt ein langer Regenschirm? | Wem gießt ein langer Regenschirm?
 6 | Der Onkel trägt das Fahrrad. | das Fahrrad | Was trägt der Onkel? | Wem trägt der Onkel?
 7 | Heute winkt ein Kind dem Krokodil. | dem Krokodil | Wem winkt heute ein Kind? | Wen winkt heute ein Kind?
-8 | Drinnen wartet die freche Ziege. | die freche Ziege | Wer wartet drinnen? | Wen wartet drinnen?
+8 | Drinnen schläft die freche Ziege. | die freche Ziege | Wer schläft drinnen? | Wen schläft drinnen?
 9 | Der Esel trägt Brote. | Brote | Was trägt der Esel? | Wem trägt der Esel?
 10 | Wegen eines Windes winkt der Opa dem Lehrer. | dem Lehrer | Wem winkt wegen eines Windes der Opa? | Wen winkt wegen eines Windes der Opa?
-11 | Manchmal träumt der laute Hamster. | der laute Hamster | Wer träumt manchmal? | Wen träumt manchmal?
+11 | Manchmal schwimmt der laute Hamster. | der laute Hamster | Wer schwimmt manchmal? | Wen schwimmt manchmal?
 12 | Der kleine Onkel schenkt dem Mädchen ein warmes Brot. | ein warmes Brot | Was schenkt der kleine Onkel dem Mädchen? | Wem schenkt der kleine Onkel dem Mädchen?
 13 | Manchmal gibt der Ball dem Pferd einen weichen Rucksack. | einen weichen Rucksack | Was gibt manchmal der Ball dem Pferd? | Wem gibt manchmal der Ball dem Pferd?
 14 | Ein starker Opa gießt eine Blume. | eine Blume | Was gießt ein starker Opa? | Wem gießt ein starker Opa?
@@ -228,7 +228,7 @@ Nr. | Satz | Karte | Lösung | F4
 28 | Trotz des Lärms putzt der leise Hund eine Badewanne. | der leise Hund | Wer putzt trotz des Lärms eine Badewanne? | Wen putzt trotz des Lärms eine Badewanne?
 29 | Wegen der Wolke zeigt ein Onkel einem Freund den Affen. | einem Freund | Wem zeigt wegen der Wolke ein Onkel den Affen? | Wen zeigt wegen der Wolke ein Onkel den Affen?
 30 | Eine Lehrerin schenkt den Freunden den großen Schuh. | den Freunden | Wem schenkt eine Lehrerin den großen Schuh? | Wen schenkt eine Lehrerin den großen Schuh?
-31 | Heute zeigt der Onkel den Nachbarn einen Ball. | einen Ball | Was zeigt heute der Onkel den Nachbarn? | Wem zeigt heute der Onkel den Nachbarn?
+31 | Immer schenkt die Oma dem Nachbarn einen Kuchen des Bruders. | einen Kuchen des Bruders | Was schenkt immer die Oma dem Nachbarn? | Wem schenkt immer die Oma dem Nachbarn?
 32 | Bald bringt das Kind dem Baby den langen Schuh. | den langen Schuh | Was bringt bald das Kind dem Baby? | Wem bringt bald das Kind dem Baby?
 33 | Der alte Nachbar schickt einem Bruder eine leise Tasse. | eine leise Tasse | Was schickt der alte Nachbar einem Bruder? | Wem schickt der alte Nachbar einem Bruder?
 34 | Das starke Kind wäscht einen Rucksack. | einen Rucksack | Was wäscht das starke Kind? | Wem wäscht das starke Kind?
@@ -238,15 +238,15 @@ Nr. | Satz | Karte | Lösung | F4
 38 | Trotz des Gewitters trägt ein müder Freund eine Möhre. | eine Möhre | Was trägt trotz des Gewitters ein müder Freund? | Wem trägt trotz des Gewitters ein müder Freund?
 39 | Hier gehört das saubere Bild einem Kind. | einem Kind | Wem gehört hier das saubere Bild? | Wen gehört hier das saubere Bild?
 40 | Während eines Spieles sucht ein junger Elefant Igel. | Igel | Wen sucht während eines Spieles ein junger Elefant? | Wem sucht während eines Spieles ein junger Elefant?
-41 | Der leise Elefant bringt dem Lehrer den Hut des Igels. | den Hut des Igels | Was bringt der leise Elefant dem Lehrer? | Wem bringt der leise Elefant dem Lehrer?
-42 | Manchmal träumt das Mädchen. | das Mädchen | Wer träumt manchmal? | Wen träumt manchmal?
+41 | Der Lehrer gießt Blumen. | Blumen | Was gießt der Lehrer? | Wem gießt der Lehrer?
+42 | Manchmal schwimmt das Mädchen. | das Mädchen | Wer schwimmt manchmal? | Wen schwimmt manchmal?
 43 | Ein Hamster findet einen Bruder. | einen Bruder | Wen findet ein Hamster? | Wem findet ein Hamster?
 44 | Wegen des Lärms trägt die Nachbarin den Schuh. | die Nachbarin | Wer trägt wegen des Lärms den Schuh? | Wen trägt wegen des Lärms den Schuh?
 45 | Hier malt ein Buch den Hut des Hamsters. | den Hut des Hamsters | Was malt hier ein Buch? | Wem malt hier ein Buch?
 46 | Trotz des Windes zeigt der Opa einem Lehrer den Pinguin. | einem Lehrer | Wem zeigt trotz des Windes der Opa den Pinguin? | Wen zeigt trotz des Windes der Opa den Pinguin?
 47 | Während einer Woche leiht der Bruder einem Onkel einen Hut. | einen Hut | Was leiht während einer Woche der Bruder einem Onkel? | Wem leiht während einer Woche der Bruder einem Onkel?
 48 | Der hohe Baum dankt einem Mädchen. | einem Mädchen | Wem dankt der hohe Baum? | Wen dankt der hohe Baum?
-49 | Während des Sommers lächelt die Nachbarin. | die Nachbarin | Wer lächelt während des Sommers? | Wen lächelt während des Sommers?
+49 | Während des Sommers tanzt die Nachbarin. | die Nachbarin | Wer tanzt während des Sommers? | Wen tanzt während des Sommers?
 50 | Oft putzt der Pinguin ein buntes Bild. | ein buntes Bild | Was putzt oft der Pinguin? | Wem putzt oft der Pinguin?
 51 | Trotz des Regens fängt der Opa einen sauberen Toaster. | einen sauberen Toaster | Was fängt trotz des Regens der Opa? | Wem fängt trotz des Regens der Opa?
 52 | Während des Abends zeigt ein lustiges Baby den Lehrerinnen den frechen Löwen. | den frechen Löwen | Wen zeigt während des Abends ein lustiges Baby den Lehrerinnen? | Wem zeigt während des Abends ein lustiges Baby den Lehrerinnen?
@@ -258,7 +258,7 @@ Nr. | Satz | Karte | Lösung | F4
 58 | Trotz einer Wolke sieht ein Igel einen Hund. | einen Hund | Wen sieht trotz einer Wolke ein Igel? | Wem sieht trotz einer Wolke ein Igel?
 59 | Ein kluger Elefant holt ein Buch des Affen. | ein Buch des Affen | Was holt ein kluger Elefant? | Wem holt ein kluger Elefant?
 60 | Ein Lehrer baut einen Tisch. | einen Tisch | Was baut ein Lehrer? | Wem baut ein Lehrer?
-61 | Ein Lehrer kocht die Bananen des Bruders. | die Bananen des Bruders | Was kocht ein Lehrer? | Wem kocht ein Lehrer?
+61 | Ein Lehrer kocht die Bananen. | die Bananen | Was kocht ein Lehrer? | Wem kocht ein Lehrer?
 62 | Trotz des Schnees repariert der Affe Mützen. | Mützen | Was repariert trotz des Schnees der Affe? | Wem repariert trotz des Schnees der Affe?
 63 | Oft winkt der Opa den Fröschen. | der Opa | Wer winkt oft den Fröschen? | Wen winkt oft den Fröschen?
 64 | Eine Tante schenkt einem Kind einen kleinen Kuchen. | eine Tante | Wer schenkt einem Kind einen kleinen Kuchen? | Wen schenkt einem Kind einen kleinen Kuchen?
