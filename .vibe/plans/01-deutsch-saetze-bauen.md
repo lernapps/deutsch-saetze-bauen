@@ -20,7 +20,9 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Kinder bauen generierte Sätze mit Karten um einen festen Pfosten (das gebeugte Verb) und finden so Satzglieder mit den
+grammatischen Proben. Sie lernen Satzarten, Subjekt und Prädikat, Objekte und Adverbiale, Haupt- und Nebensatz,
+Attribute und Relativsätze zu bestimmen und selbst zu bauen.
 
 ## Key decisions
 
