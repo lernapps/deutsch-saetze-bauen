@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Hauptsatz und Nebensatz
+summary: |
+  Zwei Pfosten, zwei Sätze. Steht der Pfosten an zweiter Stelle, ist es ein Hauptsatz. Steht er am Ende, ist es ein
+  Nebensatz. Aus zwei Teilsätzen baust du Satzreihen und Satzgefüge.
+pages: [wiederholung, pfosten-zaehlen, satzreihe-satzgefuege, verbinden, nebensatz-umstellen]

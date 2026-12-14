@@ -619,3 +619,24 @@
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
     - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel], vielleicht: 0.5 }
+# Kapitel 5 (Haupt- und Nebensatz, Satzreihe und Satzgefüge): zwei kurze Teilsätze.
+- id: teil-kurz
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+- id: satzreihe
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: nebenordnend, teile: [teil-kurz, teil-kurz] }
+  glieder: []
+- id: satzgefuege
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [teil-kurz, teil-kurz] }
+  glieder: []

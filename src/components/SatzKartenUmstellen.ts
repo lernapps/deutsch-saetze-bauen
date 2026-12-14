@@ -4,7 +4,11 @@
 // Aufgabe: der Satz als Wörter (einheit „wort“) oder Karten, dazu ein Ziel. Das Kind holt das Ziel vor den Pfosten.
 // check (Kern von K-04): Vor dem Pfosten steht genau ein Satzglied, und zwar das mit dem Ziel; keine Karte ist
 // zerrissen. Die Reihenfolge der übrigen Karten prüft check nicht.
+import type { Satz } from "./Satzbaukasten.ts";
+import { istSatzgefuege } from "./SatzbaukastenNebensatz.ts";
+import { gefuege, nomAkkIrgendwo } from "./SatzKartenTeilsaetze.ts";
 import {
+  type Einheit,
   einheitenAus,
   endeVon,
   type Grundaufgabe,
@@ -29,7 +33,68 @@ export interface Aufgabe extends Grundaufgabe {
 /** Die Reihenfolge der Einheiten (ihre Indizes). */
 export type Antwort = number[];
 
-export function generate(seed: number, d: Props): Aufgabe {
+/**
+ * Satzgefüge als Karten des Hauptsatzes, der Nebensatz ist eine einzige Karte (mit dem Orchestrator entschieden
+ * 2026-12-13): So bleibt der Kern-check („genau eine Karte vor dem Pfosten“) auch für den Nebensatz gültig.
+ */
+function mitNebensatzKarte(satz: Satz): Pick<Grundaufgabe, "einheiten" | "karten" | "pfosten"> {
+  const g = gefuege(satz, "karte");
+  const einheiten: Einheit[] = [];
+  const karten: Grundaufgabe["karten"] = [];
+  let pfosten = -1;
+  let nebenKarte = -1;
+  g.karten.forEach((k) => {
+    const e = g.einheiten[k.einheiten[0] ?? -1];
+    if (!e) return;
+    const text = e.text.replace(/,$/, "");
+    if (k.teilsatz === 0) {
+      if (k.einheiten.includes(g.pfosten)) pfosten = einheiten.length;
+      karten.push({ einheiten: [einheiten.length], rolle: k.rolle, pflicht: k.pflicht });
+      einheiten.push({ ...e, text, gross: text.charAt(0).toUpperCase() + text.slice(1), karte: karten.length - 1 });
+    } else if (nebenKarte < 0) {
+      nebenKarte = einheiten.length;
+      karten.push({ einheiten: [einheiten.length], rolle: "nebensatz", pflicht: false });
+      einheiten.push({
+        ...e,
+        text,
+        gross: text.charAt(0).toUpperCase() + text.slice(1),
+        karte: karten.length - 1,
+        wortart: "nebensatz",
+      });
+    } else {
+      const n = einheiten[nebenKarte] as Einheit;
+      n.text = `${n.text} ${text}`;
+      n.gross = n.text.charAt(0).toUpperCase() + n.text.slice(1);
+    }
+  });
+  return { einheiten, karten, pfosten };
+}
+
+export interface UmstellenProps extends Props {
+  /** karte: Satzgefüge, der Nebensatz ist eine Karte des Hauptsatzes. */
+  nebensatz?: string | undefined;
+}
+
+export function generate(seed: number, d: UmstellenProps): Aufgabe {
+  if (d.nebensatz === "karte") {
+    const satz = satzDerAufgabe(seed, d, (s) => istSatzgefuege(s) && !nomAkkIrgendwo(s) && !genDatMehrdeutig(s));
+    const g = mitNebensatzKarte(satz);
+    const ziel = g.karten.findIndex((k) => k.rolle === "nebensatz");
+    const auftrag = t(d, "sk.auftrag.umstellen.nebensatz", {
+      ziel: g.einheiten[g.karten[ziel]?.einheiten[0] ?? -1]?.text ?? "",
+      pfosten: g.einheiten[g.pfosten]?.text ?? "",
+    });
+    return {
+      modus: "umstellen",
+      einheit: "karte",
+      ...g,
+      ende: ".",
+      auftrag,
+      absurd: satz.absurd,
+      ziel: g.karten[ziel]?.einheiten[0] ?? 0,
+      zielKarte: ziel,
+    };
+  }
   const einheit = d.einheit === "wort" ? "wort" : "karte";
   const satz = satzDerAufgabe(seed, d, (s) => {
     const k = s.teilsaetze[0]?.karten.length ?? 0;

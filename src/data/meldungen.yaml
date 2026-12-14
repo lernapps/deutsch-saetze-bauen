@@ -469,6 +469,74 @@
   text: "„{karte}“: Frag mit dem Pfosten „{pfosten}“ nach der Karte. Welche Frage passt?"
 - id: sk.unanswered.rolle
   text: Wähl zuerst eine Karte und gib ihr eine Rolle.
+- id: sk.art.einfach
+  text: Einfacher Satz
+- id: sk.art.satzreihe
+  text: Satzreihe
+- id: sk.art.satzgefuege
+  text: Satzgefüge
+- id: sk.verbindungen
+  text: Was für ein Satz ist es?
+- id: sk.auftrag.satzart.verbindung
+  text: Einfacher Satz, Satzreihe oder Satzgefüge? Zähl die Pfosten und schau, wo sie stehen.
+- id: sk.satzart.verbindung
+  text: >-
+    Zähl die Pfosten: Ein Pfosten heißt ein Satz, zwei Pfosten heißen zwei Teilsätze. Steht einer der Pfosten am Ende
+    seines Teilsatzes? Dann ist dieser Teil ein Nebensatz.
+- id: sk.auftrag.pfosten
+  text: Tipp jedes gebeugte Verb an. Wie viele Pfosten hat der Satz?
+- id: sk.hilfe.pfosten
+  text: Tipp ein Wort an, um es als Pfosten zu wählen. Noch einmal tippen nimmt die Wahl zurück.
+- id: sk.pfosten.kein-verb
+  text: >-
+    Mach die Konjugationsprobe mit „{woerter}“: Lässt sich das Wort mit „ich“, „du“, „wir“ verändern, und passt es zum
+    Subjekt seines Teilsatzes?
+- id: sk.pfosten.fehlt
+  text: >-
+    Es fehlt noch ein Pfosten. Hat der Satz zwei Teile? Schau auch ans Ende eines Teils, hinter Wörter wie „weil“ oder
+    „dass“.
+- id: sk.unanswered.pfosten
+  text: Tipp zuerst ein Wort an.
+- id: sk.auftrag.bauen.satzreihe
+  text: Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen.
+- id: sk.auftrag.bauen.satzgefuege
+  text: Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz.
+- id: sk.auftrag.bauen.relativ
+  text: Bau aus den Karten einen Satz mit einem Relativsatz.
+- id: sk.hilfe.bauen
+  text: >-
+    Tipp die Karten nacheinander an. Sie kommen in die Reihe darunter. Mit ◀ und ▶ verschiebst du eine Karte. Tippst du
+    eine Karte in der Reihe an, geht sie zurück.
+- id: sk.vorrat
+  text: Karten
+- id: sk.reihe
+  text: Dein Satz
+- id: sk.zuruecklegen
+  text: antippen legt die Karte zurück
+- id: sk.bauen.getrennt
+  text: Ein Teilsatz ist auseinandergerissen. Die Karten eines Teilsatzes stehen zusammen.
+- id: sk.bauen.reihenfolge
+  text: Lies deinen Satz laut. Sagt er noch dasselbe? Welcher Hauptsatz kommt zuerst?
+- id: sk.bauen.konjunktion
+  text: Wo steht das Verbindungswort? Es verbindet die beiden Hauptsätze und steht zwischen ihnen.
+- id: sk.bauen.hauptsatz
+  text: >-
+    Schau dir den Hauptsatz an: Wie viele Karten stehen vor seinem Pfosten? Steht der Nebensatz vorn, nimmt er den
+    Platz vor dem Pfosten ein.
+- id: sk.bauen.hauptsatz-reihe
+  text: >-
+    Schau dir beide Hauptsätze an: Wie viele Karten stehen vor ihrem Pfosten? Das Verbindungswort zwischen ihnen zählt
+    nicht mit.
+- id: sk.bauen.einleitung
+  text: Womit beginnt ein Nebensatz? Schau, welche Karte das Verbindungswort ist.
+- id: sk.bauen.nebensatz
+  text: Wo steht der Pfosten im Nebensatz? Im Nebensatz wandert er an eine andere Stelle als im Hauptsatz.
+- id: sk.bauen.relativ-stelle
+  text: Der Relativsatz beschreibt ein Nomen. Steht er direkt hinter dem Nomen, das er beschreibt?
+- id: sk.unanswered.bauen
+  text: Leg zuerst alle Karten in die Reihe.
+- id: sk.auftrag.umstellen.nebensatz
+  text: Stell den Nebensatz „{ziel}“ an den Anfang. Wo steht dann der Pfosten „{pfosten}“?
 - id: sk.unanswered.umstellen
   text: Wähl zuerst ein Wort oder eine Karte und leg sie an eine neue Stelle.
 - id: sk.unanswered.schneiden

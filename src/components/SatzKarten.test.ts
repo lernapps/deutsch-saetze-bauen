@@ -15,6 +15,7 @@ import { check, describe, generate, type Props, reason, show, solution, unanswer
 import { nomAkkMehrdeutig } from "./SatzKartenKern.ts";
 import { satzFuer } from "./Wortarten.ts";
 import type { Aufgabe as Umstellen } from "./SatzKartenUmstellen.ts";
+import type { Aufgabe as Bauen } from "./SatzKartenBauen.ts";
 import type { Aufgabe as Ersetzen } from "./SatzKartenErsetzen.ts";
 import type { Aufgabe as Erweitern } from "./SatzKartenErweitern.ts";
 import type { Aufgabe as Rolle } from "./SatzKartenRolle.ts";
@@ -83,13 +84,17 @@ const FAELLE: Props[] = [
     plaene: ["rollen-genitiv"],
   },
   { ...basis, modus: "ersetzen", ersatz: "fragewort", plaene: ["rollen-genitiv"] },
+  { ...basis, modus: "pfosten", plaene: ["satzreihe", "satzgefuege", "rollen-objekte"] },
+  { ...basis, modus: "satzart", variante: "verbindung", plaene: ["satzreihe", "satzgefuege", "rollen-objekte"] },
+  { ...basis, modus: "bauen", plaene: ["satzreihe", "satzgefuege"] },
+  { ...basis, modus: "umstellen", nebensatz: "karte", plaene: ["satzgefuege"] },
 ];
 
 test.each(
   FAELLE.map(
     (p) =>
       [
-        `${p.modus} ${p.einheit ?? p.ersatz ?? p.variante ?? p.mehrteilig ?? p.angabe ?? p.plaene.join("+")}`,
+        `${p.modus} ${p.einheit ?? p.ersatz ?? p.variante ?? p.mehrteilig ?? p.angabe ?? p.nebensatz ?? p.plaene.join("+")}`,
         p,
       ] as const,
   ),
@@ -252,4 +257,20 @@ test("rolle mehrteilig: der Rest des Prädikats steht am Ende und ist Prädikat"
     }
   }
   expect(mehr).toBeGreaterThan(150);
+});
+
+test("bauen: im Satzgefüge darf der Nebensatz auch vorn stehen, im Nebensatz steht der Pfosten am Ende", () => {
+  const props = FAELLE.find((p) => p.modus === "bauen") as Props;
+  let vorn = 0;
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, props) as Bauen;
+    if (task.verbindung !== "satzgefuege") continue;
+    const haupt = task.loesung.filter((k) => task.karten[k]?.teilsatz === 0);
+    const neben = task.loesung.filter((k) => task.karten[k]?.teilsatz === 1);
+    const p = haupt.find((k) => task.karten[k]?.einheiten.some((e) => task.pfostenAlle.includes(e))) as number;
+    const rest = haupt.filter((k) => k !== p);
+    expect(check(task, [...neben, p, ...rest])).toBe(true);
+    vorn++;
+  }
+  expect(vorn).toBeGreaterThan(50);
 });

@@ -22,9 +22,10 @@ import {
   wahlFuer,
 } from "./SatzKartenKern.ts";
 import { lexikon, mische } from "./Wortarten.ts";
+import { gefuege, nomAkkIrgendwo, verbindungVon } from "./SatzKartenTeilsaetze.ts";
 
 export interface SatzartProps extends Props {
-  /** erkennen (Standard) oder umbauen. */
+  /** erkennen (Standard), umbauen oder verbindung (einfacher Satz, Satzreihe, Satzgefüge). */
   variante?: string | undefined;
   /** Die Satzarten zur Wahl (aussage, entscheidungsfrage, ergaenzungsfrage, aufforderung). */
   arten?: string[] | undefined;
@@ -32,13 +33,15 @@ export interface SatzartProps extends Props {
 
 export interface Aufgabe extends Grundaufgabe {
   modus: "satzart";
-  variante: "erkennen" | "umbauen";
+  variante: "erkennen" | "umbauen" | "verbindung";
   /** erkennen: die Satzarten zur Wahl; umbauen: die Fassungen zur Wahl (Text). */
   optionen: string[];
   /** Index der richtigen Option. */
   richtig: number;
-  /** Die Satzart des gezeigten Satzes (erkennen) oder die Ziel-Satzart (umbauen). */
-  art: Satzart;
+  /** Die Satzart des gezeigten Satzes (erkennen), die Ziel-Satzart (umbauen) oder die Verbindung. */
+  art: string;
+  /** Die Pfosten aller Teilsätze (verbindung). */
+  pfostenAlle?: number[];
   /** Wo der Pfosten steht: 1 (vorn), 2 (an zweiter Stelle). */
   pfostenStelle: number;
 }
@@ -66,7 +69,26 @@ function grundsatz(seed: number, d: SatzartProps, arten: Satzart[], mindestens =
   );
 }
 
+const VERBINDUNGEN = ["einfach", "satzreihe", "satzgefuege"];
+
 export function generate(seed: number, d: SatzartProps): Aufgabe {
+  if (d.variante === "verbindung") {
+    const satz = satzDerAufgabe(seed, d, (s) => !nomAkkIrgendwo(s) && !genDatMehrdeutig(s));
+    const g = gefuege(satz, "karte");
+    const art = verbindungVon(satz);
+    return {
+      modus: "satzart",
+      variante: "verbindung",
+      einheit: "karte",
+      ...g,
+      auftrag: t(d, "sk.auftrag.satzart.verbindung"),
+      absurd: satz.absurd,
+      optionen: VERBINDUNGEN,
+      richtig: VERBINDUNGEN.indexOf(art),
+      art,
+      pfostenStelle: 0,
+    };
+  }
   const variante = d.variante === "umbauen" ? "umbauen" : "erkennen";
   const lex = lexikon(d);
   const z = wahlFuer(seed);
@@ -145,6 +167,7 @@ export const wrong = (task: Aufgabe): Antwort => [(task.richtig + 1) % task.opti
 export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): string | undefined {
   if (!gueltig(task, answer) || check(task, answer)) return undefined;
   const pfosten = task.einheiten[task.pfosten]?.text ?? "";
+  if (task.variante === "verbindung") return t(d, "sk.satzart.verbindung");
   if (task.variante === "erkennen") {
     const id = task.pfostenStelle === 1 ? "sk.satzart.vorn" : "sk.satzart.zweit";
     return t(d, id, { pfosten });
@@ -153,6 +176,14 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): st
 }
 
 export function describe(task: Aufgabe, d: Props): { task: string; solution: string } {
+  if (task.variante === "verbindung") {
+    const namen = task.optionen.map((o) => t(d, `sk.art.${o}`));
+    const p = (task.pfostenAlle ?? []).map((i) => `„${task.einheiten[i]?.text.replace(",", "")}“`);
+    return {
+      task: `${task.auftrag}\n\nDie Karten: ${task.karten.map((_, i) => karteText(task, i)).join(" | ")}${task.ende}\n\nZur Wahl: ${namen.join(" · ")}`,
+      solution: `${namen[task.richtig] ?? ""}. Pfosten: ${p.join(", ")}.`,
+    };
+  }
   if (task.variante === "erkennen") {
     const namen = task.optionen.map((o) => t(d, `sk.art.${o}`));
     return {
@@ -170,24 +201,28 @@ export function describe(task: Aufgabe, d: Props): { task: string; solution: str
 }
 
 export const show = (answer: Antwort, task: Aufgabe, d: Props) =>
-  task.variante === "erkennen"
+  task.variante !== "umbauen"
     ? t(d, `sk.art.${task.optionen[answer[0] ?? -1] ?? ""}`)
     : (task.optionen[answer[0] ?? -1] ?? "");
 
 export const template = (d: SatzartProps) =>
-  d.variante === "umbauen"
-    ? `Satz: „{Satz}“. {Auftrag}`
-    : `Die Karten: {Karten}. ${t(d, "sk.auftrag.satzart.erkennen")}`;
+  d.variante === "verbindung"
+    ? `Die Karten: {Karten}. ${t(d, "sk.auftrag.satzart.verbindung")}`
+    : d.variante === "umbauen"
+      ? `Satz: „{Satz}“. {Auftrag}`
+      : `Die Karten: {Karten}. ${t(d, "sk.auftrag.satzart.erkennen")}`;
 export const params = (task: Aufgabe) =>
-  task.variante === "umbauen"
-    ? {
-        Satz: satzText(
-          task,
-          task.einheiten.map((_, i) => i),
-        ),
-        Auftrag: task.auftrag,
-      }
-    : { Karten: satzMitGrenzen(task) };
+  task.variante === "verbindung"
+    ? { Karten: task.karten.map((_, i) => karteText(task, i)).join(" | ") }
+    : task.variante === "umbauen"
+      ? {
+          Satz: satzText(
+            task,
+            task.einheiten.map((_, i) => i),
+          ),
+          Auftrag: task.auftrag,
+        }
+      : { Karten: satzMitGrenzen(task) };
 /** Je Fehler aus `about.mistakes`: Satzart nach dem Sinn oder Satzzeichen (6). */
 export function mistakes(task: Aufgabe): (Antwort | undefined)[] {
   const m: (Antwort | undefined)[] = [];

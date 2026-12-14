@@ -168,9 +168,12 @@ export function einheitenAus(
 
 /** Der Satz in einer Reihenfolge der Einheiten, mit großem Anfang und Satzzeichen. */
 export function satzText(a: Pick<Grundaufgabe, "einheiten" | "ende">, reihenfolge: number[]): string {
+  const neben = (i: number) => a.einheiten[reihenfolge[i] ?? -1]?.wortart === "nebensatz";
   const teile = reihenfolge.map((id, i) => {
     const e = a.einheiten[id];
-    return e ? (i === 0 ? e.gross : e.text) : "";
+    const text = e ? (i === 0 ? e.gross : e.text) : "";
+    // Ein Nebensatz als Karte steht zwischen Kommas (nur bei einheit „karte“ mit Nebensatz-Karte).
+    return text + (i < reihenfolge.length - 1 && (neben(i) || neben(i + 1)) ? "," : "");
   });
   return teile.join(" ") + a.ende;
 }

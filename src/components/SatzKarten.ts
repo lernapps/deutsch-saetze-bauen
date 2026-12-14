@@ -6,7 +6,9 @@
 // baut generate aus dem Seed, weil ein YAML-Block keinen gebauten Satz übergeben kann.
 import { t } from "./SatzKartenKern.ts";
 import * as ersetzen from "./SatzKartenErsetzen.ts";
+import * as bauen from "./SatzKartenBauen.ts";
 import * as erweitern from "./SatzKartenErweitern.ts";
+import * as pfosten from "./SatzKartenPfosten.ts";
 import * as rolle from "./SatzKartenRolle.ts";
 import * as satzart from "./SatzKartenSatzart.ts";
 import * as schneiden from "./SatzKartenSchneiden.ts";
@@ -27,6 +29,8 @@ export interface Props extends KernProps {
   mehrteilig?: string | undefined;
   /** rolle: eine freie Angabe dazu (zeit-akk, art, beide). */
   angabe?: string | undefined;
+  /** umstellen: karte (der Nebensatz eines Satzgefüges ist eine Karte des Hauptsatzes). */
+  nebensatz?: string | undefined;
 }
 export type Task =
   | umstellen.Aufgabe
@@ -35,7 +39,9 @@ export type Task =
   | weglassen.Aufgabe
   | erweitern.Aufgabe
   | satzart.Aufgabe
-  | rolle.Aufgabe;
+  | rolle.Aufgabe
+  | pfosten.Aufgabe
+  | bauen.Aufgabe;
 export type Answer = number[];
 
 interface Modus {
@@ -59,6 +65,8 @@ const MODI: Record<string, Modus> = {
   erweitern: erweitern as unknown as Modus,
   satzart: satzart as unknown as Modus,
   rolle: rolle as unknown as Modus,
+  pfosten: pfosten as unknown as Modus,
+  bauen: bauen as unknown as Modus,
 };
 
 function modus(name: string): Modus {
@@ -100,5 +108,7 @@ export const about = {
     "Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.",
     "Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.",
     "Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.",
+    "Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.",
+    "Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.",
   ],
 };

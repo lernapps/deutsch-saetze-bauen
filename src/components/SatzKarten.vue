@@ -10,6 +10,7 @@ import { satzText } from "./SatzKartenKern.ts";
 import { mitAngebot } from "./SatzKartenErsetzen.ts";
 import { mitNeu } from "./SatzKartenErweitern.ts";
 import { ohne } from "./SatzKartenWeglassen.ts";
+import { satzAus } from "./SatzKartenBauen.ts";
 
 const props = defineProps<{
   /** Der Modus: umstellen, schneiden. @verbatim */
@@ -28,6 +29,8 @@ const props = defineProps<{
   mehrteilig?: string;
   /** rolle: eine freie Angabe dazu: zeit-akk, art oder beide. @verbatim */
   angabe?: string;
+  /** umstellen: karte (der Nebensatz ist eine Karte des Hauptsatzes). @verbatim */
+  nebensatz?: string;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
@@ -130,6 +133,8 @@ const wahl = ref<number | undefined>(undefined);
 // ---------- rolle: Rolle je Karte, gewählte Karte ----------
 const rollenWahl = ref<number[]>([]);
 const karteGewaehlt = ref(0);
+// ---------- bauen: gelegte Reihe ----------
+const gelegt = ref<number[]>([]);
 const weg = ref<number[]>([]);
 const name = `sk-${Math.round(props.seed)}-${props.modus}`;
 
@@ -140,6 +145,7 @@ function zuruecksetzen(): void {
   wahl.value = undefined;
   weg.value = [];
   rollenWahl.value = task.value.karten.map(() => -1);
+  gelegt.value = [];
   karteGewaehlt.value = 0;
   ansage.value = "";
 }
@@ -152,6 +158,11 @@ watch(task, () => {
 const anzeige = (id: number, pos: number) => {
   const e = task.value.einheiten[id];
   return e ? (pos === 0 ? e.gross : e.text) : "";
+};
+/** Komma hinter der Einheit an `pos`: an der Grenze zu einer Nebensatz-Karte. */
+const kommaNach = (pos: number) => {
+  const neben = (p: number) => task.value.einheiten[reihe.value[p] ?? -1]?.wortart === "nebensatz";
+  return pos < reihe.value.length - 1 && (neben(pos) || neben(pos + 1));
 };
 const stelle = (pos: number) =>
   t(task.value.einheit === "wort" ? "sk.stelle.wort" : "sk.stelle.karte", {
@@ -258,7 +269,29 @@ const karteText = (k: number, klein = false) => {
   const ids = tk.karten[k]?.einheiten ?? [];
   return ids.map((id) => (id === 0 && !klein ? tk.einheiten[id]?.gross : tk.einheiten[id]?.text) ?? "").join(" ");
 };
-const istPfostenKarte = (k: number) => task.value.karten[k]?.einheiten.includes(task.value.pfosten) ?? false;
+const istPfostenKarte = (k: number) => {
+  const tk = task.value;
+  const alle = "pfostenAlle" in tk && tk.pfostenAlle ? tk.pfostenAlle : [tk.pfosten];
+  return tk.karten[k]?.einheiten.some((e) => alle.includes(e)) ?? false;
+};
+function lege2(k: number): void {
+  gelegt.value = gelegt.value.includes(k) ? gelegt.value.filter((x) => x !== k) : [...gelegt.value, k];
+  const tk = task.value;
+  if (tk.modus === "bauen") {
+    ansage.value = t("sk.ansage", { satz: gelegt.value.map((x) => karteText(x, true)).join(" ") });
+    emit("answer", gelegt.value.length === tk.karten.length ? [...gelegt.value] : undefined);
+  }
+}
+function schiebeGelegt(pos: number, r: -1 | 1): void {
+  const neu = [...gelegt.value];
+  const z = pos + r;
+  if (z < 0 || z >= neu.length) return;
+  [neu[pos], neu[z]] = [neu[z] as number, neu[pos] as number];
+  gelegt.value = neu;
+  const tk = task.value;
+  ansage.value = t("sk.ansage", { satz: neu.map((x) => karteText(x, true)).join(" ") });
+  if (tk.modus === "bauen" && neu.length === tk.karten.length) emit("answer", [...neu]);
+}
 
 const grenzeName = (i: number) =>
   t("sk.grenze", { a: task.value.einheiten[i]?.text ?? "", b: task.value.einheiten[i + 1]?.text ?? "" });
@@ -303,6 +336,7 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
           >
             <span v-if="auswahl.includes(id)" aria-hidden="true">➜ </span>{{ anzeige(id, pos) }}
           </button>
+          <span v-if="kommaNach(pos)" class="sk-ende">,</span>
           <span v-if="pos === reihe.length - 1" class="sk-ende">{{ task.ende }}</span>
         </li>
         <li v-if="auswahl.length > 0" class="sk-platz">
@@ -429,11 +463,21 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
         </li>
       </ol>
       <fieldset class="sk-feld">
-        <legend>{{ t(task.variante === "erkennen" ? "sk.satzarten" : "sk.fassungen") }}</legend>
+        <legend>
+          {{
+            t(
+              task.variante === "umbauen"
+                ? "sk.fassungen"
+                : task.variante === "verbindung"
+                  ? "sk.verbindungen"
+                  : "sk.satzarten",
+            )
+          }}
+        </legend>
         <div class="sk-wahl" :class="{ 'sk-wahl-spalte': task.variante === 'umbauen' }">
           <label v-for="(o, i) in task.optionen" :key="o" class="sk-option">
             <input type="radio" :name="name" :checked="wahl === i" @change="waehleAngebot(i)" />
-            <span>{{ task.variante === "erkennen" ? t(`sk.art.${o}`) : o }}</span>
+            <span>{{ task.variante === "umbauen" ? o : t(`sk.art.${o}`) }}</span>
           </label>
         </div>
       </fieldset>
@@ -478,6 +522,71 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
           </button>
         </div>
       </fieldset>
+    </template>
+
+    <template v-else-if="task.modus === 'pfosten'">
+      <p class="sk-hilfe">{{ t("sk.hilfe.pfosten") }}</p>
+      <ul class="sk-reihe" :aria-label="t('sk.liste')">
+        <li v-for="(e, i) in task.einheiten" :key="i" class="sk-platz">
+          <button
+            type="button"
+            class="sk-karte"
+            :class="{ 'sk-gewaehlt': weg.includes(i) }"
+            :aria-pressed="weg.includes(i)"
+            @click="schalteWeg(i)"
+          >
+            <span v-if="weg.includes(i)" aria-hidden="true">➜ </span>{{ i === 0 ? e.gross : e.text }}
+          </button>
+          <span v-if="i === task.einheiten.length - 1" class="sk-ende">{{ task.ende }}</span>
+        </li>
+      </ul>
+    </template>
+
+    <template v-else-if="task.modus === 'bauen'">
+      <p class="sk-hilfe">{{ t("sk.hilfe.bauen") }}</p>
+      <p class="sk-feld-name">{{ t("sk.vorrat") }}</p>
+      <ul class="sk-reihe" :aria-label="t('sk.vorrat')">
+        <li v-for="k in task.vorrat" :key="k" class="sk-platz">
+          <button type="button" class="sk-karte" :disabled="gelegt.includes(k)" @click="lege2(k)">
+            {{ karteText(k, true) }}
+          </button>
+        </li>
+      </ul>
+      <p class="sk-feld-name">{{ t("sk.reihe") }}</p>
+      <ol class="sk-reihe sk-gelegt" :aria-label="t('sk.reihe')">
+        <li v-for="(k, pos) in gelegt" :key="k" class="sk-platz">
+          <button
+            type="button"
+            class="sk-ablage"
+            :aria-label="t('sk.nach-vorn')"
+            :disabled="pos === 0"
+            @click="schiebeGelegt(pos, -1)"
+          >
+            <span aria-hidden="true">◀</span>
+          </button>
+          <button
+            type="button"
+            class="sk-karte"
+            :class="{ 'sk-pfosten': istPfostenKarte(k) }"
+            :aria-label="`${karteText(k, true)}, ${t('sk.stelle.karte', { n: String(pos + 1), m: String(task.karten.length) })}, ${t('sk.zuruecklegen')}`"
+            @click="lege2(k)"
+          >
+            {{
+              pos === 0 ? karteText(k, true).charAt(0).toUpperCase() + karteText(k, true).slice(1) : karteText(k, true)
+            }}
+          </button>
+          <button
+            type="button"
+            class="sk-ablage"
+            :aria-label="t('sk.nach-hinten')"
+            :disabled="pos === gelegt.length - 1"
+            @click="schiebeGelegt(pos, 1)"
+          >
+            <span aria-hidden="true">▶</span>
+          </button>
+        </li>
+      </ol>
+      <p class="sk-vorschau">{{ gelegt.length === task.karten.length ? satzAus(task, gelegt) : "" }}</p>
     </template>
 
     <p class="sk-sr" aria-live="polite">{{ ansage }}</p>
@@ -718,6 +827,21 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 .sk-rollen-knopf[aria-pressed="true"] {
   font-weight: 700;
   outline: 3px solid var(--page-accent);
+}
+.sk-feld-name {
+  font-weight: 700;
+  margin: 0.5rem 0 0;
+}
+.sk-gelegt {
+  min-height: 3rem;
+  border: 2px dashed var(--page-border);
+  border-radius: 0.4rem;
+  padding: 0.4rem;
+}
+.sk-karte:disabled {
+  color: var(--page-muted);
+  border-style: dotted;
+  cursor: default;
 }
 .sk-sr {
   position: absolute;
