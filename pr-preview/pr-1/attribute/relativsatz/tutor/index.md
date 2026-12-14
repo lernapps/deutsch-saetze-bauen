@@ -74,6 +74,8 @@ Der Pfeil zeigt, worauf sich das Relativpronomen bezieht.:
 
 - **Relativsatz**: Ein Nebensatz, der ein Nomen genauer beschreibt. Er beginnt mit einem Relativpronomen und ist ein Attribut.
 
+- **Relativpronomen**: Das erste Wort eines Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt auf das Nomen davor und richtet sich nach ihm.
+
 ### Worauf du achten musst
 
 **Merke: Merke**

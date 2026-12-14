@@ -70,6 +70,8 @@ auf den man mit „ja“ oder „nein“ antwortet, steht der Pfosten ganz vorn.
 
 - **Aussagesatz**: Ein Aussagesatz teilt etwas mit. Der Pfosten steht an zweiter Stelle. Am Ende steht ein Punkt.
 
+- **Entscheidungsfrage**: Eine Frage ohne Fragewort, auf die du mit „ja“ oder „nein“ antwortest. Der Pfosten steht vorn.
+
 **Beispiel: Dieselben Karten, zwei Satzarten**
 
 Die Stelle zählt Karten, nicht Wörter. Der Pfosten ist fett.:

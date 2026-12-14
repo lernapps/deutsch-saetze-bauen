@@ -78,6 +78,8 @@ ordnen sich die anderen Satzglieder.
 
 - **Satzglied**: Ein Satzglied ist ein Wort oder eine Wortgruppe, die du beim Umstellen nur als Ganzes verschieben kannst. Jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen.
 
+- **Karte**: So heißt in dieser App ein Satzglied. Eine Karte kann aus einem Wort oder aus mehreren Wörtern bestehen. Beim Umstellen wandert sie als Ganzes.
+
 **Beispiel: Die Umstellprobe am Satz „Der Bruder leiht dem Opa ein schönes Buch.“**
 
 Drei Fassungen desselben Satzes. Vor dem Pfosten „leiht“ steht immer genau eine Karte.:
