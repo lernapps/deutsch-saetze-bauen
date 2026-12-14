@@ -157,6 +157,42 @@
       "competencies": [
         "satzreihe-und-satzgefuege"
       ]
+    },
+    {
+      "path": "attribute/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/adjektiv-und-steigerung",
+        "deutsch/pronomen"
+      ]
+    },
+    {
+      "path": "attribute/attribute-finden/",
+      "title": "Attribute finden",
+      "competencies": [
+        "attribut"
+      ]
+    },
+    {
+      "path": "attribute/attribute-ergaenzen/",
+      "title": "Nomen mit Attributen erweitern",
+      "competencies": [
+        "attribut"
+      ]
+    },
+    {
+      "path": "attribute/relativsatz/",
+      "title": "Der Relativsatz",
+      "competencies": [
+        "relativsatz"
+      ]
+    },
+    {
+      "path": "attribute/relativsatz-bilden/",
+      "title": "Mit Relativsätzen beschreiben",
+      "competencies": [
+        "relativsatz"
+      ]
     }
   ]
 }

@@ -109,6 +109,7 @@ in einem Satz.
   - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
   - F9: Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.
   - F10: Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.
+  - F11: Ein Attribut für ein eigenes Satzglied gehalten oder übersehen; es wandert immer mit seinem Nomen.
 - Link zu Nummer n: `../?weglassen-objekt-adverbiale=n&via=tutor#weglassen-objekt-adverbiale`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -200,6 +201,7 @@ Nr. | Karten | Lösung | F5 | F6
   - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
   - F9: Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.
   - F10: Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.
+  - F11: Ein Attribut für ein eigenes Satzglied gehalten oder übersehen; es wandert immer mit seinem Nomen.
 - Link zu Nummer n: `../?rolle-grenzfall=n&via=tutor#rolle-grenzfall`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 

@@ -106,6 +106,7 @@ Jetzt sind die Satzglieder länger. Prüf jede Stelle, bei der du unsicher bist,
   - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
   - F9: Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.
   - F10: Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.
+  - F11: Ein Attribut für ein eigenes Satzglied gehalten oder übersehen; es wandert immer mit seinem Nomen.
 - Link zu Nummer n: `../?schneiden-einstieg=n&via=tutor#schneiden-einstieg`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -197,6 +198,7 @@ Nr. | Satz | Pfosten | Lösung | F3
   - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
   - F9: Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.
   - F10: Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.
+  - F11: Ein Attribut für ein eigenes Satzglied gehalten oder übersehen; es wandert immer mit seinem Nomen.
 - Link zu Nummer n: `../?schneiden-lang=n&via=tutor#schneiden-lang`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 

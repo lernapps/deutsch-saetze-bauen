@@ -103,6 +103,7 @@ Prädikat ändert sich mit.
   - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
   - F9: Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.
   - F10: Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.
+  - F11: Ein Attribut für ein eigenes Satzglied gehalten oder übersehen; es wandert immer mit seinem Nomen.
 - Link zu Nummer n: `../?rolle-uebereinstimmung=n&via=tutor#rolle-uebereinstimmung`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -194,6 +195,7 @@ Nr. | Karten | Lösung | F8
   - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
   - F9: Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.
   - F10: Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.
+  - F11: Ein Attribut für ein eigenes Satzglied gehalten oder übersehen; es wandert immer mit seinem Nomen.
 - Link zu Nummer n: `../?rolle-uebereinstimmung-ueben=n&via=tutor#rolle-uebereinstimmung-ueben`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
