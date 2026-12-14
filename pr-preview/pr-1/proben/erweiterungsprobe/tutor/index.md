@@ -108,78 +108,79 @@ Kapitel bekommen die Karten Namen: Subjekt und Prädikat.
   - F5: Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.
   - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
   - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
+  - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
 - Link zu Nummer n: `../?erweitern-einstieg=n&via=tutor#erweitern-einstieg`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
 Nr. | Satz | Neu | Pfosten (verdeckt) | Lösung | F2
 1 | Ein Opa kauft den Omas ein Kissen. | oft | kauft | Ein Opa kauft oft den Omas ein Kissen. | Oft ein Opa kauft den Omas ein Kissen.
-2 | Die Schwester schickt den Brüdern den Schuh. | heute | schickt | Die Schwester schickt heute den Brüdern den Schuh. | Heute die Schwester schickt den Brüdern den Schuh.
-3 | Der Frosch bringt dem Mädchen ein buntes Buch. | heute | bringt | Der Frosch bringt heute dem Mädchen ein buntes Buch. | Heute der Frosch bringt dem Mädchen ein buntes Buch.
-4 | Der Nachbar schickt einem Onkel Zeitungen. | bald | schickt | Der Nachbar schickt bald einem Onkel Zeitungen. | Bald der Nachbar schickt einem Onkel Zeitungen.
+2 | Das Mädchen bringt einem Baby den Kakao. | heute | bringt | Das Mädchen bringt heute einem Baby den Kakao. | Heute das Mädchen bringt einem Baby den Kakao.
+3 | Eine Oma schenkt den Onkeln einen Hut. | heute | schenkt | Eine Oma schenkt heute den Onkeln einen Hut. | Heute eine Oma schenkt den Onkeln einen Hut.
+4 | Der Nachbar schreibt einem Onkel Briefe. | bald | schreibt | Der Nachbar schreibt bald einem Onkel Briefe. | Bald der Nachbar schreibt einem Onkel Briefe.
 5 | Ein grüner Baum leiht den Kindern blaue Bücher. | jetzt | leiht | Ein grüner Baum leiht jetzt den Kindern blaue Bücher. | Jetzt ein grüner Baum leiht den Kindern blaue Bücher.
 6 | Der Nachbar leiht einem Freund eine Lampe. | jetzt | leiht | Der Nachbar leiht jetzt einem Freund eine Lampe. | Jetzt der Nachbar leiht einem Freund eine Lampe.
 7 | Ein Affe bringt einem Bruder die Suppen. | jetzt | bringt | Ein Affe bringt jetzt einem Bruder die Suppen. | Jetzt ein Affe bringt einem Bruder die Suppen.
-8 | Ein Lehrer schickt einem Mädchen den Ball. | heute | schickt | Ein Lehrer schickt heute einem Mädchen den Ball. | Heute ein Lehrer schickt einem Mädchen den Ball.
+8 | Ein Lehrer schreibt einem Mädchen den Brief. | heute | schreibt | Ein Lehrer schreibt heute einem Mädchen den Brief. | Heute ein Lehrer schreibt einem Mädchen den Brief.
 9 | Die Schwester bringt den Lehrern einen Apfel. | heute | bringt | Die Schwester bringt heute den Lehrern einen Apfel. | Heute die Schwester bringt den Lehrern einen Apfel.
-10 | Ein schneller Igel gibt einem Löwen die Äpfel. | morgen | gibt | Ein schneller Igel gibt morgen einem Löwen die Äpfel. | Morgen ein schneller Igel gibt einem Löwen die Äpfel.
-11 | Ein Lehrer schickt dem Nachbarn die Lampe. | oft | schickt | Ein Lehrer schickt oft dem Nachbarn die Lampe. | Oft ein Lehrer schickt dem Nachbarn die Lampe.
-12 | Der Lehrer zeigt den Mädchen ein Buch. | morgen | zeigt | Der Lehrer zeigt morgen den Mädchen ein Buch. | Morgen der Lehrer zeigt den Mädchen ein Buch.
-13 | Der müde Affe bringt den Freunden die guten Hüte. | heute | bringt | Der müde Affe bringt heute den Freunden die guten Hüte. | Heute der müde Affe bringt den Freunden die guten Hüte.
+10 | Eine grüne Nudel schreibt einem Opa einen Brief. | morgen | schreibt | Eine grüne Nudel schreibt morgen einem Opa einen Brief. | Morgen eine grüne Nudel schreibt einem Opa einen Brief.
+11 | Ein Lehrer schreibt dem Nachbarn den Brief. | oft | schreibt | Ein Lehrer schreibt oft dem Nachbarn den Brief. | Oft ein Lehrer schreibt dem Nachbarn den Brief.
+12 | Der Opa bringt den Mädchen einen Rucksack. | morgen | bringt | Der Opa bringt morgen den Mädchen einen Rucksack. | Morgen der Opa bringt den Mädchen einen Rucksack.
+13 | Der leise Nachbar leiht den Freunden die guten Lampen. | heute | leiht | Der leise Nachbar leiht heute den Freunden die guten Lampen. | Heute der leise Nachbar leiht den Freunden die guten Lampen.
 14 | Eine freche Tante gibt den Babys einen Ball. | morgen | gibt | Eine freche Tante gibt morgen den Babys einen Ball. | Morgen eine freche Tante gibt den Babys einen Ball.
-15 | Der Onkel schickt den Opas das Bild. | manchmal | schickt | Der Onkel schickt manchmal den Opas das Bild. | Manchmal der Onkel schickt den Opas das Bild.
-16 | Ein Freund schickt den Mädchen die Hüte. | oft | schickt | Ein Freund schickt oft den Mädchen die Hüte. | Oft ein Freund schickt den Mädchen die Hüte.
-17 | Die Freundin leiht den Onkeln einen Schuh. | oft | leiht | Die Freundin leiht oft den Onkeln einen Schuh. | Oft die Freundin leiht den Onkeln einen Schuh.
-18 | Der große Onkel kauft den Freunden Zeitungen. | manchmal | kauft | Der große Onkel kauft manchmal den Freunden Zeitungen. | Manchmal der große Onkel kauft den Freunden Zeitungen.
+15 | Der Onkel schreibt den Opas die Zeitung. | manchmal | schreibt | Der Onkel schreibt manchmal den Opas die Zeitung. | Manchmal der Onkel schreibt den Opas die Zeitung.
+16 | Ein Kaninchen bringt den Mädchen den Kuchen. | oft | bringt | Ein Kaninchen bringt oft den Mädchen den Kuchen. | Oft ein Kaninchen bringt den Mädchen den Kuchen.
+17 | Die Freundin schickt den Onkeln einen Schuh. | oft | schickt | Die Freundin schickt oft den Onkeln einen Schuh. | Oft die Freundin schickt den Onkeln einen Schuh.
+18 | Ein lustiger Opa zeigt einem Kind ein Buch. | manchmal | zeigt | Ein lustiger Opa zeigt manchmal einem Kind ein Buch. | Manchmal ein lustiger Opa zeigt einem Kind ein Buch.
 19 | Ein Opa kauft einem Mädchen den Toaster. | morgen | kauft | Ein Opa kauft morgen einem Mädchen den Toaster. | Morgen ein Opa kauft einem Mädchen den Toaster.
-20 | Ein junger Opa leiht dem Kind das laute Klavier. | bald | leiht | Ein junger Opa leiht bald dem Kind das laute Klavier. | Bald ein junger Opa leiht dem Kind das laute Klavier.
-21 | Der Freund gibt den Katzen einen warmen Apfel. | jetzt | gibt | Der Freund gibt jetzt den Katzen einen warmen Apfel. | Jetzt der Freund gibt den Katzen einen warmen Apfel.
+20 | Ein junger Opa schickt dem Kind das laute Klavier. | bald | schickt | Ein junger Opa schickt bald dem Kind das laute Klavier. | Bald ein junger Opa schickt dem Kind das laute Klavier.
+21 | Der Freund zeigt den Onkeln einen großen Ball. | jetzt | zeigt | Der Freund zeigt jetzt den Onkeln einen großen Ball. | Jetzt der Freund zeigt den Onkeln einen großen Ball.
 22 | Der Schuh schenkt dem Lehrer den schönen Baum. | oft | schenkt | Der Schuh schenkt oft dem Lehrer den schönen Baum. | Oft der Schuh schenkt dem Lehrer den schönen Baum.
 23 | Ein Onkel schickt einem Nachbarn teure Tassen. | jetzt | schickt | Ein Onkel schickt jetzt einem Nachbarn teure Tassen. | Jetzt ein Onkel schickt einem Nachbarn teure Tassen.
 24 | Ein grünes Bett kauft den Lehrern den Kakao. | bald | kauft | Ein grünes Bett kauft bald den Lehrern den Kakao. | Bald ein grünes Bett kauft den Lehrern den Kakao.
 25 | Die Tante gibt den Giraffen den Rucksack. | bald | gibt | Die Tante gibt bald den Giraffen den Rucksack. | Bald die Tante gibt den Giraffen den Rucksack.
 26 | Ein Nachbar bringt einem Lehrer die Äpfel. | manchmal | bringt | Ein Nachbar bringt manchmal einem Lehrer die Äpfel. | Manchmal ein Nachbar bringt einem Lehrer die Äpfel.
 27 | Ein Onkel schenkt dem Freund den großen Regenschirm. | heute | schenkt | Ein Onkel schenkt heute dem Freund den großen Regenschirm. | Heute ein Onkel schenkt dem Freund den großen Regenschirm.
-28 | Der Bruder schenkt den Babys die lange Zeitung. | morgen | schenkt | Der Bruder schenkt morgen den Babys die lange Zeitung. | Morgen der Bruder schenkt den Babys die lange Zeitung.
-29 | Der Lehrer leiht dem Mädchen einen Schuh. | oft | leiht | Der Lehrer leiht oft dem Mädchen einen Schuh. | Oft der Lehrer leiht dem Mädchen einen Schuh.
-30 | Ein kleines Mädchen schenkt den Freunden einen Baum. | immer | schenkt | Ein kleines Mädchen schenkt immer den Freunden einen Baum. | Immer ein kleines Mädchen schenkt den Freunden einen Baum.
-31 | Der kluge Lehrer zeigt den Nachbarn das leise Klavier. | bald | zeigt | Der kluge Lehrer zeigt bald den Nachbarn das leise Klavier. | Bald der kluge Lehrer zeigt den Nachbarn das leise Klavier.
+28 | Der Bruder gibt den Freundinnen die lange Zeitung. | morgen | gibt | Der Bruder gibt morgen den Freundinnen die lange Zeitung. | Morgen der Bruder gibt den Freundinnen die lange Zeitung.
+29 | Die Nachbarin zeigt einem Kind den Elefanten. | oft | zeigt | Die Nachbarin zeigt oft einem Kind den Elefanten. | Oft die Nachbarin zeigt einem Kind den Elefanten.
+30 | Ein kleines Mädchen gibt den Kindern den Kakao. | immer | gibt | Ein kleines Mädchen gibt immer den Kindern den Kakao. | Immer ein kleines Mädchen gibt den Kindern den Kakao.
+31 | Die kluge Oma bringt den Lehrerinnen den leisen Schuh. | bald | bringt | Die kluge Oma bringt bald den Lehrerinnen den leisen Schuh. | Bald die kluge Oma bringt den Lehrerinnen den leisen Schuh.
 32 | Eine Lehrerin schenkt den Onkeln den Kakao. | jetzt | schenkt | Eine Lehrerin schenkt jetzt den Onkeln den Kakao. | Jetzt eine Lehrerin schenkt den Onkeln den Kakao.
 33 | Der Bruder schickt den Lehrerinnen Klaviere. | heute | schickt | Der Bruder schickt heute den Lehrerinnen Klaviere. | Heute der Bruder schickt den Lehrerinnen Klaviere.
-34 | Die langsame Schwester leiht den Nachbarinnen einen Ball. | bald | leiht | Die langsame Schwester leiht bald den Nachbarinnen einen Ball. | Bald die langsame Schwester leiht den Nachbarinnen einen Ball.
+34 | Die langsame Schwester schickt den Nachbarinnen einen Ball. | bald | schickt | Die langsame Schwester schickt bald den Nachbarinnen einen Ball. | Bald die langsame Schwester schickt den Nachbarinnen einen Ball.
 35 | Ein Bruder kauft den Opas den Kakao. | morgen | kauft | Ein Bruder kauft morgen den Opas den Kakao. | Morgen ein Bruder kauft den Opas den Kakao.
-36 | Ein Onkel kauft den Nachbarn die Klaviere. | bald | kauft | Ein Onkel kauft bald den Nachbarn die Klaviere. | Bald ein Onkel kauft den Nachbarn die Klaviere.
-37 | Ein Freund leiht den Lehrern gelbe Kisten. | jetzt | leiht | Ein Freund leiht jetzt den Lehrern gelbe Kisten. | Jetzt ein Freund leiht den Lehrern gelbe Kisten.
-38 | Eine große Maus bringt den Onkeln einen Ball. | immer | bringt | Eine große Maus bringt immer den Onkeln einen Ball. | Immer eine große Maus bringt den Onkeln einen Ball.
+36 | Die Lehrerin leiht einem Bruder den Rucksack. | bald | leiht | Die Lehrerin leiht bald einem Bruder den Rucksack. | Bald die Lehrerin leiht einem Bruder den Rucksack.
+37 | Ein müder Löwe bringt einem Kind Lampen. | jetzt | bringt | Ein müder Löwe bringt jetzt einem Kind Lampen. | Jetzt ein müder Löwe bringt einem Kind Lampen.
+38 | Ein großer Opa leiht den Onkeln ein Buch. | immer | leiht | Ein großer Opa leiht immer den Onkeln ein Buch. | Immer ein großer Opa leiht den Onkeln ein Buch.
 39 | Ein Bruder gibt einem Freund die Kisten. | heute | gibt | Ein Bruder gibt heute einem Freund die Kisten. | Heute ein Bruder gibt einem Freund die Kisten.
 40 | Der müde Nachbar kauft einem Mädchen die kleinen Nudeln. | bald | kauft | Der müde Nachbar kauft bald einem Mädchen die kleinen Nudeln. | Bald der müde Nachbar kauft einem Mädchen die kleinen Nudeln.
-41 | Ein Baby leiht den Schwestern einen leisen Schuh. | immer | leiht | Ein Baby leiht immer den Schwestern einen leisen Schuh. | Immer ein Baby leiht den Schwestern einen leisen Schuh.
-42 | Ein kleiner Onkel leiht einem Nachbarn die bunten Mützen. | manchmal | leiht | Ein kleiner Onkel leiht manchmal einem Nachbarn die bunten Mützen. | Manchmal ein kleiner Onkel leiht einem Nachbarn die bunten Mützen.
+41 | Ein Baby schickt den Schwestern einen leisen Schuh. | immer | schickt | Ein Baby schickt immer den Schwestern einen leisen Schuh. | Immer ein Baby schickt den Schwestern einen leisen Schuh.
+42 | Ein kleiner Onkel schickt einem Nachbarn die bunten Mützen. | manchmal | schickt | Ein kleiner Onkel schickt manchmal einem Nachbarn die bunten Mützen. | Manchmal ein kleiner Onkel schickt einem Nachbarn die bunten Mützen.
 43 | Ein schneller Lehrer kauft den Kindern gelbe Mützen. | oft | kauft | Ein schneller Lehrer kauft oft den Kindern gelbe Mützen. | Oft ein schneller Lehrer kauft den Kindern gelbe Mützen.
-44 | Eine Tante zeigt einem Onkel einen Schuh. | bald | zeigt | Eine Tante zeigt bald einem Onkel einen Schuh. | Bald eine Tante zeigt einem Onkel einen Schuh.
+44 | Eine starke Oma bringt den Freundinnen einen Regenschirm. | bald | bringt | Eine starke Oma bringt bald den Freundinnen einen Regenschirm. | Bald eine starke Oma bringt den Freundinnen einen Regenschirm.
 45 | Das Baby kauft den Kindern den Kakao. | immer | kauft | Das Baby kauft immer den Kindern den Kakao. | Immer das Baby kauft den Kindern den Kakao.
-46 | Ein Opa schickt den Lehrerinnen weiche Lampen. | immer | schickt | Ein Opa schickt immer den Lehrerinnen weiche Lampen. | Immer ein Opa schickt den Lehrerinnen weiche Lampen.
+46 | Die starke Nachbarin bringt einem Kind den Brief. | immer | bringt | Die starke Nachbarin bringt immer einem Kind den Brief. | Immer die starke Nachbarin bringt einem Kind den Brief.
 47 | Ein Regenschirm kauft den Lehrern ein gutes Brot. | morgen | kauft | Ein Regenschirm kauft morgen den Lehrern ein gutes Brot. | Morgen ein Regenschirm kauft den Lehrern ein gutes Brot.
-48 | Ein Kuchen schickt den Freundinnen einen Schuh. | heute | schickt | Ein Kuchen schickt heute den Freundinnen einen Schuh. | Heute ein Kuchen schickt den Freundinnen einen Schuh.
+48 | Ein Kuchen schreibt den Freundinnen eine Zeitung. | heute | schreibt | Ein Kuchen schreibt heute den Freundinnen eine Zeitung. | Heute ein Kuchen schreibt den Freundinnen eine Zeitung.
 49 | Der leise Hund kauft den Nachbarn die blaue Tasse. | oft | kauft | Der leise Hund kauft oft den Nachbarn die blaue Tasse. | Oft der leise Hund kauft den Nachbarn die blaue Tasse.
 50 | Ein Freund kauft dem Kind das Bild. | bald | kauft | Ein Freund kauft bald dem Kind das Bild. | Bald ein Freund kauft dem Kind das Bild.
-51 | Ein Onkel leiht den Babys Lampen. | bald | leiht | Ein Onkel leiht bald den Babys Lampen. | Bald ein Onkel leiht den Babys Lampen.
-52 | Ein Opa bringt dem Mädchen die Suppe. | jetzt | bringt | Ein Opa bringt jetzt dem Mädchen die Suppe. | Jetzt ein Opa bringt dem Mädchen die Suppe.
-53 | Ein Baby leiht den Lehrern den Regenschirm. | bald | leiht | Ein Baby leiht bald den Lehrern den Regenschirm. | Bald ein Baby leiht den Lehrern den Regenschirm.
-54 | Der Nachbar schickt den Freundinnen die alten Hüte. | immer | schickt | Der Nachbar schickt immer den Freundinnen die alten Hüte. | Immer der Nachbar schickt den Freundinnen die alten Hüte.
-55 | Der Freund schickt dem Nachbarn das Buch. | immer | schickt | Der Freund schickt immer dem Nachbarn das Buch. | Immer der Freund schickt dem Nachbarn das Buch.
-56 | Ein Pinguin bringt einem Bruder den Kakao. | heute | bringt | Ein Pinguin bringt heute einem Bruder den Kakao. | Heute ein Pinguin bringt einem Bruder den Kakao.
+51 | Ein Onkel schickt den Babys Lampen. | bald | schickt | Ein Onkel schickt bald den Babys Lampen. | Bald ein Onkel schickt den Babys Lampen.
+52 | Ein Lehrer leiht dem Mädchen den Schuh. | jetzt | leiht | Ein Lehrer leiht jetzt dem Mädchen den Schuh. | Jetzt ein Lehrer leiht dem Mädchen den Schuh.
+53 | Ein Baby schickt den Lehrern den Regenschirm. | bald | schickt | Ein Baby schickt bald den Lehrern den Regenschirm. | Bald ein Baby schickt den Lehrern den Regenschirm.
+54 | Der Nachbar schreibt den Freundinnen die alten Zeitungen. | immer | schreibt | Der Nachbar schreibt immer den Freundinnen die alten Zeitungen. | Immer der Nachbar schreibt den Freundinnen die alten Zeitungen.
+55 | Ein Nachbar gibt einem Löwen ein kleines Ei. | immer | gibt | Ein Nachbar gibt immer einem Löwen ein kleines Ei. | Immer ein Nachbar gibt einem Löwen ein kleines Ei.
+56 | Der Opa leiht einem Mädchen Gitarren. | heute | leiht | Der Opa leiht heute einem Mädchen Gitarren. | Heute der Opa leiht einem Mädchen Gitarren.
 57 | Ein Mädchen schenkt einem Nachbarn den Apfel. | bald | schenkt | Ein Mädchen schenkt bald einem Nachbarn den Apfel. | Bald ein Mädchen schenkt einem Nachbarn den Apfel.
 58 | Ein frecher Freund schenkt dem Bruder einen Baum. | heute | schenkt | Ein frecher Freund schenkt heute dem Bruder einen Baum. | Heute ein frecher Freund schenkt dem Bruder einen Baum.
 59 | Der Baum kauft den Tanten den großen Ball. | oft | kauft | Der Baum kauft oft den Tanten den großen Ball. | Oft der Baum kauft den Tanten den großen Ball.
-60 | Ein teurer Tisch zeigt dem Baby das Bild. | oft | zeigt | Ein teurer Tisch zeigt oft dem Baby das Bild. | Oft ein teurer Tisch zeigt dem Baby das Bild.
+60 | Der Freund kauft den Onkeln den Kakao. | oft | kauft | Der Freund kauft oft den Onkeln den Kakao. | Oft der Freund kauft den Onkeln den Kakao.
 61 | Der Nachbar kauft dem Baby die Banane. | immer | kauft | Der Nachbar kauft immer dem Baby die Banane. | Immer der Nachbar kauft dem Baby die Banane.
 62 | Ein starker Nachbar gibt einem Pinguin die Lampen. | manchmal | gibt | Ein starker Nachbar gibt manchmal einem Pinguin die Lampen. | Manchmal ein starker Nachbar gibt einem Pinguin die Lampen.
-63 | Der Hamster bringt einem Mädchen die Kuchen. | jetzt | bringt | Der Hamster bringt jetzt einem Mädchen die Kuchen. | Jetzt der Hamster bringt einem Mädchen die Kuchen.
+63 | Der Kuchen kauft den Babys das Buch. | jetzt | kauft | Der Kuchen kauft jetzt den Babys das Buch. | Jetzt der Kuchen kauft den Babys das Buch.
 64 | Der freche Freund schenkt einem Onkel alte Bäume. | morgen | schenkt | Der freche Freund schenkt morgen einem Onkel alte Bäume. | Morgen der freche Freund schenkt einem Onkel alte Bäume.
-65 | Der langsame Opa leiht den Babys den Toaster. | jetzt | leiht | Der langsame Opa leiht jetzt den Babys den Toaster. | Jetzt der langsame Opa leiht den Babys den Toaster.
-66 | Ein Nachbar leiht dem Lehrer einen lauten Regenschirm. | morgen | leiht | Ein Nachbar leiht morgen dem Lehrer einen lauten Regenschirm. | Morgen ein Nachbar leiht dem Lehrer einen lauten Regenschirm.
-67 | Ein Opa bringt den Freundinnen ein Bild. | bald | bringt | Ein Opa bringt bald den Freundinnen ein Bild. | Bald ein Opa bringt den Freundinnen ein Bild.
+65 | Der langsame Opa schickt den Babys den Toaster. | jetzt | schickt | Der langsame Opa schickt jetzt den Babys den Toaster. | Jetzt der langsame Opa schickt den Babys den Toaster.
+66 | Ein Nachbar schickt dem Lehrer einen lauten Regenschirm. | morgen | schickt | Ein Nachbar schickt morgen dem Lehrer einen lauten Regenschirm. | Morgen ein Nachbar schickt dem Lehrer einen lauten Regenschirm.
+67 | Ein Lehrer leiht den Freundinnen eine Tasse. | bald | leiht | Ein Lehrer leiht bald den Freundinnen eine Tasse. | Bald ein Lehrer leiht den Freundinnen eine Tasse.
 ```
 
 ### Aufgabe erweitern-ueben
@@ -196,78 +197,79 @@ Nr. | Satz | Neu | Pfosten (verdeckt) | Lösung | F2
   - F5: Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.
   - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
   - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
+  - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
 - Link zu Nummer n: `../?erweitern-ueben=n&via=tutor#erweitern-ueben`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
 Nr. | Satz | Neu | Pfosten (verdeckt) | Lösung | F2
 1 | Ein Opa kauft den Omas ein Kissen. | oft | kauft | Ein Opa kauft oft den Omas ein Kissen. | Oft ein Opa kauft den Omas ein Kissen.
-2 | Die Schwester schickt den Brüdern den Schuh. | heute | schickt | Die Schwester schickt heute den Brüdern den Schuh. | Heute die Schwester schickt den Brüdern den Schuh.
-3 | Der Frosch bringt dem Mädchen ein buntes Buch. | heute | bringt | Der Frosch bringt heute dem Mädchen ein buntes Buch. | Heute der Frosch bringt dem Mädchen ein buntes Buch.
-4 | Der Nachbar schickt einem Onkel Zeitungen. | bald | schickt | Der Nachbar schickt bald einem Onkel Zeitungen. | Bald der Nachbar schickt einem Onkel Zeitungen.
+2 | Das Mädchen bringt einem Baby den Kakao. | heute | bringt | Das Mädchen bringt heute einem Baby den Kakao. | Heute das Mädchen bringt einem Baby den Kakao.
+3 | Eine Oma schenkt den Onkeln einen Hut. | heute | schenkt | Eine Oma schenkt heute den Onkeln einen Hut. | Heute eine Oma schenkt den Onkeln einen Hut.
+4 | Der Nachbar schreibt einem Onkel Briefe. | bald | schreibt | Der Nachbar schreibt bald einem Onkel Briefe. | Bald der Nachbar schreibt einem Onkel Briefe.
 5 | Ein grüner Baum leiht den Kindern blaue Bücher. | jetzt | leiht | Ein grüner Baum leiht jetzt den Kindern blaue Bücher. | Jetzt ein grüner Baum leiht den Kindern blaue Bücher.
 6 | Der Nachbar leiht einem Freund eine Lampe. | jetzt | leiht | Der Nachbar leiht jetzt einem Freund eine Lampe. | Jetzt der Nachbar leiht einem Freund eine Lampe.
 7 | Ein Affe bringt einem Bruder die Suppen. | jetzt | bringt | Ein Affe bringt jetzt einem Bruder die Suppen. | Jetzt ein Affe bringt einem Bruder die Suppen.
-8 | Ein Lehrer schickt einem Mädchen den Ball. | heute | schickt | Ein Lehrer schickt heute einem Mädchen den Ball. | Heute ein Lehrer schickt einem Mädchen den Ball.
+8 | Ein Lehrer schreibt einem Mädchen den Brief. | heute | schreibt | Ein Lehrer schreibt heute einem Mädchen den Brief. | Heute ein Lehrer schreibt einem Mädchen den Brief.
 9 | Die Schwester bringt den Lehrern einen Apfel. | heute | bringt | Die Schwester bringt heute den Lehrern einen Apfel. | Heute die Schwester bringt den Lehrern einen Apfel.
-10 | Ein schneller Igel gibt einem Löwen die Äpfel. | morgen | gibt | Ein schneller Igel gibt morgen einem Löwen die Äpfel. | Morgen ein schneller Igel gibt einem Löwen die Äpfel.
-11 | Ein Lehrer schickt dem Nachbarn die Lampe. | oft | schickt | Ein Lehrer schickt oft dem Nachbarn die Lampe. | Oft ein Lehrer schickt dem Nachbarn die Lampe.
-12 | Der Lehrer zeigt den Mädchen ein Buch. | morgen | zeigt | Der Lehrer zeigt morgen den Mädchen ein Buch. | Morgen der Lehrer zeigt den Mädchen ein Buch.
-13 | Der müde Affe bringt den Freunden die guten Hüte. | heute | bringt | Der müde Affe bringt heute den Freunden die guten Hüte. | Heute der müde Affe bringt den Freunden die guten Hüte.
+10 | Eine grüne Nudel schreibt einem Opa einen Brief. | morgen | schreibt | Eine grüne Nudel schreibt morgen einem Opa einen Brief. | Morgen eine grüne Nudel schreibt einem Opa einen Brief.
+11 | Ein Lehrer schreibt dem Nachbarn den Brief. | oft | schreibt | Ein Lehrer schreibt oft dem Nachbarn den Brief. | Oft ein Lehrer schreibt dem Nachbarn den Brief.
+12 | Der Opa bringt den Mädchen einen Rucksack. | morgen | bringt | Der Opa bringt morgen den Mädchen einen Rucksack. | Morgen der Opa bringt den Mädchen einen Rucksack.
+13 | Der leise Nachbar leiht den Freunden die guten Lampen. | heute | leiht | Der leise Nachbar leiht heute den Freunden die guten Lampen. | Heute der leise Nachbar leiht den Freunden die guten Lampen.
 14 | Eine freche Tante gibt den Babys einen Ball. | morgen | gibt | Eine freche Tante gibt morgen den Babys einen Ball. | Morgen eine freche Tante gibt den Babys einen Ball.
-15 | Der Onkel schickt den Opas das Bild. | manchmal | schickt | Der Onkel schickt manchmal den Opas das Bild. | Manchmal der Onkel schickt den Opas das Bild.
-16 | Ein Freund schickt den Mädchen die Hüte. | oft | schickt | Ein Freund schickt oft den Mädchen die Hüte. | Oft ein Freund schickt den Mädchen die Hüte.
-17 | Die Freundin leiht den Onkeln einen Schuh. | oft | leiht | Die Freundin leiht oft den Onkeln einen Schuh. | Oft die Freundin leiht den Onkeln einen Schuh.
-18 | Der große Onkel kauft den Freunden Zeitungen. | manchmal | kauft | Der große Onkel kauft manchmal den Freunden Zeitungen. | Manchmal der große Onkel kauft den Freunden Zeitungen.
+15 | Der Onkel schreibt den Opas die Zeitung. | manchmal | schreibt | Der Onkel schreibt manchmal den Opas die Zeitung. | Manchmal der Onkel schreibt den Opas die Zeitung.
+16 | Ein Kaninchen bringt den Mädchen den Kuchen. | oft | bringt | Ein Kaninchen bringt oft den Mädchen den Kuchen. | Oft ein Kaninchen bringt den Mädchen den Kuchen.
+17 | Die Freundin schickt den Onkeln einen Schuh. | oft | schickt | Die Freundin schickt oft den Onkeln einen Schuh. | Oft die Freundin schickt den Onkeln einen Schuh.
+18 | Ein lustiger Opa zeigt einem Kind ein Buch. | manchmal | zeigt | Ein lustiger Opa zeigt manchmal einem Kind ein Buch. | Manchmal ein lustiger Opa zeigt einem Kind ein Buch.
 19 | Ein Opa kauft einem Mädchen den Toaster. | morgen | kauft | Ein Opa kauft morgen einem Mädchen den Toaster. | Morgen ein Opa kauft einem Mädchen den Toaster.
-20 | Ein junger Opa leiht dem Kind das laute Klavier. | bald | leiht | Ein junger Opa leiht bald dem Kind das laute Klavier. | Bald ein junger Opa leiht dem Kind das laute Klavier.
-21 | Der Freund gibt den Katzen einen warmen Apfel. | jetzt | gibt | Der Freund gibt jetzt den Katzen einen warmen Apfel. | Jetzt der Freund gibt den Katzen einen warmen Apfel.
+20 | Ein junger Opa schickt dem Kind das laute Klavier. | bald | schickt | Ein junger Opa schickt bald dem Kind das laute Klavier. | Bald ein junger Opa schickt dem Kind das laute Klavier.
+21 | Der Freund zeigt den Onkeln einen großen Ball. | jetzt | zeigt | Der Freund zeigt jetzt den Onkeln einen großen Ball. | Jetzt der Freund zeigt den Onkeln einen großen Ball.
 22 | Der Schuh schenkt dem Lehrer den schönen Baum. | oft | schenkt | Der Schuh schenkt oft dem Lehrer den schönen Baum. | Oft der Schuh schenkt dem Lehrer den schönen Baum.
 23 | Ein Onkel schickt einem Nachbarn teure Tassen. | jetzt | schickt | Ein Onkel schickt jetzt einem Nachbarn teure Tassen. | Jetzt ein Onkel schickt einem Nachbarn teure Tassen.
 24 | Ein grünes Bett kauft den Lehrern den Kakao. | bald | kauft | Ein grünes Bett kauft bald den Lehrern den Kakao. | Bald ein grünes Bett kauft den Lehrern den Kakao.
 25 | Die Tante gibt den Giraffen den Rucksack. | bald | gibt | Die Tante gibt bald den Giraffen den Rucksack. | Bald die Tante gibt den Giraffen den Rucksack.
 26 | Ein Nachbar bringt einem Lehrer die Äpfel. | manchmal | bringt | Ein Nachbar bringt manchmal einem Lehrer die Äpfel. | Manchmal ein Nachbar bringt einem Lehrer die Äpfel.
 27 | Ein Onkel schenkt dem Freund den großen Regenschirm. | heute | schenkt | Ein Onkel schenkt heute dem Freund den großen Regenschirm. | Heute ein Onkel schenkt dem Freund den großen Regenschirm.
-28 | Der Bruder schenkt den Babys die lange Zeitung. | morgen | schenkt | Der Bruder schenkt morgen den Babys die lange Zeitung. | Morgen der Bruder schenkt den Babys die lange Zeitung.
-29 | Der Lehrer leiht dem Mädchen einen Schuh. | oft | leiht | Der Lehrer leiht oft dem Mädchen einen Schuh. | Oft der Lehrer leiht dem Mädchen einen Schuh.
-30 | Ein kleines Mädchen schenkt den Freunden einen Baum. | immer | schenkt | Ein kleines Mädchen schenkt immer den Freunden einen Baum. | Immer ein kleines Mädchen schenkt den Freunden einen Baum.
-31 | Der kluge Lehrer zeigt den Nachbarn das leise Klavier. | bald | zeigt | Der kluge Lehrer zeigt bald den Nachbarn das leise Klavier. | Bald der kluge Lehrer zeigt den Nachbarn das leise Klavier.
+28 | Der Bruder gibt den Freundinnen die lange Zeitung. | morgen | gibt | Der Bruder gibt morgen den Freundinnen die lange Zeitung. | Morgen der Bruder gibt den Freundinnen die lange Zeitung.
+29 | Die Nachbarin zeigt einem Kind den Elefanten. | oft | zeigt | Die Nachbarin zeigt oft einem Kind den Elefanten. | Oft die Nachbarin zeigt einem Kind den Elefanten.
+30 | Ein kleines Mädchen gibt den Kindern den Kakao. | immer | gibt | Ein kleines Mädchen gibt immer den Kindern den Kakao. | Immer ein kleines Mädchen gibt den Kindern den Kakao.
+31 | Die kluge Oma bringt den Lehrerinnen den leisen Schuh. | bald | bringt | Die kluge Oma bringt bald den Lehrerinnen den leisen Schuh. | Bald die kluge Oma bringt den Lehrerinnen den leisen Schuh.
 32 | Eine Lehrerin schenkt den Onkeln den Kakao. | jetzt | schenkt | Eine Lehrerin schenkt jetzt den Onkeln den Kakao. | Jetzt eine Lehrerin schenkt den Onkeln den Kakao.
 33 | Der Bruder schickt den Lehrerinnen Klaviere. | heute | schickt | Der Bruder schickt heute den Lehrerinnen Klaviere. | Heute der Bruder schickt den Lehrerinnen Klaviere.
-34 | Die langsame Schwester leiht den Nachbarinnen einen Ball. | bald | leiht | Die langsame Schwester leiht bald den Nachbarinnen einen Ball. | Bald die langsame Schwester leiht den Nachbarinnen einen Ball.
+34 | Die langsame Schwester schickt den Nachbarinnen einen Ball. | bald | schickt | Die langsame Schwester schickt bald den Nachbarinnen einen Ball. | Bald die langsame Schwester schickt den Nachbarinnen einen Ball.
 35 | Ein Bruder kauft den Opas den Kakao. | morgen | kauft | Ein Bruder kauft morgen den Opas den Kakao. | Morgen ein Bruder kauft den Opas den Kakao.
-36 | Ein Onkel kauft den Nachbarn die Klaviere. | bald | kauft | Ein Onkel kauft bald den Nachbarn die Klaviere. | Bald ein Onkel kauft den Nachbarn die Klaviere.
-37 | Ein Freund leiht den Lehrern gelbe Kisten. | jetzt | leiht | Ein Freund leiht jetzt den Lehrern gelbe Kisten. | Jetzt ein Freund leiht den Lehrern gelbe Kisten.
-38 | Eine große Maus bringt den Onkeln einen Ball. | immer | bringt | Eine große Maus bringt immer den Onkeln einen Ball. | Immer eine große Maus bringt den Onkeln einen Ball.
+36 | Die Lehrerin leiht einem Bruder den Rucksack. | bald | leiht | Die Lehrerin leiht bald einem Bruder den Rucksack. | Bald die Lehrerin leiht einem Bruder den Rucksack.
+37 | Ein müder Löwe bringt einem Kind Lampen. | jetzt | bringt | Ein müder Löwe bringt jetzt einem Kind Lampen. | Jetzt ein müder Löwe bringt einem Kind Lampen.
+38 | Ein großer Opa leiht den Onkeln ein Buch. | immer | leiht | Ein großer Opa leiht immer den Onkeln ein Buch. | Immer ein großer Opa leiht den Onkeln ein Buch.
 39 | Ein Bruder gibt einem Freund die Kisten. | heute | gibt | Ein Bruder gibt heute einem Freund die Kisten. | Heute ein Bruder gibt einem Freund die Kisten.
 40 | Der müde Nachbar kauft einem Mädchen die kleinen Nudeln. | bald | kauft | Der müde Nachbar kauft bald einem Mädchen die kleinen Nudeln. | Bald der müde Nachbar kauft einem Mädchen die kleinen Nudeln.
-41 | Ein Baby leiht den Schwestern einen leisen Schuh. | immer | leiht | Ein Baby leiht immer den Schwestern einen leisen Schuh. | Immer ein Baby leiht den Schwestern einen leisen Schuh.
-42 | Ein kleiner Onkel leiht einem Nachbarn die bunten Mützen. | manchmal | leiht | Ein kleiner Onkel leiht manchmal einem Nachbarn die bunten Mützen. | Manchmal ein kleiner Onkel leiht einem Nachbarn die bunten Mützen.
+41 | Ein Baby schickt den Schwestern einen leisen Schuh. | immer | schickt | Ein Baby schickt immer den Schwestern einen leisen Schuh. | Immer ein Baby schickt den Schwestern einen leisen Schuh.
+42 | Ein kleiner Onkel schickt einem Nachbarn die bunten Mützen. | manchmal | schickt | Ein kleiner Onkel schickt manchmal einem Nachbarn die bunten Mützen. | Manchmal ein kleiner Onkel schickt einem Nachbarn die bunten Mützen.
 43 | Ein schneller Lehrer kauft den Kindern gelbe Mützen. | oft | kauft | Ein schneller Lehrer kauft oft den Kindern gelbe Mützen. | Oft ein schneller Lehrer kauft den Kindern gelbe Mützen.
-44 | Eine Tante zeigt einem Onkel einen Schuh. | bald | zeigt | Eine Tante zeigt bald einem Onkel einen Schuh. | Bald eine Tante zeigt einem Onkel einen Schuh.
+44 | Eine starke Oma bringt den Freundinnen einen Regenschirm. | bald | bringt | Eine starke Oma bringt bald den Freundinnen einen Regenschirm. | Bald eine starke Oma bringt den Freundinnen einen Regenschirm.
 45 | Das Baby kauft den Kindern den Kakao. | immer | kauft | Das Baby kauft immer den Kindern den Kakao. | Immer das Baby kauft den Kindern den Kakao.
-46 | Ein Opa schickt den Lehrerinnen weiche Lampen. | immer | schickt | Ein Opa schickt immer den Lehrerinnen weiche Lampen. | Immer ein Opa schickt den Lehrerinnen weiche Lampen.
+46 | Die starke Nachbarin bringt einem Kind den Brief. | immer | bringt | Die starke Nachbarin bringt immer einem Kind den Brief. | Immer die starke Nachbarin bringt einem Kind den Brief.
 47 | Ein Regenschirm kauft den Lehrern ein gutes Brot. | morgen | kauft | Ein Regenschirm kauft morgen den Lehrern ein gutes Brot. | Morgen ein Regenschirm kauft den Lehrern ein gutes Brot.
-48 | Ein Kuchen schickt den Freundinnen einen Schuh. | heute | schickt | Ein Kuchen schickt heute den Freundinnen einen Schuh. | Heute ein Kuchen schickt den Freundinnen einen Schuh.
+48 | Ein Kuchen schreibt den Freundinnen eine Zeitung. | heute | schreibt | Ein Kuchen schreibt heute den Freundinnen eine Zeitung. | Heute ein Kuchen schreibt den Freundinnen eine Zeitung.
 49 | Der leise Hund kauft den Nachbarn die blaue Tasse. | oft | kauft | Der leise Hund kauft oft den Nachbarn die blaue Tasse. | Oft der leise Hund kauft den Nachbarn die blaue Tasse.
 50 | Ein Freund kauft dem Kind das Bild. | bald | kauft | Ein Freund kauft bald dem Kind das Bild. | Bald ein Freund kauft dem Kind das Bild.
-51 | Ein Onkel leiht den Babys Lampen. | bald | leiht | Ein Onkel leiht bald den Babys Lampen. | Bald ein Onkel leiht den Babys Lampen.
-52 | Ein Opa bringt dem Mädchen die Suppe. | jetzt | bringt | Ein Opa bringt jetzt dem Mädchen die Suppe. | Jetzt ein Opa bringt dem Mädchen die Suppe.
-53 | Ein Baby leiht den Lehrern den Regenschirm. | bald | leiht | Ein Baby leiht bald den Lehrern den Regenschirm. | Bald ein Baby leiht den Lehrern den Regenschirm.
-54 | Der Nachbar schickt den Freundinnen die alten Hüte. | immer | schickt | Der Nachbar schickt immer den Freundinnen die alten Hüte. | Immer der Nachbar schickt den Freundinnen die alten Hüte.
-55 | Der Freund schickt dem Nachbarn das Buch. | immer | schickt | Der Freund schickt immer dem Nachbarn das Buch. | Immer der Freund schickt dem Nachbarn das Buch.
-56 | Ein Pinguin bringt einem Bruder den Kakao. | heute | bringt | Ein Pinguin bringt heute einem Bruder den Kakao. | Heute ein Pinguin bringt einem Bruder den Kakao.
+51 | Ein Onkel schickt den Babys Lampen. | bald | schickt | Ein Onkel schickt bald den Babys Lampen. | Bald ein Onkel schickt den Babys Lampen.
+52 | Ein Lehrer leiht dem Mädchen den Schuh. | jetzt | leiht | Ein Lehrer leiht jetzt dem Mädchen den Schuh. | Jetzt ein Lehrer leiht dem Mädchen den Schuh.
+53 | Ein Baby schickt den Lehrern den Regenschirm. | bald | schickt | Ein Baby schickt bald den Lehrern den Regenschirm. | Bald ein Baby schickt den Lehrern den Regenschirm.
+54 | Der Nachbar schreibt den Freundinnen die alten Zeitungen. | immer | schreibt | Der Nachbar schreibt immer den Freundinnen die alten Zeitungen. | Immer der Nachbar schreibt den Freundinnen die alten Zeitungen.
+55 | Ein Nachbar gibt einem Löwen ein kleines Ei. | immer | gibt | Ein Nachbar gibt immer einem Löwen ein kleines Ei. | Immer ein Nachbar gibt einem Löwen ein kleines Ei.
+56 | Der Opa leiht einem Mädchen Gitarren. | heute | leiht | Der Opa leiht heute einem Mädchen Gitarren. | Heute der Opa leiht einem Mädchen Gitarren.
 57 | Ein Mädchen schenkt einem Nachbarn den Apfel. | bald | schenkt | Ein Mädchen schenkt bald einem Nachbarn den Apfel. | Bald ein Mädchen schenkt einem Nachbarn den Apfel.
 58 | Ein frecher Freund schenkt dem Bruder einen Baum. | heute | schenkt | Ein frecher Freund schenkt heute dem Bruder einen Baum. | Heute ein frecher Freund schenkt dem Bruder einen Baum.
 59 | Der Baum kauft den Tanten den großen Ball. | oft | kauft | Der Baum kauft oft den Tanten den großen Ball. | Oft der Baum kauft den Tanten den großen Ball.
-60 | Ein teurer Tisch zeigt dem Baby das Bild. | oft | zeigt | Ein teurer Tisch zeigt oft dem Baby das Bild. | Oft ein teurer Tisch zeigt dem Baby das Bild.
+60 | Der Freund kauft den Onkeln den Kakao. | oft | kauft | Der Freund kauft oft den Onkeln den Kakao. | Oft der Freund kauft den Onkeln den Kakao.
 61 | Der Nachbar kauft dem Baby die Banane. | immer | kauft | Der Nachbar kauft immer dem Baby die Banane. | Immer der Nachbar kauft dem Baby die Banane.
 62 | Ein starker Nachbar gibt einem Pinguin die Lampen. | manchmal | gibt | Ein starker Nachbar gibt manchmal einem Pinguin die Lampen. | Manchmal ein starker Nachbar gibt einem Pinguin die Lampen.
-63 | Der Hamster bringt einem Mädchen die Kuchen. | jetzt | bringt | Der Hamster bringt jetzt einem Mädchen die Kuchen. | Jetzt der Hamster bringt einem Mädchen die Kuchen.
+63 | Der Kuchen kauft den Babys das Buch. | jetzt | kauft | Der Kuchen kauft jetzt den Babys das Buch. | Jetzt der Kuchen kauft den Babys das Buch.
 64 | Der freche Freund schenkt einem Onkel alte Bäume. | morgen | schenkt | Der freche Freund schenkt morgen einem Onkel alte Bäume. | Morgen der freche Freund schenkt einem Onkel alte Bäume.
-65 | Der langsame Opa leiht den Babys den Toaster. | jetzt | leiht | Der langsame Opa leiht jetzt den Babys den Toaster. | Jetzt der langsame Opa leiht den Babys den Toaster.
-66 | Ein Nachbar leiht dem Lehrer einen lauten Regenschirm. | morgen | leiht | Ein Nachbar leiht morgen dem Lehrer einen lauten Regenschirm. | Morgen ein Nachbar leiht dem Lehrer einen lauten Regenschirm.
-67 | Ein Opa bringt den Freundinnen ein Bild. | bald | bringt | Ein Opa bringt bald den Freundinnen ein Bild. | Bald ein Opa bringt den Freundinnen ein Bild.
+65 | Der langsame Opa schickt den Babys den Toaster. | jetzt | schickt | Der langsame Opa schickt jetzt den Babys den Toaster. | Jetzt der langsame Opa schickt den Babys den Toaster.
+66 | Ein Nachbar schickt dem Lehrer einen lauten Regenschirm. | morgen | schickt | Ein Nachbar schickt morgen dem Lehrer einen lauten Regenschirm. | Morgen ein Nachbar schickt dem Lehrer einen lauten Regenschirm.
+67 | Ein Lehrer leiht den Freundinnen eine Tasse. | bald | leiht | Ein Lehrer leiht bald den Freundinnen eine Tasse. | Bald ein Lehrer leiht den Freundinnen eine Tasse.
 ```
 
 ### Aufgabe neue-karte-vorn

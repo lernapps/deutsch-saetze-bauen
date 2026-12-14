@@ -105,6 +105,7 @@ Kapitel lernst du, wie du die anderen Karten eines Satzes findest.
   - F5: Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.
   - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
   - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
+  - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
 - Link zu Nummer n: `../?umbauen-einstieg=n&via=tutor#umbauen-einstieg`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -193,6 +194,7 @@ Nr. | Satz | Auftrag | Lösung | F7
   - F5: Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.
   - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
   - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
+  - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
 - Link zu Nummer n: `../?umbauen-fragen=n&via=tutor#umbauen-fragen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 

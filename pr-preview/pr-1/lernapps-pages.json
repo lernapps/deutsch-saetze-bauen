@@ -58,6 +58,39 @@
       "competencies": [
         "grammatische-proben"
       ]
+    },
+    {
+      "path": "subjekt-praedikat/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/verb-konjugieren"
+    },
+    {
+      "path": "subjekt-praedikat/praedikat/",
+      "title": "Das Prädikat finden",
+      "competencies": [
+        "subjekt-und-praedikat"
+      ]
+    },
+    {
+      "path": "subjekt-praedikat/subjekt/",
+      "title": "Das Subjekt finden",
+      "competencies": [
+        "subjekt-und-praedikat"
+      ]
+    },
+    {
+      "path": "subjekt-praedikat/uebereinstimmung/",
+      "title": "Subjekt und Prädikat passen zusammen",
+      "competencies": [
+        "subjekt-und-praedikat"
+      ]
+    },
+    {
+      "path": "subjekt-praedikat/mehrteilig/",
+      "title": "Prädikate aus zwei Teilen",
+      "competencies": [
+        "subjekt-und-praedikat"
+      ]
     }
   ]
 }
