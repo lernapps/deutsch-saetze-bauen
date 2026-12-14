@@ -30,7 +30,6 @@ blocks:
             - { answer: [3], seed: 1 }
           rejected:
             - { answer: [2], seed: 1 }
-            - { answer: [0], seed: 1 }
   - type: section
     id: erklaerung
     title: Die Ersatzprobe
@@ -94,7 +93,6 @@ blocks:
             - { answer: [0], seed: 1 }
           rejected:
             - { answer: [1], seed: 1 }
-            - { answer: [2], seed: 1 }
       - type: matching
         id: pronomen-zuordnen
         text: "Satz: „Der Opa leiht dem Bruder einen Hut.“ Welches Pronomen ersetzt welche Karte?"

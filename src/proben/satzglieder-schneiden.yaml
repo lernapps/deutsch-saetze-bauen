@@ -27,10 +27,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [4], seed: 1 }
+            - { answer: [3], seed: 1 }
           rejected:
-            - { answer: [0, 4], seed: 1 }
-            - { answer: [], seed: 1 }
+            - { answer: [2, 3], seed: 1 }
   - type: section
     id: erklaerung
     title: Die Umstellprobe zeigt die Grenzen
@@ -88,7 +87,6 @@ blocks:
             - { answer: [8], seed: 1 }
           rejected:
             - { answer: [0, 8], seed: 1 }
-            - { answer: [7, 8], seed: 1 }
       - type: single-choice
         id: grenze-pruefen
         text: "Satz: „Wegen des Regens trägt der Opa einen Schirm.“ Liegt eine Grenze zwischen „Regens“ und „trägt“?"

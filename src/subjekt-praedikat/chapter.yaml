@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Subjekt und Prädikat
+summary: |
+  Die Karten bekommen Namen. Der Pfosten ist das Prädikat. Das Subjekt ist die Karte, nach der sich der Pfosten
+  richtet.
+pages: [wiederholung, praedikat, subjekt, uebereinstimmung, mehrteilig]

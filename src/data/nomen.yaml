@@ -1,4 +1,4 @@
-# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/nomen.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Herkunft: Kopie aus lernapps/deutsch-zeitformen, Branch work, Commit e3a76c4, src/data/nomen.yaml (dort aus lernapps/deutsch-wortarten).
 # Nomen des Satzbaukastens (K-15). Felder: id, grund (Nominativ Singular), genus (m, f, n), plural (Nominativ
 # Plural; fehlt: kein Plural, wird im Plural gemieden), genSg (Genitiv Singular; erlaubte Varianten mit | getrennt,
 # die erste ist die Hauptform), obl (n-Deklination: Dativ und Akkusativ Singular), gruppe (Sachgruppe).
@@ -40,6 +40,8 @@
 - { id: freund, grund: Freund, genus: m, plural: Freunde, genSg: Freundes|Freunds, gruppe: person }
 - { id: baby, grund: Baby, genus: n, plural: Babys, genSg: Babys, gruppe: person }
 # Dinge
+- { id: schneemann, grund: Schneemann, genus: m, plural: Schneemänner, genSg: Schneemanns|Schneemannes, gruppe: eis }
+- { id: eiswuerfel, grund: Eiswürfel, genus: m, plural: Eiswürfel, genSg: Eiswürfels, gruppe: eis }
 - { id: klavier, grund: Klavier, genus: n, plural: Klaviere, genSg: Klaviers, gruppe: ding }
 - { id: kaktus, grund: Kaktus, genus: m, plural: Kakteen, genSg: Kaktus, gruppe: pflanze }
 - { id: toaster, grund: Toaster, genus: m, plural: Toaster, genSg: Toasters, gruppe: ding }

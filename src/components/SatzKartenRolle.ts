@@ -7,6 +7,7 @@
 // Probe, mit der das Kind die Rolle findet, nicht die Rolle selbst.
 import type { Lexikon, Satz } from "./Satzbaukasten.ts";
 import { mitPartikel } from "./SatzbaukastenTrennbar.ts";
+import { inZeitform } from "./SatzbaukastenZeitformen.ts";
 import {
   einheitenAus,
   endeVon,
@@ -40,8 +41,22 @@ export const ROLLEN = [
 ] as const;
 
 export interface RolleProps extends Props {
-  /** Mehrteiliges Prädikat mit trennbarem Verb (Rest am Satzende): nie, oft (Standard nie). */
-  trennbar?: string | undefined;
+  /** Mehrteiliges Prädikat (Rest am Satzende): trennbar („holt … ab“), perfekt („hat … geholt“), beide; ohne: nie. */
+  mehrteilig?: string | undefined;
+}
+
+/** Der Satz mit mehrteiligem Prädikat, oder undefined, wenn das bei diesem Verb nicht geht. */
+function mehrteiligVon(s: Satz, art: string, seed: number, lex: Lexikon): Satz | undefined {
+  const welche = art === "beide" ? (wahlFuer(seed).zahl() < 0.5 ? "trennbar" : "perfekt") : art;
+  if (welche === "trennbar") return mitPartikel(s, seed, lex);
+  if (welche === "perfekt") {
+    try {
+      return inZeitform(s, "perfekt", lex);
+    } catch {
+      return undefined;
+    }
+  }
+  return undefined;
 }
 
 export interface Aufgabe extends Grundaufgabe {
@@ -87,15 +102,15 @@ export function generate(seed: number, d: RolleProps): Aufgabe {
   const rollen = (d.rollen ?? ["subjekt", "praedikat", "anderes"]).filter((r) =>
     (ROLLEN as readonly string[]).includes(r),
   );
-  const trennbar = d.trennbar === "oft";
+  const art = d.mehrteilig ?? "";
   const passt = (s: Satz) =>
     s.teilsaetze.length === 1 &&
     !nomAkkMehrdeutig(s) &&
     !genDatMehrdeutig(s) &&
     s.karten.every((_, i) => rolleVon(s, i) !== undefined) &&
-    (!trennbar || mitPartikel(s, seed, lex) !== undefined);
+    (!art || mehrteiligVon(s, art, seed, lex) !== undefined);
   let satz = satzDerAufgabe(seed, d, passt);
-  if (trennbar && wahlFuer(seed).zahl() < 0.8) satz = mitPartikel(satz, seed, lex) ?? satz;
+  if (art) satz = mehrteiligVon(satz, art, seed, lex) ?? satz;
   const g = einheitenAus(satz, "karte");
   const echt = satz.teilsaetze[0]?.karten.map((ki) => rolleVon(satz, ki) ?? "anderes") ?? [];
   const soll = echt.map((r) => (rollen.includes(r) ? rollen.indexOf(r) : rollen.indexOf("anderes")));
@@ -150,7 +165,7 @@ function hinweis(task: Aufgabe, k: number, d: Props): string {
 
 export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): string | undefined {
   if (!gueltig(task, answer) || check(task, answer)) return undefined;
-  if (answer.some((x) => x < 0)) return t(d, "sk.rolle.offen");
+  if (answer.some((x) => x < 0)) return t(d, "sk.rolle.offen-meldung");
   const falsch = task.soll.map((s, i) => (answer[i] === s ? -1 : i)).filter((i) => i >= 0);
   return falsch.map((k) => hinweis(task, k, d)).join(" ");
 }
@@ -163,10 +178,12 @@ export function describe(task: Aufgabe, d: Props): { task: string; solution: str
   };
 }
 
-export const show = (answer: Antwort, task: Aufgabe, d: Props) =>
-  task.karten
+export function show(answer: Antwort, task: Aufgabe, d: Props): string {
+  const s = task.karten
     .map((_, i) => `${karteText(task, i)} = ${t(d, `sk.rolle.${task.rollen[answer[i] ?? -1] ?? "offen"}`)}`)
     .join("; ");
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
 
 export const template = (d: Props) => `Die Karten: {Karten}. ${t(d, "sk.auftrag.rolle")}`;
 export const params = (task: Aufgabe) => ({ Karten: satzMitGrenzen(task) });

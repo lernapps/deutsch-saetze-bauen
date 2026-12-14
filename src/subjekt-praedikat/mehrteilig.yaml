@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Prädikate aus zwei Teilen
+description: "Mehrteilige Prädikate: Der Pfosten steht vorn, der Rest am Satzende."
+competencies: [subjekt-und-praedikat]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Prädikat, zwei Karten
+    blocks:
+      - type: text
+        text: |
+          Manchmal besteht das Prädikat aus zwei Teilen. Probier: Gib jeder Karte ihre Rolle. Achte auf die letzte
+          Karte.
+      - type: vue-component
+        id: rolle-mehrteilig
+        component: SatzKarten
+        props:
+          modus: rolle
+          rollen: [subjekt, praedikat, anderes]
+          mehrteilig: beide
+          plaene: [rollen-objekt-vorn, rollen-subjekt-vorn]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 1], seed: 1 }
+          rejected:
+            - { answer: [1, 1, 1], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Pfosten vorn, Rest hinten
+    blocks:
+      - type: text
+        text: |
+          Im Satz „Der Opa **holt** das Kind **ab**.“ gehören „holt“ und „ab“ zusammen: „abholen“. In „Die Kinder
+          **haben** Fußball **gespielt**.“ gehören „haben“ und „gespielt“ zusammen. Beide Teile sind das Prädikat. Der
+          gebeugte Teil ist der Pfosten. Der Rest steht am Satzende.
+      - type: example
+        title: Zwei Arten von mehrteiligen Prädikaten
+        blocks:
+          - type: table
+            caption: Die Teile des Prädikats sind fett.
+            header: [Satz, Prädikat]
+            rows:
+              - ["Der Opa **holt** das Kind **ab**.", abholen]
+              - ["Die Kinder **haben** Fußball **gespielt**.", Perfekt von spielen]
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nur der gebeugte Teil ist der Pfosten. Er richtet sich nach dem Subjekt: „ich habe gespielt“, „wir
+              haben gespielt“. Der Rest bleibt gleich.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: rolle-mehrteilig-ueben
+        component: SatzKarten
+        props:
+          modus: rolle
+          rollen: [subjekt, praedikat, anderes]
+          mehrteilig: beide
+          plaene: [rollen-subjekt-hinten, rollen-objekt-vorn, rollen-subjekt-vorn]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2, 1, 0, 2, 1], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 2, 2, 1], seed: 1 }
+      - type: multiple-choice
+        id: teile-finden
+        text: "Satz: „Heute räumt die Klasse das Zimmer auf.“ Welche Wörter gehören zum Prädikat?"
+        options:
+          - text: räumt
+            correct: true
+            info: "„räumt“ ist der gebeugte Teil, der Pfosten."
+          - text: auf
+            correct: true
+            info: "„auf“ gehört zu „räumt“: „aufräumen“. Es steht am Satzende."
+          - text: Zimmer
+            correct: false
+            info: "„Zimmer“ ist ein Nomen. Es gehört zu „das Zimmer“."
+          - text: Heute
+            correct: false
+            info: "„heute“ sagt, wann. Es gehört nicht zum Prädikat."
+        explanation: "„räumt … auf“ ist das Prädikat: aufräumen."
+      - type: true-false
+        id: rest-subjekt
+        text: "In „Die Ziegen haben getanzt.“ richtet sich „getanzt“ nach dem Subjekt."
+        answer: false
+        explanation: >-
+          Nach dem Subjekt richtet sich nur der Pfosten „haben“. „getanzt“ bleibt gleich: „die Ziege hat getanzt“, „die Ziegen haben getanzt“.
+  - type: section
+    id: rueckblick
+    title: Rückblick
+    blocks:
+      - type: text
+        text: |
+          Zwei Karten haben jetzt Namen. Das **Prädikat** ist der Pfosten, manchmal mit einem Rest am Satzende. Das
+          **Subjekt** antwortet auf „Wer oder was?“ und bestimmt die Form des Pfostens. Im nächsten Kapitel bekommen
+          die übrigen Karten ihre Namen: Objekte und Adverbiale.

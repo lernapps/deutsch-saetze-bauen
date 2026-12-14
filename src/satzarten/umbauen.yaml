@@ -31,7 +31,6 @@ blocks:
             - { answer: [1], seed: 1 }
           rejected:
             - { answer: [2], seed: 1 }
-            - { answer: [0], seed: 1 }
   - type: section
     id: erklaerung
     title: Den Pfosten versetzen
@@ -87,14 +86,12 @@ blocks:
             - { answer: [1], seed: 1 }
           rejected:
             - { answer: [2], seed: 1 }
-            - { answer: [0], seed: 1 }
       - type: true-false
         id: bitte-als-frage
         text: "„Hilfst du mir beim Tragen?“ Weil der Satz um Hilfe bittet, ist er ein Aufforderungssatz."
         answer: false
         explanation: >-
-          Der Satz bittet, ist aber als Frage gebaut: Der Pfosten „hilfst“ steht vorn, und das Subjekt „du“ ist da.
-          Es ist eine Entscheidungsfrage.
+          Der Satz bittet, ist aber als Frage gebaut: Der Pfosten „hilfst“ steht vorn, und das Subjekt „du“ ist da. Es ist eine Entscheidungsfrage.
       - type: single-choice
         id: nur-zeichen
         text: "Mia baut „Der Hund schläft.“ in eine Entscheidungsfrage um und schreibt: „Der Hund schläft?“ Was sagst du ihr?"

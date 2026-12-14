@@ -412,6 +412,63 @@
     gibst“, sondern „gib“.
 - id: sk.unanswered.satzart
   text: Wähl zuerst eine Antwort.
+- id: sk.rolle.subjekt
+  text: Subjekt
+- id: sk.rolle.praedikat
+  text: Prädikat
+- id: sk.rolle.akkusativobjekt
+  text: Akkusativobjekt
+- id: sk.rolle.dativobjekt
+  text: Dativobjekt
+- id: sk.rolle.genitivobjekt
+  text: Genitivobjekt
+- id: sk.rolle.adverbiale-zeit
+  text: Adverbiale der Zeit
+- id: sk.rolle.adverbiale-ort
+  text: Adverbiale des Ortes
+- id: sk.rolle.adverbiale-art
+  text: Adverbiale der Art und Weise
+- id: sk.rolle.adverbiale-grund
+  text: Adverbiale des Grundes
+- id: sk.rolle.attribut
+  text: Attribut
+- id: sk.rolle.konjunktion
+  text: Konjunktion
+- id: sk.rolle.nebensatz
+  text: Nebensatz
+- id: sk.rolle.anderes
+  text: anderes Satzglied
+- id: sk.rolle.offen
+  text: noch offen
+- id: sk.rolle.keine
+  text: noch keine Rolle
+- id: sk.rolle.frage
+  text: Welche Rolle hat „{karte}“?
+- id: sk.rolle.ansage
+  text: „{karte}“ ist jetzt {rolle}.
+- id: sk.hilfe.rolle
+  text: >-
+    Tipp eine Karte an, dann ihre Rolle. Danach ist die nächste Karte dran. Eine Rolle kannst du ändern: Karte noch
+    einmal antippen, andere Rolle wählen.
+- id: sk.auftrag.rolle
+  text: Welche Rolle hat jede Karte?
+- id: sk.rolle.offen-meldung
+  text: Gib zuerst jeder Karte eine Rolle.
+- id: sk.rolle.hinweis.praedikat
+  text: >-
+    „{karte}“: Mach die Konjugationsprobe. Ändert sich die Karte, wenn du „ich“, „du“ oder „wir“ als Subjekt nimmst?
+    Gehört sie zum gebeugten Verb?
+- id: sk.rolle.hinweis.ergaenzung
+  text: >-
+    „{karte}“: Frag mit dem Pfosten „{pfosten}“ nach der Karte. Passt „Wer oder was?“, „Wen oder was?“, „Wem?“ oder
+    „Wessen?“ Und setz die Karte in den Plural: Ändert sich dann der Pfosten mit?
+- id: sk.rolle.hinweis.angabe
+  text: >-
+    „{karte}“: Frag „Wann?“, „Wo?“, „Wie?“ oder „Warum?“. Und lass die Karte weg: Fehlt dem Satz dann etwas?
+- id: sk.rolle.hinweis.anderes
+  text: "„{karte}“: Frag mit dem Pfosten „{pfosten}“ nach der Karte. Welche Frage passt?"
+- id: sk.unanswered.rolle
+  text: Wähl zuerst eine Karte und gib ihr eine Rolle.
 - id: sk.unanswered.umstellen
   text: Wähl zuerst ein Wort oder eine Karte und leg sie an eine neue Stelle.
 - id: sk.unanswered.schneiden

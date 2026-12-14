@@ -9,7 +9,7 @@ intro: |
   verrückt: „Am Montag schenkt der Pinguin dem Kaktus einen Wollschal.“ Das ist Absicht. Die Proben prüfen den Bau
   eines Satzes, nicht seinen Sinn.
 languages: [de]
-chapters: [satzarten, proben]
+chapters: [satzarten, proben, subjekt-praedikat]
 tutor:
   rules: |
     Die App übt Satzglieder mit dem Kartenmodell: Jede Karte ist ein Satzglied, das gebeugte Verb ist ein fester

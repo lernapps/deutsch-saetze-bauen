@@ -17,6 +17,7 @@ import { satzFuer } from "./Wortarten.ts";
 import type { Aufgabe as Umstellen } from "./SatzKartenUmstellen.ts";
 import type { Aufgabe as Ersetzen } from "./SatzKartenErsetzen.ts";
 import type { Aufgabe as Erweitern } from "./SatzKartenErweitern.ts";
+import type { Aufgabe as Rolle } from "./SatzKartenRolle.ts";
 import type { Aufgabe as Satzart } from "./SatzKartenSatzart.ts";
 import type { Aufgabe as Schneiden } from "./SatzKartenSchneiden.ts";
 import type { Aufgabe as Weglassen } from "./SatzKartenWeglassen.ts";
@@ -46,9 +47,22 @@ const FAELLE: Props[] = [
   { ...basis, modus: "erweitern", plaene: ["erweitern"] },
   { ...basis, modus: "satzart", plaene: ["satzarten"] },
   { ...basis, modus: "satzart", variante: "umbauen", plaene: ["satzarten"] },
+  {
+    ...basis,
+    modus: "rolle",
+    rollen: ["subjekt", "praedikat", "anderes"],
+    plaene: ["rollen-subjekt-vorn", "rollen-subjekt-hinten", "rollen-objekt-vorn"],
+  },
+  {
+    ...basis,
+    modus: "rolle",
+    rollen: ["subjekt", "praedikat", "anderes"],
+    mehrteilig: "beide",
+    plaene: ["rollen-subjekt-vorn", "rollen-subjekt-hinten"],
+  },
 ];
 
-test.each(FAELLE.map((p) => [`${p.modus} ${p.einheit ?? p.ersatz ?? p.variante ?? ""}`, p] as const))(
+test.each(FAELLE.map((p) => [`${p.modus} ${p.einheit ?? p.ersatz ?? p.variante ?? p.mehrteilig ?? ""}`, p] as const))(
   "%s: 300 Seeds",
   (_, props) => {
     for (let seed = 1; seed <= 300; seed++) {
@@ -196,4 +210,18 @@ test("satzart umbauen: drei verschiedene Fassungen, die richtige hat den Pfosten
     const r = task.optionen[task.richtig] ?? "";
     expect(r).toMatch(task.art === "aufforderung" ? /!$/ : /\?$/);
   }
+});
+
+test("rolle mehrteilig: der Rest des Prädikats steht am Ende und ist Prädikat", () => {
+  const props = FAELLE.find((p) => p.mehrteilig) as Props;
+  let mehr = 0;
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, props) as Rolle;
+    const praedikate = task.echt.filter((r) => r === "praedikat").length;
+    if (praedikate === 2) {
+      mehr++;
+      expect(task.echt[task.echt.length - 1]).toBe("praedikat");
+    }
+  }
+  expect(mehr).toBeGreaterThan(150);
 });

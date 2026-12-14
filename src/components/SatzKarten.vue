@@ -24,6 +24,8 @@ const props = defineProps<{
   variante?: string;
   /** satzart: die Satzarten zur Wahl. @verbatim */
   arten?: string[];
+  /** rolle: mehrteiliges Prädikat: trennbar, perfekt oder beide. @verbatim */
+  mehrteilig?: string;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
@@ -42,6 +44,15 @@ const props = defineProps<{
     satz?: string;
     /** Befehlsform (du), für Aufforderungssätze. */
     imperativ?: string;
+    /** Verbpartikeln für trennbare Verben („holt … ab“). */
+    partikel?: string[];
+    /** Formen für die Zeitformen (aus E03): Präteritum, Partizip II, Hilfsverb, Klasse, trennbarer Teil. */
+    praet?: string;
+    partizip2?: string;
+    hilfsverb?: string;
+    klasse?: string;
+    praeteritum?: string[];
+    trennbar?: string;
   }[];
   adjektive: {
     id: string;
@@ -114,6 +125,9 @@ const wurzel = ref<HTMLElement | null>(null);
 const grenzen = ref<number[]>([]);
 // ---------- ersetzen, erweitern: eine Wahl; weglassen: weggelassene Karten ----------
 const wahl = ref<number | undefined>(undefined);
+// ---------- rolle: Rolle je Karte, gewählte Karte ----------
+const rollenWahl = ref<number[]>([]);
+const karteGewaehlt = ref(0);
 const weg = ref<number[]>([]);
 const name = `sk-${Math.round(props.seed)}-${props.modus}`;
 
@@ -123,6 +137,8 @@ function zuruecksetzen(): void {
   grenzen.value = [];
   wahl.value = undefined;
   weg.value = [];
+  rollenWahl.value = task.value.karten.map(() => -1);
+  karteGewaehlt.value = 0;
   ansage.value = "";
 }
 zuruecksetzen();
@@ -197,6 +213,37 @@ function waehleAngebot(i: number): void {
   if (tk.modus === "erweitern") ansage.value = t("sk.ansage", { satz: mitNeu(tk, i) });
   emit("answer", [i]);
 }
+function gibRolle(r: number): void {
+  const tk = task.value;
+  if (tk.modus !== "rolle") return;
+  const neu = [...rollenWahl.value];
+  neu[karteGewaehlt.value] = r;
+  rollenWahl.value = neu;
+  ansage.value = t("sk.rolle.ansage", {
+    karte: karteText(karteGewaehlt.value),
+    rolle: t(`sk.rolle.${tk.rollen[r] ?? ""}`),
+  });
+  emit("answer", [...neu]);
+  // weiter zur nächsten Karte ohne Rolle
+  const naechste = neu.findIndex((x, i) => x < 0 && i > karteGewaehlt.value);
+  const erste = neu.findIndex((x) => x < 0);
+  karteGewaehlt.value = naechste >= 0 ? naechste : erste >= 0 ? erste : karteGewaehlt.value;
+}
+const rollenArt = (r: string | undefined) =>
+  !r
+    ? ""
+    : r === "subjekt"
+      ? "subjekt"
+      : r === "praedikat"
+        ? "praedikat"
+        : r.endsWith("objekt")
+          ? "objekt"
+          : r.startsWith("adverbiale")
+            ? "adverbiale"
+            : r === "attribut"
+              ? "attribut"
+              : "anderes";
+
 function schalteWeg(k: number): void {
   weg.value = weg.value.includes(k) ? weg.value.filter((x) => x !== k) : [...weg.value, k].sort((a, b) => a - b);
   const tk = task.value;
@@ -386,6 +433,47 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
             <input type="radio" :name="name" :checked="wahl === i" @change="waehleAngebot(i)" />
             <span>{{ task.variante === "erkennen" ? t(`sk.art.${o}`) : o }}</span>
           </label>
+        </div>
+      </fieldset>
+    </template>
+
+    <template v-else-if="task.modus === 'rolle'">
+      <p class="sk-hilfe">{{ t("sk.hilfe.rolle") }}</p>
+      <ol class="sk-reihe" :aria-label="t('sk.liste')">
+        <li v-for="(_, i) in task.karten" :key="i" class="sk-platz">
+          <button
+            type="button"
+            class="sk-karte sk-rolle-karte"
+            :class="[
+              `sk-art-${rollenArt(task.rollen[rollenWahl[i] ?? -1])}`,
+              { 'sk-gewaehlt-rahmen': karteGewaehlt === i, 'sk-pfosten': istPfostenKarte(i) },
+            ]"
+            :aria-pressed="karteGewaehlt === i"
+            :aria-label="`${karteText(i)}, ${t('sk.stelle.karte', { n: String(i + 1), m: String(task.karten.length) })}, ${(rollenWahl[i] ?? -1) >= 0 ? t(`sk.rolle.${task.rollen[rollenWahl[i] ?? -1]}`) : t('sk.rolle.keine')}`"
+            @click="karteGewaehlt = i"
+          >
+            <span><span v-if="karteGewaehlt === i" aria-hidden="true">➜ </span>{{ karteText(i) }}</span>
+            <span class="sk-etikett" aria-hidden="true">{{
+              (rollenWahl[i] ?? -1) >= 0 ? t(`sk.rolle.${task.rollen[rollenWahl[i] ?? -1]}`) : "…"
+            }}</span>
+          </button>
+          <span v-if="i === task.karten.length - 1" class="sk-ende">{{ task.ende }}</span>
+        </li>
+      </ol>
+      <fieldset class="sk-feld">
+        <legend>{{ t("sk.rolle.frage", { karte: karteText(karteGewaehlt) }) }}</legend>
+        <div class="sk-wahl">
+          <button
+            v-for="(r, ri) in task.rollen"
+            :key="r"
+            type="button"
+            class="sk-knopf sk-rollen-knopf"
+            :class="`sk-art-${rollenArt(r)}`"
+            :aria-pressed="rollenWahl[karteGewaehlt] === ri"
+            @click="gibRolle(ri)"
+          >
+            {{ t(`sk.rolle.${r}`) }}
+          </button>
         </div>
       </fieldset>
     </template>
@@ -591,6 +679,43 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 .sk-vorschau {
   font-size: 1.1rem;
   min-height: 1.5rem;
+}
+.sk-rolle-karte {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+}
+.sk-etikett {
+  font-size: 0.8rem;
+  color: var(--page-muted);
+}
+.sk-gewaehlt-rahmen {
+  outline: 3px solid var(--page-accent);
+  outline-offset: 2px;
+}
+.sk-art-subjekt {
+  border-style: solid;
+  border-width: 3px;
+}
+.sk-art-praedikat {
+  border-style: solid;
+  border-width: 5px;
+}
+.sk-art-objekt {
+  border-style: dashed;
+  border-width: 3px;
+}
+.sk-art-adverbiale {
+  border-style: dotted;
+  border-width: 3px;
+}
+.sk-art-attribut {
+  border-style: double;
+  border-width: 5px;
+}
+.sk-rollen-knopf[aria-pressed="true"] {
+  font-weight: 700;
+  outline: 3px solid var(--page-accent);
 }
 .sk-sr {
   position: absolute;

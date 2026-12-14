@@ -84,8 +84,8 @@ blocks:
           accepted:
             - { answer: [0], seed: 1 }
           rejected:
-            - { answer: [0, 4], seed: 1 }
             - { answer: [0, 2], seed: 1 }
+            - { answer: [], seed: 1 }
       - type: multiple-choice
         id: was-muss-bleiben
         text: "Satz: „Am Abend stellt die Tante leise eine Vase auf den Tisch.“ Welche Karten muss der Satz behalten?"
@@ -111,5 +111,4 @@ blocks:
         text: "„Der Kühlschrank holt den Mond.“ Dieser Satz ist vollständig, auch wenn er keinen Sinn ergibt."
         answer: true
         explanation: >-
-          Die Weglassprobe prüft den Bau. „holt“ braucht jemanden, der holt, und etwas, das geholt wird. Beides ist
-          da. Dass ein Kühlschrank nichts holen kann, spielt für den Bau keine Rolle.
+          Die Weglassprobe prüft den Bau. „holt“ braucht jemanden, der holt, und etwas, das geholt wird. Beides ist da. Dass ein Kühlschrank nichts holen kann, spielt für den Bau keine Rolle.

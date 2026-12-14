@@ -384,7 +384,7 @@ page, which a link. -->
       Creator: Orchestrator für den Creator, 2026-12-13: Fachlich und didaktisch gut. Die übrigen 26 Seiten dürfen dem Muster folgen. Aussehen und Ton prüft der Mensch bei der Freigabe. SatzKartenKern.ts stabil halten (E04 kopiert von work), neue Modi als eigene Module.
 - [x] Kapitel 2 fertig: Modi ersetzen, weglassen, erweitern; Seiten satzglieder-schneiden, ersatzprobe, weglassprobe, erweiterungsprobe; zeigt: alle vier Proben
 - [x] Kapitel 1: Satzbaukasten verbstellung erst, Imperativ, Fragewörter; Modus satzart (erkennen, umbauen); Seiten pfosten, fragen-und-aufforderungen, umbauen; Erweiterung an Orchestrator melden
-- [ ] Kapitel 3: trennbare Verben im Satzbaukasten; Modus rolle; WortProbe konjugation; Wiederholung verb-konjugieren; Seiten praedikat, subjekt, uebereinstimmung, mehrteilig
+- [x] Kapitel 3: trennbare Verben im Satzbaukasten; Modus rolle; WortProbe konjugation; Wiederholung verb-konjugieren; Seiten praedikat, subjekt, uebereinstimmung, mehrteilig
 - [ ] Kapitel 4: Verben bedürfen, gedenken; Adverbiale als Akk.-Nominalgruppe und Adjektiv; Wiederholung kasus; Seiten akkusativ-dativ, genitivobjekt, adverbiale, objekt-oder-adverbiale
 - [ ] Kapitel 5: Nebensatz vorn und in der Mitte (verbunden mit Reihenfolge), satzart Verbindung, Modus bauen; Wiederholung konjunktionen; Seiten pfosten-zaehlen, satzreihe-satzgefuege, verbinden, nebensatz-umstellen
 - [ ] Kapitel 6: Präpositionalattribut, Unterkarten, Relativsatz-Karte mit Pfeil nach Prüfen; Wiederholung adjektiv-und-steigerung und pronomen; Seiten attribute-finden, attribute-ergaenzen, relativsatz, relativsatz-bilden
