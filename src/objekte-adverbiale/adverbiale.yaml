@@ -14,6 +14,7 @@ blocks:
         id: rolle-adverbiale
         component: SatzKarten
         props:
+          runde: 28
           modus: rolle
           rollen:
             [subjekt, praedikat, akkusativobjekt, adverbiale-zeit, adverbiale-ort, adverbiale-art, adverbiale-grund]
@@ -28,9 +29,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3, 1, 0, 2], seed: 1 }
+            - { answer: [6, 1, 0, 4], seed: 1 }
           rejected:
-            - { answer: [0, 1, 3, 2], seed: 1 }
+            - { answer: [0, 1, 6, 4], seed: 1 }
   - type: section
     id: erklaerung
     title: Vier Fragen, vier Adverbiale
@@ -38,7 +39,8 @@ blocks:
       - type: text
         text: |
           Karten, die sagen, unter welchen Umständen etwas geschieht, heißen **adverbiale Bestimmungen**, kurz
-          **Adverbiale**. Du findest sie mit vier Fragen.
+          **Adverbiale**. Du kennst sie schon: Die freien Angaben aus der Weglassprobe, etwa „heute“ oder „dort“, sind
+          Adverbiale. Du findest sie mit vier Fragen.
       - type: table
         caption: Die Adverbiale und ihre Fragen
         header: [Frage, Adverbiale, Beispiel]
@@ -73,6 +75,7 @@ blocks:
         id: rolle-adverbiale-art
         component: SatzKarten
         props:
+          runde: 29
           modus: rolle
           rollen:
             [subjekt, praedikat, akkusativobjekt, adverbiale-zeit, adverbiale-ort, adverbiale-art, adverbiale-grund]
@@ -88,9 +91,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3, 1, 0, 2, 5], seed: 1 }
+            - { answer: [0, 1, 2, 5], seed: 1 }
           rejected:
-            - { answer: [0, 1, 3, 2, 5], seed: 1 }
+            - { answer: [1, 1, 2, 5], seed: 1 }
       - type: matching
         id: adverbiale-zuordnen
         text: Welche Art von Adverbiale ist jede Karte?
@@ -117,4 +120,4 @@ blocks:
           - text: Wen oder was spielen die Kinder?
             correct: false
             info: "„Wen oder was?“ fragt nach einem Akkusativobjekt. „drinnen“ ist kein Objekt."
-        explanation: "„drinnen“ antwortet auf „Wo?“. Es ist eine Adverbiale des Ortes."
+        explanation: "„drinnen“ antwortet auf „Wo?“. Es ist ein Adverbiale des Ortes."

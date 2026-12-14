@@ -34,6 +34,8 @@ const props = defineProps<{
   nebensatz?: string;
   /** attribut: ja setzt manchmal ein Präpositionalattribut an das Subjekt. @verbatim */
   praep?: string;
+  /** Eine eigene Folge von Sätzen für diesen Block (verschiebt den Seed). */
+  runde?: number;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */

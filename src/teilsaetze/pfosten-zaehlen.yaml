@@ -15,6 +15,7 @@ blocks:
         id: pfosten-einstieg
         component: SatzKarten
         props:
+          runde: 32
           modus: pfosten
           plaene: [satzreihe, satzgefuege, rollen-objekte]
           nomen: { data: nomen }
@@ -27,7 +28,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 7], seed: 1 }
+            - { answer: [2, 8], seed: 1 }
           rejected:
             - { answer: [2], seed: 1 }
   - type: section
@@ -75,6 +76,7 @@ blocks:
         id: pfosten-ueben
         component: SatzKarten
         props:
+          runde: 33
           modus: pfosten
           plaene: [satzgefuege, satzreihe]
           nomen: { data: nomen }
@@ -87,7 +89,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 7], seed: 1 }
+            - { answer: [2, 6], seed: 1 }
           rejected:
             - { answer: [2], seed: 1 }
       - type: single-choice

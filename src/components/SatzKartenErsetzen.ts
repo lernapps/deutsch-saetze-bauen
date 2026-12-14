@@ -172,7 +172,10 @@ export function mitAngebot(task: Aufgabe, angebot: string | undefined): string {
   const ziel = task.karten[task.ziel]?.einheiten[0] ?? -1;
   const ersatz = angebot ?? "___";
   if (task.ersatz === "pronomen") {
-    const teile = ids.map((id, pos) =>
+    // Ein Pronomen hinter dem Pfosten rückt direkt hinter ihn: „Ein Nachbar zeigt sie dem Kind.“
+    const reihe = ziel > task.pfosten ? ids.filter((id) => id !== ziel) : ids;
+    if (ziel > task.pfosten) reihe.splice(reihe.indexOf(task.pfosten) + 1, 0, ziel);
+    const teile = reihe.map((id, pos) =>
       id === ziel ? ersatz : pos === 0 ? (task.einheiten[id]?.gross ?? "") : (task.einheiten[id]?.text ?? ""),
     );
     const s = teile.join(" ") + task.ende;

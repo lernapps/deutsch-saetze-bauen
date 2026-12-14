@@ -15,6 +15,7 @@ blocks:
         id: schneiden-einstieg
         component: SatzKarten
         props:
+          runde: 9
           modus: schneiden
           plaene: [proben]
           nomen: { data: nomen }
@@ -27,9 +28,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3], seed: 1 }
+            - { answer: [6, 8], seed: 1 }
           rejected:
-            - { answer: [2, 3], seed: 1 }
+            - { answer: [0, 6, 8], seed: 1 }
   - type: section
     id: erklaerung
     title: Die Umstellprobe zeigt die Grenzen
@@ -72,6 +73,7 @@ blocks:
         id: schneiden-lang
         component: SatzKarten
         props:
+          runde: 10
           modus: schneiden
           plaene: [proben-lang]
           nomen: { data: nomen }
@@ -84,9 +86,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [8], seed: 1 }
+            - { answer: [7], seed: 1 }
           rejected:
-            - { answer: [0, 8], seed: 1 }
+            - { answer: [0, 7], seed: 1 }
       - type: single-choice
         id: grenze-pruefen
         text: "Satz: „Wegen des Regens trägt der Opa einen Schirm.“ Liegt eine Grenze zwischen „Regens“ und „trägt“?"

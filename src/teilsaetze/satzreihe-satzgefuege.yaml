@@ -15,6 +15,7 @@ blocks:
         id: verbindung-einstieg
         component: SatzKarten
         props:
+          runde: 34
           modus: satzart
           variante: verbindung
           plaene: [satzreihe, satzgefuege, rollen-objekte]
@@ -28,17 +29,18 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2], seed: 1 }
-          rejected:
             - { answer: [0], seed: 1 }
+          rejected:
+            - { answer: [1], seed: 1 }
   - type: section
     id: erklaerung
     title: Satzreihe und Satzgefüge
     blocks:
       - type: text
         text: |
-          Eine **Satzreihe** besteht aus zwei Hauptsätzen. Beide Pfosten stehen an zweiter Stelle. Oft steht „und“,
-          „oder“, „aber“ oder „denn“ dazwischen, manchmal nur ein Komma.
+          Ein Satz mit nur einem Pfosten ist ein **einfacher Satz**. Eine **Satzreihe** besteht aus zwei Hauptsätzen.
+          Beide Pfosten stehen an zweiter Stelle. Oft steht „und“, „oder“, „aber“ oder „denn“ dazwischen, manchmal nur
+          ein Komma.
 
           Ein **Satzgefüge** besteht aus Hauptsatz und Nebensatz. Im Nebensatz steht der Pfosten am Ende.
       - type: example
@@ -75,6 +77,7 @@ blocks:
         id: verbindung-ueben
         component: SatzKarten
         props:
+          runde: 35
           modus: satzart
           variante: verbindung
           plaene: [satzreihe, satzgefuege]
@@ -88,9 +91,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1], seed: 1 }
-          rejected:
             - { answer: [2], seed: 1 }
+          rejected:
+            - { answer: [0], seed: 1 }
       - type: matching
         id: reihe-oder-gefuege
         text: Ordne jedem Satz seine Art zu.

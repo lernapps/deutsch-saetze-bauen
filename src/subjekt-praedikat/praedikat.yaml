@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Auf dieser Seite bekommt der Pfosten seinen Namen. Erst prüfst du ein Wort: Kannst du „ich“ davorsetzen und
-          es passend verändern? Dann ist es ein Verb.
+          Du weißt schon: Der Pfosten ist das Prädikat. Hier lernst du, wie du ihn sicher findest. Erst prüfst du ein
+          Wort: Kannst du „ich“ davorsetzen und es passend verändern? Dann ist es ein Verb.
       - type: vue-component
         id: probe-konjugation
         component: WortProbe
@@ -38,9 +38,9 @@ blocks:
         text: |
           Das gebeugte Verb eines Satzes heißt **Prädikat**. Es ist der Pfosten. Du findest es mit der
           **Konjugationsprobe**: Setz „ich“, „du“ oder „wir“ davor. Ändert sich das Wort passend, ist es ein Verb.
-          Das Verb, das zum Subjekt passt, ist das Prädikat.
+          Das Verb, das zur Person im Satz passt, ist das Prädikat.
 
-          Das Prädikat ist ein Satzglied, aber ein besonderes: Um ihn ordnen sich alle anderen Karten.
+          Das Prädikat ist ein Satzglied, aber ein besonderes: Um es ordnen sich alle anderen Karten.
       - type: example
         title: "Die Konjugationsprobe im Satz „Der warme Toaster hilft einem Hund.“"
         blocks:
@@ -82,6 +82,7 @@ blocks:
         id: rolle-praedikat
         component: SatzKarten
         props:
+          runde: 17
           modus: rolle
           rollen: [praedikat, anderes]
           plaene: [rollen-subjekt-vorn, rollen-subjekt-hinten, rollen-objekt-vorn]

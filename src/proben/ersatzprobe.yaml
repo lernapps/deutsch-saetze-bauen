@@ -15,6 +15,7 @@ blocks:
         id: ersetzen-einstieg
         component: SatzKarten
         props:
+          runde: 11
           modus: ersetzen
           plaene: [proben]
           nomen: { data: nomen }
@@ -55,7 +56,7 @@ blocks:
             rows:
               - [der Pinguin, er, wer?]
               - [dem Kaktus, ihm, wem?]
-              - [einen Wollschal, ihn, was?]
+              - [einen Wollschal, ihn, wen oder was?]
   - type: section
     id: merke
     title: Worauf du achten musst
@@ -77,6 +78,7 @@ blocks:
         id: ersetzen-frage
         component: SatzKarten
         props:
+          runde: 12
           modus: ersetzen
           ersatz: fragewort
           plaene: [proben]
@@ -90,9 +92,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0], seed: 1 }
-          rejected:
             - { answer: [1], seed: 1 }
+          rejected:
+            - { answer: [2], seed: 1 }
       - type: matching
         id: pronomen-zuordnen
         text: "Satz: „Der Opa leiht dem Bruder einen Hut.“ Welches Pronomen ersetzt welche Karte?"

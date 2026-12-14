@@ -15,6 +15,7 @@ blocks:
         id: weglassen-einstieg
         component: SatzKarten
         props:
+          runde: 13
           modus: weglassen
           plaene: [weglassen-akk, weglassen-dat, weglassen-ort]
           nomen: { data: nomen }
@@ -70,6 +71,7 @@ blocks:
         id: weglassen-ort
         component: SatzKarten
         props:
+          runde: 14
           modus: weglassen
           plaene: [weglassen-ort]
           nomen: { data: nomen }

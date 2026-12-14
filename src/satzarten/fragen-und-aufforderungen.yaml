@@ -15,6 +15,7 @@ blocks:
         id: satzart-alle
         component: SatzKarten
         props:
+          runde: 3
           modus: satzart
           plaene: [satzarten]
           nomen: { data: nomen }
@@ -27,9 +28,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3], seed: 1 }
-          rejected:
             - { answer: [0], seed: 1 }
+          rejected:
+            - { answer: [1], seed: 1 }
   - type: section
     id: erklaerung
     title: Fragewort vorn, Befehlsform vorn
@@ -41,7 +42,7 @@ blocks:
           etwas: „Wann kommt der Bus?“ – „Um acht.“
 
           Ein **Aufforderungssatz** fordert jemanden auf, etwas zu tun. Der Pfosten steht vorn, in der
-          **Befehlsform**: „Gib mir den Ball!“ Es gibt kein Subjekt, denn angesprochen ist „du“.
+          **Befehlsform**: „Gib mir den Ball!“ „du“ steht nicht im Satz, denn du wirst angesprochen.
       - type: example
         title: Vier Satzarten mit dem Pfosten
         blocks:
@@ -78,6 +79,7 @@ blocks:
         id: satzart-alle-ueben
         component: SatzKarten
         props:
+          runde: 4
           modus: satzart
           plaene: [satzarten]
           nomen: { data: nomen }
@@ -90,9 +92,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3], seed: 1 }
+            - { answer: [1], seed: 1 }
           rejected:
-            - { answer: [0], seed: 1 }
+            - { answer: [2], seed: 1 }
       - type: matching
         id: satzart-zuordnen
         text: Ordne jedem Satz seine Satzart zu. Die Satzzeichen fehlen absichtlich.
@@ -105,7 +107,7 @@ blocks:
             right: Aufforderungssatz
           - left: Die Oma schenkt dem Kind ein Buch
             right: Aussagesatz
-        explanation: Pfosten vorn mit „du“-Form oder Subjekt fragt, Pfosten vorn in Befehlsform fordert auf. Ein Fragewort vorn macht eine Ergänzungsfrage.
+        explanation: "Steht der Pfosten vorn und dahinter „du“ oder jemand anderes, ist es eine Frage. Steht der Pfosten vorn in der Befehlsform, fordert der Satz auf. Ein Fragewort vorn macht eine Ergänzungsfrage."
       - type: multiple-choice
         id: befehlsform
         text: Welche Sätze sind richtig gebaute Aufforderungen an „du“?
@@ -122,4 +124,4 @@ blocks:
           - text: Du isst den Apfel!
             correct: false
             info: Hier steht der Pfosten an zweiter Stelle. Das ist ein Aussagesatz, auch mit Ausrufezeichen.
-        explanation: In der Aufforderung steht die Befehlsform vorn, ohne Subjekt.
+        explanation: In der Aufforderung steht die Befehlsform vorn, ohne „du“.

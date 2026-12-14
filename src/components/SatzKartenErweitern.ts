@@ -3,8 +3,8 @@
 //
 // Aufgabe: der Satz als Karten und eine neue Karte (eine Angabe der Zeit oder des Ortes). Das Kind legt sie an eine
 // Stelle. Antwort: [Stelle] (0 = vor der ersten Karte, n = hinter der letzten). check (K-04): Die Stelle ist erlaubt.
-// Erlaubt im Aussagesatz: hinter dem Pfosten, zwischen zwei Karten. Nicht erlaubt: vor dem Pfosten (dort steht schon
-// eine Karte) und ganz am Ende hinter einem Objekt.
+// Erlaubt im Aussagesatz: jede Stelle hinter dem Pfosten, auch ganz am Ende. Nicht erlaubt: vor dem Pfosten (dort steht
+// schon eine Karte). Ganz am Ende war zuerst verboten; „Ein Freund kauft dem Kind das Bild bald.“ ist aber richtig.
 import { zufall } from "./Satzbaukasten.ts";
 import {
   einheitenAus,
@@ -46,9 +46,7 @@ export function generate(seed: number, d: Props): Aufgabe {
   const n = g.karten.length;
   const pfostenKarte = g.karten.findIndex((k) => k.einheiten.includes(g.pfosten));
   const erlaubt: number[] = [];
-  for (let s = pfostenKarte + 1; s < n; s++) erlaubt.push(s);
-  const letzte = g.karten[n - 1];
-  if (letzte && letzte.rolle !== "objekt") erlaubt.push(n);
+  for (let s = pfostenKarte + 1; s <= n; s++) erlaubt.push(s);
   const auftrag = t(d, "sk.auftrag.erweitern", { neu, pfosten: g.einheiten[g.pfosten]?.text ?? "" });
   return {
     modus: "erweitern",
@@ -76,10 +74,7 @@ export const wrong = (_task: Aufgabe): Antwort => [0];
 export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): string | undefined {
   if (!gueltig(task, answer) || check(task, answer)) return undefined;
   const pfosten = task.einheiten[task.pfosten]?.text ?? "";
-  const s = answer[0] ?? 0;
-  if (s <= task.pfostenKarte)
-    return t(d, "sk.erweitern.vorfeld", { pfosten, erste: karteText(task, 0), neu: task.neu });
-  return t(d, "sk.erweitern.ende", { neu: task.neu, letzte: karteText(task, task.karten.length - 1) });
+  return t(d, "sk.erweitern.vorfeld", { pfosten, erste: karteText(task, 0), neu: task.neu });
 }
 
 /** Der Satz mit der neuen Karte an Stelle `s`. */
@@ -97,7 +92,7 @@ export function describe(task: Aufgabe): { task: string; solution: string } {
       task,
       task.einheiten.map((_, i) => i),
     )}“`,
-    solution: `Zum Beispiel: „${mitNeu(task, solution(task)[0] ?? 0)}“ „${task.neu}“ passt überall hinter den Pfosten, nur nicht davor und nicht hinter das letzte Objekt.`,
+    solution: `Zum Beispiel: „${mitNeu(task, solution(task)[0] ?? 0)}“ „${task.neu}“ passt überall hinter den Pfosten, nur nicht davor.`,
   };
 }
 

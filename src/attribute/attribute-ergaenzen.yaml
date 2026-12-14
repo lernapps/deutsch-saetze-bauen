@@ -15,6 +15,7 @@ blocks:
         id: ergaenzen-einstieg
         component: SatzKarten
         props:
+          runde: 42
           modus: attribut
           variante: ergaenzen
           plaene: [attribute-ohne]
@@ -37,7 +38,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein Adjektivattribut steht zwischen Begleiter und Nomen: „der **kleine** Onkel“. Ein Genitivattribut und ein
+          Ein Adjektivattribut steht zwischen Begleiter (Artikel wie „der“ oder „ein“) und Nomen: „der **kleine** Onkel“. Ein Genitivattribut und ein
           Präpositionalattribut stehen hinter dem Nomen: „der Onkel **des Babys**“, „der Onkel **mit dem Hut**“. Die
           Karte wird länger, bleibt aber ein Satzglied.
       - type: example
@@ -69,6 +70,7 @@ blocks:
         id: ergaenzen-ueben
         component: SatzKarten
         props:
+          runde: 43
           modus: attribut
           variante: ergaenzen
           plaene: [attribute-ohne]

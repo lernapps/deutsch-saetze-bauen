@@ -15,6 +15,7 @@ blocks:
         id: rolle-mehrteilig
         component: SatzKarten
         props:
+          runde: 22
           modus: rolle
           rollen: [subjekt, praedikat, anderes]
           mehrteilig: beide
@@ -29,9 +30,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 1, 1], seed: 1 }
+            - { answer: [2, 1, 0, 1], seed: 1 }
           rejected:
-            - { answer: [1, 1, 1], seed: 1 }
+            - { answer: [0, 1, 2, 1], seed: 1 }
   - type: section
     id: erklaerung
     title: Pfosten vorn, Rest hinten
@@ -69,6 +70,7 @@ blocks:
         id: rolle-mehrteilig-ueben
         component: SatzKarten
         props:
+          runde: 23
           modus: rolle
           rollen: [subjekt, praedikat, anderes]
           mehrteilig: beide
@@ -83,9 +85,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 1, 0, 2, 1], seed: 1 }
+            - { answer: [0, 1, 2, 1], seed: 1 }
           rejected:
-            - { answer: [0, 1, 2, 2, 1], seed: 1 }
+            - { answer: [1, 1, 2, 1], seed: 1 }
       - type: multiple-choice
         id: teile-finden
         text: "Satz: „Heute räumt die Klasse das Zimmer auf.“ Welche Wörter gehören zum Prädikat?"

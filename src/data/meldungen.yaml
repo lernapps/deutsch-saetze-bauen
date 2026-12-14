@@ -360,10 +360,6 @@
   text: >-
     Vor dem Pfosten „{pfosten}“ steht schon „{erste}“. Dort hat nur eine Karte Platz. Such eine Stelle hinter dem
     Pfosten.
-- id: sk.erweitern.ende
-  text: >-
-    Lies den Satz laut: „{neu}“ ganz am Ende, hinter „{letzte}“, klingt ungewohnt. Such eine Stelle hinter dem Pfosten,
-    aber weiter vorn.
 - id: sk.unanswered.ersetzen
   text: Wähl zuerst ein Wort aus den Angeboten.
 - id: sk.unanswered.weglassen
@@ -392,8 +388,8 @@
   text: Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut?
 - id: sk.satzart.vorn
   text: >-
-    Der Pfosten „{pfosten}“ steht vorn. Will der Satz etwas wissen, oder fordert er auf? Schau, ob es ein Subjekt gibt
-    und ob der Pfosten in der Befehlsform steht.
+    Der Pfosten „{pfosten}“ steht vorn. Will der Satz etwas wissen, oder fordert er auf? Schau, ob hinter dem Pfosten
+    jemand steht, der etwas tut, zum Beispiel „du“.
 - id: sk.satzart.zweit
   text: >-
     Der Pfosten „{pfosten}“ steht an zweiter Stelle. Was steht davor: ein Fragewort wie „wer“, „wann“, „wem“ oder ein
@@ -460,11 +456,18 @@
     Gehört sie zum gebeugten Verb?
 - id: sk.rolle.hinweis.ergaenzung
   text: >-
-    „{karte}“: Frag mit dem Pfosten „{pfosten}“ nach der Karte. Passt „Wer oder was?“, „Wen oder was?“, „Wem?“ oder
-    „Wessen?“ Und setz die Karte in den Plural: Ändert sich dann der Pfosten mit?
+    „{karte}“: Frag mit dem Pfosten „{pfosten}“ nach der Karte. Passt {fragen}?
+- id: sk.rolle.hinweis.plural
+  text: "Und setz die Karte in den Plural: Ändert sich dann der Pfosten mit?"
+- id: sk.oder
+  text: " oder "
 - id: sk.rolle.hinweis.angabe
   text: >-
     „{karte}“: Frag „Wann?“, „Wo?“, „Wie?“ oder „Warum?“. Und lass die Karte weg: Fehlt dem Satz dann etwas?
+- id: sk.rolle.hinweis.kein-verb
+  text: >-
+    „{karte}“: Mach die Konjugationsprobe. Verändert sich die Karte, wenn du „ich“, „du“ oder „wir“ davorsetzt? Wenn
+    nicht, ist sie nicht das Prädikat.
 - id: sk.rolle.hinweis.anderes
   text: "„{karte}“: Frag mit dem Pfosten „{pfosten}“ nach der Karte. Welche Frage passt?"
 - id: sk.unanswered.rolle
@@ -515,8 +518,6 @@
   text: antippen legt die Karte zurück
 - id: sk.bauen.getrennt
   text: Ein Teilsatz ist auseinandergerissen. Die Karten eines Teilsatzes stehen zusammen.
-- id: sk.bauen.reihenfolge
-  text: Lies deinen Satz laut. Sagt er noch dasselbe? Welcher Hauptsatz kommt zuerst?
 - id: sk.bauen.konjunktion
   text: Wo steht das Verbindungswort? Es verbindet die beiden Hauptsätze und steht zwischen ihnen.
 - id: sk.bauen.hauptsatz
@@ -529,6 +530,8 @@
     nicht mit.
 - id: sk.bauen.einleitung
   text: Womit beginnt ein Nebensatz? Schau, welche Karte das Verbindungswort ist.
+- id: sk.bauen.einleitung-relativ
+  text: Womit beginnt ein Relativsatz? Schau, welche Karte auf das Nomen davor zeigt.
 - id: sk.bauen.nebensatz
   text: Wo steht der Pfosten im Nebensatz? Im Nebensatz wandert er an eine andere Stelle als im Hauptsatz.
 - id: sk.bauen.relativ-stelle
@@ -567,7 +570,7 @@
     beschreibt? Auch ein ganzer Nebensatz kann ein Attribut sein.
 - id: sk.attribut.stelle
   text: >-
-    Lies die Nominalgruppe laut: Klingt sie mit „{neu}“ an dieser Stelle richtig? Probier die anderen Stellen und hör
+    Lies die Karte laut: Klingt sie mit „{neu}“ an dieser Stelle richtig? Probier die anderen Stellen und hör
     genau hin.
 - id: sk.attribut.relativpronomen
   text: >-

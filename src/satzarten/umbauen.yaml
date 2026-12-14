@@ -15,6 +15,7 @@ blocks:
         id: umbauen-einstieg
         component: SatzKarten
         props:
+          runde: 5
           modus: satzart
           variante: umbauen
           plaene: [satzarten]
@@ -39,7 +40,7 @@ blocks:
         text: |
           Für eine Entscheidungsfrage holst du den Pfosten nach vorn. Für eine Ergänzungsfrage ersetzt du eine Karte
           durch ein Fragewort und stellst es vor den Pfosten. Für eine Aufforderung setzt du den Pfosten in die
-          Befehlsform, stellst ihn nach vorn und lässt das Subjekt weg. Ein anderes Satzzeichen allein reicht nie.
+          Befehlsform, stellst ihn nach vorn und lässt „du“ weg. Ein anderes Satzzeichen allein reicht nie.
       - type: example
         title: Ein Satz, vier Satzarten
         blocks:
@@ -60,7 +61,7 @@ blocks:
           - type: text
             text: |
               „Kannst du das Fenster schließen?“ ist eine Bitte. Gebaut ist der Satz aber als Frage: Der Pfosten
-              „kannst“ steht vorn, und es gibt ein Subjekt „du“. Für die Satzart zählt der Bau, nicht die Absicht.
+              „kannst“ steht vorn, und „du“ steht im Satz. Für die Satzart zählt der Bau, nicht die Absicht.
   - type: section
     id: uebung
     title: Übung
@@ -69,6 +70,7 @@ blocks:
         id: umbauen-fragen
         component: SatzKarten
         props:
+          runde: 6
           modus: satzart
           variante: umbauen
           arten: [entscheidungsfrage, ergaenzungsfrage]
@@ -91,7 +93,7 @@ blocks:
         text: "„Hilfst du mir beim Tragen?“ Weil der Satz um Hilfe bittet, ist er ein Aufforderungssatz."
         answer: false
         explanation: >-
-          Der Satz bittet, ist aber als Frage gebaut: Der Pfosten „hilfst“ steht vorn, und das Subjekt „du“ ist da. Es ist eine Entscheidungsfrage.
+          Der Satz bittet, ist aber als Frage gebaut: Der Pfosten „hilfst“ steht vorn, und „du“ steht im Satz. Es ist eine Entscheidungsfrage.
       - type: single-choice
         id: nur-zeichen
         text: "Mia baut „Der Hund schläft.“ in eine Entscheidungsfrage um und schreibt: „Der Hund schläft?“ Was sagst du ihr?"

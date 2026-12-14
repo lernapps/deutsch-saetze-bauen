@@ -15,6 +15,7 @@ blocks:
         id: rolle-subjekt
         component: SatzKarten
         props:
+          runde: 18
           modus: rolle
           rollen: [subjekt, praedikat, anderes]
           plaene: [rollen-subjekt-vorn, rollen-subjekt-hinten, rollen-objekt-vorn]
@@ -28,9 +29,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 1, 2], seed: 1 }
+            - { answer: [2, 1, 0], seed: 1 }
           rejected:
-            - { answer: [1, 1, 2], seed: 1 }
+            - { answer: [0, 1, 2], seed: 1 }
   - type: section
     id: erklaerung
     title: Frag mit dem Prädikat
@@ -78,6 +79,7 @@ blocks:
         id: rolle-subjekt-hinten
         component: SatzKarten
         props:
+          runde: 19
           modus: rolle
           rollen: [subjekt, praedikat, anderes]
           plaene: [rollen-subjekt-hinten, rollen-objekt-vorn]
@@ -91,9 +93,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 1, 0, 2], seed: 1 }
+            - { answer: [2, 1, 0], seed: 1 }
           rejected:
-            - { answer: [0, 1, 2, 2], seed: 1 }
+            - { answer: [0, 1, 2], seed: 1 }
       - type: single-choice
         id: subjekt-fehler
         text: "Lea sagt: Im Satz „Den Kuchen isst die Maus.“ ist „den Kuchen“ das Subjekt, weil es vorn steht. Was stimmt?"

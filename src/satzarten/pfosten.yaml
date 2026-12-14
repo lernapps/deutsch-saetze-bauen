@@ -10,12 +10,14 @@ blocks:
       - type: text
         text: |
           Auf dieser Seite lernst du, woran du einen Fragesatz erkennst, auch ohne Fragezeichen. Unten liegt ein Satz
-          als Reihe von Karten. Das Satzzeichen am Ende fehlt. Eine Karte hat einen dicken Rahmen. Probier: Ist es
+          als Reihe von Karten. Wörter, die zusammengehören, liegen auf einer Karte. Wie du sie findest, lernst du im
+          Kapitel „Grammatische Proben“. Das Satzzeichen am Ende fehlt. Eine Karte hat einen dicken Rahmen. Probier: Ist es
           ein Aussagesatz oder ein Fragesatz?
       - type: vue-component
         id: satzart-einstieg
         component: SatzKarten
         props:
+          runde: 1
           modus: satzart
           arten: [aussage, entscheidungsfrage]
           plaene: [satzarten]
@@ -83,6 +85,7 @@ blocks:
         id: satzart-ueben
         component: SatzKarten
         props:
+          runde: 2
           modus: satzart
           arten: [aussage, entscheidungsfrage]
           plaene: [satzarten]
@@ -96,9 +99,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1], seed: 1 }
-          rejected:
             - { answer: [0], seed: 1 }
+          rejected:
+            - { answer: [1], seed: 1 }
       - type: single-choice
         id: pfosten-finden
         text: "Welches Wort ist der Pfosten im Satz „Am Abend kocht der Opa eine Suppe.“?"
@@ -121,5 +124,4 @@ blocks:
         text: "Im Satz „Die freche kleine Ziege frisst das Gras.“ stehen drei Wörter vor dem Pfosten. Also ist es kein Aussagesatz."
         answer: false
         explanation: >-
-          Die Stelle zählt Karten. „die freche kleine Ziege“ ist eine Karte. Der Pfosten „frisst“ steht an zweiter
-          Stelle: ein Aussagesatz.
+          Die Stelle zählt Karten. „die freche kleine Ziege“ ist eine Karte. Der Pfosten „frisst“ steht an zweiter Stelle: ein Aussagesatz.

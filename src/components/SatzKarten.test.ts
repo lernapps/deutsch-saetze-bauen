@@ -241,13 +241,14 @@ test("ersetzen: Dativ und Akkusativ vertauscht ist falsch und die Meldung nennt 
   }
 });
 
-test("erweitern: vor dem Pfosten ist falsch, direkt hinter dem Pfosten richtig", () => {
+test("erweitern: vor dem Pfosten ist falsch, hinter dem Pfosten und ganz am Ende richtig", () => {
   const props = FAELLE.find((p) => p.modus === "erweitern") as Props;
   for (let seed = 1; seed <= 100; seed++) {
     const task = generate(seed, props) as Erweitern;
     expect(check(task, [0])).toBe(false);
     expect(check(task, [1])).toBe(false);
     expect(check(task, [2])).toBe(true);
+    expect(check(task, [task.karten.length])).toBe(true);
   }
 });
 
@@ -303,5 +304,69 @@ test("attribut: Relativsatz zeigt den Pfeil; bauen: Relativsatz nur direkt hinte
     const neben = task.loesung.filter((k) => task.karten[k]?.teilsatz === 1);
     const haupt = task.loesung.filter((k) => task.karten[k]?.teilsatz === 0);
     expect(check(task, [...neben, ...haupt])).toBe(false);
+  }
+});
+
+test("bauen: Nebensatz mitten im Hauptsatz, Hauptsätze vertauscht, Relativsatz vorn mit seinem Nomen", () => {
+  const istP = (task: Bauen, k: number) => task.karten[k]?.einheiten.some((e) => task.pfostenAlle.includes(e));
+  const teile = (task: Bauen) => ({
+    haupt: task.loesung.filter((k) => task.karten[k]?.teilsatz === 0),
+    zweiter: task.loesung.filter((k) => task.karten[k]?.teilsatz === 1),
+  });
+  const props = FAELLE.find((p) => p.modus === "bauen") as Props;
+  let mitte = 0;
+  let reihe = 0;
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, props) as Bauen;
+    const { haupt, zweiter } = teile(task);
+    if (task.verbindung === "satzgefuege") {
+      const p = haupt.findIndex((k) => istP(task, k));
+      if (haupt.length - p - 1 < 1) continue;
+      // „Die Kuh liest, weil das Sofa schnarcht, die Zeitung.“
+      expect(check(task, [...haupt.slice(0, p + 1), ...zweiter, ...haupt.slice(p + 1)])).toBe(true);
+      // zwischen erster Karte und Pfosten ist falsch
+      expect(check(task, [haupt[0] as number, ...zweiter, ...haupt.slice(1)])).toBe(false);
+      mitte++;
+    } else {
+      const [konj, ...rest] = zweiter;
+      expect(check(task, [...rest, konj as number, ...haupt])).toBe(true);
+      reihe++;
+    }
+  }
+  expect(mitte).toBeGreaterThan(30);
+  expect(reihe).toBeGreaterThan(30);
+  const b = FAELLE.find((p) => p.modus === "bauen" && p.plaene.includes("relativsatz-akk")) as Props;
+  let vorn = 0;
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, b) as Bauen;
+    const { haupt, zweiter } = teile(task);
+    const p = haupt.findIndex((k) => istP(task, k));
+    // Relativpronomen nicht vorn: falsch
+    const [pron, ...relRest] = zweiter;
+    const bi = task.loesung.indexOf(task.bezugKarte);
+    const ohne = task.loesung.filter((k) => !zweiter.includes(k));
+    const verdreht = [...ohne];
+    verdreht.splice(ohne.indexOf(task.bezugKarte) + 1, 0, ...relRest, pron as number);
+    expect(check(task, verdreht)).toBe(false);
+    if (haupt.indexOf(task.bezugKarte) <= p || bi < 0) continue;
+    // „Den Hund, der schläft, malt der Opa.“
+    const vorfeld = haupt[0] as number;
+    const andere = haupt.filter((k) => k !== task.bezugKarte && k !== vorfeld && !istP(task, k));
+    const pf = haupt[p] as number;
+    expect(check(task, [task.bezugKarte, ...zweiter, pf, vorfeld, ...andere])).toBe(true);
+    vorn++;
+  }
+  expect(vorn).toBeGreaterThan(30);
+});
+
+test("rolle: jede Karte hat einen passenden Knopf (ihre Rolle oder „anderes“)", () => {
+  for (const props of FAELLE.filter((p) => p.modus === "rolle")) {
+    for (let seed = 1; seed <= 300; seed++) {
+      const task = generate(seed, props) as Rolle;
+      expect(
+        task.soll.every((x) => x >= 0),
+        `${JSON.stringify(props.rollen)} ${seed}`,
+      ).toBe(true);
+    }
   }
 });

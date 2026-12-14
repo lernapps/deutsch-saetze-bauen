@@ -15,6 +15,7 @@ blocks:
         id: umstellen-attribut
         component: SatzKarten
         props:
+          runde: 40
           modus: umstellen
           einheit: wort
           plaene: [attribute]
@@ -28,10 +29,10 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [4, 5, 6, 7, 3, 0, 1, 2], seed: 1 }
+            - { answer: [3, 4, 2, 0, 1], seed: 1 }
           rejected:
-            - { answer: [5, 3, 0, 1, 2, 4, 6, 7], seed: 1 }
-            - { answer: [4, 5, 6, 7, 0, 1, 2, 3], seed: 1 }
+            - { answer: [4, 2, 0, 1, 3], seed: 1 }
+            - { answer: [3, 4, 0, 1, 2], seed: 1 }
   - type: section
     id: erklaerung
     title: Unterkarten
@@ -71,6 +72,7 @@ blocks:
         id: attribut-markieren
         component: SatzKarten
         props:
+          runde: 41
           modus: attribut
           praep: ja
           plaene: [attribute]
@@ -84,9 +86,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1, 6, 7], seed: 1 }
+            - { answer: [2, 3, 4, 7], seed: 1 }
           rejected:
-            - { answer: [1, 6], seed: 1 }
+            - { answer: [2, 3, 4], seed: 1 }
       - type: matching
         id: attribut-art
         text: Welche Art von Attribut ist das Wort oder die Wortgruppe hinter dem Doppelpunkt?

@@ -15,6 +15,7 @@ blocks:
         id: weglassen-objekt-adverbiale
         component: SatzKarten
         props:
+          runde: 30
           modus: weglassen
           plaene: [weglassen-akk, weglassen-dat, weglassen-ort]
           nomen: { data: nomen }
@@ -27,10 +28,10 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0], seed: 1 }
+            - { answer: [0, 3], seed: 1 }
           rejected:
-            - { answer: [0, 2], seed: 1 }
-            - { answer: [], seed: 1 }
+            - { answer: [0, 2, 3], seed: 1 }
+            - { answer: [3], seed: 1 }
   - type: section
     id: erklaerung
     title: Das Verb verlangt Objekte
@@ -39,7 +40,9 @@ blocks:
         text: |
           Objekte verlangt das Verb: Ohne sie fehlt dem Satz etwas. „Der Onkel findet.“ ist nicht vollständig.
           Adverbiale kannst du meist weglassen: „Der Onkel findet heute einen Schlüssel.“ wird zu „Der Onkel findet
-          einen Schlüssel.“
+          einen Schlüssel.“ Aber nicht immer: In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“
+          bleiben. Es antwortet trotzdem auf „Wohin?“ und ist ein Adverbiale des Ortes. Die Weglassprobe zeigt, was der
+          Satz braucht. Die Frage zeigt die Rolle.
 
           Bist du unsicher, stell beide Fragen: „Wen oder was?“ und „Wann?“. Die passende Frage zeigt die Rolle.
       - type: example
@@ -70,6 +73,7 @@ blocks:
         id: rolle-grenzfall
         component: SatzKarten
         props:
+          runde: 31
           modus: rolle
           rollen:
             [
@@ -94,9 +98,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [7, 1, 4, 0], seed: 1 }
+            - { answer: [5, 1, 4, 0, 2], seed: 1 }
           rejected:
-            - { answer: [0, 1, 4, 7], seed: 1 }
+            - { answer: [0, 1, 4, 5, 2], seed: 1 }
       - type: single-choice
         id: jeden-morgen
         text: "Satz: „Jeden Morgen füttert die Oma den Hund.“ Welche Rolle hat „jeden Morgen“?"
@@ -110,13 +114,13 @@ blocks:
           - text: Subjekt
             correct: false
             info: "„Wer oder was füttert?“ – „die Oma“. Das Subjekt ist eine andere Karte."
-        explanation: Die Frage „Wann?“ entscheidet. „jeden Morgen“ ist eine Adverbiale der Zeit.
+        explanation: Die Frage „Wann?“ entscheidet. „jeden Morgen“ ist ein Adverbiale der Zeit.
       - type: true-false
         id: weglassen-objekt
         text: "„Der Igel bringt der Maus jeden Tag einen Apfel.“ Ohne „jeden Tag“ ist der Satz nicht mehr vollständig."
         answer: false
         explanation: >-
-          „Der Igel bringt der Maus einen Apfel.“ ist vollständig. „jeden Tag“ ist eine Adverbiale, die man weglassen kann.
+          „Der Igel bringt der Maus einen Apfel.“ ist vollständig. „jeden Tag“ ist ein Adverbiale, das man weglassen kann.
   - type: section
     id: rueckblick
     title: Rückblick

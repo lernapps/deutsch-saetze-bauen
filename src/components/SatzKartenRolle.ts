@@ -110,7 +110,11 @@ export function generate(seed: number, d: RolleProps): Aufgabe {
     s.teilsaetze.length === 1 &&
     !nomAkkMehrdeutig(s) &&
     !genDatMehrdeutig(s) &&
-    s.karten.every((_, i) => rolleVon(s, i) !== undefined) &&
+    s.karten.every((_, i) => {
+      // jede Karte hat einen Knopf: ihre Rolle steht zur Wahl, oder „anderes“
+      const r = rolleVon(s, i);
+      return r !== undefined && (rollen.includes(r) || rollen.includes("anderes"));
+    }) &&
     (!art || mehrteiligVon(s, art, seed, lex) !== undefined);
   const angabe = d.angabe === "beide" ? (wahlFuer(seed + 1).zahl() < 0.5 ? "zeit-akk" : "art") : d.angabe;
   const mitA = (s: Satz) => (angabe === "zeit-akk" || angabe === "art" ? mitAngabe(s, angabe, seed, lex) : s);
@@ -158,14 +162,33 @@ export function wrong(task: Aufgabe): Antwort {
   return a;
 }
 
+const FRAGE: Record<string, string> = {
+  subjekt: "Wer oder was?",
+  akkusativobjekt: "Wen oder was?",
+  dativobjekt: "Wem?",
+  genitivobjekt: "Wessen?",
+};
+
 /** Die Frage, mit der das Kind die Rolle einer Karte findet (je Art der Rolle, ohne die Rolle zu nennen). */
 function hinweis(task: Aufgabe, k: number, d: Props): string {
   const karte = karteText(task, k);
   const pfosten = task.einheiten[task.pfosten]?.text ?? "";
   const r = task.echt[k] ?? "anderes";
   if (r === "praedikat") return t(d, "sk.rolle.hinweis.praedikat", { karte, pfosten });
-  if (r === "subjekt" || r.endsWith("objekt")) return t(d, "sk.rolle.hinweis.ergaenzung", { karte, pfosten });
-  if (r.startsWith("adverbiale")) return t(d, "sk.rolle.hinweis.angabe", { karte, pfosten });
+  // nur die Fragen und Proben der Rollen, die zur Wahl stehen (auf frühen Seiten noch keine Objekte)
+  const zurWahl = (x: string) => task.rollen.includes(x);
+  if ((r === "subjekt" || r.endsWith("objekt")) && zurWahl(r)) {
+    const fragen = (Object.entries(FRAGE) as [string, string][])
+      .filter(([rolle]) => zurWahl(rolle))
+      .map(([, f]) => `„${f}“`);
+    const mitObjekt = task.rollen.some((x) => x.endsWith("objekt"));
+    return (
+      t(d, "sk.rolle.hinweis.ergaenzung", { karte, pfosten, fragen: fragen.join(t(d, "sk.oder")) }) +
+      (mitObjekt ? ` ${t(d, "sk.rolle.hinweis.plural")}` : "")
+    );
+  }
+  if (r.startsWith("adverbiale") && zurWahl(r)) return t(d, "sk.rolle.hinweis.angabe", { karte, pfosten });
+  if (!zurWahl("subjekt")) return t(d, "sk.rolle.hinweis.kein-verb", { karte, pfosten });
   return t(d, "sk.rolle.hinweis.anderes", { karte, pfosten });
 }
 

@@ -14,6 +14,7 @@ blocks:
         id: umstellen-nebensatz
         component: SatzKarten
         props:
+          runde: 38
           modus: umstellen
           nebensatz: karte
           plaene: [satzgefuege]
@@ -27,9 +28,10 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 1, 0], seed: 1 }
+            - { answer: [3, 1, 0, 2], seed: 1 }
+            - { answer: [3, 1, 2, 0], seed: 1 }
           rejected:
-            - { answer: [2, 0, 1], seed: 1 }
+            - { answer: [3, 0, 1, 2], seed: 1 }
   - type: section
     id: erklaerung
     title: Der Nebensatz ist eine Karte
@@ -70,6 +72,7 @@ blocks:
         id: bauen-gefuege-frei
         component: SatzKarten
         props:
+          runde: 39
           modus: bauen
           plaene: [satzgefuege]
           nomen: { data: nomen }
@@ -84,7 +87,7 @@ blocks:
           accepted:
             - { answer: [0, 1, 2, 3, 4, 5], seed: 1 }
           rejected:
-            - { answer: [0, 1, 2, 5, 3, 4], seed: 1 }
+            - { answer: [0, 1, 2, 3, 5, 4], seed: 1 }
       - type: single-choice
         id: vorn-pfosten
         text: "Welcher Satz ist richtig gebaut?"

@@ -15,6 +15,7 @@ blocks:
         id: erweitern-einstieg
         component: SatzKarten
         props:
+          runde: 15
           modus: erweitern
           plaene: [erweitern]
           nomen: { data: nomen }
@@ -38,8 +39,7 @@ blocks:
       - type: text
         text: |
           Vor dem Pfosten hat nur eine Karte Platz, und dort steht schon eine. Hinter dem Pfosten ist mehr Platz.
-          Eine Angabe wie „heute“ passt dort zwischen fast alle Karten. Ganz am Ende hinter einem Objekt klingt sie
-          meist ungewohnt.
+          Eine Angabe wie „heute“ passt dort zwischen alle Karten und auch ganz ans Ende.
       - type: definition
         term: Erweiterungsprobe
         explanation: |
@@ -74,6 +74,7 @@ blocks:
         id: erweitern-ueben
         component: SatzKarten
         props:
+          runde: 16
           modus: erweitern
           plaene: [erweitern]
           nomen: { data: nomen }
@@ -123,4 +124,4 @@ blocks:
           Du hast jetzt vier Werkzeuge. Mit der **Umstellprobe** findest du die Karten eines Satzes. Mit der
           **Ersatzprobe** zeigst du, dass eine Gruppe ein Satzglied ist, und fragst nach ihr. Die **Weglassprobe**
           zeigt, was der Pfosten braucht. Die **Erweiterungsprobe** zeigt, wo der Satz wachsen kann. Im nächsten
-          Kapitel bekommen die Karten Namen: Subjekt und Prädikat.
+          Kapitel bekommen die anderen Karten Namen. Zuerst das Subjekt, das zum Prädikat passt.

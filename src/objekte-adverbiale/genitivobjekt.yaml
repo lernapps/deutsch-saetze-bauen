@@ -15,6 +15,7 @@ blocks:
         id: rolle-genitiv
         component: SatzKarten
         props:
+          runde: 26
           modus: rolle
           rollen: [subjekt, praedikat, genitivobjekt, anderes]
           plaene: [rollen-genitiv]
@@ -67,6 +68,7 @@ blocks:
         id: frage-genitiv
         component: SatzKarten
         props:
+          runde: 27
           modus: ersetzen
           ersatz: fragewort
           plaene: [rollen-genitiv]

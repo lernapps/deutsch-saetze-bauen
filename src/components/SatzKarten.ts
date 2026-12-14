@@ -34,6 +34,8 @@ export interface Props extends KernProps {
   nebensatz?: string | undefined;
   /** attribut: ja setzt manchmal ein Präpositionalattribut an das Subjekt. */
   praep?: string | undefined;
+  /** Eine eigene Folge von Sätzen je Block: verschiebt den Seed, damit zwei Blöcke nicht dieselben Sätze zeigen. */
+  runde?: number | undefined;
 }
 export type Task =
   | umstellen.Aufgabe
@@ -80,7 +82,8 @@ function modus(name: string): Modus {
   return m;
 }
 
-export const generate = (seed: number, props: Props): Task => modus(props.modus).generate(seed, props);
+export const generate = (seed: number, props: Props): Task =>
+  modus(props.modus).generate(seed + (props.runde ?? 0) * 100003, props);
 export const check = (task: Task, answer: Answer | undefined): boolean => modus(task.modus).check(task, answer);
 export const solution = (task: Task): Answer => modus(task.modus).solution(task);
 export const wrong = (task: Task): Answer => modus(task.modus).wrong(task);
@@ -103,7 +106,7 @@ export const about = {
   answer:
     "Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.",
   correct:
-    "Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht hinter dem Pfosten, nicht hinter dem letzten Objekt.",
+    "Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten.",
   mistakes: [
     "Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).",
     "Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.",

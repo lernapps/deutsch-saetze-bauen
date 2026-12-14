@@ -5,11 +5,13 @@
 // Aufgabe: die Karten eines Satzes aus zwei Teilsätzen, gemischt. Das Kind legt sie in eine Reihe. Antwort: die Karten
 // in der gelegten Reihenfolge. check prüft den Bau, nicht eine feste Lösung:
 // - alle Karten benutzt, jede Karte einmal;
-// - Satzreihe: erster Hauptsatz, dann die Konjunktion, dann der zweite Hauptsatz; in jedem Hauptsatz genau eine Karte
-//   vor dem Pfosten (die Konjunktion zählt nicht mit);
-// - Satzgefüge: Nebensatz am Stück, mit der Konjunktion vorn und dem Pfosten am Ende, hinter oder vor dem Hauptsatz;
-//   steht er vorn, folgt der Pfosten des Hauptsatzes direkt; sonst steht im Hauptsatz genau eine Karte vor dem Pfosten.
-// - Relativsatz (Kapitel 6): wie ein Nebensatz, direkt hinter dem Nomen, auf das er sich bezieht (am Satzende).
+// - Satzreihe: die beiden Hauptsätze in beliebiger Reihenfolge, die Konjunktion zwischen ihnen; in jedem Hauptsatz
+//   genau eine Karte vor dem Pfosten (die Konjunktion zählt nicht mit);
+// - Satzgefüge: Nebensatz am Stück, mit der Konjunktion vorn und dem Pfosten am Ende: vor dem Hauptsatz (dann folgt
+//   dessen Pfosten direkt), hinter ihm oder mitten in ihm hinter seinem Pfosten; im Hauptsatz sonst genau eine Karte
+//   vor dem Pfosten.
+// - Relativsatz (Kapitel 6): wie ein Nebensatz, mit dem Relativpronomen vorn, direkt hinter dem Nomen, auf das er sich
+//   bezieht, auch vor dem Pfosten des Hauptsatzes („Den Hund, der schläft, malt der Opa.“).
 // Die übrige Reihenfolge prüft check nicht; Sätze, in denen sie den Sinn ändert (Nominativ und Akkusativ gleich),
 // meidet der Generator.
 import { mische } from "./Wortarten.ts";
@@ -73,30 +75,42 @@ const istKonj = (task: Aufgabe, k: number) => task.karten[k]?.rolle === "konjunk
 /** Der erste Fehler im Bau, als id einer Meldung, oder undefined, wenn alles stimmt. */
 function fehler(task: Aufgabe, a: Antwort): string | undefined {
   const ts = (k: number) => task.karten[k]?.teilsatz ?? 0;
+  const pos = (k: number | undefined) => a.indexOf(k ?? -1);
   const haupt = a.filter((k) => ts(k) === 0);
   const zweiter = a.filter((k) => ts(k) === 1);
-  // jeder Teilsatz am Stück
   const stueck = (ks: number[]) => {
-    const pos = ks.map((k) => a.indexOf(k)).sort((x, y) => x - y);
-    return pos.every((p, i) => i === 0 || p === (pos[i - 1] ?? 0) + 1);
+    const p = ks.map((k) => pos(k)).sort((x, y) => x - y);
+    return p.every((x, i) => i === 0 || x === (p[i - 1] ?? 0) + 1);
   };
-  if (!stueck(haupt) || !stueck(zweiter)) return "sk.bauen.getrennt";
   const vorPfosten = (ks: number[]) => ks.findIndex((k) => istPfosten(task, k));
   if (task.verbindung === "satzreihe") {
-    if (a.indexOf(haupt[0] ?? -1) > a.indexOf(zweiter[0] ?? -1)) return "sk.bauen.reihenfolge";
-    const ohneKonj = zweiter.filter((k) => !istKonj(task, k));
-    if (!istKonj(task, zweiter[0] ?? -1)) return "sk.bauen.konjunktion";
-    if (vorPfosten(haupt) !== 1 || vorPfosten(ohneKonj) !== 1) return "sk.bauen.hauptsatz-reihe";
+    // zwei Hauptsätze in beliebiger Reihenfolge, das Verbindungswort dazwischen
+    const konj = zweiter.find((k) => istKonj(task, k));
+    const rest = zweiter.filter((k) => !istKonj(task, k));
+    if (!stueck(haupt) || !stueck(rest)) return "sk.bauen.getrennt";
+    const kp = pos(konj);
+    const zwischen =
+      (pos(haupt[haupt.length - 1]) === kp - 1 && pos(rest[0]) === kp + 1) ||
+      (pos(rest[rest.length - 1]) === kp - 1 && pos(haupt[0]) === kp + 1);
+    if (!zwischen) return "sk.bauen.konjunktion";
+    if (vorPfosten(haupt) !== 1 || vorPfosten(rest) !== 1) return "sk.bauen.hauptsatz-reihe";
     return undefined;
   }
-  // Satzgefüge oder Relativsatz: Teilsatz 1 ist der Nebensatz
+  // Satzgefüge oder Relativsatz: Teilsatz 1 ist der Nebensatz, am Stück; der Hauptsatz darf ihn umschließen
   const neben = zweiter;
+  const erstes = neben[0];
+  if (!stueck(neben)) return "sk.bauen.getrennt";
   if (task.relativ) {
-    if (a.indexOf(neben[0] ?? -1) !== a.indexOf(task.bezugKarte) + 1) return "sk.bauen.relativ-stelle";
-  } else if (!istKonj(task, neben[0] ?? -1)) return "sk.bauen.einleitung";
+    if (pos(erstes) !== pos(task.bezugKarte) + 1) return "sk.bauen.relativ-stelle";
+    const pronomen = task.loesung.find((k) => ts(k) === 1);
+    if (erstes !== pronomen) return "sk.bauen.einleitung-relativ";
+  } else if (!istKonj(task, erstes ?? -1)) return "sk.bauen.einleitung";
   if (!istPfosten(task, neben[neben.length - 1] ?? -1)) return "sk.bauen.nebensatz";
-  const nebenVorn = a.indexOf(neben[0] ?? -1) < a.indexOf(haupt[0] ?? -1);
-  if (nebenVorn ? vorPfosten(haupt) !== 0 : vorPfosten(haupt) !== 1) return "sk.bauen.hauptsatz";
+  const p = vorPfosten(haupt);
+  if (pos(erstes) < pos(haupt[0])) return p === 0 ? undefined : "sk.bauen.hauptsatz";
+  if (p !== 1) return "sk.bauen.hauptsatz";
+  // ein Nebensatz mit Konjunktion steht nicht zwischen der ersten Karte und dem Pfosten
+  if (!task.relativ && pos(erstes) < pos(haupt[p])) return "sk.bauen.hauptsatz";
   return undefined;
 }
 
@@ -127,6 +141,10 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): st
 /** Der gelegte Satz als Text, mit Komma an der Grenze zum Nebensatz und vor „aber“ und „denn“. */
 export const satzAus = (task: Aufgabe, answer: Antwort) => {
   const ts = (k: number | undefined) => task.karten[k ?? -1]?.teilsatz ?? -1;
+  // Komma nur am Anfang und am Ende des (ersten zusammenhängenden) Nebensatzes
+  const ersterN = answer.findIndex((k) => ts(k) === 1);
+  let letzterN = ersterN;
+  while (letzterN >= 0 && ts(answer[letzterN + 1]) === 1) letzterN++;
   const s = answer
     .map((k, i) => {
       const txt = (task.karten[k]?.einheiten ?? []).map((e) => task.einheiten[e]?.text ?? "").join(" ");
@@ -135,8 +153,9 @@ export const satzAus = (task: Aufgabe, answer: Antwort) => {
       const grenze = naechste !== undefined && ts(naechste) !== ts(k);
       const komma =
         grenze &&
-        (task.verbindung === "satzgefuege" ||
-          /^(aber|denn)$/.test(task.einheiten[task.karten[naechste]?.einheiten[0] ?? -1]?.text ?? ""));
+        (task.verbindung === "satzgefuege"
+          ? i + 1 === ersterN || i === letzterN
+          : /^(aber|denn)$/.test(task.einheiten[task.karten[naechste]?.einheiten[0] ?? -1]?.text ?? ""));
       return anfang + (komma ? "," : "");
     })
     .join(" ");

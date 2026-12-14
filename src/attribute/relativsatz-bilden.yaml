@@ -15,6 +15,7 @@ blocks:
         id: bauen-relativ
         component: SatzKarten
         props:
+          runde: 46
           modus: bauen
           plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt]
           nomen: { data: nomen }
@@ -66,6 +67,7 @@ blocks:
         id: bauen-relativ-ueben
         component: SatzKarten
         props:
+          runde: 47
           modus: bauen
           plaene: [relativsatz-objekt, relativsatz-akk]
           nomen: { data: nomen }
@@ -78,9 +80,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 1, 2, 3, 4], seed: 1 }
+            - { answer: [0, 1, 2, 3, 4, 5], seed: 1 }
           rejected:
-            - { answer: [4, 3, 2, 1, 0], seed: 1 }
+            - { answer: [0, 1, 2, 3, 5, 4], seed: 1 }
       - type: single-choice
         id: relativ-stelle
         text: "Welcher Satz beschreibt den Ball mit einem Relativsatz?"
