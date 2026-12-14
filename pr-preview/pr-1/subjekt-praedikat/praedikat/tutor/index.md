@@ -51,8 +51,8 @@ Mit der Konjugationsprobe das Prädikat finden: Es ist der Pfosten des Satzes.
 
 ### Welches Wort lässt sich konjugieren?
 
-Auf dieser Seite bekommt der Pfosten seinen Namen. Erst prüfst du ein Wort: Kannst du „ich“ davorsetzen und
-es passend verändern? Dann ist es ein Verb.
+Du weißt schon: Der Pfosten ist das Prädikat. Hier lernst du, wie du ihn sicher findest. Erst prüfst du ein
+Wort: Kannst du „ich“ davorsetzen und es passend verändern? Dann ist es ein Verb.
 
 - Aufgabe `probe-konjugation` (unten)
 
@@ -60,9 +60,9 @@ es passend verändern? Dann ist es ein Verb.
 
 Das gebeugte Verb eines Satzes heißt **Prädikat**. Es ist der Pfosten. Du findest es mit der
 **Konjugationsprobe**: Setz „ich“, „du“ oder „wir“ davor. Ändert sich das Wort passend, ist es ein Verb.
-Das Verb, das zum Subjekt passt, ist das Prädikat.
+Das Verb, das zur Person im Satz passt, ist das Prädikat.
 
-Das Prädikat ist ein Satzglied, aber ein besonderes: Um ihn ordnen sich alle anderen Karten.
+Das Prädikat ist ein Satzglied, aber ein besonderes: Um es ordnen sich alle anderen Karten.
 
 **Beispiel: Die Konjugationsprobe im Satz „Der warme Toaster hilft einem Hund.“**
 
@@ -176,7 +176,7 @@ Jetzt gibst du den Karten Rollen. Welche Karte ist das Prädikat?
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.
 - Aufgabe: „Die Karten: {Karten}. Welche Rolle hat jede Karte?“
 - Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht hinter dem Pfosten, nicht hinter dem letzten Objekt.
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -194,73 +194,73 @@ Jetzt gibst du den Karten Rollen. Welche Karte ist das Prädikat?
 
 ```
 Nr. | Karten | Lösung
-1 | Der warme Toaster / hilft / einem Hund. | Der warme Toaster = anderes Satzglied; hilft = Prädikat; einem Hund = anderes Satzglied
-2 | Schneemänner / schmelzen. | Schneemänner = anderes Satzglied; schmelzen = Prädikat
-3 | Drinnen / tanzen / die Lehrerinnen. | Drinnen = anderes Satzglied; tanzen = Prädikat; die Lehrerinnen = anderes Satzglied
-4 | Ihr / erwacht. | Ihr = anderes Satzglied; erwacht = Prädikat
-5 | Manchmal / sucht / der Freund / ein Krokodil. | Manchmal = anderes Satzglied; sucht = Prädikat; der Freund = anderes Satzglied; ein Krokodil = anderes Satzglied
-6 | Den Apfel / tragen / die Kinder. | Den Apfel = anderes Satzglied; tragen = Prädikat; die Kinder = anderes Satzglied
-7 | Während der Pause / rennt / ihr. | Während der Pause = anderes Satzglied; rennt = Prädikat; ihr = anderes Satzglied
-8 | Ihr / helft / den Giraffen. | Ihr = anderes Satzglied; helft = Prädikat; den Giraffen = anderes Satzglied
-9 | Den Frosch / streichelt / das Baby. | Den Frosch = anderes Satzglied; streichelt = Prädikat; das Baby = anderes Satzglied
-10 | Während des Frühstücks / spielt / ihr. | Während des Frühstücks = anderes Satzglied; spielt = Prädikat; ihr = anderes Satzglied
-11 | Drinnen / schreibt / der Nachbar / den Lehrern / eine Zeitung. | Drinnen = anderes Satzglied; schreibt = Prädikat; der Nachbar = anderes Satzglied; den Lehrern = anderes Satzglied; eine Zeitung = anderes Satzglied
-12 | Er / ruft / Affen. | Er = anderes Satzglied; ruft = Prädikat; Affen = anderes Satzglied
-13 | Eine Oma / ruft / ein Bruder. | Eine Oma = anderes Satzglied; ruft = Prädikat; ein Bruder = anderes Satzglied
-14 | Ein Baum / fällt. | Ein Baum = anderes Satzglied; fällt = Prädikat
-15 | Den Kakao / backt / der Onkel. | Den Kakao = anderes Satzglied; backt = Prädikat; der Onkel = anderes Satzglied
-16 | Wegen des Regens / trinken / die Lehrerinnen / den Kuchen. | Wegen des Regens = anderes Satzglied; trinken = Prädikat; die Lehrerinnen = anderes Satzglied; den Kuchen = anderes Satzglied
-17 | Äpfel / trinkt / der Lehrer. | Äpfel = anderes Satzglied; trinkt = Prädikat; der Lehrer = anderes Satzglied
-18 | Den Toaster / findet / ein Löwe. | Den Toaster = anderes Satzglied; findet = Prädikat; ein Löwe = anderes Satzglied
-19 | Jetzt / spiele / ich. | Jetzt = anderes Satzglied; spiele = Prädikat; ich = anderes Satzglied
-20 | Wir / spielen. | Wir = anderes Satzglied; spielen = Prädikat
-21 | Frösche / helfen / einem Nachbarn. | Frösche = anderes Satzglied; helfen = Prädikat; einem Nachbarn = anderes Satzglied
-22 | Den Kakao / kaufen / die Schuhe. | Den Kakao = anderes Satzglied; kaufen = Prädikat; die Schuhe = anderes Satzglied
-23 | Tische / gefallen / den Nachbarn. | Tische = anderes Satzglied; gefallen = Prädikat; den Nachbarn = anderes Satzglied
-24 | Den Löwen / malt / ein Bett. | Den Löwen = anderes Satzglied; malt = Prädikat; ein Bett = anderes Satzglied
-25 | Eine lustige Maus / sieht / einen Onkel. | Eine lustige Maus = anderes Satzglied; sieht = Prädikat; einen Onkel = anderes Satzglied
-26 | Einen Apfel / kochen / Kinder. | Einen Apfel = anderes Satzglied; kochen = Prädikat; Kinder = anderes Satzglied
-27 | Wir / schreiben / einen Brief. | Wir = anderes Satzglied; schreiben = Prädikat; einen Brief = anderes Satzglied
-28 | Das Fahrrad / kauft / der Nachbar. | Das Fahrrad = anderes Satzglied; kauft = Prädikat; der Nachbar = anderes Satzglied
-29 | Ein Tisch / ruft / die Giraffe. | Ein Tisch = anderes Satzglied; ruft = Prädikat; die Giraffe = anderes Satzglied
-30 | Während eines Sommers / werfen / Omas / den Regenschirm. | Während eines Sommers = anderes Satzglied; werfen = Prädikat; Omas = anderes Satzglied; den Regenschirm = anderes Satzglied
-31 | Einen Rucksack / sieht / die Oma. | Einen Rucksack = anderes Satzglied; sieht = Prädikat; die Oma = anderes Satzglied
-32 | Klaviere / zerbrechen. | Klaviere = anderes Satzglied; zerbrechen = Prädikat
-33 | Einen Onkel / sehen / Blumen. | Einen Onkel = anderes Satzglied; sehen = Prädikat; Blumen = anderes Satzglied
-34 | Morgen / hüpfe / ich. | Morgen = anderes Satzglied; hüpfe = Prädikat; ich = anderes Satzglied
-35 | Omas / spielen. | Omas = anderes Satzglied; spielen = Prädikat
-36 | Dort / trägt / ein frecher Opa / einen Apfel. | Dort = anderes Satzglied; trägt = Prädikat; ein frecher Opa = anderes Satzglied; einen Apfel = anderes Satzglied
-37 | Ich / komme. | Ich = anderes Satzglied; komme = Prädikat
-38 | Wegen der Wolke / wandern / wir. | Wegen der Wolke = anderes Satzglied; wandern = Prädikat; wir = anderes Satzglied
-39 | Ein Bruder / füttert / einen Pinguin. | Ein Bruder = anderes Satzglied; füttert = Prädikat; einen Pinguin = anderes Satzglied
-40 | Die Lampe / sucht / der Affe. | Die Lampe = anderes Satzglied; sucht = Prädikat; der Affe = anderes Satzglied
-41 | Den Esel / suchen / Nachbarn. | Den Esel = anderes Satzglied; suchen = Prädikat; Nachbarn = anderes Satzglied
-42 | Einen Brief / lesen / Nachbarinnen. | Einen Brief = anderes Satzglied; lesen = Prädikat; Nachbarinnen = anderes Satzglied
-43 | Der Onkel / holt / die Tomate. | Der Onkel = anderes Satzglied; holt = Prädikat; die Tomate = anderes Satzglied
-44 | Hüte / backen / den Kakao. | Hüte = anderes Satzglied; backen = Prädikat; den Kakao = anderes Satzglied
-45 | Ich / male / den Rucksack. | Ich = anderes Satzglied; male = Prädikat; den Rucksack = anderes Satzglied
-46 | Bücher / schreibt / ein Onkel. | Bücher = anderes Satzglied; schreibt = Prädikat; ein Onkel = anderes Satzglied
-47 | Drinnen / rennt / sie. | Drinnen = anderes Satzglied; rennt = Prädikat; sie = anderes Satzglied
-48 | Morgen / bringt / der Hund / den Brüdern / die Mütze. | Morgen = anderes Satzglied; bringt = Prädikat; der Hund = anderes Satzglied; den Brüdern = anderes Satzglied; die Mütze = anderes Satzglied
-49 | Der Nachbar / repariert / eine Kiste. | Der Nachbar = anderes Satzglied; repariert = Prädikat; eine Kiste = anderes Satzglied
-50 | Einen Kaktus / gießt / der Opa. | Einen Kaktus = anderes Satzglied; gießt = Prädikat; der Opa = anderes Satzglied
-51 | Ich / schreibe / eine Zeitung. | Ich = anderes Satzglied; schreibe = Prädikat; eine Zeitung = anderes Satzglied
-52 | Du / trägst / eine Möhre. | Du = anderes Satzglied; trägst = Prädikat; eine Möhre = anderes Satzglied
-53 | Der Frosch / sucht / eine Lehrerin. | Der Frosch = anderes Satzglied; sucht = Prädikat; eine Lehrerin = anderes Satzglied
-54 | Wir / winken / dem Elefanten. | Wir = anderes Satzglied; winken = Prädikat; dem Elefanten = anderes Satzglied
-55 | Heute / dankt / ein Lehrer / den Schwestern. | Heute = anderes Satzglied; dankt = Prädikat; ein Lehrer = anderes Satzglied; den Schwestern = anderes Satzglied
-56 | Bald / backe / ich / Eier. | Bald = anderes Satzglied; backe = Prädikat; ich = anderes Satzglied; Eier = anderes Satzglied
-57 | Den Löwen / waschen / Mädchen. | Den Löwen = anderes Satzglied; waschen = Prädikat; Mädchen = anderes Satzglied
-58 | Heute / streichelt / der große Opa / einen Affen. | Heute = anderes Satzglied; streichelt = Prädikat; der große Opa = anderes Satzglied; einen Affen = anderes Satzglied
-59 | Schnecken / suchen / den Kakao. | Schnecken = anderes Satzglied; suchen = Prädikat; den Kakao = anderes Satzglied
-60 | Ein Nachbar / schreibt / ein Buch. | Ein Nachbar = anderes Satzglied; schreibt = Prädikat; ein Buch = anderes Satzglied
-61 | Den Löwen / wäscht / die Nachbarin. | Den Löwen = anderes Satzglied; wäscht = Prädikat; die Nachbarin = anderes Satzglied
-62 | Der Tisch / gibt / dem Pinguin / den Apfel. | Der Tisch = anderes Satzglied; gibt = Prädikat; dem Pinguin = anderes Satzglied; den Apfel = anderes Satzglied
-63 | Immer / füttert / ein Onkel / eine Ziege. | Immer = anderes Satzglied; füttert = Prädikat; ein Onkel = anderes Satzglied; eine Ziege = anderes Satzglied
-64 | Drinnen / kocht / ein Opa / Kuchen. | Drinnen = anderes Satzglied; kocht = Prädikat; ein Opa = anderes Satzglied; Kuchen = anderes Satzglied
-65 | Draußen / singt / eine laute Nachbarin. | Draußen = anderes Satzglied; singt = Prädikat; eine laute Nachbarin = anderes Satzglied
-66 | Ihr / hüpft. | Ihr = anderes Satzglied; hüpft = Prädikat
-67 | Äpfel / holt / ein Pinguin. | Äpfel = anderes Satzglied; holt = Prädikat; ein Pinguin = anderes Satzglied
+1 | Krokodile / putzen / den Tisch. | Krokodile = anderes Satzglied; putzen = Prädikat; den Tisch = anderes Satzglied
+2 | Den Rucksack / kauft / ein Freund. | Den Rucksack = anderes Satzglied; kauft = Prädikat; ein Freund = anderes Satzglied
+3 | Den Kakao / holen / die Krokodile. | Den Kakao = anderes Satzglied; holen = Prädikat; die Krokodile = anderes Satzglied
+4 | Der kleine Kakao / malt / das Bild. | Der kleine Kakao = anderes Satzglied; malt = Prädikat; das Bild = anderes Satzglied
+5 | Eine Schwester / sucht / ein Bruder. | Eine Schwester = anderes Satzglied; sucht = Prädikat; ein Bruder = anderes Satzglied
+6 | Draußen / schwimmt / die kluge Katze. | Draußen = anderes Satzglied; schwimmt = Prädikat; die kluge Katze = anderes Satzglied
+7 | Den Toaster / fängt / der Elefant. | Den Toaster = anderes Satzglied; fängt = Prädikat; der Elefant = anderes Satzglied
+8 | Wegen des Lärms / schmelzen / die Eiswürfel. | Wegen des Lärms = anderes Satzglied; schmelzen = Prädikat; die Eiswürfel = anderes Satzglied
+9 | Ich / singe. | Ich = anderes Satzglied; singe = Prädikat
+10 | Einen Apfel / trägt / ein Elefant. | Einen Apfel = anderes Satzglied; trägt = Prädikat; ein Elefant = anderes Satzglied
+11 | Einen Kuchen / kauft / die Nachbarin. | Einen Kuchen = anderes Satzglied; kauft = Prädikat; die Nachbarin = anderes Satzglied
+12 | Der große Schuh / isst / die Möhre. | Der große Schuh = anderes Satzglied; isst = Prädikat; die Möhre = anderes Satzglied
+13 | Freche Freunde / winken / den Fröschen. | Freche Freunde = anderes Satzglied; winken = Prädikat; den Fröschen = anderes Satzglied
+14 | Die müden Lehrerinnen / finden / den Lehrer. | Die müden Lehrerinnen = anderes Satzglied; finden = Prädikat; den Lehrer = anderes Satzglied
+15 | Morgen / streichelt / ein lauter Onkel / einen Frosch. | Morgen = anderes Satzglied; streichelt = Prädikat; ein lauter Onkel = anderes Satzglied; einen Frosch = anderes Satzglied
+16 | Unten / träumen / wir. | Unten = anderes Satzglied; träumen = Prädikat; wir = anderes Satzglied
+17 | Drinnen / suchen / Affen / den Freund. | Drinnen = anderes Satzglied; suchen = Prädikat; Affen = anderes Satzglied; den Freund = anderes Satzglied
+18 | Du / putzt / einen Toaster. | Du = anderes Satzglied; putzt = Prädikat; einen Toaster = anderes Satzglied
+19 | Dort / kletterst / du. | Dort = anderes Satzglied; kletterst = Prädikat; du = anderes Satzglied
+20 | Du / kochst / ein Brot. | Du = anderes Satzglied; kochst = Prädikat; ein Brot = anderes Satzglied
+21 | Das Baby / sieht / ein Pinguin. | Das Baby = anderes Satzglied; sieht = Prädikat; ein Pinguin = anderes Satzglied
+22 | Rosen / verwelken. | Rosen = anderes Satzglied; verwelken = Prädikat
+23 | Mützen / gefallen / einem Onkel. | Mützen = anderes Satzglied; gefallen = Prädikat; einem Onkel = anderes Satzglied
+24 | Bald / springen / sie. | Bald = anderes Satzglied; springen = Prädikat; sie = anderes Satzglied
+25 | Die kleinen Igel / klettern. | Die kleinen Igel = anderes Satzglied; klettern = Prädikat
+26 | Die Kinder / zeigen / den Onkeln / den Esel. | Die Kinder = anderes Satzglied; zeigen = Prädikat; den Onkeln = anderes Satzglied; den Esel = anderes Satzglied
+27 | Ein Bruder / ruft / eine Maus. | Ein Bruder = anderes Satzglied; ruft = Prädikat; eine Maus = anderes Satzglied
+28 | Der Onkel / dankt / dem Bruder. | Der Onkel = anderes Satzglied; dankt = Prädikat; dem Bruder = anderes Satzglied
+29 | Du / zerbrichst. | Du = anderes Satzglied; zerbrichst = Prädikat
+30 | Ein frecher Lehrer / isst / den Kakao. | Ein frecher Lehrer = anderes Satzglied; isst = Prädikat; den Kakao = anderes Satzglied
+31 | Hier / füttert / eine Nachbarin / einen Affen. | Hier = anderes Satzglied; füttert = Prädikat; eine Nachbarin = anderes Satzglied; einen Affen = anderes Satzglied
+32 | Die Mütze / gehört / dem Nachbarn. | Die Mütze = anderes Satzglied; gehört = Prädikat; dem Nachbarn = anderes Satzglied
+33 | Ihr / rollt. | Ihr = anderes Satzglied; rollt = Prädikat
+34 | Unten / backt / das Kind / den Kakao. | Unten = anderes Satzglied; backt = Prädikat; das Kind = anderes Satzglied; den Kakao = anderes Satzglied
+35 | Die Elefanten / erschrecken. | Die Elefanten = anderes Satzglied; erschrecken = Prädikat
+36 | Die Suppen / trinkt / ein Bruder. | Die Suppen = anderes Satzglied; trinkt = Prädikat; ein Bruder = anderes Satzglied
+37 | Ein Igel / rollt. | Ein Igel = anderes Satzglied; rollt = Prädikat
+38 | Die Tomate / sieht / einen Onkel. | Die Tomate = anderes Satzglied; sieht = Prädikat; einen Onkel = anderes Satzglied
+39 | Oft / springen / die Omas. | Oft = anderes Satzglied; springen = Prädikat; die Omas = anderes Satzglied
+40 | Ein leiser Bruder / putzt / ein Bild. | Ein leiser Bruder = anderes Satzglied; putzt = Prädikat; ein Bild = anderes Satzglied
+41 | Eine Katze / füttert / ein Freund. | Eine Katze = anderes Satzglied; füttert = Prädikat; ein Freund = anderes Satzglied
+42 | Sie / bringt / den Lehrern / den Kakao. | Sie = anderes Satzglied; bringt = Prädikat; den Lehrern = anderes Satzglied; den Kakao = anderes Satzglied
+43 | Wegen des Lärms / liest / du / einen Brief. | Wegen des Lärms = anderes Satzglied; liest = Prädikat; du = anderes Satzglied; einen Brief = anderes Satzglied
+44 | Der Kakao / trägt / ein Fahrrad. | Der Kakao = anderes Satzglied; trägt = Prädikat; ein Fahrrad = anderes Satzglied
+45 | Die Lehrerinnen / lachen. | Die Lehrerinnen = anderes Satzglied; lachen = Prädikat
+46 | Fahrräder / zerbrechen. | Fahrräder = anderes Satzglied; zerbrechen = Prädikat
+47 | Morgen / klettert / sie. | Morgen = anderes Satzglied; klettert = Prädikat; sie = anderes Satzglied
+48 | Sie / springt. | Sie = anderes Satzglied; springt = Prädikat
+49 | Einen Hut / sehen / die Lehrerinnen. | Einen Hut = anderes Satzglied; sehen = Prädikat; die Lehrerinnen = anderes Satzglied
+50 | Kleine Mädchen / putzen / einen Stuhl. | Kleine Mädchen = anderes Satzglied; putzen = Prädikat; einen Stuhl = anderes Satzglied
+51 | Den Igel / streicheln / Lehrerinnen. | Den Igel = anderes Satzglied; streicheln = Prädikat; Lehrerinnen = anderes Satzglied
+52 | Wegen einer Wolke / werfen / die Freunde / einen Hut. | Wegen einer Wolke = anderes Satzglied; werfen = Prädikat; die Freunde = anderes Satzglied; einen Hut = anderes Satzglied
+53 | Oben / träume / ich. | Oben = anderes Satzglied; träume = Prädikat; ich = anderes Satzglied
+54 | Ein Krokodil / isst / den Kakao. | Ein Krokodil = anderes Satzglied; isst = Prädikat; den Kakao = anderes Satzglied
+55 | Während des Winters / streicheln / kluge Lehrer / den Hund. | Während des Winters = anderes Satzglied; streicheln = Prädikat; kluge Lehrer = anderes Satzglied; den Hund = anderes Satzglied
+56 | Lehrer / leihen / den Nachbarinnen / einen Brief. | Lehrer = anderes Satzglied; leihen = Prädikat; den Nachbarinnen = anderes Satzglied; einen Brief = anderes Satzglied
+57 | Tomaten / kocht / ein Opa. | Tomaten = anderes Satzglied; kocht = Prädikat; ein Opa = anderes Satzglied
+58 | Immer / singt / eine Badewanne. | Immer = anderes Satzglied; singt = Prädikat; eine Badewanne = anderes Satzglied
+59 | Den Hut / repariert / die Schwester. | Den Hut = anderes Satzglied; repariert = Prädikat; die Schwester = anderes Satzglied
+60 | Draußen / kaufen / die Nachbarinnen / einen Toaster. | Draußen = anderes Satzglied; kaufen = Prädikat; die Nachbarinnen = anderes Satzglied; einen Toaster = anderes Satzglied
+61 | Der Opa / hilft / einem Hamster. | Der Opa = anderes Satzglied; hilft = Prädikat; einem Hamster = anderes Satzglied
+62 | Manchmal / hüpfst / du. | Manchmal = anderes Satzglied; hüpfst = Prädikat; du = anderes Satzglied
+63 | Ich / winke / den Brüdern. | Ich = anderes Satzglied; winke = Prädikat; den Brüdern = anderes Satzglied
+64 | Du / kaufst / Bäume. | Du = anderes Satzglied; kaufst = Prädikat; Bäume = anderes Satzglied
+65 | Wegen eines Windes / essen / die Löwen / einen Kuchen. | Wegen eines Windes = anderes Satzglied; essen = Prädikat; die Löwen = anderes Satzglied; einen Kuchen = anderes Satzglied
+66 | Eine Zeitung / liest / ein Freund. | Eine Zeitung = anderes Satzglied; liest = Prädikat; ein Freund = anderes Satzglied
+67 | Den Affen / streicheln / Bücher. | Den Affen = anderes Satzglied; streicheln = Prädikat; Bücher = anderes Satzglied
 ```
 
 ### Aufgabe praedikat-grundform

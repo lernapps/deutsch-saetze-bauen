@@ -58,8 +58,9 @@ Zähl die Pfosten.
 
 ### Satzreihe und Satzgefüge
 
-Eine **Satzreihe** besteht aus zwei Hauptsätzen. Beide Pfosten stehen an zweiter Stelle. Oft steht „und“,
-„oder“, „aber“ oder „denn“ dazwischen, manchmal nur ein Komma.
+Ein Satz mit nur einem Pfosten ist ein **einfacher Satz**. Eine **Satzreihe** besteht aus zwei Hauptsätzen.
+Beide Pfosten stehen an zweiter Stelle. Oft steht „und“, „oder“, „aber“ oder „denn“ dazwischen, manchmal nur
+ein Komma.
 
 Ein **Satzgefüge** besteht aus Hauptsatz und Nebensatz. Im Nebensatz steht der Pfosten am Ende.
 
@@ -94,7 +95,7 @@ Pfosten an zweiter Stelle, nach „weil“ am Ende.
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.
 - Aufgabe: „Die Karten: {Karten}. Einfacher Satz, Satzreihe oder Satzgefüge? Zähl die Pfosten und schau, wo sie stehen.“
 - Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht hinter dem Pfosten, nicht hinter dem letzten Objekt.
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -112,73 +113,73 @@ Pfosten an zweiter Stelle, nach „weil“ am Ende.
 
 ```
 Nr. | Karten | Lösung | F7
-1 | die Rose / erwacht, / bevor / der Hund / Kuchen / isst | Satzgefüge | Einfacher Satz
-2 | ein Lehrer / liest / Briefe, / denn / die Kiste / platzt | Satzreihe | Satzgefüge
-3 | eine Katze / wächst, / wenn / die Eule / wartet | Satzgefüge | Einfacher Satz
-4 | das Ei / fällt / oder / ein Bruder / baut / das Bett | Satzreihe | Satzgefüge
-5 | der Lehrer / streichelt / Pferde / und / der Kakao / liest / eine Zeitung | Satzreihe | Satzgefüge
-6 | ein Kuchen / fällt, / obwohl / ein Kaninchen / wartet | Satzgefüge | Einfacher Satz
-7 | die Freundinnen / suchen / den Kuchen | Einfacher Satz | Satzreihe
-8 | die Mütze / platzt, / weil / das Klavier / zerbricht | Satzgefüge | Einfacher Satz
-9 | der Bruder / backt / Kuchen | Einfacher Satz | Satzreihe
-10 | der Lehrer / singt / oder / ein Opa / trinkt / einen Apfel | Satzreihe | Satzgefüge
-11 | der Kakao / findet / einen Rucksack, / wenn / ein Kuchen / fällt | Satzgefüge | Einfacher Satz
-12 | der Opa / gießt / eine Blume, / aber / der Bruder / wirft / die Lampe | Satzreihe | Satzgefüge
-13 | eine Mütze / sieht / einen Esel, / aber / der Bruder / singt | Satzreihe | Satzgefüge
-14 | der Nachbar / lacht / oder / eine Maus / läuft | Satzreihe | Satzgefüge
-15 | die Schwester / schenkt / den Mädchen / einen Schuh | Einfacher Satz | Satzreihe
-16 | ein Kaktus / erblüht, / weil / ein Opa / den Igel / streichelt | Satzgefüge | Einfacher Satz
-17 | eine freche Schwester / schickt / einem Baby / einen Hut | Einfacher Satz | Satzreihe
-18 | die Mütze / schwimmt, / obwohl / ein Baum / die Tanten / ruft | Satzgefüge | Einfacher Satz
-19 | ein Bett / träumt, / obwohl / der Regenschirm / fällt | Satzgefüge | Einfacher Satz
-20 | der Bruder / schwimmt, / denn / der Freund / wäscht / die Esel | Satzreihe | Satzgefüge
-21 | ein Esel / wäscht / einen Toaster, / aber / ein Mädchen / schwimmt | Satzreihe | Satzgefüge
-22 | ein Bruder / bringt / dem Onkel / den Hut | Einfacher Satz | Satzreihe
-23 | ein Schuh / kauft / eine Suppe, / aber / der Igel / bleibt | Satzreihe | Satzgefüge
-24 | ein Baby / repariert / den Schuh, / bevor / die Nachbarin / fährt | Satzgefüge | Einfacher Satz
-25 | ein Lehrer / putzt / das Regal | Einfacher Satz | Satzreihe
-26 | die jungen Kinder / leihen / den Lehrern / einen Hut | Einfacher Satz | Satzreihe
-27 | ein Lehrer / putzt / das Bild, / denn / ein Onkel / wäscht / Hunde | Satzreihe | Satzgefüge
-28 | eine Ziege / klettert, / obwohl / die Maus / klettert | Satzgefüge | Einfacher Satz
-29 | die Freundin / putzt / den Rucksack / und / der Löwe / findet / einen Esel | Satzreihe | Satzgefüge
-30 | ein Toaster / findet / eine Eule, / wenn / ein Pinguin / kommt | Satzgefüge | Einfacher Satz
-31 | der Opa / leiht / den Lehrerinnen / das Fahrrad | Einfacher Satz | Satzreihe
-32 | der Kakao / wandert / oder / eine Freundin / spielt | Satzreihe | Satzgefüge
-33 | Nachbarinnen / rufen / einen Nachbarn | Einfacher Satz | Satzreihe
-34 | die Freundin / bringt / den Nachbarn / einen alten Toaster | Einfacher Satz | Satzreihe
-35 | ein Frosch / erwacht / und / der Schneemann / schmilzt | Satzreihe | Satzgefüge
-36 | der Esel / bleibt, / bevor / der Lehrer / die Tasse / repariert | Satzgefüge | Einfacher Satz
-37 | eine Freundin / leiht / einem Mädchen / einen Regenschirm | Einfacher Satz | Satzreihe
-38 | eine Oma / liest / einen Brief / oder / ein Esel / trägt / das Bild | Satzreihe | Satzgefüge
-39 | das Baby / baut / den Stuhl, / wenn / ein Nachbar / erschrickt | Satzgefüge | Einfacher Satz
-40 | ein Opa / schwimmt / und / der Frosch / schläft | Satzreihe | Satzgefüge
-41 | ein Baum / erblüht, / denn / ein Mädchen / kocht / den Kakao | Satzreihe | Satzgefüge
-42 | die Omas / finden / den kalten Kakao | Einfacher Satz | Satzreihe
-43 | die Tasse / fährt / und / ein Nachbar / wäscht / eine Maus | Satzreihe | Satzgefüge
-44 | ein Onkel / fährt, / wenn / die Tante / den Löwen / wäscht | Satzgefüge | Einfacher Satz
-45 | der Opa / lächelt / und / der Onkel / spielt | Satzreihe | Satzgefüge
-46 | der Bruder / leiht / einem Kind / die Mütze | Einfacher Satz | Satzreihe
-47 | ein Onkel / gießt / die Bäume | Einfacher Satz | Satzreihe
-48 | ein Pinguin / erwacht / und / eine Nachbarin / klettert | Satzreihe | Satzgefüge
-49 | das Baby / gibt / den Schwestern / einen Toaster | Einfacher Satz | Satzreihe
-50 | die Nachbarin / liest / einen Brief, / bevor / eine Lampe / platzt | Satzgefüge | Einfacher Satz
-51 | ein Opa / tanzt, / denn / ein Bett / erwacht | Satzreihe | Satzgefüge
-52 | ein Nachbar / streichelt / den Hamster, / aber / ein Apfel / fällt | Satzreihe | Satzgefüge
-53 | der Hund / kauft / einem Bruder / Regenschirme | Einfacher Satz | Satzreihe
-54 | das Kaninchen / sucht / den Kuchen / und / ein Nachbar / sucht / die Kiste | Satzreihe | Satzgefüge
-55 | der Hamster / schläft / und / die Lehrerin / repariert / einen Regenschirm | Satzreihe | Satzgefüge
-56 | die Lehrerin / kauft / den Baum / und / ein Pferd / bleibt | Satzreihe | Satzgefüge
-57 | eine Lehrerin / fährt, / aber / das Kaninchen / klettert | Satzreihe | Satzgefüge
-58 | der Opa / ruft / die Kuh, / wenn / das Regal / wächst | Satzgefüge | Einfacher Satz
-59 | ein Igel / erblüht, / aber / der Opa / malt / die Hunde | Satzreihe | Satzgefüge
-60 | ein Opa / wartet, / wenn / eine Oma / singt | Satzgefüge | Einfacher Satz
-61 | ein Baby / fährt, / bevor / das Kind / tanzt | Satzgefüge | Einfacher Satz
-62 | eine Eule / schwimmt / oder / ein Elefant / rennt | Satzreihe | Satzgefüge
-63 | der Nachbar / trägt / die Mütze, / bevor / die Ziege / den Rucksack / putzt | Satzgefüge | Einfacher Satz
-64 | das Fahrrad / platzt, / wenn / ein Elefant / bleibt | Satzgefüge | Einfacher Satz
-65 | der Bruder / gibt / den Freunden / den Toaster | Einfacher Satz | Satzreihe
-66 | der Schneemann / schmilzt, / obwohl / eine Katze / klettert | Satzgefüge | Einfacher Satz
-67 | ein Onkel / streichelt / Frösche, / denn / die Eule / klettert | Satzreihe | Satzgefüge
+1 | ein Onkel / leiht / dem Nachbarn / die harten Hüte | Einfacher Satz | Satzreihe
+2 | der Kakao / liest / die Briefe / und / der Elefant / erschrickt | Satzreihe | Satzgefüge
+3 | der Kaktus / wächst / oder / eine Tomate / schläft | Satzreihe | Satzgefüge
+4 | eine Lehrerin / liest / den Brief / und / ein Bruder / tanzt | Satzreihe | Satzgefüge
+5 | die Tante / läuft, / bevor / die Rose / wächst | Satzgefüge | Einfacher Satz
+6 | der Nachbar / zeigt / den Kindern / Pinguine | Einfacher Satz | Satzreihe
+7 | ein Lehrer / wirft / die Regenschirme | Einfacher Satz | Satzreihe
+8 | ein Nachbar / backt / eine Suppe, / bevor / das Mädchen / läuft | Satzgefüge | Einfacher Satz
+9 | der Baum / wächst / oder / der Kakao / erschrickt | Satzreihe | Satzgefüge
+10 | ein Schneemann / schmilzt, / weil / die Nachbarin / den Ball / wäscht | Satzgefüge | Einfacher Satz
+11 | ein Ball / rollt / oder / ein Toaster / schmilzt | Satzreihe | Satzgefüge
+12 | ein Regenschirm / klettert / oder / der Löwe / isst / eine Banane | Satzreihe | Satzgefüge
+13 | ein Hamster / fängt / die Bilder | Einfacher Satz | Satzreihe
+14 | der Pinguin / lächelt, / wenn / ein Pferd / den Hamster / ruft | Satzgefüge | Einfacher Satz
+15 | kleine Mädchen / bauen / den Tisch | Einfacher Satz | Satzreihe
+16 | die Schwester / singt, / weil / ein Löwe / die Igel / sucht | Satzgefüge | Einfacher Satz
+17 | ein Baum / verwelkt, / obwohl / ein Affe / springt | Satzgefüge | Einfacher Satz
+18 | eine Freundin / sieht / einen Elefanten / und / der Löwe / träumt | Satzreihe | Satzgefüge
+19 | der Pinguin / trinkt / die Eier, / bevor / der Opa / Klaviere / findet | Satzgefüge | Einfacher Satz
+20 | der Nachbar / liest / die Zeitung, / weil / das Baby / kommt | Satzgefüge | Einfacher Satz
+21 | ein Nachbar / trägt / das Brot, / weil / eine Nachbarin / rennt | Satzgefüge | Einfacher Satz
+22 | ein Freund / füttert / den Esel, / aber / das Brot / verschwindet | Satzreihe | Satzgefüge
+23 | eine Katze / holt / den Hut, / weil / der Elefant / eine Mütze / fängt | Satzgefüge | Einfacher Satz
+24 | die Schnecke / träumt, / aber / die Tante / findet / einen Schuh | Satzreihe | Satzgefüge
+25 | ein lustiges Mädchen / kauft / einen Baum | Einfacher Satz | Satzreihe
+26 | ein junger Bruder / backt / Eier | Einfacher Satz | Satzreihe
+27 | der Hund / rollt / oder / die Freundin / schreibt / den Brief | Satzreihe | Satzgefüge
+28 | ein Hund / fängt / das Kissen, / bevor / ein Onkel / einen Elefanten / wäscht | Satzgefüge | Einfacher Satz
+29 | ein Pferd / träumt, / aber / ein Frosch / fängt / die Kisten | Satzreihe | Satzgefüge
+30 | der Hund / isst / den Kakao, / aber / der Opa / wäscht / Kisten | Satzreihe | Satzgefüge
+31 | ein Nachbar / trägt / das Bild | Einfacher Satz | Satzreihe
+32 | ein Pferd / verschwindet, / bevor / ein Freund / eine Mütze / wirft | Satzgefüge | Einfacher Satz
+33 | eine Lehrerin / baut / den Kühlschrank, / denn / ein Opa / malt / einen Nachbarn | Satzreihe | Satzgefüge
+34 | eine kluge Tante / schenkt / den Nachbarinnen / den gelben Kakao | Einfacher Satz | Satzreihe
+35 | der Hamster / trägt / die Klaviere, / aber / ein Freund / spielt | Satzreihe | Satzgefüge
+36 | das Baby / schreibt / den Brief, / obwohl / die Freundin / einen Ball / wirft | Satzgefüge | Einfacher Satz
+37 | ein Kind / putzt / den Tisch, / bevor / ein Kuchen / das Bild / wäscht | Satzgefüge | Einfacher Satz
+38 | ein Onkel / baut / den Tisch, / weil / eine Schwester / lacht | Satzgefüge | Einfacher Satz
+39 | lustige Löwen / bringen / einem Freund / einen Ball | Einfacher Satz | Satzreihe
+40 | die Lehrer / kaufen / einem Onkel / den Rucksack | Einfacher Satz | Satzreihe
+41 | eine Schwester / lacht, / obwohl / das Mädchen / den Tisch / repariert | Satzgefüge | Einfacher Satz
+42 | die Katze / wartet, / wenn / der Igel / einen Lehrer / ruft | Satzgefüge | Einfacher Satz
+43 | ein Hund / sieht / die Bälle, / weil / der Eiswürfel / schmilzt | Satzgefüge | Einfacher Satz
+44 | Onkel / schreiben / den Brief | Einfacher Satz | Satzreihe
+45 | eine Schwester / klettert, / weil / ein Kind / den Apfel / kocht | Satzgefüge | Einfacher Satz
+46 | ein Igel / isst / den Kakao, / aber / ein Ball / fängt / eine Gitarre | Satzreihe | Satzgefüge
+47 | der Freund / erschrickt, / aber / der Schneemann / schmilzt | Satzreihe | Satzgefüge
+48 | ein Lehrer / leiht / einem Mädchen / den Rucksack | Einfacher Satz | Satzreihe
+49 | die Brüder / essen / einen Kuchen | Einfacher Satz | Satzreihe
+50 | die langen Kühe / putzen / einen Ball | Einfacher Satz | Satzreihe
+51 | der Ball / wartet / oder / ein Ei / rollt | Satzreihe | Satzgefüge
+52 | ein Klavier / liest / den Brief / und / das Fahrrad / fällt | Satzreihe | Satzgefüge
+53 | eine Katze / bleibt, / obwohl / ein Pferd / den Kakao / sucht | Satzgefüge | Einfacher Satz
+54 | der Lehrer / springt, / wenn / der Toaster / verschwindet | Satzgefüge | Einfacher Satz
+55 | eine Schwester / lacht, / aber / die Freundin / streichelt / den Hamster | Satzreihe | Satzgefüge
+56 | eine Freundin / baut / den hohen Stuhl | Einfacher Satz | Satzreihe
+57 | die Oma / lächelt, / aber / der Opa / lacht | Satzreihe | Satzgefüge
+58 | die Lehrerin / wandert, / weil / das Mädchen / den Brief / liest | Satzgefüge | Einfacher Satz
+59 | die Möhre / erwacht, / aber / ein Onkel / schläft | Satzreihe | Satzgefüge
+60 | der Stuhl / fährt, / wenn / ein Hut / lächelt | Satzgefüge | Einfacher Satz
+61 | eine Maus / bleibt / oder / der Hamster / ruft / eine Schwester | Satzreihe | Satzgefüge
+62 | der Opa / putzt / eine Tasse, / aber / die Giraffe / klettert | Satzreihe | Satzgefüge
+63 | der Lehrer / schreibt / das Buch, / bevor / ein Baum / kommt | Satzgefüge | Einfacher Satz
+64 | eine Schnecke / findet / den Löwen, / wenn / der Elefant / Kisten / putzt | Satzgefüge | Einfacher Satz
+65 | ein Hund / fliegt, / denn / ein Pinguin / erschrickt | Satzreihe | Satzgefüge
+66 | ein Frosch / trägt / Schuhe, / denn / der Opa / kocht / einen Kuchen | Satzreihe | Satzgefüge
+67 | der Baum / verwelkt / und / der Onkel / bleibt | Satzreihe | Satzgefüge
 ```
 
 ### Aufgabe verbindung-ueben
@@ -186,7 +187,7 @@ Nr. | Karten | Lösung | F7
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.
 - Aufgabe: „Die Karten: {Karten}. Einfacher Satz, Satzreihe oder Satzgefüge? Zähl die Pfosten und schau, wo sie stehen.“
 - Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht hinter dem Pfosten, nicht hinter dem letzten Objekt.
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -204,73 +205,73 @@ Nr. | Karten | Lösung | F7
 
 ```
 Nr. | Karten | Lösung | F7
-1 | die Rose / erwacht, / denn / der Hund / isst / Kuchen | Satzreihe | Satzgefüge
-2 | ein Lehrer / liest / Briefe, / denn / die Kiste / platzt | Satzreihe | Satzgefüge
-3 | eine Katze / wächst, / wenn / die Eule / wartet | Satzgefüge | Einfacher Satz
-4 | das Ei / fällt / oder / ein Bruder / baut / das Bett | Satzreihe | Satzgefüge
-5 | der Lehrer / streichelt / Pferde / und / der Kakao / liest / eine Zeitung | Satzreihe | Satzgefüge
-6 | ein Kuchen / fällt, / aber / ein Kaninchen / wartet | Satzreihe | Satzgefüge
-7 | das Baby / singt, / obwohl / eine Ziege / lacht | Satzgefüge | Einfacher Satz
-8 | ein Elefant / fängt / Hüte, / obwohl / eine Banane / fällt | Satzgefüge | Einfacher Satz
-9 | die Blume / erblüht, / wenn / ein Nachbar / erwacht | Satzgefüge | Einfacher Satz
-10 | der Lehrer / singt / oder / ein Opa / trinkt / einen Apfel | Satzreihe | Satzgefüge
-11 | der Kakao / findet / einen Rucksack, / wenn / ein Kuchen / fällt | Satzgefüge | Einfacher Satz
-12 | der Opa / gießt / eine Blume, / aber / der Bruder / wirft / die Lampe | Satzreihe | Satzgefüge
-13 | die Blume / wächst, / obwohl / ein Opa / die Gitarre / kauft | Satzgefüge | Einfacher Satz
-14 | der Nachbar / lacht / oder / eine Maus / läuft | Satzreihe | Satzgefüge
-15 | der Schneemann / schmilzt / oder / eine Schwester / gießt / den Baum | Satzreihe | Satzgefüge
-16 | ein Kaktus / erblüht / und / ein Opa / streichelt / den Igel | Satzreihe | Satzgefüge
-17 | der Kakao / erwacht, / obwohl / der Bruder / einen Hund / streichelt | Satzgefüge | Einfacher Satz
-18 | ein Kühlschrank / holt / Tassen, / obwohl / ein Freund / die Eule / füttert | Satzgefüge | Einfacher Satz
-19 | ein Bett / träumt, / obwohl / der Regenschirm / fällt | Satzgefüge | Einfacher Satz
-20 | der Bruder / schwimmt, / denn / der Freund / wäscht / die Esel | Satzreihe | Satzgefüge
-21 | ein Esel / wäscht / einen Toaster, / aber / ein Mädchen / schwimmt | Satzreihe | Satzgefüge
-22 | ein Kind / baut / den Stuhl, / weil / der Baum / träumt | Satzgefüge | Einfacher Satz
-23 | ein Schuh / kauft / eine Suppe, / aber / der Igel / bleibt | Satzreihe | Satzgefüge
-24 | ein Baby / repariert / den Schuh, / bevor / die Nachbarin / fährt | Satzgefüge | Einfacher Satz
-25 | ein Kuchen / füttert / den Hamster, / obwohl / der Nachbar / die Kissen / kauft | Satzgefüge | Einfacher Satz
-26 | der Bruder / fängt / einen Rucksack, / bevor / eine Ziege / schläft | Satzgefüge | Einfacher Satz
-27 | ein Lehrer / putzt / das Bild, / denn / ein Onkel / wäscht / Hunde | Satzreihe | Satzgefüge
-28 | eine Ziege / klettert, / obwohl / die Maus / klettert | Satzgefüge | Einfacher Satz
-29 | die Freundin / putzt / den Rucksack / und / der Löwe / findet / einen Esel | Satzreihe | Satzgefüge
-30 | ein Toaster / findet / eine Eule, / wenn / ein Pinguin / kommt | Satzgefüge | Einfacher Satz
-31 | ein Freund / rennt, / wenn / ein Nachbar / Rosen / kauft | Satzgefüge | Einfacher Satz
-32 | der Kakao / wandert / oder / eine Freundin / spielt | Satzreihe | Satzgefüge
-33 | die Schwester / fährt, / weil / eine Nachbarin / einen Hamster / streichelt | Satzgefüge | Einfacher Satz
-34 | eine Oma / lächelt, / weil / ein Freund / wartet | Satzgefüge | Einfacher Satz
-35 | ein Frosch / erwacht / und / der Schneemann / schmilzt | Satzreihe | Satzgefüge
-36 | der Esel / bleibt, / bevor / der Lehrer / die Tasse / repariert | Satzgefüge | Einfacher Satz
-37 | der Onkel / wäscht / die Schuhe, / wenn / der Lehrer / den Ball / findet | Satzgefüge | Einfacher Satz
-38 | eine Oma / liest / einen Brief / oder / ein Esel / trägt / das Bild | Satzreihe | Satzgefüge
-39 | das Baby / baut / den Stuhl / oder / ein Nachbar / erschrickt | Satzreihe | Satzgefüge
-40 | ein Opa / schwimmt / und / der Frosch / schläft | Satzreihe | Satzgefüge
-41 | ein Baum / erblüht, / denn / ein Mädchen / kocht / den Kakao | Satzreihe | Satzgefüge
-42 | die Oma / fliegt, / bevor / eine Giraffe / einen Pinguin / streichelt | Satzgefüge | Einfacher Satz
-43 | die Tasse / fährt / und / ein Nachbar / wäscht / eine Maus | Satzreihe | Satzgefüge
-44 | ein Bild / putzt / den Kühlschrank, / bevor / der Hamster / einen Affen / sucht | Satzgefüge | Einfacher Satz
-45 | der Opa / lächelt / und / der Onkel / spielt | Satzreihe | Satzgefüge
-46 | der Bruder / lächelt, / obwohl / eine Eule / schwimmt | Satzgefüge | Einfacher Satz
-47 | der Bruder / gießt / Bäume, / wenn / eine Nudel / schmilzt | Satzgefüge | Einfacher Satz
-48 | ein Pinguin / erwacht / und / eine Nachbarin / klettert | Satzreihe | Satzgefüge
-49 | das Baby / klettert / und / ein Freund / kocht / ein Brot | Satzreihe | Satzgefüge
-50 | die Nachbarin / liest / einen Brief, / denn / eine Lampe / platzt | Satzreihe | Satzgefüge
-51 | ein Opa / tanzt, / denn / ein Bett / erwacht | Satzreihe | Satzgefüge
-52 | ein Nachbar / streichelt / den Hamster, / aber / ein Apfel / fällt | Satzreihe | Satzgefüge
-53 | ein Baum / erblüht, / obwohl / die Katze / bleibt | Satzgefüge | Einfacher Satz
-54 | das Kaninchen / sucht / den Kuchen / und / ein Nachbar / sucht / die Kiste | Satzreihe | Satzgefüge
-55 | der Hamster / schläft / und / die Lehrerin / repariert / einen Regenschirm | Satzreihe | Satzgefüge
-56 | die Lehrerin / kauft / den Baum / und / ein Pferd / bleibt | Satzreihe | Satzgefüge
-57 | eine Lehrerin / fährt, / aber / das Kaninchen / klettert | Satzreihe | Satzgefüge
-58 | der Freund / ruft / eine Oma, / weil / ein Regal / den Hund / ruft | Satzgefüge | Einfacher Satz
-59 | ein Igel / erblüht, / aber / der Opa / malt / die Hunde | Satzreihe | Satzgefüge
-60 | ein Opa / wartet / oder / eine Oma / singt | Satzreihe | Satzgefüge
-61 | der Elefant / findet / den Nachbarn, / bevor / die Blume / verwelkt | Satzgefüge | Einfacher Satz
-62 | der Igel / sieht / einen Lehrer, / obwohl / ein Bruder / den Schuh / kauft | Satzgefüge | Einfacher Satz
-63 | der Nachbar / trägt / die Mütze, / bevor / die Ziege / den Rucksack / putzt | Satzgefüge | Einfacher Satz
-64 | das Fahrrad / platzt / oder / ein Elefant / bleibt | Satzreihe | Satzgefüge
-65 | der Bruder / liest / Zeitungen, / wenn / eine Schwester / lacht | Satzgefüge | Einfacher Satz
-66 | der Schneemann / schmilzt, / aber / eine Katze / klettert | Satzreihe | Satzgefüge
-67 | ein Onkel / streichelt / Frösche, / denn / die Eule / klettert | Satzreihe | Satzgefüge
+1 | ein Igel / findet / die Lehrerin, / bevor / der Freund / die Kuchen / kauft | Satzgefüge | Einfacher Satz
+2 | der Igel / erwacht, / weil / die Oma / einen Schuh / putzt | Satzgefüge | Einfacher Satz
+3 | die Nachbarin / spielt, / aber / der Hund / erwacht | Satzreihe | Satzgefüge
+4 | eine Oma / lächelt / und / ein Nachbar / fährt | Satzreihe | Satzgefüge
+5 | ein Nachbar / liest / Briefe / oder / ein Krokodil / spielt | Satzreihe | Satzgefüge
+6 | ein Löwe / bleibt, / aber / der Lehrer / gießt / den Kaktus | Satzreihe | Satzgefüge
+7 | eine Katze / hüpft, / aber / der Opa / findet / Regenschirme | Satzreihe | Satzgefüge
+8 | ein Hamster / erwacht, / wenn / die Schnecke / einen Apfel / isst | Satzgefüge | Einfacher Satz
+9 | eine Freundin / wandert / oder / der Apfel / fängt / Gitarren | Satzreihe | Satzgefüge
+10 | das Krokodil / schläft / und / ein Freund / lächelt | Satzreihe | Satzgefüge
+11 | der Elefant / putzt / eine Gitarre / und / die Katze / rennt | Satzreihe | Satzgefüge
+12 | das Baby / tanzt, / weil / ein Kaninchen / erschrickt | Satzgefüge | Einfacher Satz
+13 | das Pferd / klettert, / obwohl / eine Kuh / spielt | Satzgefüge | Einfacher Satz
+14 | die Blume / erblüht, / aber / das Kaninchen / schläft | Satzreihe | Satzgefüge
+15 | der Toaster / springt, / wenn / ein Freund / eine Banane / isst | Satzgefüge | Einfacher Satz
+16 | der Opa / kauft / die Suppe, / bevor / der Pinguin / schwimmt | Satzgefüge | Einfacher Satz
+17 | ein Onkel / sucht / das Buch / oder / eine Schnecke / fliegt | Satzreihe | Satzgefüge
+18 | die Oma / trinkt / den Kuchen / und / ein Opa / füttert / einen Affen | Satzreihe | Satzgefüge
+19 | ein Bruder / backt / die Tomate, / aber / der Lehrer / fängt / den Rucksack | Satzreihe | Satzgefüge
+20 | der Baum / erblüht, / wenn / ein Baby / einen Elefanten / streichelt | Satzgefüge | Einfacher Satz
+21 | das Baby / fährt, / bevor / der Frosch / schwimmt | Satzgefüge | Einfacher Satz
+22 | eine Kiste / streichelt / einen Affen, / bevor / der Nachbar / den Ball / repariert | Satzgefüge | Einfacher Satz
+23 | ein Löwe / fängt / Hüte, / denn / ein Schneemann / schmilzt | Satzreihe | Satzgefüge
+24 | ein Bild / kauft / einen Kuchen, / bevor / die Nachbarin / springt | Satzgefüge | Einfacher Satz
+25 | die Rose / wächst, / wenn / das Bett / platzt | Satzgefüge | Einfacher Satz
+26 | eine Giraffe / träumt, / weil / der Toaster / zerbricht | Satzgefüge | Einfacher Satz
+27 | ein Bruder / holt / Bücher / und / ein Schuh / platzt | Satzreihe | Satzgefüge
+28 | eine Freundin / singt, / bevor / der Freund / ein Pferd / streichelt | Satzgefüge | Einfacher Satz
+29 | der Nachbar / wäscht / das Fahrrad, / denn / die Nudel / wächst | Satzreihe | Satzgefüge
+30 | eine Schwester / erschrickt / und / das Krokodil / schläft | Satzreihe | Satzgefüge
+31 | ein Baby / baut / den Schrank, / weil / ein Hamster / ein Ei / trinkt | Satzgefüge | Einfacher Satz
+32 | der Affe / schwimmt, / aber / ein Kaktus / putzt / einen Regenschirm | Satzreihe | Satzgefüge
+33 | ein Stuhl / verschwindet / und / der Bruder / fliegt | Satzreihe | Satzgefüge
+34 | der Hut / zerbricht, / weil / eine Banane / bleibt | Satzgefüge | Einfacher Satz
+35 | der Pinguin / wartet / oder / das Kind / wandert | Satzreihe | Satzgefüge
+36 | die Freundin / tanzt, / aber / die Blume / verwelkt | Satzreihe | Satzgefüge
+37 | ein Onkel / kauft / eine Tomate, / bevor / ein Baum / wächst | Satzgefüge | Einfacher Satz
+38 | der Schneemann / schmilzt, / bevor / ein Nachbar / die Zeitung / schreibt | Satzgefüge | Einfacher Satz
+39 | ein Onkel / springt, / wenn / die Eule / schmilzt | Satzgefüge | Einfacher Satz
+40 | ein Ei / sieht / einen Bruder, / aber / der Hund / ruft / einen Freund | Satzreihe | Satzgefüge
+41 | eine Banane / hüpft, / aber / die Oma / lächelt | Satzreihe | Satzgefüge
+42 | eine Schwester / trinkt / einen Apfel, / wenn / der Bruder / Tomaten / kocht | Satzgefüge | Einfacher Satz
+43 | ein Opa / gießt / den Kaktus, / wenn / ein Bruder / den Kühlschrank / baut | Satzgefüge | Einfacher Satz
+44 | die Mütze / rollt, / obwohl / ein Opa / eine Banane / kocht | Satzgefüge | Einfacher Satz
+45 | ein Frosch / wandert / oder / die Katze / schläft | Satzreihe | Satzgefüge
+46 | der Hamster / fängt / ein Kissen / und / die Maus / isst / den Kakao | Satzreihe | Satzgefüge
+47 | eine Badewanne / singt, / obwohl / eine Maus / verschwindet | Satzgefüge | Einfacher Satz
+48 | der Bruder / klettert, / bevor / ein Freund / den Kaktus / gießt | Satzgefüge | Einfacher Satz
+49 | der Freund / baut / den Stuhl / oder / ein Hut / füttert / Katzen | Satzreihe | Satzgefüge
+50 | ein Igel / ruft / ein Pferd, / wenn / ein Ei / erwacht | Satzgefüge | Einfacher Satz
+51 | der Bruder / füttert / die Hunde, / aber / ein Baum / verwelkt | Satzreihe | Satzgefüge
+52 | der Freund / liest / eine Zeitung, / obwohl / eine Freundin / lächelt | Satzgefüge | Einfacher Satz
+53 | ein Opa / trägt / die Fahrräder, / obwohl / der Onkel / Badewannen / repariert | Satzgefüge | Einfacher Satz
+54 | der Lehrer / wirft / das Kissen / und / der Elefant / putzt / ein Sofa | Satzreihe | Satzgefüge
+55 | ein Mädchen / liest / den Brief, / denn / das Krokodil / wäscht / den Regenschirm | Satzreihe | Satzgefüge
+56 | die Schwester / gießt / einen Baum, / wenn / der Stuhl / einen Apfel / isst | Satzgefüge | Einfacher Satz
+57 | der Onkel / liest / die Zeitungen, / aber / ein Löwe / fängt / ein Klavier | Satzreihe | Satzgefüge
+58 | der Kuchen / rollt, / denn / der Affe / holt / eine Lampe | Satzreihe | Satzgefüge
+59 | ein Ball / wandert, / aber / eine Lehrerin / streichelt / einen Hamster | Satzreihe | Satzgefüge
+60 | die Lehrerin / kocht / den Kuchen, / bevor / ein Lehrer / schwimmt | Satzgefüge | Einfacher Satz
+61 | der Bruder / baut / Betten, / wenn / der Lehrer / träumt | Satzgefüge | Einfacher Satz
+62 | das Baby / lächelt, / bevor / eine Banane / rollt | Satzgefüge | Einfacher Satz
+63 | ein Toaster / rollt / und / der Elefant / fängt / einen Ball | Satzreihe | Satzgefüge
+64 | ein Baum / erblüht / und / ein Bruder / fährt | Satzreihe | Satzgefüge
+65 | eine Banane / sucht / einen Elefanten, / obwohl / ein Rucksack / die Tomate / isst | Satzgefüge | Einfacher Satz
+66 | ein Bruder / schreibt / einen Brief / oder / ein Baum / baut / den Kühlschrank | Satzreihe | Satzgefüge
+67 | die Giraffe / rennt, / bevor / eine Gitarre / den Kakao / isst | Satzgefüge | Einfacher Satz
 ```
 
 ### Aufgabe reihe-oder-gefuege

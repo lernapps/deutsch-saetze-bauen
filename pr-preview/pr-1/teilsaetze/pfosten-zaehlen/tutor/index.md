@@ -95,7 +95,7 @@ Pfosten an zweiter Stelle: zwei Hauptsätze. Entscheidend ist, wo der Pfosten st
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.
 - Aufgabe: „Satz: „{Satz}“. Tipp jedes gebeugte Verb an. Wie viele Pfosten hat der Satz?“
 - Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht hinter dem Pfosten, nicht hinter dem letzten Objekt.
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -113,73 +113,73 @@ Pfosten an zweiter Stelle: zwei Hauptsätze. Entscheidend ist, wo der Pfosten st
 
 ```
 Nr. | Satz | Lösung | F9
-1 | Die Rose erwacht, bevor der Hund Kuchen isst. | Pfosten: erwacht, isst | Pfosten: erwacht
-2 | Ein Lehrer liest Briefe, denn die Kiste platzt. | Pfosten: liest, platzt | Pfosten: liest
-3 | Eine Katze wächst, wenn die Eule wartet. | Pfosten: wächst, wartet | Pfosten: wächst
-4 | Das Ei fällt oder ein Bruder baut das Bett. | Pfosten: fällt, baut | Pfosten: fällt
-5 | Der Lehrer streichelt Pferde und der Kakao liest eine Zeitung. | Pfosten: streichelt, liest | Pfosten: streichelt
-6 | Ein Kuchen fällt, obwohl ein Kaninchen wartet. | Pfosten: fällt, wartet | Pfosten: fällt
-7 | Die Freundinnen suchen den Kuchen. | Pfosten: suchen | –
-8 | Die Mütze platzt, weil das Klavier zerbricht. | Pfosten: platzt, zerbricht | Pfosten: platzt
-9 | Der Bruder backt Kuchen. | Pfosten: backt | –
-10 | Der Lehrer singt oder ein Opa trinkt einen Apfel. | Pfosten: singt, trinkt | Pfosten: singt
-11 | Der Kakao findet einen Rucksack, wenn ein Kuchen fällt. | Pfosten: findet, fällt | Pfosten: findet
-12 | Der Opa gießt eine Blume, aber der Bruder wirft die Lampe. | Pfosten: gießt, wirft | Pfosten: gießt
-13 | Eine Mütze sieht einen Esel, aber der Bruder singt. | Pfosten: sieht, singt | Pfosten: sieht
-14 | Der Nachbar lacht oder eine Maus läuft. | Pfosten: lacht, läuft | Pfosten: lacht
-15 | Die Schwester schenkt den Mädchen einen Schuh. | Pfosten: schenkt | –
-16 | Ein Kaktus erblüht, weil ein Opa den Igel streichelt. | Pfosten: erblüht, streichelt | Pfosten: erblüht
-17 | Eine freche Schwester schickt einem Baby einen Hut. | Pfosten: schickt | –
-18 | Die Mütze schwimmt, obwohl ein Baum die Tanten ruft. | Pfosten: schwimmt, ruft | Pfosten: schwimmt
-19 | Ein Bett träumt, obwohl der Regenschirm fällt. | Pfosten: träumt, fällt | Pfosten: träumt
-20 | Der Bruder schwimmt, denn der Freund wäscht die Esel. | Pfosten: schwimmt, wäscht | Pfosten: schwimmt
-21 | Ein Esel wäscht einen Toaster, aber ein Mädchen schwimmt. | Pfosten: wäscht, schwimmt | Pfosten: wäscht
-22 | Ein Bruder bringt dem Onkel den Hut. | Pfosten: bringt | –
-23 | Ein Schuh kauft eine Suppe, aber der Igel bleibt. | Pfosten: kauft, bleibt | Pfosten: kauft
-24 | Ein Baby repariert den Schuh, bevor die Nachbarin fährt. | Pfosten: repariert, fährt | Pfosten: repariert
-25 | Ein Lehrer putzt das Regal. | Pfosten: putzt | –
-26 | Die jungen Kinder leihen den Lehrern einen Hut. | Pfosten: leihen | –
-27 | Ein Lehrer putzt das Bild, denn ein Onkel wäscht Hunde. | Pfosten: putzt, wäscht | Pfosten: putzt
-28 | Eine Ziege klettert, obwohl die Maus klettert. | Pfosten: klettert, klettert | Pfosten: klettert
-29 | Die Freundin putzt den Rucksack und der Löwe findet einen Esel. | Pfosten: putzt, findet | Pfosten: putzt
-30 | Ein Toaster findet eine Eule, wenn ein Pinguin kommt. | Pfosten: findet, kommt | Pfosten: findet
-31 | Der Opa leiht den Lehrerinnen das Fahrrad. | Pfosten: leiht | –
-32 | Der Kakao wandert oder eine Freundin spielt. | Pfosten: wandert, spielt | Pfosten: wandert
-33 | Nachbarinnen rufen einen Nachbarn. | Pfosten: rufen | –
-34 | Die Freundin bringt den Nachbarn einen alten Toaster. | Pfosten: bringt | –
-35 | Ein Frosch erwacht und der Schneemann schmilzt. | Pfosten: erwacht, schmilzt | Pfosten: erwacht
-36 | Der Esel bleibt, bevor der Lehrer die Tasse repariert. | Pfosten: bleibt, repariert | Pfosten: bleibt
-37 | Eine Freundin leiht einem Mädchen einen Regenschirm. | Pfosten: leiht | –
-38 | Eine Oma liest einen Brief oder ein Esel trägt das Bild. | Pfosten: liest, trägt | Pfosten: liest
-39 | Das Baby baut den Stuhl, wenn ein Nachbar erschrickt. | Pfosten: baut, erschrickt | Pfosten: baut
-40 | Ein Opa schwimmt und der Frosch schläft. | Pfosten: schwimmt, schläft | Pfosten: schwimmt
-41 | Ein Baum erblüht, denn ein Mädchen kocht den Kakao. | Pfosten: erblüht, kocht | Pfosten: erblüht
-42 | Die Omas finden den kalten Kakao. | Pfosten: finden | –
-43 | Die Tasse fährt und ein Nachbar wäscht eine Maus. | Pfosten: fährt, wäscht | Pfosten: fährt
-44 | Ein Onkel fährt, wenn die Tante den Löwen wäscht. | Pfosten: fährt, wäscht | Pfosten: fährt
-45 | Der Opa lächelt und der Onkel spielt. | Pfosten: lächelt, spielt | Pfosten: lächelt
-46 | Der Bruder leiht einem Kind die Mütze. | Pfosten: leiht | –
-47 | Ein Onkel gießt die Bäume. | Pfosten: gießt | –
-48 | Ein Pinguin erwacht und eine Nachbarin klettert. | Pfosten: erwacht, klettert | Pfosten: erwacht
-49 | Das Baby gibt den Schwestern einen Toaster. | Pfosten: gibt | –
-50 | Die Nachbarin liest einen Brief, bevor eine Lampe platzt. | Pfosten: liest, platzt | Pfosten: liest
-51 | Ein Opa tanzt, denn ein Bett erwacht. | Pfosten: tanzt, erwacht | Pfosten: tanzt
-52 | Ein Nachbar streichelt den Hamster, aber ein Apfel fällt. | Pfosten: streichelt, fällt | Pfosten: streichelt
-53 | Der Hund kauft einem Bruder Regenschirme. | Pfosten: kauft | –
-54 | Das Kaninchen sucht den Kuchen und ein Nachbar sucht die Kiste. | Pfosten: sucht, sucht | Pfosten: sucht
-55 | Der Hamster schläft und die Lehrerin repariert einen Regenschirm. | Pfosten: schläft, repariert | Pfosten: schläft
-56 | Die Lehrerin kauft den Baum und ein Pferd bleibt. | Pfosten: kauft, bleibt | Pfosten: kauft
-57 | Eine Lehrerin fährt, aber das Kaninchen klettert. | Pfosten: fährt, klettert | Pfosten: fährt
-58 | Der Opa ruft die Kuh, wenn das Regal wächst. | Pfosten: ruft, wächst | Pfosten: ruft
-59 | Ein Igel erblüht, aber der Opa malt die Hunde. | Pfosten: erblüht, malt | Pfosten: erblüht
-60 | Ein Opa wartet, wenn eine Oma singt. | Pfosten: wartet, singt | Pfosten: wartet
-61 | Ein Baby fährt, bevor das Kind tanzt. | Pfosten: fährt, tanzt | Pfosten: fährt
-62 | Eine Eule schwimmt oder ein Elefant rennt. | Pfosten: schwimmt, rennt | Pfosten: schwimmt
-63 | Der Nachbar trägt die Mütze, bevor die Ziege den Rucksack putzt. | Pfosten: trägt, putzt | Pfosten: trägt
-64 | Das Fahrrad platzt, wenn ein Elefant bleibt. | Pfosten: platzt, bleibt | Pfosten: platzt
-65 | Der Bruder gibt den Freunden den Toaster. | Pfosten: gibt | –
-66 | Der Schneemann schmilzt, obwohl eine Katze klettert. | Pfosten: schmilzt, klettert | Pfosten: schmilzt
-67 | Ein Onkel streichelt Frösche, denn die Eule klettert. | Pfosten: streichelt, klettert | Pfosten: streichelt
+1 | Der Igel putzt das Klavier oder der Baum rollt. | Pfosten: putzt, rollt | Pfosten: putzt
+2 | Das Mädchen singt, obwohl der Esel träumt. | Pfosten: singt, träumt | Pfosten: singt
+3 | Der Nachbar kocht die Tomate, bevor eine Tasse einen Ball kauft. | Pfosten: kocht, kauft | Pfosten: kocht
+4 | Ein schneller Opa zeigt einem Onkel die Rosen. | Pfosten: zeigt | –
+5 | Tanten schicken einem Mädchen den Rucksack. | Pfosten: schicken | –
+6 | Die Mütze putzt einen Hut, aber ein Freund baut die Badewanne. | Pfosten: putzt, baut | Pfosten: putzt
+7 | Eine Blume verwelkt oder ein Bruder kauft einen Toaster. | Pfosten: verwelkt, kauft | Pfosten: verwelkt
+8 | Die Möhre verschwindet, weil die Rose verwelkt. | Pfosten: verschwindet, verwelkt | Pfosten: verschwindet
+9 | Die Nachbarin lacht, denn eine Blume platzt. | Pfosten: lacht, platzt | Pfosten: lacht
+10 | Die Mütze verschwindet, denn der Pinguin ruft den Hamster. | Pfosten: verschwindet, ruft | Pfosten: verschwindet
+11 | Ein Mädchen gießt den Baum, obwohl ein Nachbar eine Möhre kocht. | Pfosten: gießt, kocht | Pfosten: gießt
+12 | Ein Kind putzt den Ball, bevor ein Frosch den Kakao backt. | Pfosten: putzt, backt | Pfosten: putzt
+13 | Der Nachbar kauft den Kakao. | Pfosten: kauft | –
+14 | Der Esel sieht ein Kaninchen oder eine Schwester wirft den Schuh. | Pfosten: sieht, wirft | Pfosten: sieht
+15 | Ein Brief fängt die Regenschirme, weil der Onkel ein Buch liest. | Pfosten: fängt, liest | Pfosten: fängt
+16 | Die Tante tanzt, wenn ein Kind den Kakao kocht. | Pfosten: tanzt, kocht | Pfosten: tanzt
+17 | Der Frosch kommt und der Bruder springt. | Pfosten: kommt, springt | Pfosten: kommt
+18 | Der Rucksack rennt, aber der Baum verwelkt. | Pfosten: rennt, verwelkt | Pfosten: rennt
+19 | Der Onkel erwacht, denn ein Opa liest Zeitungen. | Pfosten: erwacht, liest | Pfosten: erwacht
+20 | Ein Schuh rollt, denn der Elefant findet die Kaninchen. | Pfosten: rollt, findet | Pfosten: rollt
+21 | Die Lehrerin träumt, aber ein Affe isst einen Apfel. | Pfosten: träumt, isst | Pfosten: träumt
+22 | Die Freunde zeigen dem Onkel den frechen Hamster. | Pfosten: zeigen | –
+23 | Hunde finden einen Freund. | Pfosten: finden | –
+24 | Eine Blume verschwindet, obwohl ein Pferd spielt. | Pfosten: verschwindet, spielt | Pfosten: verschwindet
+25 | Eine Lehrerin kocht einen Apfel, wenn eine Möhre den Tisch malt. | Pfosten: kocht, malt | Pfosten: kocht
+26 | Schwestern schreiben dem Lehrer einen Brief. | Pfosten: schreiben | –
+27 | Der Schuh platzt, aber der Onkel wäscht einen Affen. | Pfosten: platzt, wäscht | Pfosten: platzt
+28 | Eine Blume erblüht, denn der Regenschirm zerbricht. | Pfosten: erblüht, zerbricht | Pfosten: erblüht
+29 | Der Brief trägt eine Suppe, weil eine Kuh einen Elefanten findet. | Pfosten: trägt, findet | Pfosten: trägt
+30 | Die Oma rennt, obwohl der Kaktus verwelkt. | Pfosten: rennt, verwelkt | Pfosten: rennt
+31 | Der Hund sieht den Freund, bevor das Mädchen den Schuh putzt. | Pfosten: sieht, putzt | Pfosten: sieht
+32 | Ein Onkel wirft den Hut, aber die Nachbarin lächelt. | Pfosten: wirft, lächelt | Pfosten: wirft
+33 | Die Tante streichelt einen Elefanten und ein Bruder lächelt. | Pfosten: streichelt, lächelt | Pfosten: streichelt
+34 | Ein Nachbar putzt Bilder und ein Mädchen liest den Brief. | Pfosten: putzt, liest | Pfosten: putzt
+35 | Der Brief kommt und das Baby tanzt. | Pfosten: kommt, tanzt | Pfosten: kommt
+36 | Der Igel ruft die Kuh, aber eine Banane wirft einen Regenschirm. | Pfosten: ruft, wirft | Pfosten: ruft
+37 | Der Onkel tanzt, weil ein Pinguin den Tisch putzt. | Pfosten: tanzt, putzt | Pfosten: tanzt
+38 | Eine Nachbarin füttert einen Löwen. | Pfosten: füttert | –
+39 | Ein Pinguin holt eine Lampe, obwohl die Oma spielt. | Pfosten: holt, spielt | Pfosten: holt
+40 | Ein Igel ruft die Opas oder der Onkel schreibt einen Brief. | Pfosten: ruft, schreibt | Pfosten: ruft
+41 | Die Schwester lächelt, obwohl ein Pinguin den Kakao holt. | Pfosten: lächelt, holt | Pfosten: lächelt
+42 | Das Pferd fängt den dunklen Schuh. | Pfosten: fängt | –
+43 | Die Oma wandert oder der Nachbar schläft. | Pfosten: wandert, schläft | Pfosten: wandert
+44 | Das Mädchen streichelt einen Löwen oder die Ziege hüpft. | Pfosten: streichelt, hüpft | Pfosten: streichelt
+45 | Ein Onkel putzt Schuhe und ein Nachbar kocht den Kuchen. | Pfosten: putzt, kocht | Pfosten: putzt
+46 | Die Lehrerin lacht, wenn ein Elefant platzt. | Pfosten: lacht, platzt | Pfosten: lacht
+47 | Die frechen Frösche suchen einen Hund. | Pfosten: suchen | –
+48 | Eine Oma lächelt, denn ein Onkel liest das Buch. | Pfosten: lächelt, liest | Pfosten: lächelt
+49 | Der Nachbar füttert einen Hamster, aber ein Bruder füttert ein Krokodil. | Pfosten: füttert, füttert | Pfosten: füttert
+50 | Ein Kaninchen schwimmt oder der Toaster kommt. | Pfosten: schwimmt, kommt | Pfosten: schwimmt
+51 | Die Schnecke fängt einen Ball, aber ein Nachbar lächelt. | Pfosten: fängt, lächelt | Pfosten: fängt
+52 | Der Bruder putzt die Kiste, aber ein Stuhl bleibt. | Pfosten: putzt, bleibt | Pfosten: putzt
+53 | Die Eule wäscht einen Hund, aber das Pferd findet einen Nachbarn. | Pfosten: wäscht, findet | Pfosten: wäscht
+54 | Der Onkel isst Nudeln, bevor der Opa einen Apfel backt. | Pfosten: isst, backt | Pfosten: isst
+55 | Der Stuhl läuft oder eine Tasse erblüht. | Pfosten: läuft, erblüht | Pfosten: läuft
+56 | Das Baby leiht dem Freund den Hut. | Pfosten: leiht | –
+57 | Die Schwestern bringen dem Nachbarn den großen Rucksack. | Pfosten: bringen | –
+58 | Ein Klavier rollt, denn ein Freund wirft Bälle. | Pfosten: rollt, wirft | Pfosten: rollt
+59 | Die Nachbarin fährt, weil eine Tante singt. | Pfosten: fährt, singt | Pfosten: fährt
+60 | Das Mädchen lächelt, weil der Bruder spielt. | Pfosten: lächelt, spielt | Pfosten: lächelt
+61 | Ein Esel trinkt das Ei, wenn die Ziege erschrickt. | Pfosten: trinkt, erschrickt | Pfosten: trinkt
+62 | Der Bruder fliegt oder ein Onkel holt eine Banane. | Pfosten: fliegt, holt | Pfosten: fliegt
+63 | Der Hamster klettert, bevor ein Hut rollt. | Pfosten: klettert, rollt | Pfosten: klettert
+64 | Ein Bruder sucht eine Zeitung und ein Lehrer ruft die Eule. | Pfosten: sucht, ruft | Pfosten: sucht
+65 | Der Onkel ruft einen Esel, aber eine Nachbarin lächelt. | Pfosten: ruft, lächelt | Pfosten: ruft
+66 | Der Igel verschwindet, weil der Apfel kommt. | Pfosten: verschwindet, kommt | Pfosten: verschwindet
+67 | Der Schneemann schmilzt, bevor ein Bruder den Toaster trägt. | Pfosten: schmilzt, trägt | Pfosten: schmilzt
 ```
 
 ### Aufgabe pfosten-ueben
@@ -187,7 +187,7 @@ Nr. | Satz | Lösung | F9
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.
 - Aufgabe: „Satz: „{Satz}“. Tipp jedes gebeugte Verb an. Wie viele Pfosten hat der Satz?“
 - Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht hinter dem Pfosten, nicht hinter dem letzten Objekt.
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -205,73 +205,73 @@ Nr. | Satz | Lösung | F9
 
 ```
 Nr. | Satz | Lösung | F9
-1 | Die Rose erwacht, bevor der Hund Kuchen isst. | Pfosten: erwacht, isst | Pfosten: erwacht
-2 | Ein Lehrer liest Briefe, bevor die Kiste platzt. | Pfosten: liest, platzt | Pfosten: liest
-3 | Eine Katze wächst oder die Eule wartet. | Pfosten: wächst, wartet | Pfosten: wächst
-4 | Das Ei fällt, wenn ein Bruder das Bett baut. | Pfosten: fällt, baut | Pfosten: fällt
-5 | Der Lehrer streichelt Pferde, weil der Kakao eine Zeitung liest. | Pfosten: streichelt, liest | Pfosten: streichelt
-6 | Ein Kuchen fällt, obwohl ein Kaninchen wartet. | Pfosten: fällt, wartet | Pfosten: fällt
-7 | Das Baby singt, aber eine Ziege lacht. | Pfosten: singt, lacht | Pfosten: singt
-8 | Ein Elefant fängt Hüte, aber eine Banane fällt. | Pfosten: fängt, fällt | Pfosten: fängt
-9 | Die Blume erblüht oder ein Nachbar erwacht. | Pfosten: erblüht, erwacht | Pfosten: erblüht
-10 | Der Lehrer singt, wenn ein Opa einen Apfel trinkt. | Pfosten: singt, trinkt | Pfosten: singt
-11 | Der Kakao findet einen Rucksack oder ein Kuchen fällt. | Pfosten: findet, fällt | Pfosten: findet
-12 | Der Opa gießt eine Blume, obwohl der Bruder die Lampe wirft. | Pfosten: gießt, wirft | Pfosten: gießt
-13 | Die Blume wächst, aber ein Opa kauft die Gitarre. | Pfosten: wächst, kauft | Pfosten: wächst
-14 | Der Nachbar lacht, wenn eine Maus läuft. | Pfosten: lacht, läuft | Pfosten: lacht
-15 | Der Schneemann schmilzt, wenn eine Schwester den Baum gießt. | Pfosten: schmilzt, gießt | Pfosten: schmilzt
-16 | Ein Kaktus erblüht, weil ein Opa den Igel streichelt. | Pfosten: erblüht, streichelt | Pfosten: erblüht
-17 | Der Kakao erwacht, aber der Bruder streichelt einen Hund. | Pfosten: erwacht, streichelt | Pfosten: erwacht
-18 | Ein Kühlschrank holt Tassen, aber ein Freund füttert die Eule. | Pfosten: holt, füttert | Pfosten: holt
-19 | Ein Bett träumt, aber der Regenschirm fällt. | Pfosten: träumt, fällt | Pfosten: träumt
-20 | Der Bruder schwimmt, bevor der Freund die Esel wäscht. | Pfosten: schwimmt, wäscht | Pfosten: schwimmt
-21 | Ein Esel wäscht einen Toaster, obwohl ein Mädchen schwimmt. | Pfosten: wäscht, schwimmt | Pfosten: wäscht
-22 | Ein Kind baut den Stuhl und der Baum träumt. | Pfosten: baut, träumt | Pfosten: baut
-23 | Ein Schuh kauft eine Suppe, obwohl der Igel bleibt. | Pfosten: kauft, bleibt | Pfosten: kauft
-24 | Ein Baby repariert den Schuh, denn die Nachbarin fährt. | Pfosten: repariert, fährt | Pfosten: repariert
-25 | Ein Kuchen füttert den Hamster, aber der Nachbar kauft die Kissen. | Pfosten: füttert, kauft | Pfosten: füttert
-26 | Der Bruder fängt einen Rucksack, denn eine Ziege schläft. | Pfosten: fängt, schläft | Pfosten: fängt
-27 | Ein Lehrer putzt das Bild, bevor ein Onkel Hunde wäscht. | Pfosten: putzt, wäscht | Pfosten: putzt
-28 | Eine Ziege klettert, aber die Maus klettert. | Pfosten: klettert, klettert | Pfosten: klettert
-29 | Die Freundin putzt den Rucksack, weil der Löwe einen Esel findet. | Pfosten: putzt, findet | Pfosten: putzt
-30 | Ein Toaster findet eine Eule oder ein Pinguin kommt. | Pfosten: findet, kommt | Pfosten: findet
-31 | Ein Freund rennt oder ein Nachbar kauft Rosen. | Pfosten: rennt, kauft | Pfosten: rennt
-32 | Der Kakao wandert, wenn eine Freundin spielt. | Pfosten: wandert, spielt | Pfosten: wandert
-33 | Die Schwester fährt und eine Nachbarin streichelt einen Hamster. | Pfosten: fährt, streichelt | Pfosten: fährt
-34 | Eine Oma lächelt und ein Freund wartet. | Pfosten: lächelt, wartet | Pfosten: lächelt
-35 | Ein Frosch erwacht, weil der Schneemann schmilzt. | Pfosten: erwacht, schmilzt | Pfosten: erwacht
-36 | Der Esel bleibt, denn der Lehrer repariert die Tasse. | Pfosten: bleibt, repariert | Pfosten: bleibt
-37 | Der Onkel wäscht die Schuhe oder der Lehrer findet den Ball. | Pfosten: wäscht, findet | Pfosten: wäscht
-38 | Eine Oma liest einen Brief, wenn ein Esel das Bild trägt. | Pfosten: liest, trägt | Pfosten: liest
-39 | Das Baby baut den Stuhl, wenn ein Nachbar erschrickt. | Pfosten: baut, erschrickt | Pfosten: baut
-40 | Ein Opa schwimmt, weil der Frosch schläft. | Pfosten: schwimmt, schläft | Pfosten: schwimmt
-41 | Ein Baum erblüht, bevor ein Mädchen den Kakao kocht. | Pfosten: erblüht, kocht | Pfosten: erblüht
-42 | Die Oma fliegt, denn eine Giraffe streichelt einen Pinguin. | Pfosten: fliegt, streichelt | Pfosten: fliegt
-43 | Die Tasse fährt, weil ein Nachbar eine Maus wäscht. | Pfosten: fährt, wäscht | Pfosten: fährt
-44 | Ein Bild putzt den Kühlschrank, denn der Hamster sucht einen Affen. | Pfosten: putzt, sucht | Pfosten: putzt
-45 | Der Opa lächelt, weil der Onkel spielt. | Pfosten: lächelt, spielt | Pfosten: lächelt
-46 | Der Bruder lächelt, aber eine Eule schwimmt. | Pfosten: lächelt, schwimmt | Pfosten: lächelt
-47 | Der Bruder gießt Bäume oder eine Nudel schmilzt. | Pfosten: gießt, schmilzt | Pfosten: gießt
-48 | Ein Pinguin erwacht, weil eine Nachbarin klettert. | Pfosten: erwacht, klettert | Pfosten: erwacht
-49 | Das Baby klettert, weil ein Freund ein Brot kocht. | Pfosten: klettert, kocht | Pfosten: klettert
-50 | Die Nachbarin liest einen Brief, bevor eine Lampe platzt. | Pfosten: liest, platzt | Pfosten: liest
-51 | Ein Opa tanzt, bevor ein Bett erwacht. | Pfosten: tanzt, erwacht | Pfosten: tanzt
-52 | Ein Nachbar streichelt den Hamster, obwohl ein Apfel fällt. | Pfosten: streichelt, fällt | Pfosten: streichelt
-53 | Ein Baum erblüht, aber die Katze bleibt. | Pfosten: erblüht, bleibt | Pfosten: erblüht
-54 | Das Kaninchen sucht den Kuchen, weil ein Nachbar die Kiste sucht. | Pfosten: sucht, sucht | Pfosten: sucht
-55 | Der Hamster schläft, weil die Lehrerin einen Regenschirm repariert. | Pfosten: schläft, repariert | Pfosten: schläft
-56 | Die Lehrerin kauft den Baum, weil ein Pferd bleibt. | Pfosten: kauft, bleibt | Pfosten: kauft
-57 | Eine Lehrerin fährt, obwohl das Kaninchen klettert. | Pfosten: fährt, klettert | Pfosten: fährt
-58 | Der Freund ruft eine Oma und ein Regal ruft den Hund. | Pfosten: ruft, ruft | Pfosten: ruft
-59 | Ein Igel erblüht, obwohl der Opa die Hunde malt. | Pfosten: erblüht, malt | Pfosten: erblüht
-60 | Ein Opa wartet, wenn eine Oma singt. | Pfosten: wartet, singt | Pfosten: wartet
-61 | Der Elefant findet den Nachbarn, denn die Blume verwelkt. | Pfosten: findet, verwelkt | Pfosten: findet
-62 | Der Igel sieht einen Lehrer, aber ein Bruder kauft den Schuh. | Pfosten: sieht, kauft | Pfosten: sieht
-63 | Der Nachbar trägt die Mütze, denn die Ziege putzt den Rucksack. | Pfosten: trägt, putzt | Pfosten: trägt
-64 | Das Fahrrad platzt, wenn ein Elefant bleibt. | Pfosten: platzt, bleibt | Pfosten: platzt
-65 | Der Bruder liest Zeitungen oder eine Schwester lacht. | Pfosten: liest, lacht | Pfosten: liest
-66 | Der Schneemann schmilzt, obwohl eine Katze klettert. | Pfosten: schmilzt, klettert | Pfosten: schmilzt
-67 | Ein Onkel streichelt Frösche, bevor die Eule klettert. | Pfosten: streichelt, klettert | Pfosten: streichelt
+1 | Der Kaktus wächst, denn die Schwester schläft. | Pfosten: wächst, schläft | Pfosten: wächst
+2 | Eine Katze rennt, aber eine Eule springt. | Pfosten: rennt, springt | Pfosten: rennt
+3 | Die Eule tanzt, bevor eine Rose wächst. | Pfosten: tanzt, wächst | Pfosten: tanzt
+4 | Der Elefant putzt die Badewanne, weil die Möhre verschwindet. | Pfosten: putzt, verschwindet | Pfosten: putzt
+5 | Die Giraffe wächst, weil ein Bruder die Esel füttert. | Pfosten: wächst, füttert | Pfosten: wächst
+6 | Der Affe trägt die Kisten, denn ein Bruder gießt einen Baum. | Pfosten: trägt, gießt | Pfosten: trägt
+7 | Ein Regal klettert, weil ein Klavier zerbricht. | Pfosten: klettert, zerbricht | Pfosten: klettert
+8 | Ein Bruder repariert die Kiste, denn der Opa tanzt. | Pfosten: repariert, tanzt | Pfosten: repariert
+9 | Das Kaninchen erschrickt, aber der Löwe schwimmt. | Pfosten: erschrickt, schwimmt | Pfosten: erschrickt
+10 | Ein Mädchen erschrickt und der Lehrer spielt. | Pfosten: erschrickt, spielt | Pfosten: erschrickt
+11 | Die Gitarre rollt, obwohl ein Opa wandert. | Pfosten: rollt, wandert | Pfosten: rollt
+12 | Ein Nachbar singt, denn ein Mädchen wartet. | Pfosten: singt, wartet | Pfosten: singt
+13 | Die Rose wächst, obwohl eine Blume erblüht. | Pfosten: wächst, erblüht | Pfosten: wächst
+14 | Ein Freund fliegt oder ein Krokodil läuft. | Pfosten: fliegt, läuft | Pfosten: fliegt
+15 | Der Elefant isst den Kuchen, denn eine Tante findet den Lehrer. | Pfosten: isst, findet | Pfosten: isst
+16 | Ein Elefant erwacht, weil eine Rose erblüht. | Pfosten: erwacht, erblüht | Pfosten: erwacht
+17 | Der Elefant schreibt einen Brief, bevor der Lehrer tanzt. | Pfosten: schreibt, tanzt | Pfosten: schreibt
+18 | Der Tisch kommt, denn ein Opa füttert Katzen. | Pfosten: kommt, füttert | Pfosten: kommt
+19 | Der Affe holt Kissen, bevor das Pferd erwacht. | Pfosten: holt, erwacht | Pfosten: holt
+20 | Die Katze rennt, wenn die Giraffe rennt. | Pfosten: rennt, rennt | Pfosten: rennt
+21 | Der Freund baut das Bett, aber der Nachbar wäscht Kaninchen. | Pfosten: baut, wäscht | Pfosten: baut
+22 | Eine Lampe zerbricht, bevor ein Pinguin eine Freundin sieht. | Pfosten: zerbricht, sieht | Pfosten: zerbricht
+23 | Ein Bild rennt, aber die Schwester findet den Kakao. | Pfosten: rennt, findet | Pfosten: rennt
+24 | Ein Schuh schreibt das Buch, wenn eine Tasse klettert. | Pfosten: schreibt, klettert | Pfosten: schreibt
+25 | Das Baby fliegt, bevor die Giraffe träumt. | Pfosten: fliegt, träumt | Pfosten: fliegt
+26 | Ein Eiswürfel schmilzt, wenn ein Apfel die Möhre isst. | Pfosten: schmilzt, isst | Pfosten: schmilzt
+27 | Der Baum verwelkt oder der Bruder gießt einen Kaktus. | Pfosten: verwelkt, gießt | Pfosten: verwelkt
+28 | Der Lehrer kommt, denn der Tisch singt. | Pfosten: kommt, singt | Pfosten: kommt
+29 | Ein Opa repariert die Tasse, aber das Baby fliegt. | Pfosten: repariert, fliegt | Pfosten: repariert
+30 | Eine Gitarre zerbricht und ein Elefant rennt. | Pfosten: zerbricht, rennt | Pfosten: zerbricht
+31 | Ein Kind malt einen Elefanten, obwohl das Regal den Brief trägt. | Pfosten: malt, trägt | Pfosten: malt
+32 | Die Schwester rennt, wenn die Freundin den Kühlschrank baut. | Pfosten: rennt, baut | Pfosten: rennt
+33 | Eine Nudel zerbricht, aber die Blume schwimmt. | Pfosten: zerbricht, schwimmt | Pfosten: zerbricht
+34 | Der Bruder wandert, bevor eine Oma einen Schuh wirft. | Pfosten: wandert, wirft | Pfosten: wandert
+35 | Ein Schneemann schmilzt, bevor ein Regal rennt. | Pfosten: schmilzt, rennt | Pfosten: schmilzt
+36 | Der Bruder erwacht, wenn der Schuh fällt. | Pfosten: erwacht, fällt | Pfosten: erwacht
+37 | Der Kaktus wächst, denn ein Onkel wandert. | Pfosten: wächst, wandert | Pfosten: wächst
+38 | Der Opa wirft das Fahrrad oder ein Kaktus erblüht. | Pfosten: wirft, erblüht | Pfosten: wirft
+39 | Ein Kind lacht oder der Onkel baut den Schrank. | Pfosten: lacht, baut | Pfosten: lacht
+40 | Das Kind ruft den Esel, aber die Nachbarin springt. | Pfosten: ruft, springt | Pfosten: ruft
+41 | Eine Freundin wandert, wenn eine Katze erschrickt. | Pfosten: wandert, erschrickt | Pfosten: wandert
+42 | Ein Kaktus baut die Badewanne, aber ein Löwe sucht eine Giraffe. | Pfosten: baut, sucht | Pfosten: baut
+43 | Die Katze erschrickt, weil ein Freund ein Buch sucht. | Pfosten: erschrickt, sucht | Pfosten: erschrickt
+44 | Der Freund gießt die Rose, bevor eine Katze einen Elefanten sucht. | Pfosten: gießt, sucht | Pfosten: gießt
+45 | Die Tante wandert, aber ein Löwe wirft die Kisten. | Pfosten: wandert, wirft | Pfosten: wandert
+46 | Ein Opa malt einen Schuh, denn eine Möhre schläft. | Pfosten: malt, schläft | Pfosten: malt
+47 | Das Bild rollt oder ein Bruder wandert. | Pfosten: rollt, wandert | Pfosten: rollt
+48 | Die Blume wächst und die Rose wächst. | Pfosten: wächst, wächst | Pfosten: wächst
+49 | Die Mütze hüpft, obwohl ein Löwe die Kühe füttert. | Pfosten: hüpft, füttert | Pfosten: hüpft
+50 | Der Bruder wäscht Schnecken, aber der Baum wächst. | Pfosten: wäscht, wächst | Pfosten: wäscht
+51 | Eine Lehrerin wirft einen Ball, bevor eine Maus läuft. | Pfosten: wirft, läuft | Pfosten: wirft
+52 | Die Rose erblüht, bevor ein Baum erblüht. | Pfosten: erblüht, erblüht | Pfosten: erblüht
+53 | Ein Elefant gießt die Blume und das Mädchen wandert. | Pfosten: gießt, wandert | Pfosten: gießt
+54 | Die Lehrerin repariert den Ball, weil der Pinguin erblüht. | Pfosten: repariert, erblüht | Pfosten: repariert
+55 | Ein Lehrer sieht die Eulen oder der Onkel kocht eine Banane. | Pfosten: sieht, kocht | Pfosten: sieht
+56 | Der Löwe findet die Zeitung und ein Freund sieht Kakteen. | Pfosten: findet, sieht | Pfosten: findet
+57 | Ein Kind erschrickt oder ein Pferd erschrickt. | Pfosten: erschrickt, erschrickt | Pfosten: erschrickt
+58 | Eine Oma sucht einen Hut, weil der Kühlschrank eine Tante ruft. | Pfosten: sucht, ruft | Pfosten: sucht
+59 | Eine Freundin bleibt, obwohl der Onkel singt. | Pfosten: bleibt, singt | Pfosten: bleibt
+60 | Der Kühlschrank isst die Brote, obwohl der Nachbar schwimmt. | Pfosten: isst, schwimmt | Pfosten: isst
+61 | Ein Esel findet eine Lehrerin, denn der Löwe ruft Freundinnen. | Pfosten: findet, ruft | Pfosten: findet
+62 | Ein Esel schwimmt, bevor ein Baby den Löwen wäscht. | Pfosten: schwimmt, wäscht | Pfosten: schwimmt
+63 | Das Kissen lacht, bevor der Affe erwacht. | Pfosten: lacht, erwacht | Pfosten: lacht
+64 | Der Kakao zerbricht, aber der Lehrer wartet. | Pfosten: zerbricht, wartet | Pfosten: zerbricht
+65 | Der Opa kauft das Buch, obwohl die Lehrerin lacht. | Pfosten: kauft, lacht | Pfosten: kauft
+66 | Die Kuh backt einen Apfel und ein Krokodil hüpft. | Pfosten: backt, hüpft | Pfosten: backt
+67 | Eine Ziege fängt den Regenschirm, weil der Opa kommt. | Pfosten: fängt, kommt | Pfosten: fängt
 ```
 
 ### Aufgabe welcher-nebensatz

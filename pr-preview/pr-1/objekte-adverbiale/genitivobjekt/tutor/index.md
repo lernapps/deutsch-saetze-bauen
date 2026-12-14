@@ -88,7 +88,7 @@ Nicht jedes „des“ gehört zu einem Genitivobjekt. In „Ich sehe das Haus de
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.
 - Aufgabe: „Die Karten: {Karten}. Welche Rolle hat jede Karte?“
 - Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht hinter dem Pfosten, nicht hinter dem letzten Objekt.
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -106,73 +106,73 @@ Nicht jedes „des“ gehört zu einem Genitivobjekt. In „Ich sehe das Haus de
 
 ```
 Nr. | Karten | Lösung | F8
-1 | Heute / bedarf / die Kuh / des Wassers. | Heute = anderes Satzglied; bedarf = Prädikat; die Kuh = Subjekt; des Wassers = Genitivobjekt | Heute = Subjekt; bedarf = Prädikat; die Kuh = anderes Satzglied; des Wassers = Genitivobjekt
-2 | Jetzt / bedarf / ein Hamster / des Schutzes. | Jetzt = anderes Satzglied; bedarf = Prädikat; ein Hamster = Subjekt; des Schutzes = Genitivobjekt | Jetzt = Subjekt; bedarf = Prädikat; ein Hamster = anderes Satzglied; des Schutzes = Genitivobjekt
-3 | Ein Onkel / gedenkt / des Abends. | Ein Onkel = Subjekt; gedenkt = Prädikat; des Abends = Genitivobjekt | –
-4 | Oft / bedarf / ein Krokodil / des Lichts. | Oft = anderes Satzglied; bedarf = Prädikat; ein Krokodil = Subjekt; des Lichts = Genitivobjekt | Oft = Subjekt; bedarf = Prädikat; ein Krokodil = anderes Satzglied; des Lichts = Genitivobjekt
-5 | Immer / gedenkt / der Lehrer / des Abends. | Immer = anderes Satzglied; gedenkt = Prädikat; der Lehrer = Subjekt; des Abends = Genitivobjekt | Immer = Subjekt; gedenkt = Prädikat; der Lehrer = anderes Satzglied; des Abends = Genitivobjekt
-6 | Ein Mädchen / gedenkt / des Frühstücks. | Ein Mädchen = Subjekt; gedenkt = Prädikat; des Frühstücks = Genitivobjekt | –
-7 | Der Baum / bedarf / des Lichts. | Der Baum = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
-8 | Jetzt / gedenkt / eine Lehrerin / des Abends. | Jetzt = anderes Satzglied; gedenkt = Prädikat; eine Lehrerin = Subjekt; des Abends = Genitivobjekt | Jetzt = Subjekt; gedenkt = Prädikat; eine Lehrerin = anderes Satzglied; des Abends = Genitivobjekt
-9 | Der Bruder / gedenkt / des Frühstücks. | Der Bruder = Subjekt; gedenkt = Prädikat; des Frühstücks = Genitivobjekt | –
-10 | Der Hamster / bedarf / des Wassers. | Der Hamster = Subjekt; bedarf = Prädikat; des Wassers = Genitivobjekt | –
-11 | Jetzt / bedarf / der Baum / des Schutzes. | Jetzt = anderes Satzglied; bedarf = Prädikat; der Baum = Subjekt; des Schutzes = Genitivobjekt | Jetzt = Subjekt; bedarf = Prädikat; der Baum = anderes Satzglied; des Schutzes = Genitivobjekt
-12 | Der Freund / gedenkt / des Abends. | Der Freund = Subjekt; gedenkt = Prädikat; des Abends = Genitivobjekt | –
-13 | Der Opa / gedenkt / des Konzertes. | Der Opa = Subjekt; gedenkt = Prädikat; des Konzertes = Genitivobjekt | –
-14 | Die Schnecke / bedarf / des Schutzes. | Die Schnecke = Subjekt; bedarf = Prädikat; des Schutzes = Genitivobjekt | –
-15 | Oft / bedarf / das Pferd / des Schutzes. | Oft = anderes Satzglied; bedarf = Prädikat; das Pferd = Subjekt; des Schutzes = Genitivobjekt | Oft = Subjekt; bedarf = Prädikat; das Pferd = anderes Satzglied; des Schutzes = Genitivobjekt
-16 | Eine Freundin / gedenkt / des Spieles. | Eine Freundin = Subjekt; gedenkt = Prädikat; des Spieles = Genitivobjekt | –
-17 | Die Schnecke / bedarf / des Wassers. | Die Schnecke = Subjekt; bedarf = Prädikat; des Wassers = Genitivobjekt | –
-18 | Jetzt / gedenkt / ein Lehrer / des Sommers. | Jetzt = anderes Satzglied; gedenkt = Prädikat; ein Lehrer = Subjekt; des Sommers = Genitivobjekt | Jetzt = Subjekt; gedenkt = Prädikat; ein Lehrer = anderes Satzglied; des Sommers = Genitivobjekt
-19 | Eine Schnecke / bedarf / des Schutzes. | Eine Schnecke = Subjekt; bedarf = Prädikat; des Schutzes = Genitivobjekt | –
-20 | Der Affe / bedarf / des Lichts. | Der Affe = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
-21 | Oft / bedarf / eine Kuh / des Schutzes. | Oft = anderes Satzglied; bedarf = Prädikat; eine Kuh = Subjekt; des Schutzes = Genitivobjekt | Oft = Subjekt; bedarf = Prädikat; eine Kuh = anderes Satzglied; des Schutzes = Genitivobjekt
-22 | Jetzt / gedenkt / der Onkel / des Abends. | Jetzt = anderes Satzglied; gedenkt = Prädikat; der Onkel = Subjekt; des Abends = Genitivobjekt | Jetzt = Subjekt; gedenkt = Prädikat; der Onkel = anderes Satzglied; des Abends = Genitivobjekt
-23 | Jetzt / bedarf / eine Eule / des Lichts. | Jetzt = anderes Satzglied; bedarf = Prädikat; eine Eule = Subjekt; des Lichts = Genitivobjekt | Jetzt = Subjekt; bedarf = Prädikat; eine Eule = anderes Satzglied; des Lichts = Genitivobjekt
-24 | Ein Lehrer / gedenkt / des Konzertes. | Ein Lehrer = Subjekt; gedenkt = Prädikat; des Konzertes = Genitivobjekt | –
-25 | Jetzt / bedarf / die Katze / des Lichts. | Jetzt = anderes Satzglied; bedarf = Prädikat; die Katze = Subjekt; des Lichts = Genitivobjekt | Jetzt = Subjekt; bedarf = Prädikat; die Katze = anderes Satzglied; des Lichts = Genitivobjekt
-26 | Immer / gedenkt / eine Schwester / des Winters. | Immer = anderes Satzglied; gedenkt = Prädikat; eine Schwester = Subjekt; des Winters = Genitivobjekt | Immer = Subjekt; gedenkt = Prädikat; eine Schwester = anderes Satzglied; des Winters = Genitivobjekt
-27 | Ein Kaktus / bedarf / des Lichts. | Ein Kaktus = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
-28 | Ein Krokodil / bedarf / des Schutzes. | Ein Krokodil = Subjekt; bedarf = Prädikat; des Schutzes = Genitivobjekt | –
-29 | Oft / bedarf / der Baum / des Wassers. | Oft = anderes Satzglied; bedarf = Prädikat; der Baum = Subjekt; des Wassers = Genitivobjekt | Oft = Subjekt; bedarf = Prädikat; der Baum = anderes Satzglied; des Wassers = Genitivobjekt
-30 | Eine Giraffe / bedarf / des Wassers. | Eine Giraffe = Subjekt; bedarf = Prädikat; des Wassers = Genitivobjekt | –
-31 | Morgen / gedenkt / der Opa / des Winters. | Morgen = anderes Satzglied; gedenkt = Prädikat; der Opa = Subjekt; des Winters = Genitivobjekt | Morgen = Subjekt; gedenkt = Prädikat; der Opa = anderes Satzglied; des Winters = Genitivobjekt
-32 | Ein Baum / bedarf / des Schutzes. | Ein Baum = Subjekt; bedarf = Prädikat; des Schutzes = Genitivobjekt | –
-33 | Die Schwester / gedenkt / des Spieles. | Die Schwester = Subjekt; gedenkt = Prädikat; des Spieles = Genitivobjekt | –
-34 | Eine Katze / bedarf / des Wassers. | Eine Katze = Subjekt; bedarf = Prädikat; des Wassers = Genitivobjekt | –
-35 | Ein Igel / bedarf / des Lichts. | Ein Igel = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
-36 | Der Hund / bedarf / des Wassers. | Der Hund = Subjekt; bedarf = Prädikat; des Wassers = Genitivobjekt | –
-37 | Manchmal / bedarf / der Hamster / des Schutzes. | Manchmal = anderes Satzglied; bedarf = Prädikat; der Hamster = Subjekt; des Schutzes = Genitivobjekt | Manchmal = Subjekt; bedarf = Prädikat; der Hamster = anderes Satzglied; des Schutzes = Genitivobjekt
-38 | Bald / gedenkt / das Baby / des Spieles. | Bald = anderes Satzglied; gedenkt = Prädikat; das Baby = Subjekt; des Spieles = Genitivobjekt | Bald = Subjekt; gedenkt = Prädikat; das Baby = anderes Satzglied; des Spieles = Genitivobjekt
-39 | Bald / bedarf / das Krokodil / des Lichts. | Bald = anderes Satzglied; bedarf = Prädikat; das Krokodil = Subjekt; des Lichts = Genitivobjekt | Bald = Subjekt; bedarf = Prädikat; das Krokodil = anderes Satzglied; des Lichts = Genitivobjekt
-40 | Der Hamster / bedarf / des Lichts. | Der Hamster = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
-41 | Der Nachbar / gedenkt / des Konzertes. | Der Nachbar = Subjekt; gedenkt = Prädikat; des Konzertes = Genitivobjekt | –
-42 | Immer / gedenkt / ein Bruder / des Sommers. | Immer = anderes Satzglied; gedenkt = Prädikat; ein Bruder = Subjekt; des Sommers = Genitivobjekt | Immer = Subjekt; gedenkt = Prädikat; ein Bruder = anderes Satzglied; des Sommers = Genitivobjekt
-43 | Die Katze / bedarf / des Lichts. | Die Katze = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
-44 | Der Esel / bedarf / des Lichts. | Der Esel = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
-45 | Morgen / bedarf / die Blume / des Wassers. | Morgen = anderes Satzglied; bedarf = Prädikat; die Blume = Subjekt; des Wassers = Genitivobjekt | Morgen = Subjekt; bedarf = Prädikat; die Blume = anderes Satzglied; des Wassers = Genitivobjekt
-46 | Eine Tante / gedenkt / des Abends. | Eine Tante = Subjekt; gedenkt = Prädikat; des Abends = Genitivobjekt | –
-47 | Der Elefant / bedarf / des Wassers. | Der Elefant = Subjekt; bedarf = Prädikat; des Wassers = Genitivobjekt | –
-48 | Morgen / bedarf / der Elefant / des Lichts. | Morgen = anderes Satzglied; bedarf = Prädikat; der Elefant = Subjekt; des Lichts = Genitivobjekt | Morgen = Subjekt; bedarf = Prädikat; der Elefant = anderes Satzglied; des Lichts = Genitivobjekt
-49 | Eine Katze / bedarf / des Schutzes. | Eine Katze = Subjekt; bedarf = Prädikat; des Schutzes = Genitivobjekt | –
-50 | Eine Nachbarin / gedenkt / des Winters. | Eine Nachbarin = Subjekt; gedenkt = Prädikat; des Winters = Genitivobjekt | –
-51 | Die Giraffe / bedarf / des Wassers. | Die Giraffe = Subjekt; bedarf = Prädikat; des Wassers = Genitivobjekt | –
-52 | Das Kaninchen / bedarf / des Wassers. | Das Kaninchen = Subjekt; bedarf = Prädikat; des Wassers = Genitivobjekt | –
-53 | Ein Opa / gedenkt / des Konzertes. | Ein Opa = Subjekt; gedenkt = Prädikat; des Konzertes = Genitivobjekt | –
-54 | Ein Pferd / bedarf / des Lichts. | Ein Pferd = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
-55 | Oft / gedenkt / ein Baby / des Sommers. | Oft = anderes Satzglied; gedenkt = Prädikat; ein Baby = Subjekt; des Sommers = Genitivobjekt | Oft = Subjekt; gedenkt = Prädikat; ein Baby = anderes Satzglied; des Sommers = Genitivobjekt
-56 | Das Baby / gedenkt / des Winters. | Das Baby = Subjekt; gedenkt = Prädikat; des Winters = Genitivobjekt | –
-57 | Das Baby / gedenkt / des Frühstücks. | Das Baby = Subjekt; gedenkt = Prädikat; des Frühstücks = Genitivobjekt | –
-58 | Morgen / bedarf / die Giraffe / des Wassers. | Morgen = anderes Satzglied; bedarf = Prädikat; die Giraffe = Subjekt; des Wassers = Genitivobjekt | Morgen = Subjekt; bedarf = Prädikat; die Giraffe = anderes Satzglied; des Wassers = Genitivobjekt
-59 | Jetzt / bedarf / das Pferd / des Wassers. | Jetzt = anderes Satzglied; bedarf = Prädikat; das Pferd = Subjekt; des Wassers = Genitivobjekt | Jetzt = Subjekt; bedarf = Prädikat; das Pferd = anderes Satzglied; des Wassers = Genitivobjekt
-60 | Immer / bedarf / der Esel / des Wassers. | Immer = anderes Satzglied; bedarf = Prädikat; der Esel = Subjekt; des Wassers = Genitivobjekt | Immer = Subjekt; bedarf = Prädikat; der Esel = anderes Satzglied; des Wassers = Genitivobjekt
-61 | Jetzt / bedarf / die Ziege / des Wassers. | Jetzt = anderes Satzglied; bedarf = Prädikat; die Ziege = Subjekt; des Wassers = Genitivobjekt | Jetzt = Subjekt; bedarf = Prädikat; die Ziege = anderes Satzglied; des Wassers = Genitivobjekt
-62 | Der Bruder / gedenkt / des Abends. | Der Bruder = Subjekt; gedenkt = Prädikat; des Abends = Genitivobjekt | –
-63 | Immer / bedarf / die Maus / des Schutzes. | Immer = anderes Satzglied; bedarf = Prädikat; die Maus = Subjekt; des Schutzes = Genitivobjekt | Immer = Subjekt; bedarf = Prädikat; die Maus = anderes Satzglied; des Schutzes = Genitivobjekt
-64 | Jetzt / gedenkt / ein Onkel / des Frühstücks. | Jetzt = anderes Satzglied; gedenkt = Prädikat; ein Onkel = Subjekt; des Frühstücks = Genitivobjekt | Jetzt = Subjekt; gedenkt = Prädikat; ein Onkel = anderes Satzglied; des Frühstücks = Genitivobjekt
-65 | Jetzt / gedenkt / ein Freund / des Abends. | Jetzt = anderes Satzglied; gedenkt = Prädikat; ein Freund = Subjekt; des Abends = Genitivobjekt | Jetzt = Subjekt; gedenkt = Prädikat; ein Freund = anderes Satzglied; des Abends = Genitivobjekt
-66 | Eine Giraffe / bedarf / des Lichts. | Eine Giraffe = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
-67 | Eine Nachbarin / gedenkt / des Spieles. | Eine Nachbarin = Subjekt; gedenkt = Prädikat; des Spieles = Genitivobjekt | –
+1 | Jetzt / bedarf / die Blume / des Lichts. | Jetzt = anderes Satzglied; bedarf = Prädikat; die Blume = Subjekt; des Lichts = Genitivobjekt | Jetzt = Subjekt; bedarf = Prädikat; die Blume = anderes Satzglied; des Lichts = Genitivobjekt
+2 | Immer / bedarf / die Katze / des Wassers. | Immer = anderes Satzglied; bedarf = Prädikat; die Katze = Subjekt; des Wassers = Genitivobjekt | Immer = Subjekt; bedarf = Prädikat; die Katze = anderes Satzglied; des Wassers = Genitivobjekt
+3 | Ein Löwe / bedarf / des Wassers. | Ein Löwe = Subjekt; bedarf = Prädikat; des Wassers = Genitivobjekt | –
+4 | Eine Eule / bedarf / des Lichts. | Eine Eule = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
+5 | Eine Schnecke / bedarf / des Schutzes. | Eine Schnecke = Subjekt; bedarf = Prädikat; des Schutzes = Genitivobjekt | –
+6 | Eine Tante / gedenkt / des Winters. | Eine Tante = Subjekt; gedenkt = Prädikat; des Winters = Genitivobjekt | –
+7 | Oft / bedarf / die Maus / des Lichts. | Oft = anderes Satzglied; bedarf = Prädikat; die Maus = Subjekt; des Lichts = Genitivobjekt | Oft = Subjekt; bedarf = Prädikat; die Maus = anderes Satzglied; des Lichts = Genitivobjekt
+8 | Die Giraffe / bedarf / des Wassers. | Die Giraffe = Subjekt; bedarf = Prädikat; des Wassers = Genitivobjekt | –
+9 | Der Frosch / bedarf / des Lichts. | Der Frosch = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
+10 | Der Freund / gedenkt / des Konzertes. | Der Freund = Subjekt; gedenkt = Prädikat; des Konzertes = Genitivobjekt | –
+11 | Der Opa / gedenkt / des Frühstücks. | Der Opa = Subjekt; gedenkt = Prädikat; des Frühstücks = Genitivobjekt | –
+12 | Ein Bruder / gedenkt / des Spieles. | Ein Bruder = Subjekt; gedenkt = Prädikat; des Spieles = Genitivobjekt | –
+13 | Bald / bedarf / der Hund / des Lichts. | Bald = anderes Satzglied; bedarf = Prädikat; der Hund = Subjekt; des Lichts = Genitivobjekt | Bald = Subjekt; bedarf = Prädikat; der Hund = anderes Satzglied; des Lichts = Genitivobjekt
+14 | Manchmal / gedenkt / ein Bruder / des Abends. | Manchmal = anderes Satzglied; gedenkt = Prädikat; ein Bruder = Subjekt; des Abends = Genitivobjekt | Manchmal = Subjekt; gedenkt = Prädikat; ein Bruder = anderes Satzglied; des Abends = Genitivobjekt
+15 | Jetzt / gedenkt / eine Oma / des Konzertes. | Jetzt = anderes Satzglied; gedenkt = Prädikat; eine Oma = Subjekt; des Konzertes = Genitivobjekt | Jetzt = Subjekt; gedenkt = Prädikat; eine Oma = anderes Satzglied; des Konzertes = Genitivobjekt
+16 | Morgen / bedarf / der Affe / des Schutzes. | Morgen = anderes Satzglied; bedarf = Prädikat; der Affe = Subjekt; des Schutzes = Genitivobjekt | Morgen = Subjekt; bedarf = Prädikat; der Affe = anderes Satzglied; des Schutzes = Genitivobjekt
+17 | Heute / gedenkt / der Nachbar / des Sommers. | Heute = anderes Satzglied; gedenkt = Prädikat; der Nachbar = Subjekt; des Sommers = Genitivobjekt | Heute = Subjekt; gedenkt = Prädikat; der Nachbar = anderes Satzglied; des Sommers = Genitivobjekt
+18 | Heute / gedenkt / das Mädchen / des Winters. | Heute = anderes Satzglied; gedenkt = Prädikat; das Mädchen = Subjekt; des Winters = Genitivobjekt | Heute = Subjekt; gedenkt = Prädikat; das Mädchen = anderes Satzglied; des Winters = Genitivobjekt
+19 | Heute / bedarf / die Maus / des Wassers. | Heute = anderes Satzglied; bedarf = Prädikat; die Maus = Subjekt; des Wassers = Genitivobjekt | Heute = Subjekt; bedarf = Prädikat; die Maus = anderes Satzglied; des Wassers = Genitivobjekt
+20 | Bald / bedarf / der Esel / des Lichts. | Bald = anderes Satzglied; bedarf = Prädikat; der Esel = Subjekt; des Lichts = Genitivobjekt | Bald = Subjekt; bedarf = Prädikat; der Esel = anderes Satzglied; des Lichts = Genitivobjekt
+21 | Das Mädchen / gedenkt / des Konzertes. | Das Mädchen = Subjekt; gedenkt = Prädikat; des Konzertes = Genitivobjekt | –
+22 | Eine Tante / gedenkt / des Sommers. | Eine Tante = Subjekt; gedenkt = Prädikat; des Sommers = Genitivobjekt | –
+23 | Die Giraffe / bedarf / des Lichts. | Die Giraffe = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
+24 | Manchmal / bedarf / ein Kaninchen / des Wassers. | Manchmal = anderes Satzglied; bedarf = Prädikat; ein Kaninchen = Subjekt; des Wassers = Genitivobjekt | Manchmal = Subjekt; bedarf = Prädikat; ein Kaninchen = anderes Satzglied; des Wassers = Genitivobjekt
+25 | Ein Kaninchen / bedarf / des Lichts. | Ein Kaninchen = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
+26 | Eine Rose / bedarf / des Lichts. | Eine Rose = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
+27 | Eine Tante / gedenkt / des Abends. | Eine Tante = Subjekt; gedenkt = Prädikat; des Abends = Genitivobjekt | –
+28 | Manchmal / gedenkt / ein Nachbar / des Frühstücks. | Manchmal = anderes Satzglied; gedenkt = Prädikat; ein Nachbar = Subjekt; des Frühstücks = Genitivobjekt | Manchmal = Subjekt; gedenkt = Prädikat; ein Nachbar = anderes Satzglied; des Frühstücks = Genitivobjekt
+29 | Eine Kuh / bedarf / des Lichts. | Eine Kuh = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
+30 | Das Mädchen / gedenkt / des Winters. | Das Mädchen = Subjekt; gedenkt = Prädikat; des Winters = Genitivobjekt | –
+31 | Heute / bedarf / die Giraffe / des Lichts. | Heute = anderes Satzglied; bedarf = Prädikat; die Giraffe = Subjekt; des Lichts = Genitivobjekt | Heute = Subjekt; bedarf = Prädikat; die Giraffe = anderes Satzglied; des Lichts = Genitivobjekt
+32 | Manchmal / bedarf / ein Hund / des Schutzes. | Manchmal = anderes Satzglied; bedarf = Prädikat; ein Hund = Subjekt; des Schutzes = Genitivobjekt | Manchmal = Subjekt; bedarf = Prädikat; ein Hund = anderes Satzglied; des Schutzes = Genitivobjekt
+33 | Eine Oma / gedenkt / des Spieles. | Eine Oma = Subjekt; gedenkt = Prädikat; des Spieles = Genitivobjekt | –
+34 | Der Freund / gedenkt / des Winters. | Der Freund = Subjekt; gedenkt = Prädikat; des Winters = Genitivobjekt | –
+35 | Jetzt / gedenkt / eine Schwester / des Frühstücks. | Jetzt = anderes Satzglied; gedenkt = Prädikat; eine Schwester = Subjekt; des Frühstücks = Genitivobjekt | Jetzt = Subjekt; gedenkt = Prädikat; eine Schwester = anderes Satzglied; des Frühstücks = Genitivobjekt
+36 | Ein Bruder / gedenkt / des Winters. | Ein Bruder = Subjekt; gedenkt = Prädikat; des Winters = Genitivobjekt | –
+37 | Manchmal / bedarf / der Baum / des Wassers. | Manchmal = anderes Satzglied; bedarf = Prädikat; der Baum = Subjekt; des Wassers = Genitivobjekt | Manchmal = Subjekt; bedarf = Prädikat; der Baum = anderes Satzglied; des Wassers = Genitivobjekt
+38 | Morgen / bedarf / ein Frosch / des Wassers. | Morgen = anderes Satzglied; bedarf = Prädikat; ein Frosch = Subjekt; des Wassers = Genitivobjekt | Morgen = Subjekt; bedarf = Prädikat; ein Frosch = anderes Satzglied; des Wassers = Genitivobjekt
+39 | Manchmal / gedenkt / ein Onkel / des Abends. | Manchmal = anderes Satzglied; gedenkt = Prädikat; ein Onkel = Subjekt; des Abends = Genitivobjekt | Manchmal = Subjekt; gedenkt = Prädikat; ein Onkel = anderes Satzglied; des Abends = Genitivobjekt
+40 | Ein Pferd / bedarf / des Lichts. | Ein Pferd = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
+41 | Die Ziege / bedarf / des Lichts. | Die Ziege = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
+42 | Ein Freund / gedenkt / des Winters. | Ein Freund = Subjekt; gedenkt = Prädikat; des Winters = Genitivobjekt | –
+43 | Oft / gedenkt / eine Freundin / des Konzertes. | Oft = anderes Satzglied; gedenkt = Prädikat; eine Freundin = Subjekt; des Konzertes = Genitivobjekt | Oft = Subjekt; gedenkt = Prädikat; eine Freundin = anderes Satzglied; des Konzertes = Genitivobjekt
+44 | Oft / gedenkt / eine Oma / des Winters. | Oft = anderes Satzglied; gedenkt = Prädikat; eine Oma = Subjekt; des Winters = Genitivobjekt | Oft = Subjekt; gedenkt = Prädikat; eine Oma = anderes Satzglied; des Winters = Genitivobjekt
+45 | Oft / bedarf / ein Krokodil / des Schutzes. | Oft = anderes Satzglied; bedarf = Prädikat; ein Krokodil = Subjekt; des Schutzes = Genitivobjekt | Oft = Subjekt; bedarf = Prädikat; ein Krokodil = anderes Satzglied; des Schutzes = Genitivobjekt
+46 | Die Blume / bedarf / des Lichts. | Die Blume = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
+47 | Eine Schwester / gedenkt / des Sommers. | Eine Schwester = Subjekt; gedenkt = Prädikat; des Sommers = Genitivobjekt | –
+48 | Der Nachbar / gedenkt / des Frühstücks. | Der Nachbar = Subjekt; gedenkt = Prädikat; des Frühstücks = Genitivobjekt | –
+49 | Ein Onkel / gedenkt / des Abends. | Ein Onkel = Subjekt; gedenkt = Prädikat; des Abends = Genitivobjekt | –
+50 | Der Affe / bedarf / des Lichts. | Der Affe = Subjekt; bedarf = Prädikat; des Lichts = Genitivobjekt | –
+51 | Ein Kind / gedenkt / des Winters. | Ein Kind = Subjekt; gedenkt = Prädikat; des Winters = Genitivobjekt | –
+52 | Oft / bedarf / das Pferd / des Lichts. | Oft = anderes Satzglied; bedarf = Prädikat; das Pferd = Subjekt; des Lichts = Genitivobjekt | Oft = Subjekt; bedarf = Prädikat; das Pferd = anderes Satzglied; des Lichts = Genitivobjekt
+53 | Die Lehrerin / gedenkt / des Sommers. | Die Lehrerin = Subjekt; gedenkt = Prädikat; des Sommers = Genitivobjekt | –
+54 | Der Nachbar / gedenkt / des Konzertes. | Der Nachbar = Subjekt; gedenkt = Prädikat; des Konzertes = Genitivobjekt | –
+55 | Heute / bedarf / eine Kuh / des Schutzes. | Heute = anderes Satzglied; bedarf = Prädikat; eine Kuh = Subjekt; des Schutzes = Genitivobjekt | Heute = Subjekt; bedarf = Prädikat; eine Kuh = anderes Satzglied; des Schutzes = Genitivobjekt
+56 | Immer / gedenkt / der Bruder / des Konzertes. | Immer = anderes Satzglied; gedenkt = Prädikat; der Bruder = Subjekt; des Konzertes = Genitivobjekt | Immer = Subjekt; gedenkt = Prädikat; der Bruder = anderes Satzglied; des Konzertes = Genitivobjekt
+57 | Manchmal / gedenkt / der Bruder / des Abends. | Manchmal = anderes Satzglied; gedenkt = Prädikat; der Bruder = Subjekt; des Abends = Genitivobjekt | Manchmal = Subjekt; gedenkt = Prädikat; der Bruder = anderes Satzglied; des Abends = Genitivobjekt
+58 | Ein Baum / bedarf / des Wassers. | Ein Baum = Subjekt; bedarf = Prädikat; des Wassers = Genitivobjekt | –
+59 | Oft / gedenkt / die Nachbarin / des Sommers. | Oft = anderes Satzglied; gedenkt = Prädikat; die Nachbarin = Subjekt; des Sommers = Genitivobjekt | Oft = Subjekt; gedenkt = Prädikat; die Nachbarin = anderes Satzglied; des Sommers = Genitivobjekt
+60 | Das Mädchen / gedenkt / des Spieles. | Das Mädchen = Subjekt; gedenkt = Prädikat; des Spieles = Genitivobjekt | –
+61 | Morgen / gedenkt / ein Onkel / des Spieles. | Morgen = anderes Satzglied; gedenkt = Prädikat; ein Onkel = Subjekt; des Spieles = Genitivobjekt | Morgen = Subjekt; gedenkt = Prädikat; ein Onkel = anderes Satzglied; des Spieles = Genitivobjekt
+62 | Jetzt / bedarf / die Schnecke / des Wassers. | Jetzt = anderes Satzglied; bedarf = Prädikat; die Schnecke = Subjekt; des Wassers = Genitivobjekt | Jetzt = Subjekt; bedarf = Prädikat; die Schnecke = anderes Satzglied; des Wassers = Genitivobjekt
+63 | Ein Nachbar / gedenkt / des Abends. | Ein Nachbar = Subjekt; gedenkt = Prädikat; des Abends = Genitivobjekt | –
+64 | Manchmal / bedarf / eine Schnecke / des Wassers. | Manchmal = anderes Satzglied; bedarf = Prädikat; eine Schnecke = Subjekt; des Wassers = Genitivobjekt | Manchmal = Subjekt; bedarf = Prädikat; eine Schnecke = anderes Satzglied; des Wassers = Genitivobjekt
+65 | Oft / bedarf / die Kuh / des Lichts. | Oft = anderes Satzglied; bedarf = Prädikat; die Kuh = Subjekt; des Lichts = Genitivobjekt | Oft = Subjekt; bedarf = Prädikat; die Kuh = anderes Satzglied; des Lichts = Genitivobjekt
+66 | Jetzt / bedarf / die Blume / des Schutzes. | Jetzt = anderes Satzglied; bedarf = Prädikat; die Blume = Subjekt; des Schutzes = Genitivobjekt | Jetzt = Subjekt; bedarf = Prädikat; die Blume = anderes Satzglied; des Schutzes = Genitivobjekt
+67 | Jetzt / bedarf / die Eule / des Wassers. | Jetzt = anderes Satzglied; bedarf = Prädikat; die Eule = Subjekt; des Wassers = Genitivobjekt | Jetzt = Subjekt; bedarf = Prädikat; die Eule = anderes Satzglied; des Wassers = Genitivobjekt
 ```
 
 ### Aufgabe frage-genitiv
@@ -180,7 +180,7 @@ Nr. | Karten | Lösung | F8
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.
 - Aufgabe: „Satz: „{Satz}“. Frag nach „{Karte}“. Das Fragewort kommt an den Anfang.“
 - Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht hinter dem Pfosten, nicht hinter dem letzten Objekt.
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -198,73 +198,73 @@ Nr. | Karten | Lösung | F8
 
 ```
 Nr. | Satz | Karte | Lösung | F4
-1 | Heute bedarf die Kuh des Wassers. | des Wassers | Wessen bedarf heute die Kuh? | Wem bedarf heute die Kuh?
-2 | Jetzt bedarf ein Hamster des Schutzes. | des Schutzes | Wessen bedarf jetzt ein Hamster? | Wem bedarf jetzt ein Hamster?
-3 | Ein Onkel gedenkt des Abends. | des Abends | Wessen gedenkt ein Onkel? | Wem gedenkt ein Onkel?
-4 | Oft bedarf ein Krokodil des Lichts. | des Lichts | Wessen bedarf oft ein Krokodil? | Wem bedarf oft ein Krokodil?
-5 | Immer gedenkt der Lehrer des Abends. | des Abends | Wessen gedenkt immer der Lehrer? | Wem gedenkt immer der Lehrer?
-6 | Ein Mädchen gedenkt des Frühstücks. | des Frühstücks | Wessen gedenkt ein Mädchen? | Wem gedenkt ein Mädchen?
-7 | Der Baum bedarf des Lichts. | des Lichts | Wessen bedarf der Baum? | Wem bedarf der Baum?
-8 | Jetzt gedenkt eine Lehrerin des Abends. | des Abends | Wessen gedenkt jetzt eine Lehrerin? | Wem gedenkt jetzt eine Lehrerin?
-9 | Der Bruder gedenkt des Frühstücks. | des Frühstücks | Wessen gedenkt der Bruder? | Wem gedenkt der Bruder?
-10 | Der Hamster bedarf des Wassers. | des Wassers | Wessen bedarf der Hamster? | Wem bedarf der Hamster?
-11 | Jetzt bedarf der Baum des Schutzes. | des Schutzes | Wessen bedarf jetzt der Baum? | Wem bedarf jetzt der Baum?
-12 | Der Freund gedenkt des Abends. | des Abends | Wessen gedenkt der Freund? | Wem gedenkt der Freund?
-13 | Der Opa gedenkt des Konzertes. | des Konzertes | Wessen gedenkt der Opa? | Wem gedenkt der Opa?
-14 | Die Schnecke bedarf des Schutzes. | des Schutzes | Wessen bedarf die Schnecke? | Wem bedarf die Schnecke?
-15 | Oft bedarf das Pferd des Schutzes. | des Schutzes | Wessen bedarf oft das Pferd? | Wem bedarf oft das Pferd?
-16 | Eine Freundin gedenkt des Spieles. | eine Freundin | Wer gedenkt des Spieles? | Wen gedenkt des Spieles?
-17 | Die Schnecke bedarf des Wassers. | des Wassers | Wessen bedarf die Schnecke? | Wem bedarf die Schnecke?
-18 | Jetzt gedenkt ein Lehrer des Sommers. | des Sommers | Wessen gedenkt jetzt ein Lehrer? | Wem gedenkt jetzt ein Lehrer?
-19 | Eine Schnecke bedarf des Schutzes. | des Schutzes | Wessen bedarf eine Schnecke? | Wem bedarf eine Schnecke?
-20 | Der Affe bedarf des Lichts. | des Lichts | Wessen bedarf der Affe? | Wem bedarf der Affe?
-21 | Oft bedarf eine Kuh des Schutzes. | des Schutzes | Wessen bedarf oft eine Kuh? | Wem bedarf oft eine Kuh?
-22 | Jetzt gedenkt der Onkel des Abends. | des Abends | Wessen gedenkt jetzt der Onkel? | Wem gedenkt jetzt der Onkel?
-23 | Jetzt bedarf eine Eule des Lichts. | des Lichts | Wessen bedarf jetzt eine Eule? | Wem bedarf jetzt eine Eule?
-24 | Ein Lehrer gedenkt des Konzertes. | des Konzertes | Wessen gedenkt ein Lehrer? | Wem gedenkt ein Lehrer?
-25 | Jetzt bedarf die Katze des Lichts. | die Katze | Wer bedarf jetzt des Lichts? | Wen bedarf jetzt des Lichts?
-26 | Immer gedenkt eine Schwester des Winters. | des Winters | Wessen gedenkt immer eine Schwester? | Wem gedenkt immer eine Schwester?
-27 | Ein Kaktus bedarf des Lichts. | des Lichts | Wessen bedarf ein Kaktus? | Wem bedarf ein Kaktus?
-28 | Ein Krokodil bedarf des Schutzes. | ein Krokodil | Wer bedarf des Schutzes? | Wen bedarf des Schutzes?
-29 | Oft bedarf der Baum des Wassers. | des Wassers | Wessen bedarf oft der Baum? | Wem bedarf oft der Baum?
-30 | Eine Giraffe bedarf des Wassers. | des Wassers | Wessen bedarf eine Giraffe? | Wem bedarf eine Giraffe?
-31 | Morgen gedenkt der Opa des Winters. | des Winters | Wessen gedenkt morgen der Opa? | Wem gedenkt morgen der Opa?
-32 | Ein Baum bedarf des Schutzes. | des Schutzes | Wessen bedarf ein Baum? | Wem bedarf ein Baum?
-33 | Die Schwester gedenkt des Spieles. | des Spieles | Wessen gedenkt die Schwester? | Wem gedenkt die Schwester?
-34 | Eine Katze bedarf des Wassers. | des Wassers | Wessen bedarf eine Katze? | Wem bedarf eine Katze?
-35 | Ein Igel bedarf des Lichts. | des Lichts | Wessen bedarf ein Igel? | Wem bedarf ein Igel?
-36 | Der Hund bedarf des Wassers. | des Wassers | Wessen bedarf der Hund? | Wem bedarf der Hund?
-37 | Manchmal bedarf der Hamster des Schutzes. | des Schutzes | Wessen bedarf manchmal der Hamster? | Wem bedarf manchmal der Hamster?
-38 | Bald gedenkt das Baby des Spieles. | des Spieles | Wessen gedenkt bald das Baby? | Wem gedenkt bald das Baby?
-39 | Bald bedarf das Krokodil des Lichts. | des Lichts | Wessen bedarf bald das Krokodil? | Wem bedarf bald das Krokodil?
-40 | Der Hamster bedarf des Lichts. | des Lichts | Wessen bedarf der Hamster? | Wem bedarf der Hamster?
-41 | Der Nachbar gedenkt des Konzertes. | des Konzertes | Wessen gedenkt der Nachbar? | Wem gedenkt der Nachbar?
-42 | Immer gedenkt ein Bruder des Sommers. | ein Bruder | Wer gedenkt immer des Sommers? | Wen gedenkt immer des Sommers?
-43 | Die Katze bedarf des Lichts. | des Lichts | Wessen bedarf die Katze? | Wem bedarf die Katze?
-44 | Der Esel bedarf des Lichts. | des Lichts | Wessen bedarf der Esel? | Wem bedarf der Esel?
-45 | Morgen bedarf die Blume des Wassers. | des Wassers | Wessen bedarf morgen die Blume? | Wem bedarf morgen die Blume?
-46 | Eine Tante gedenkt des Abends. | des Abends | Wessen gedenkt eine Tante? | Wem gedenkt eine Tante?
-47 | Der Elefant bedarf des Wassers. | des Wassers | Wessen bedarf der Elefant? | Wem bedarf der Elefant?
-48 | Morgen bedarf der Elefant des Lichts. | des Lichts | Wessen bedarf morgen der Elefant? | Wem bedarf morgen der Elefant?
-49 | Eine Katze bedarf des Schutzes. | des Schutzes | Wessen bedarf eine Katze? | Wem bedarf eine Katze?
-50 | Eine Nachbarin gedenkt des Winters. | des Winters | Wessen gedenkt eine Nachbarin? | Wem gedenkt eine Nachbarin?
-51 | Die Giraffe bedarf des Wassers. | des Wassers | Wessen bedarf die Giraffe? | Wem bedarf die Giraffe?
-52 | Das Kaninchen bedarf des Wassers. | des Wassers | Wessen bedarf das Kaninchen? | Wem bedarf das Kaninchen?
-53 | Ein Opa gedenkt des Konzertes. | des Konzertes | Wessen gedenkt ein Opa? | Wem gedenkt ein Opa?
-54 | Ein Pferd bedarf des Lichts. | ein Pferd | Wer bedarf des Lichts? | Wen bedarf des Lichts?
-55 | Oft gedenkt ein Baby des Sommers. | des Sommers | Wessen gedenkt oft ein Baby? | Wem gedenkt oft ein Baby?
-56 | Das Baby gedenkt des Winters. | des Winters | Wessen gedenkt das Baby? | Wem gedenkt das Baby?
-57 | Das Baby gedenkt des Frühstücks. | des Frühstücks | Wessen gedenkt das Baby? | Wem gedenkt das Baby?
-58 | Morgen bedarf die Giraffe des Wassers. | des Wassers | Wessen bedarf morgen die Giraffe? | Wem bedarf morgen die Giraffe?
-59 | Jetzt bedarf das Pferd des Wassers. | des Wassers | Wessen bedarf jetzt das Pferd? | Wem bedarf jetzt das Pferd?
-60 | Immer bedarf der Esel des Wassers. | des Wassers | Wessen bedarf immer der Esel? | Wem bedarf immer der Esel?
-61 | Jetzt bedarf die Ziege des Wassers. | die Ziege | Wer bedarf jetzt des Wassers? | Wen bedarf jetzt des Wassers?
-62 | Der Bruder gedenkt des Abends. | der Bruder | Wer gedenkt des Abends? | Wen gedenkt des Abends?
-63 | Immer bedarf die Maus des Schutzes. | des Schutzes | Wessen bedarf immer die Maus? | Wem bedarf immer die Maus?
-64 | Jetzt gedenkt ein Onkel des Frühstücks. | des Frühstücks | Wessen gedenkt jetzt ein Onkel? | Wem gedenkt jetzt ein Onkel?
-65 | Jetzt gedenkt ein Freund des Abends. | des Abends | Wessen gedenkt jetzt ein Freund? | Wem gedenkt jetzt ein Freund?
-66 | Eine Giraffe bedarf des Lichts. | des Lichts | Wessen bedarf eine Giraffe? | Wem bedarf eine Giraffe?
-67 | Eine Nachbarin gedenkt des Spieles. | des Spieles | Wessen gedenkt eine Nachbarin? | Wem gedenkt eine Nachbarin?
+1 | Die Katze bedarf des Schutzes. | des Schutzes | Wessen bedarf die Katze? | Wem bedarf die Katze?
+2 | Der Pinguin bedarf des Wassers. | des Wassers | Wessen bedarf der Pinguin? | Wem bedarf der Pinguin?
+3 | Eine Blume bedarf des Lichts. | des Lichts | Wessen bedarf eine Blume? | Wem bedarf eine Blume?
+4 | Ein Baby gedenkt des Konzertes. | des Konzertes | Wessen gedenkt ein Baby? | Wem gedenkt ein Baby?
+5 | Bald gedenkt das Baby des Abends. | des Abends | Wessen gedenkt bald das Baby? | Wem gedenkt bald das Baby?
+6 | Die Giraffe bedarf des Wassers. | die Giraffe | Wer bedarf des Wassers? | Wen bedarf des Wassers?
+7 | Jetzt gedenkt die Schwester des Spieles. | des Spieles | Wessen gedenkt jetzt die Schwester? | Wem gedenkt jetzt die Schwester?
+8 | Manchmal gedenkt eine Lehrerin des Konzertes. | des Konzertes | Wessen gedenkt manchmal eine Lehrerin? | Wem gedenkt manchmal eine Lehrerin?
+9 | Oft bedarf die Kuh des Lichts. | des Lichts | Wessen bedarf oft die Kuh? | Wem bedarf oft die Kuh?
+10 | Ein Affe bedarf des Lichts. | ein Affe | Wer bedarf des Lichts? | Wen bedarf des Lichts?
+11 | Oft gedenkt eine Nachbarin des Sommers. | eine Nachbarin | Wer gedenkt oft des Sommers? | Wen gedenkt oft des Sommers?
+12 | Bald bedarf die Eule des Schutzes. | des Schutzes | Wessen bedarf bald die Eule? | Wem bedarf bald die Eule?
+13 | Ein Hamster bedarf des Wassers. | des Wassers | Wessen bedarf ein Hamster? | Wem bedarf ein Hamster?
+14 | Jetzt bedarf die Rose des Lichts. | des Lichts | Wessen bedarf jetzt die Rose? | Wem bedarf jetzt die Rose?
+15 | Ein Onkel gedenkt des Konzertes. | des Konzertes | Wessen gedenkt ein Onkel? | Wem gedenkt ein Onkel?
+16 | Ein Nachbar gedenkt des Spieles. | des Spieles | Wessen gedenkt ein Nachbar? | Wem gedenkt ein Nachbar?
+17 | Die Freundin gedenkt des Sommers. | des Sommers | Wessen gedenkt die Freundin? | Wem gedenkt die Freundin?
+18 | Die Giraffe bedarf des Schutzes. | des Schutzes | Wessen bedarf die Giraffe? | Wem bedarf die Giraffe?
+19 | Ein Bruder gedenkt des Spieles. | des Spieles | Wessen gedenkt ein Bruder? | Wem gedenkt ein Bruder?
+20 | Eine Maus bedarf des Lichts. | des Lichts | Wessen bedarf eine Maus? | Wem bedarf eine Maus?
+21 | Der Hund bedarf des Wassers. | der Hund | Wer bedarf des Wassers? | Wen bedarf des Wassers?
+22 | Heute bedarf eine Eule des Wassers. | des Wassers | Wessen bedarf heute eine Eule? | Wem bedarf heute eine Eule?
+23 | Heute bedarf ein Affe des Schutzes. | des Schutzes | Wessen bedarf heute ein Affe? | Wem bedarf heute ein Affe?
+24 | Die Nachbarin gedenkt des Winters. | des Winters | Wessen gedenkt die Nachbarin? | Wem gedenkt die Nachbarin?
+25 | Oft bedarf eine Kuh des Lichts. | des Lichts | Wessen bedarf oft eine Kuh? | Wem bedarf oft eine Kuh?
+26 | Immer bedarf der Löwe des Schutzes. | des Schutzes | Wessen bedarf immer der Löwe? | Wem bedarf immer der Löwe?
+27 | Der Frosch bedarf des Wassers. | des Wassers | Wessen bedarf der Frosch? | Wem bedarf der Frosch?
+28 | Jetzt gedenkt ein Mädchen des Sommers. | des Sommers | Wessen gedenkt jetzt ein Mädchen? | Wem gedenkt jetzt ein Mädchen?
+29 | Der Löwe bedarf des Wassers. | des Wassers | Wessen bedarf der Löwe? | Wem bedarf der Löwe?
+30 | Der Baum bedarf des Schutzes. | des Schutzes | Wessen bedarf der Baum? | Wem bedarf der Baum?
+31 | Jetzt bedarf der Löwe des Lichts. | des Lichts | Wessen bedarf jetzt der Löwe? | Wem bedarf jetzt der Löwe?
+32 | Eine Oma gedenkt des Spieles. | eine Oma | Wer gedenkt des Spieles? | Wen gedenkt des Spieles?
+33 | Ein Freund gedenkt des Sommers. | des Sommers | Wessen gedenkt ein Freund? | Wem gedenkt ein Freund?
+34 | Eine Schwester gedenkt des Spieles. | des Spieles | Wessen gedenkt eine Schwester? | Wem gedenkt eine Schwester?
+35 | Bald bedarf der Baum des Lichts. | der Baum | Was bedarf bald des Lichts? | Wem bedarf bald des Lichts?
+36 | Bald gedenkt eine Oma des Frühstücks. | des Frühstücks | Wessen gedenkt bald eine Oma? | Wem gedenkt bald eine Oma?
+37 | Ein Frosch bedarf des Wassers. | des Wassers | Wessen bedarf ein Frosch? | Wem bedarf ein Frosch?
+38 | Der Onkel gedenkt des Frühstücks. | des Frühstücks | Wessen gedenkt der Onkel? | Wem gedenkt der Onkel?
+39 | Ein Igel bedarf des Schutzes. | des Schutzes | Wessen bedarf ein Igel? | Wem bedarf ein Igel?
+40 | Jetzt gedenkt das Baby des Abends. | des Abends | Wessen gedenkt jetzt das Baby? | Wem gedenkt jetzt das Baby?
+41 | Oft bedarf die Maus des Schutzes. | des Schutzes | Wessen bedarf oft die Maus? | Wem bedarf oft die Maus?
+42 | Jetzt gedenkt die Lehrerin des Frühstücks. | des Frühstücks | Wessen gedenkt jetzt die Lehrerin? | Wem gedenkt jetzt die Lehrerin?
+43 | Der Nachbar gedenkt des Winters. | des Winters | Wessen gedenkt der Nachbar? | Wem gedenkt der Nachbar?
+44 | Ein Affe bedarf des Schutzes. | des Schutzes | Wessen bedarf ein Affe? | Wem bedarf ein Affe?
+45 | Oft gedenkt der Lehrer des Spieles. | des Spieles | Wessen gedenkt oft der Lehrer? | Wem gedenkt oft der Lehrer?
+46 | Manchmal bedarf der Elefant des Wassers. | des Wassers | Wessen bedarf manchmal der Elefant? | Wem bedarf manchmal der Elefant?
+47 | Ein Baum bedarf des Lichts. | des Lichts | Wessen bedarf ein Baum? | Wem bedarf ein Baum?
+48 | Der Elefant bedarf des Schutzes. | des Schutzes | Wessen bedarf der Elefant? | Wem bedarf der Elefant?
+49 | Manchmal bedarf ein Kaninchen des Wassers. | des Wassers | Wessen bedarf manchmal ein Kaninchen? | Wem bedarf manchmal ein Kaninchen?
+50 | Die Rose bedarf des Lichts. | des Lichts | Wessen bedarf die Rose? | Wem bedarf die Rose?
+51 | Das Mädchen gedenkt des Spieles. | das Mädchen | Wer gedenkt des Spieles? | Wen gedenkt des Spieles?
+52 | Der Lehrer gedenkt des Winters. | des Winters | Wessen gedenkt der Lehrer? | Wem gedenkt der Lehrer?
+53 | Der Löwe bedarf des Lichts. | des Lichts | Wessen bedarf der Löwe? | Wem bedarf der Löwe?
+54 | Jetzt gedenkt ein Mädchen des Konzertes. | des Konzertes | Wessen gedenkt jetzt ein Mädchen? | Wem gedenkt jetzt ein Mädchen?
+55 | Heute bedarf ein Elefant des Wassers. | des Wassers | Wessen bedarf heute ein Elefant? | Wem bedarf heute ein Elefant?
+56 | Manchmal bedarf eine Katze des Wassers. | des Wassers | Wessen bedarf manchmal eine Katze? | Wem bedarf manchmal eine Katze?
+57 | Heute bedarf ein Kaktus des Lichts. | des Lichts | Wessen bedarf heute ein Kaktus? | Wem bedarf heute ein Kaktus?
+58 | Ein Freund gedenkt des Konzertes. | ein Freund | Wer gedenkt des Konzertes? | Wen gedenkt des Konzertes?
+59 | Eine Oma gedenkt des Konzertes. | eine Oma | Wer gedenkt des Konzertes? | Wen gedenkt des Konzertes?
+60 | Bald bedarf ein Löwe des Schutzes. | ein Löwe | Wer bedarf bald des Schutzes? | Wen bedarf bald des Schutzes?
+61 | Immer gedenkt eine Tante des Frühstücks. | des Frühstücks | Wessen gedenkt immer eine Tante? | Wem gedenkt immer eine Tante?
+62 | Bald bedarf ein Löwe des Lichts. | des Lichts | Wessen bedarf bald ein Löwe? | Wem bedarf bald ein Löwe?
+63 | Die Blume bedarf des Schutzes. | des Schutzes | Wessen bedarf die Blume? | Wem bedarf die Blume?
+64 | Das Kaninchen bedarf des Wassers. | des Wassers | Wessen bedarf das Kaninchen? | Wem bedarf das Kaninchen?
+65 | Ein Frosch bedarf des Lichts. | ein Frosch | Wer bedarf des Lichts? | Wen bedarf des Lichts?
+66 | Morgen gedenkt eine Schwester des Winters. | des Winters | Wessen gedenkt morgen eine Schwester? | Wem gedenkt morgen eine Schwester?
+67 | Eine Oma gedenkt des Konzertes. | des Konzertes | Wessen gedenkt eine Oma? | Wem gedenkt eine Oma?
 ```
 
 ### Aufgabe genitiv-oder-nicht

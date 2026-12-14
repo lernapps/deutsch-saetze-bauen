@@ -90,7 +90,7 @@ In diesen Sätzen braucht der Pfosten auch eine Angabe zum Ort. Prüf genau, was
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.
 - Aufgabe: „Die Karten: {Karten}. Lass so viele Karten weg wie möglich. Der Satz muss gerade noch vollständig sein.“
 - Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht hinter dem Pfosten, nicht hinter dem letzten Objekt.
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -108,73 +108,73 @@ In diesen Sätzen braucht der Pfosten auch eine Angabe zum Ort. Prüf genau, was
 
 ```
 Nr. | Karten | Lösung | F5 | F6
-1 | Während eines Sommers / gehört / eine Blume / dem Nachbarn. | Eine Blume gehört dem Nachbarn. | Dem Nachbarn gehört. | Während eines Sommers gehört eine Blume dem Nachbarn.
-2 | Immer / findet / ein Onkel / unten / ein Kaninchen. | Ein Onkel findet ein Kaninchen. | Ein Kaninchen findet. | Immer findet ein Onkel ein Kaninchen.
-3 | Bald / gehört / ein Schuh / dem Baby. | Ein Schuh gehört dem Baby. | Dem Baby gehört. | Bald gehört ein Schuh dem Baby.
-4 | Jetzt / holt / die Freundin / einen Rucksack. | Die Freundin holt einen Rucksack. | Einen Rucksack holt. | Jetzt holt die Freundin einen Rucksack.
-5 | Jetzt / repariert / der kluge Lehrer / hier / ein Klavier. | Der kluge Lehrer repariert ein Klavier. | Ein Klavier repariert. | Jetzt repariert der kluge Lehrer ein Klavier.
-6 | Bald / gehört / das Sofa / dem Freund. | Das Sofa gehört dem Freund. | Dem Freund gehört. | Bald gehört das Sofa dem Freund.
-7 | Wegen einer Wolke / repariert / ein Opa / hier / das Bett. | Ein Opa repariert das Bett. | Das Bett repariert. | Wegen einer Wolke repariert ein Opa das Bett.
-8 | Wegen des Windes / gehört / das Bett / dem Opa. | Das Bett gehört dem Opa. | Dem Opa gehört. | Wegen des Windes gehört das Bett dem Opa.
-9 | Morgen / holt / der Igel / die Möhre. | Der Igel holt die Möhre. | Die Möhre holt. | Morgen holt der Igel die Möhre.
-10 | Jetzt / gehört / ein gelber Baum / einem Mädchen. | Ein gelber Baum gehört einem Mädchen. | Einem Mädchen gehört. | Jetzt gehört ein gelber Baum einem Mädchen.
-11 | Wegen des Schnees / gehört / ein Fahrrad / den Opas. | Ein Fahrrad gehört den Opas. | Den Opas gehört. | Wegen des Schnees gehört ein Fahrrad den Opas.
-12 | Immer / repariert / der Opa / das Sofa. | Der Opa repariert das Sofa. | Das Sofa repariert. | Immer repariert der Opa das Sofa.
-13 | Heute / holt / der Löwe / dort / die guten Hüte. | Der Löwe holt die guten Hüte. | Die guten Hüte holt. | Heute holt der Löwe die guten Hüte.
-14 | Während des Frühstücks / findet / die Ziege / einen Ball. | Die Ziege findet einen Ball. | Einen Ball findet. | Während des Frühstücks findet die Ziege einen Ball.
-15 | Immer / stellt / der Onkel / Kissen / auf die Stühle. | Der Onkel stellt Kissen auf die Stühle. | Kissen stellt auf die Stühle. | Immer stellt der Onkel Kissen auf die Stühle.
-16 | Oft / gehört / ein Schuh / den Opas. | Ein Schuh gehört den Opas. | Den Opas gehört. | Oft gehört ein Schuh den Opas.
-17 | Jetzt / holt / ein Elefant / die Lampen. | Ein Elefant holt die Lampen. | Die Lampen holt. | Jetzt holt ein Elefant die Lampen.
-18 | Trotz des Schnees / legt / eine Lehrerin / den Regenschirm / über einen Stuhl. | Eine Lehrerin legt den Regenschirm über einen Stuhl. | Den Regenschirm legt über einen Stuhl. | Trotz des Schnees legt eine Lehrerin den Regenschirm über einen Stuhl.
-19 | Trotz eines Windes / gehört / ein Krokodil / den Tanten. | Ein Krokodil gehört den Tanten. | Den Tanten gehört. | Trotz eines Windes gehört ein Krokodil den Tanten.
-20 | Während eines Konzertes / findet / der große Bruder / den Pinguin. | Der große Bruder findet den Pinguin. | Den Pinguin findet. | Während eines Konzertes findet der große Bruder den Pinguin.
-21 | Wegen des Regens / legt / ein Onkel / den Kakao / vor einen See. | Ein Onkel legt den Kakao vor einen See. | Den Kakao legt vor einen See. | Wegen des Regens legt ein Onkel den Kakao vor einen See.
-22 | Wegen des Windes / legt / der Schuh / den Hut / in die Schränke. | Der Schuh legt den Hut in die Schränke. | Den Hut legt in die Schränke. | Wegen des Windes legt der Schuh den Hut in die Schränke.
-23 | Heute / findet / ein Schrank / oben / eine laute Katze. | Ein Schrank findet eine laute Katze. | Eine laute Katze findet. | Heute findet ein Schrank eine laute Katze.
-24 | Wegen des Windes / repariert / ein Lehrer / Kisten. | Ein Lehrer repariert Kisten. | Kisten repariert. | Wegen des Windes repariert ein Lehrer Kisten.
-25 | Während eines Winters / legt / die Tante / einen Toaster / zwischen die Stühle. | Die Tante legt einen Toaster zwischen die Stühle. | Einen Toaster legt zwischen die Stühle. | Während eines Winters legt die Tante einen Toaster zwischen die Stühle.
-26 | Wegen des Windes / stellt / der Bruder / die Rucksäcke / hinter den Kühlschrank. | Der Bruder stellt die Rucksäcke hinter den Kühlschrank. | Die Rucksäcke stellt hinter den Kühlschrank. | Wegen des Windes stellt der Bruder die Rucksäcke hinter den Kühlschrank.
-27 | Jetzt / findet / ein Lehrer / unten / die kleinen Tomaten. | Ein Lehrer findet die kleinen Tomaten. | Die kleinen Tomaten findet. | Jetzt findet ein Lehrer die kleinen Tomaten.
-28 | Trotz des Lärms / gehört / der Affe / dem Opa. | Der Affe gehört dem Opa. | Dem Opa gehört. | Trotz des Lärms gehört der Affe dem Opa.
-29 | Trotz des Gewitters / findet / die Freundin / draußen / einen Kuchen. | Die Freundin findet einen Kuchen. | Einen Kuchen findet. | Trotz des Gewitters findet die Freundin einen Kuchen.
-30 | Während eines Spieles / gehört / ein Toaster / dem Bruder. | Ein Toaster gehört dem Bruder. | Dem Bruder gehört. | Während eines Spieles gehört ein Toaster dem Bruder.
-31 | Immer / stellt / der Lehrer / die Gitarren / auf einen Schrank. | Der Lehrer stellt die Gitarren auf einen Schrank. | Die Gitarren stellt auf einen Schrank. | Immer stellt der Lehrer die Gitarren auf einen Schrank.
-32 | Während eines Frühstücks / gehört / eine Badewanne / den Omas. | Eine Badewanne gehört den Omas. | Den Omas gehört. | Während eines Frühstücks gehört eine Badewanne den Omas.
-33 | Jetzt / gehört / der Stuhl / dem Lehrer. | Der Stuhl gehört dem Lehrer. | Dem Lehrer gehört. | Jetzt gehört der Stuhl dem Lehrer.
-34 | Oft / legt / der Nachbar / Kissen / über den Stuhl. | Der Nachbar legt Kissen über den Stuhl. | Kissen legt über den Stuhl. | Oft legt der Nachbar Kissen über den Stuhl.
-35 | Heute / holt / eine Zeitung / oben / einen Toaster. | Eine Zeitung holt einen Toaster. | Einen Toaster holt. | Heute holt eine Zeitung einen Toaster.
-36 | Während der Pause / gehört / eine Gitarre / einem Onkel. | Eine Gitarre gehört einem Onkel. | Einem Onkel gehört. | Während der Pause gehört eine Gitarre einem Onkel.
-37 | Während einer Pause / stellt / das Regal / einen Toaster / in einen Garten. | Das Regal stellt einen Toaster in einen Garten. | Einen Toaster stellt in einen Garten. | Während einer Pause stellt das Regal einen Toaster in einen Garten.
-38 | Heute / stellt / ein Opa / die Kakteen / an einen Kühlschrank. | Ein Opa stellt die Kakteen an einen Kühlschrank. | Die Kakteen stellt an einen Kühlschrank. | Heute stellt ein Opa die Kakteen an einen Kühlschrank.
-39 | Während des Konzertes / holt / der Hamster / hier / Fahrräder. | Der Hamster holt Fahrräder. | Fahrräder holt. | Während des Konzertes holt der Hamster Fahrräder.
-40 | Oft / legt / der Nachbar / eine Suppe / vor das Bett. | Der Nachbar legt eine Suppe vor das Bett. | Eine Suppe legt vor das Bett. | Oft legt der Nachbar eine Suppe vor das Bett.
-41 | Immer / repariert / ein Lehrer / Tassen. | Ein Lehrer repariert Tassen. | Tassen repariert. | Immer repariert ein Lehrer Tassen.
-42 | Oft / legt / eine Nachbarin / den Kakao / unter die Schränke. | Eine Nachbarin legt den Kakao unter die Schränke. | Den Kakao legt unter die Schränke. | Oft legt eine Nachbarin den Kakao unter die Schränke.
-43 | Trotz des Regens / findet / ein Elefant / dort / einen Schuh. | Ein Elefant findet einen Schuh. | Einen Schuh findet. | Trotz des Regens findet ein Elefant einen Schuh.
-44 | Wegen des Gewitters / findet / ein Freund / die leisen Kissen. | Ein Freund findet die leisen Kissen. | Die leisen Kissen findet. | Wegen des Gewitters findet ein Freund die leisen Kissen.
-45 | Oft / findet / der schnelle Esel / den Brief. | Der schnelle Esel findet den Brief. | Den Brief findet. | Oft findet der schnelle Esel den Brief.
-46 | Morgen / stellt / ein Onkel / die Mütze / vor die Badewannen. | Ein Onkel stellt die Mütze vor die Badewannen. | Die Mütze stellt vor die Badewannen. | Morgen stellt ein Onkel die Mütze vor die Badewannen.
-47 | Manchmal / gehört / ein warmes Kissen / dem Freund. | Ein warmes Kissen gehört dem Freund. | Dem Freund gehört. | Manchmal gehört ein warmes Kissen dem Freund.
-48 | Immer / holt / der Löwe / drinnen / das Buch. | Der Löwe holt das Buch. | Das Buch holt. | Immer holt der Löwe das Buch.
-49 | Jetzt / holt / der Hamster / den Ball. | Der Hamster holt den Ball. | Den Ball holt. | Jetzt holt der Hamster den Ball.
-50 | Heute / stellt / der Opa / das Fahrrad / über das Regal. | Der Opa stellt das Fahrrad über das Regal. | Das Fahrrad stellt über das Regal. | Heute stellt der Opa das Fahrrad über das Regal.
-51 | Während eines Abends / findet / ein Esel / Tassen. | Ein Esel findet Tassen. | Tassen findet. | Während eines Abends findet ein Esel Tassen.
-52 | Während eines Sommers / holt / eine Ziege / drinnen / den grünen Kakao. | Eine Ziege holt den grünen Kakao. | Den grünen Kakao holt. | Während eines Sommers holt eine Ziege den grünen Kakao.
-53 | Trotz des Schnees / stellt / ein Baby / einen Schuh / in einen Zoo. | Ein Baby stellt einen Schuh in einen Zoo. | Einen Schuh stellt in einen Zoo. | Trotz des Schnees stellt ein Baby einen Schuh in einen Zoo.
-54 | Jetzt / legt / der Opa / den Toaster / auf einen Schrank. | Der Opa legt den Toaster auf einen Schrank. | Den Toaster legt auf einen Schrank. | Jetzt legt der Opa den Toaster auf einen Schrank.
-55 | Wegen des Regens / holt / eine Maus / einen Toaster. | Eine Maus holt einen Toaster. | Einen Toaster holt. | Wegen des Regens holt eine Maus einen Toaster.
-56 | Wegen eines Gewitters / gehört / ein Pinguin / den Omas. | Ein Pinguin gehört den Omas. | Den Omas gehört. | Wegen eines Gewitters gehört ein Pinguin den Omas.
-57 | Oft / legt / ein Bruder / die Bananen / auf den Stuhl. | Ein Bruder legt die Bananen auf den Stuhl. | Die Bananen legt auf den Stuhl. | Oft legt ein Bruder die Bananen auf den Stuhl.
-58 | Manchmal / legt / ein Freund / die Tasse / an die Badewanne. | Ein Freund legt die Tasse an die Badewanne. | Die Tasse legt an die Badewanne. | Manchmal legt ein Freund die Tasse an die Badewanne.
-59 | Wegen des Lärms / repariert / ein Igel / das saubere Fahrrad. | Ein Igel repariert das saubere Fahrrad. | Das saubere Fahrrad repariert. | Wegen des Lärms repariert ein Igel das saubere Fahrrad.
-60 | Trotz des Regens / findet / der bunte Toaster / oben / ein Krokodil. | Der bunte Toaster findet ein Krokodil. | Ein Krokodil findet. | Trotz des Regens findet der bunte Toaster ein Krokodil.
-61 | Jetzt / legt / die Nachbarin / einen Hut / unter den Kühlschrank. | Die Nachbarin legt einen Hut unter den Kühlschrank. | Einen Hut legt unter den Kühlschrank. | Jetzt legt die Nachbarin einen Hut unter den Kühlschrank.
-62 | Immer / legt / ein Nachbar / ein Klavier / unter das Sofa. | Ein Nachbar legt ein Klavier unter das Sofa. | Ein Klavier legt unter das Sofa. | Immer legt ein Nachbar ein Klavier unter das Sofa.
-63 | Jetzt / legt / der Kuchen / Suppen / auf die Badewanne. | Der Kuchen legt Suppen auf die Badewanne. | Suppen legt auf die Badewanne. | Jetzt legt der Kuchen Suppen auf die Badewanne.
-64 | Während einer Pause / gehört / das teure Bett / einem Lehrer. | Das teure Bett gehört einem Lehrer. | Einem Lehrer gehört. | Während einer Pause gehört das teure Bett einem Lehrer.
-65 | Bald / stellt / der Opa / die Rosen / hinter einen Tisch. | Der Opa stellt die Rosen hinter einen Tisch. | Die Rosen stellt hinter einen Tisch. | Bald stellt der Opa die Rosen hinter einen Tisch.
-66 | Trotz des Regens / holt / die Freundin / einen Brief. | Die Freundin holt einen Brief. | Einen Brief holt. | Trotz des Regens holt die Freundin einen Brief.
-67 | Während eines Frühstücks / holt / ein langer Igel / draußen / das teure Klavier. | Ein langer Igel holt das teure Klavier. | Das teure Klavier holt. | Während eines Frühstücks holt ein langer Igel das teure Klavier.
+1 | Während des Frühstücks / repariert / ein müdes Kind / den Hut. | Ein müdes Kind repariert den Hut. | Den Hut repariert. | Während des Frühstücks repariert ein müdes Kind den Hut.
+2 | Wegen des Schnees / repariert / der langsame Opa / draußen / Regenschirme. | Der langsame Opa repariert Regenschirme. | Regenschirme repariert. | Wegen des Schnees repariert der langsame Opa Regenschirme.
+3 | Manchmal / repariert / die Nachbarin / den harten Tisch. | Die Nachbarin repariert den harten Tisch. | Den harten Tisch repariert. | Manchmal repariert die Nachbarin den harten Tisch.
+4 | Wegen der Wolke / stellt / eine Eule / den Rucksack / vor einen Garten. | Eine Eule stellt den Rucksack vor einen Garten. | Den Rucksack stellt vor einen Garten. | Wegen der Wolke stellt eine Eule den Rucksack vor einen Garten.
+5 | Trotz einer Wolke / findet / ein leiser Elefant / einen Nachbarn. | Ein leiser Elefant findet einen Nachbarn. | Einen Nachbarn findet. | Trotz einer Wolke findet ein leiser Elefant einen Nachbarn.
+6 | Manchmal / findet / ein junger Opa / ein langsames Mädchen. | Ein junger Opa findet ein langsames Mädchen. | Ein langsames Mädchen findet. | Manchmal findet ein junger Opa ein langsames Mädchen.
+7 | Während der Pause / holt / eine Katze / einen gelben Ball. | Eine Katze holt einen gelben Ball. | Einen gelben Ball holt. | Während der Pause holt eine Katze einen gelben Ball.
+8 | Während eines Sommers / gehört / eine Ziege / den Freundinnen. | Eine Ziege gehört den Freundinnen. | Den Freundinnen gehört. | Während eines Sommers gehört eine Ziege den Freundinnen.
+9 | Während einer Pause / gehört / der Löwe / dem Baby. | Der Löwe gehört dem Baby. | Dem Baby gehört. | Während einer Pause gehört der Löwe dem Baby.
+10 | Während eines Spieles / repariert / ein Lehrer / ein Bild. | Ein Lehrer repariert ein Bild. | Ein Bild repariert. | Während eines Spieles repariert ein Lehrer ein Bild.
+11 | Heute / gehört / die Giraffe / dem Mädchen. | Die Giraffe gehört dem Mädchen. | Dem Mädchen gehört. | Heute gehört die Giraffe dem Mädchen.
+12 | Trotz des Schnees / holt / der langsame Löwe / Rucksäcke. | Der langsame Löwe holt Rucksäcke. | Rucksäcke holt. | Trotz des Schnees holt der langsame Löwe Rucksäcke.
+13 | Jetzt / gehört / die süße Nudel / einem Opa. | Die süße Nudel gehört einem Opa. | Einem Opa gehört. | Jetzt gehört die süße Nudel einem Opa.
+14 | Immer / legt / ein Bruder / Nudeln / in einen Zoo. | Ein Bruder legt Nudeln in einen Zoo. | Nudeln legt in einen Zoo. | Immer legt ein Bruder Nudeln in einen Zoo.
+15 | Jetzt / findet / die Nachbarin / hier / den Onkel. | Die Nachbarin findet den Onkel. | Den Onkel findet. | Jetzt findet die Nachbarin den Onkel.
+16 | Morgen / gehört / die warme Tomate / den Mädchen. | Die warme Tomate gehört den Mädchen. | Den Mädchen gehört. | Morgen gehört die warme Tomate den Mädchen.
+17 | Trotz einer Wolke / findet / die Ziege / einen langen Igel. | Die Ziege findet einen langen Igel. | Einen langen Igel findet. | Trotz einer Wolke findet die Ziege einen langen Igel.
+18 | Morgen / gehört / eine müde Maus / dem Bruder. | Eine müde Maus gehört dem Bruder. | Dem Bruder gehört. | Morgen gehört eine müde Maus dem Bruder.
+19 | Jetzt / findet / ein Löwe / oben / ein Kissen. | Ein Löwe findet ein Kissen. | Ein Kissen findet. | Jetzt findet ein Löwe ein Kissen.
+20 | Jetzt / legt / das Kind / den Kakao / in einen Park. | Das Kind legt den Kakao in einen Park. | Den Kakao legt in einen Park. | Jetzt legt das Kind den Kakao in einen Park.
+21 | Während eines Konzertes / legt / der Opa / den Brief / hinter einen Wald. | Der Opa legt den Brief hinter einen Wald. | Den Brief legt hinter einen Wald. | Während eines Konzertes legt der Opa den Brief hinter einen Wald.
+22 | Morgen / gehört / das Bild / den Schwestern. | Das Bild gehört den Schwestern. | Den Schwestern gehört. | Morgen gehört das Bild den Schwestern.
+23 | Immer / gehört / die Zeitung / einem Onkel. | Die Zeitung gehört einem Onkel. | Einem Onkel gehört. | Immer gehört die Zeitung einem Onkel.
+24 | Trotz des Regens / stellt / der Nachbar / eine Lampe / zwischen die Bilder. | Der Nachbar stellt eine Lampe zwischen die Bilder. | Eine Lampe stellt zwischen die Bilder. | Trotz des Regens stellt der Nachbar eine Lampe zwischen die Bilder.
+25 | Oft / gehört / der Brief / den Tanten. | Der Brief gehört den Tanten. | Den Tanten gehört. | Oft gehört der Brief den Tanten.
+26 | Während eines Abends / gehört / ein Kühlschrank / den Opas. | Ein Kühlschrank gehört den Opas. | Den Opas gehört. | Während eines Abends gehört ein Kühlschrank den Opas.
+27 | Wegen eines Windes / findet / der kluge Hamster / drinnen / die Mädchen. | Der kluge Hamster findet die Mädchen. | Die Mädchen findet. | Wegen eines Windes findet der kluge Hamster die Mädchen.
+28 | Während der Pause / gehört / ein lauter Toaster / einem Mädchen. | Ein lauter Toaster gehört einem Mädchen. | Einem Mädchen gehört. | Während der Pause gehört ein lauter Toaster einem Mädchen.
+29 | Während der Woche / gehört / die Nudel / dem Lehrer. | Die Nudel gehört dem Lehrer. | Dem Lehrer gehört. | Während der Woche gehört die Nudel dem Lehrer.
+30 | Morgen / gehört / ein Bett / den Freundinnen. | Ein Bett gehört den Freundinnen. | Den Freundinnen gehört. | Morgen gehört ein Bett den Freundinnen.
+31 | Manchmal / legt / ein Lehrer / Schuhe / zwischen die Gitarren. | Ein Lehrer legt Schuhe zwischen die Gitarren. | Schuhe legt zwischen die Gitarren. | Manchmal legt ein Lehrer Schuhe zwischen die Gitarren.
+32 | Trotz des Regens / stellt / ein Lehrer / die Lampen / neben den Stuhl. | Ein Lehrer stellt die Lampen neben den Stuhl. | Die Lampen stellt neben den Stuhl. | Trotz des Regens stellt ein Lehrer die Lampen neben den Stuhl.
+33 | Während des Abends / repariert / der schnelle Freund / ein teures Bett. | Der schnelle Freund repariert ein teures Bett. | Ein teures Bett repariert. | Während des Abends repariert der schnelle Freund ein teures Bett.
+34 | Wegen des Lärms / gehört / eine große Tasse / dem Bruder. | Eine große Tasse gehört dem Bruder. | Dem Bruder gehört. | Wegen des Lärms gehört eine große Tasse dem Bruder.
+35 | Immer / gehört / ein Frosch / den Freunden. | Ein Frosch gehört den Freunden. | Den Freunden gehört. | Immer gehört ein Frosch den Freunden.
+36 | Wegen des Regens / stellt / eine Oma / einen Ball / zwischen die Badewannen. | Eine Oma stellt einen Ball zwischen die Badewannen. | Einen Ball stellt zwischen die Badewannen. | Wegen des Regens stellt eine Oma einen Ball zwischen die Badewannen.
+37 | Während eines Frühstücks / repariert / ein Lehrer / einen Kühlschrank. | Ein Lehrer repariert einen Kühlschrank. | Einen Kühlschrank repariert. | Während eines Frühstücks repariert ein Lehrer einen Kühlschrank.
+38 | Während eines Sommers / gehört / die Suppe / den Tanten. | Die Suppe gehört den Tanten. | Den Tanten gehört. | Während eines Sommers gehört die Suppe den Tanten.
+39 | Trotz des Gewitters / gehört / der Tisch / einem Kind. | Der Tisch gehört einem Kind. | Einem Kind gehört. | Trotz des Gewitters gehört der Tisch einem Kind.
+40 | Morgen / stellt / ein Lehrer / ein Kissen / in den Stuhl. | Ein Lehrer stellt ein Kissen in den Stuhl. | Ein Kissen stellt in den Stuhl. | Morgen stellt ein Lehrer ein Kissen in den Stuhl.
+41 | Morgen / gehört / ein Kaktus / den Lehrerinnen. | Ein Kaktus gehört den Lehrerinnen. | Den Lehrerinnen gehört. | Morgen gehört ein Kaktus den Lehrerinnen.
+42 | Wegen des Regens / stellt / ein Toaster / Rucksäcke / hinter einen Stuhl. | Ein Toaster stellt Rucksäcke hinter einen Stuhl. | Rucksäcke stellt hinter einen Stuhl. | Wegen des Regens stellt ein Toaster Rucksäcke hinter einen Stuhl.
+43 | Trotz der Wolke / repariert / ein junger Bruder / oben / einen Stuhl. | Ein junger Bruder repariert einen Stuhl. | Einen Stuhl repariert. | Trotz der Wolke repariert ein junger Bruder einen Stuhl.
+44 | Wegen eines Gewitters / gehört / das Bett / den Freunden. | Das Bett gehört den Freunden. | Den Freunden gehört. | Wegen eines Gewitters gehört das Bett den Freunden.
+45 | Wegen eines Gewitters / gehört / eine Giraffe / den Opas. | Eine Giraffe gehört den Opas. | Den Opas gehört. | Wegen eines Gewitters gehört eine Giraffe den Opas.
+46 | Wegen des Regens / gehört / die Eule / einem Opa. | Die Eule gehört einem Opa. | Einem Opa gehört. | Wegen des Regens gehört die Eule einem Opa.
+47 | Trotz des Gewitters / stellt / ein Lehrer / die Mütze / über einen Tisch. | Ein Lehrer stellt die Mütze über einen Tisch. | Die Mütze stellt über einen Tisch. | Trotz des Gewitters stellt ein Lehrer die Mütze über einen Tisch.
+48 | Oft / gehört / der Tisch / dem Baby. | Der Tisch gehört dem Baby. | Dem Baby gehört. | Oft gehört der Tisch dem Baby.
+49 | Trotz des Windes / repariert / der Hamster / dort / die Tassen. | Der Hamster repariert die Tassen. | Die Tassen repariert. | Trotz des Windes repariert der Hamster die Tassen.
+50 | Morgen / gehört / der Brief / einem Kind. | Der Brief gehört einem Kind. | Einem Kind gehört. | Morgen gehört der Brief einem Kind.
+51 | Trotz eines Gewitters / legt / der Nachbar / den Ball / auf einen Stuhl. | Der Nachbar legt den Ball auf einen Stuhl. | Den Ball legt auf einen Stuhl. | Trotz eines Gewitters legt der Nachbar den Ball auf einen Stuhl.
+52 | Trotz eines Gewitters / legt / der Freund / den Rucksack / unter einen Stuhl. | Der Freund legt den Rucksack unter einen Stuhl. | Den Rucksack legt unter einen Stuhl. | Trotz eines Gewitters legt der Freund den Rucksack unter einen Stuhl.
+53 | Wegen des Windes / gehört / die kluge Kuh / den Freunden. | Die kluge Kuh gehört den Freunden. | Den Freunden gehört. | Wegen des Windes gehört die kluge Kuh den Freunden.
+54 | Wegen eines Gewitters / repariert / ein Nachbar / den Schuh. | Ein Nachbar repariert den Schuh. | Den Schuh repariert. | Wegen eines Gewitters repariert ein Nachbar den Schuh.
+55 | Wegen eines Gewitters / legt / eine Nachbarin / den Kakao / an einen Schrank. | Eine Nachbarin legt den Kakao an einen Schrank. | Den Kakao legt an einen Schrank. | Wegen eines Gewitters legt eine Nachbarin den Kakao an einen Schrank.
+56 | Heute / gehört / ein starker Hund / den Babys. | Ein starker Hund gehört den Babys. | Den Babys gehört. | Heute gehört ein starker Hund den Babys.
+57 | Morgen / stellt / ein Löwe / den Regenschirm / neben den Stuhl. | Ein Löwe stellt den Regenschirm neben den Stuhl. | Den Regenschirm stellt neben den Stuhl. | Morgen stellt ein Löwe den Regenschirm neben den Stuhl.
+58 | Manchmal / stellt / ein Freund / das Kissen / auf einen Stuhl. | Ein Freund stellt das Kissen auf einen Stuhl. | Das Kissen stellt auf einen Stuhl. | Manchmal stellt ein Freund das Kissen auf einen Stuhl.
+59 | Während der Woche / holt / die schnelle Maus / den Ball. | Die schnelle Maus holt den Ball. | Den Ball holt. | Während der Woche holt die schnelle Maus den Ball.
+60 | Heute / stellt / eine Tante / einen Regenschirm / zwischen die Kühlschränke. | Eine Tante stellt einen Regenschirm zwischen die Kühlschränke. | Einen Regenschirm stellt zwischen die Kühlschränke. | Heute stellt eine Tante einen Regenschirm zwischen die Kühlschränke.
+61 | Während eines Abends / legt / der Bruder / einen Toaster / zwischen die Schuhe. | Der Bruder legt einen Toaster zwischen die Schuhe. | Einen Toaster legt zwischen die Schuhe. | Während eines Abends legt der Bruder einen Toaster zwischen die Schuhe.
+62 | Wegen einer Wolke / gehört / ein Elefant / den Tanten. | Ein Elefant gehört den Tanten. | Den Tanten gehört. | Wegen einer Wolke gehört ein Elefant den Tanten.
+63 | Manchmal / legt / ein Opa / eine Suppe / neben die Wiese. | Ein Opa legt eine Suppe neben die Wiese. | Eine Suppe legt neben die Wiese. | Manchmal legt ein Opa eine Suppe neben die Wiese.
+64 | Heute / legt / der Kuchen / die Kisten / vor einen Keller. | Der Kuchen legt die Kisten vor einen Keller. | Die Kisten legt vor einen Keller. | Heute legt der Kuchen die Kisten vor einen Keller.
+65 | Wegen des Regens / repariert / der kluge Freund / gelbe Gitarren. | Der kluge Freund repariert gelbe Gitarren. | Gelbe Gitarren repariert. | Wegen des Regens repariert der kluge Freund gelbe Gitarren.
+66 | Morgen / gehört / der Pinguin / einem Freund. | Der Pinguin gehört einem Freund. | Einem Freund gehört. | Morgen gehört der Pinguin einem Freund.
+67 | Bald / stellt / der Regenschirm / Fahrräder / hinter die Schule. | Der Regenschirm stellt Fahrräder hinter die Schule. | Fahrräder stellt hinter die Schule. | Bald stellt der Regenschirm Fahrräder hinter die Schule.
 ```
 
 ### Aufgabe weglassen-ort
@@ -182,7 +182,7 @@ Nr. | Karten | Lösung | F5 | F6
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.
 - Aufgabe: „Die Karten: {Karten}. Lass so viele Karten weg wie möglich. Der Satz muss gerade noch vollständig sein.“
 - Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht hinter dem Pfosten, nicht hinter dem letzten Objekt.
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -200,73 +200,73 @@ Nr. | Karten | Lösung | F5 | F6
 
 ```
 Nr. | Karten | Lösung | F5 | F6
-1 | Jetzt / legt / die Tante / den Rucksack / vor die Badewanne. | Die Tante legt den Rucksack vor die Badewanne. | Den Rucksack legt vor die Badewanne. | Jetzt legt die Tante den Rucksack vor die Badewanne.
-2 | Trotz des Lärms / stellt / die Schwester / einen Ball / auf das Regal. | Die Schwester stellt einen Ball auf das Regal. | Einen Ball stellt auf das Regal. | Trotz des Lärms stellt die Schwester einen Ball auf das Regal.
-3 | Während des Spieles / stellt / die Nachbarin / den Toaster / über das Bett. | Die Nachbarin stellt den Toaster über das Bett. | Den Toaster stellt über das Bett. | Während des Spieles stellt die Nachbarin den Toaster über das Bett.
-4 | Immer / stellt / der Nachbar / Gitarren / neben den Keller. | Der Nachbar stellt Gitarren neben den Keller. | Gitarren stellt neben den Keller. | Immer stellt der Nachbar Gitarren neben den Keller.
-5 | Morgen / stellt / ein Baum / die Hüte / zwischen die Badewannen. | Ein Baum stellt die Hüte zwischen die Badewannen. | Die Hüte stellt zwischen die Badewannen. | Morgen stellt ein Baum die Hüte zwischen die Badewannen.
-6 | Trotz des Schnees / stellt / der Nachbar / eine Mütze / neben einen Tisch. | Der Nachbar stellt eine Mütze neben einen Tisch. | Eine Mütze stellt neben einen Tisch. | Trotz des Schnees stellt der Nachbar eine Mütze neben einen Tisch.
-7 | Während des Winters / stellt / ein Freund / das Fahrrad / auf einen Tisch. | Ein Freund stellt das Fahrrad auf einen Tisch. | Das Fahrrad stellt auf einen Tisch. | Während des Winters stellt ein Freund das Fahrrad auf einen Tisch.
-8 | Wegen der Wolke / stellt / ein Lehrer / einen Ball / auf das Regal. | Ein Lehrer stellt einen Ball auf das Regal. | Einen Ball stellt auf das Regal. | Wegen der Wolke stellt ein Lehrer einen Ball auf das Regal.
-9 | Immer / stellt / das Kind / einen Rucksack / unter das Regal. | Das Kind stellt einen Rucksack unter das Regal. | Einen Rucksack stellt unter das Regal. | Immer stellt das Kind einen Rucksack unter das Regal.
-10 | Jetzt / legt / ein Igel / einen Ball / vor das Bett. | Ein Igel legt einen Ball vor das Bett. | Einen Ball legt vor das Bett. | Jetzt legt ein Igel einen Ball vor das Bett.
-11 | Jetzt / legt / der Nachbar / die Briefe / neben den Wald. | Der Nachbar legt die Briefe neben den Wald. | Die Briefe legt neben den Wald. | Jetzt legt der Nachbar die Briefe neben den Wald.
-12 | Morgen / stellt / der Lehrer / ein Bild / vor eine Wiese. | Der Lehrer stellt ein Bild vor eine Wiese. | Ein Bild stellt vor eine Wiese. | Morgen stellt der Lehrer ein Bild vor eine Wiese.
-13 | Wegen des Lärms / legt / ein Nachbar / den Brief / an die Sofas. | Ein Nachbar legt den Brief an die Sofas. | Den Brief legt an die Sofas. | Wegen des Lärms legt ein Nachbar den Brief an die Sofas.
-14 | Manchmal / legt / eine Tante / den Kakao / über ein Regal. | Eine Tante legt den Kakao über ein Regal. | Den Kakao legt über ein Regal. | Manchmal legt eine Tante den Kakao über ein Regal.
-15 | Immer / stellt / der Onkel / Kissen / auf die Stühle. | Der Onkel stellt Kissen auf die Stühle. | Kissen stellt auf die Stühle. | Immer stellt der Onkel Kissen auf die Stühle.
-16 | Während eines Sommers / stellt / ein Freund / einen Baum / auf eine Badewanne. | Ein Freund stellt einen Baum auf eine Badewanne. | Einen Baum stellt auf eine Badewanne. | Während eines Sommers stellt ein Freund einen Baum auf eine Badewanne.
-17 | Trotz des Gewitters / stellt / die Lehrerin / einen Toaster / unter den Schrank. | Die Lehrerin stellt einen Toaster unter den Schrank. | Einen Toaster stellt unter den Schrank. | Trotz des Gewitters stellt die Lehrerin einen Toaster unter den Schrank.
-18 | Trotz des Schnees / legt / eine Lehrerin / den Regenschirm / über einen Stuhl. | Eine Lehrerin legt den Regenschirm über einen Stuhl. | Den Regenschirm legt über einen Stuhl. | Trotz des Schnees legt eine Lehrerin den Regenschirm über einen Stuhl.
-19 | Wegen des Schnees / legt / ein Opa / eine Banane / zwischen die Toaster. | Ein Opa legt eine Banane zwischen die Toaster. | Eine Banane legt zwischen die Toaster. | Wegen des Schnees legt ein Opa eine Banane zwischen die Toaster.
-20 | Morgen / stellt / ein Opa / das Kissen / in ein Regal. | Ein Opa stellt das Kissen in ein Regal. | Das Kissen stellt in ein Regal. | Morgen stellt ein Opa das Kissen in ein Regal.
-21 | Trotz des Gewitters / legt / die Oma / den Brief / über eine Badewanne. | Die Oma legt den Brief über eine Badewanne. | Den Brief legt über eine Badewanne. | Trotz des Gewitters legt die Oma den Brief über eine Badewanne.
-22 | Wegen des Windes / legt / der Schuh / den Hut / in die Schränke. | Der Schuh legt den Hut in die Schränke. | Den Hut legt in die Schränke. | Wegen des Windes legt der Schuh den Hut in die Schränke.
-23 | Trotz einer Wolke / legt / eine Oma / einen Toaster / an den Tisch. | Eine Oma legt einen Toaster an den Tisch. | Einen Toaster legt an den Tisch. | Trotz einer Wolke legt eine Oma einen Toaster an den Tisch.
-24 | Während der Pause / stellt / der Lehrer / eine Mütze / an ein Bett. | Der Lehrer stellt eine Mütze an ein Bett. | Eine Mütze stellt an ein Bett. | Während der Pause stellt der Lehrer eine Mütze an ein Bett.
-25 | Während eines Winters / legt / die Tante / einen Toaster / zwischen die Stühle. | Die Tante legt einen Toaster zwischen die Stühle. | Einen Toaster legt zwischen die Stühle. | Während eines Winters legt die Tante einen Toaster zwischen die Stühle.
-26 | Trotz der Wolke / legt / ein Opa / den Toaster / neben eine Badewanne. | Ein Opa legt den Toaster neben eine Badewanne. | Den Toaster legt neben eine Badewanne. | Trotz der Wolke legt ein Opa den Toaster neben eine Badewanne.
-27 | Jetzt / stellt / die Oma / einen Ball / zwischen die Mützen. | Die Oma stellt einen Ball zwischen die Mützen. | Einen Ball stellt zwischen die Mützen. | Jetzt stellt die Oma einen Ball zwischen die Mützen.
-28 | Trotz des Schnees / legt / der Bruder / die Tasse / neben die Seen. | Der Bruder legt die Tasse neben die Seen. | Die Tasse legt neben die Seen. | Trotz des Schnees legt der Bruder die Tasse neben die Seen.
-29 | Heute / stellt / die Tante / einen Toaster / in ein Zimmer. | Die Tante stellt einen Toaster in ein Zimmer. | Einen Toaster stellt in ein Zimmer. | Heute stellt die Tante einen Toaster in ein Zimmer.
-30 | Morgen / stellt / ein Lehrer / die Lampen / an die Badewanne. | Ein Lehrer stellt die Lampen an die Badewanne. | Die Lampen stellt an die Badewanne. | Morgen stellt ein Lehrer die Lampen an die Badewanne.
-31 | Immer / stellt / der Lehrer / die Gitarren / auf einen Schrank. | Der Lehrer stellt die Gitarren auf einen Schrank. | Die Gitarren stellt auf einen Schrank. | Immer stellt der Lehrer die Gitarren auf einen Schrank.
-32 | Wegen eines Gewitters / legt / die Oma / einen Apfel / in die Badewanne. | Die Oma legt einen Apfel in die Badewanne. | Einen Apfel legt in die Badewanne. | Wegen eines Gewitters legt die Oma einen Apfel in die Badewanne.
-33 | Morgen / legt / der Freund / einen Regenschirm / an den Schrank. | Der Freund legt einen Regenschirm an den Schrank. | Einen Regenschirm legt an den Schrank. | Morgen legt der Freund einen Regenschirm an den Schrank.
-34 | Oft / legt / der Nachbar / Kissen / über den Stuhl. | Der Nachbar legt Kissen über den Stuhl. | Kissen legt über den Stuhl. | Oft legt der Nachbar Kissen über den Stuhl.
-35 | Wegen einer Wolke / legt / ein Bruder / einen Toaster / hinter einen Garten. | Ein Bruder legt einen Toaster hinter einen Garten. | Einen Toaster legt hinter einen Garten. | Wegen einer Wolke legt ein Bruder einen Toaster hinter einen Garten.
-36 | Trotz des Schnees / legt / ein Onkel / die Nudel / zwischen die Toaster. | Ein Onkel legt die Nudel zwischen die Toaster. | Die Nudel legt zwischen die Toaster. | Trotz des Schnees legt ein Onkel die Nudel zwischen die Toaster.
-37 | Während einer Pause / stellt / das Regal / einen Toaster / in einen Garten. | Das Regal stellt einen Toaster in einen Garten. | Einen Toaster stellt in einen Garten. | Während einer Pause stellt das Regal einen Toaster in einen Garten.
-38 | Heute / stellt / ein Opa / die Kakteen / an einen Kühlschrank. | Ein Opa stellt die Kakteen an einen Kühlschrank. | Die Kakteen stellt an einen Kühlschrank. | Heute stellt ein Opa die Kakteen an einen Kühlschrank.
-39 | Wegen der Wolke / legt / ein Bruder / einen Apfel / hinter einen Garten. | Ein Bruder legt einen Apfel hinter einen Garten. | Einen Apfel legt hinter einen Garten. | Wegen der Wolke legt ein Bruder einen Apfel hinter einen Garten.
-40 | Oft / legt / der Nachbar / eine Suppe / vor das Bett. | Der Nachbar legt eine Suppe vor das Bett. | Eine Suppe legt vor das Bett. | Oft legt der Nachbar eine Suppe vor das Bett.
-41 | Immer / stellt / ein Bruder / einen Rucksack / in eine Badewanne. | Ein Bruder stellt einen Rucksack in eine Badewanne. | Einen Rucksack stellt in eine Badewanne. | Immer stellt ein Bruder einen Rucksack in eine Badewanne.
-42 | Oft / legt / eine Nachbarin / den Kakao / unter die Schränke. | Eine Nachbarin legt den Kakao unter die Schränke. | Den Kakao legt unter die Schränke. | Oft legt eine Nachbarin den Kakao unter die Schränke.
-43 | Jetzt / legt / ein Lehrer / die Bananen / zwischen die Stühle. | Ein Lehrer legt die Bananen zwischen die Stühle. | Die Bananen legt zwischen die Stühle. | Jetzt legt ein Lehrer die Bananen zwischen die Stühle.
-44 | Während des Konzertes / stellt / eine Tante / einen Hut / hinter die Schule. | Eine Tante stellt einen Hut hinter die Schule. | Einen Hut stellt hinter die Schule. | Während des Konzertes stellt eine Tante einen Hut hinter die Schule.
-45 | Manchmal / stellt / der Freund / das Kissen / unter eine Badewanne. | Der Freund stellt das Kissen unter eine Badewanne. | Das Kissen stellt unter eine Badewanne. | Manchmal stellt der Freund das Kissen unter eine Badewanne.
-46 | Morgen / stellt / ein Onkel / die Mütze / vor die Badewannen. | Ein Onkel stellt die Mütze vor die Badewannen. | Die Mütze stellt vor die Badewannen. | Morgen stellt ein Onkel die Mütze vor die Badewannen.
-47 | Jetzt / legt / ein Regenschirm / die Nudeln / über das Sofa. | Ein Regenschirm legt die Nudeln über das Sofa. | Die Nudeln legt über das Sofa. | Jetzt legt ein Regenschirm die Nudeln über das Sofa.
-48 | Wegen einer Wolke / stellt / ein Kuchen / Gitarren / in die Häuser. | Ein Kuchen stellt Gitarren in die Häuser. | Gitarren stellt in die Häuser. | Wegen einer Wolke stellt ein Kuchen Gitarren in die Häuser.
-49 | Bald / legt / der Hund / Hüte / in den Garten. | Der Hund legt Hüte in den Garten. | Hüte legt in den Garten. | Bald legt der Hund Hüte in den Garten.
-50 | Heute / stellt / der Opa / das Fahrrad / über das Regal. | Der Opa stellt das Fahrrad über das Regal. | Das Fahrrad stellt über das Regal. | Heute stellt der Opa das Fahrrad über das Regal.
-51 | Trotz eines Windes / stellt / ein Onkel / Rosen / unter die Badewanne. | Ein Onkel stellt Rosen unter die Badewanne. | Rosen stellt unter die Badewanne. | Trotz eines Windes stellt ein Onkel Rosen unter die Badewanne.
-52 | Während eines Konzertes / stellt / ein Lehrer / eine Mütze / über die Badewanne. | Ein Lehrer stellt eine Mütze über die Badewanne. | Eine Mütze stellt über die Badewanne. | Während eines Konzertes stellt ein Lehrer eine Mütze über die Badewanne.
-53 | Trotz des Schnees / stellt / ein Baby / einen Schuh / in einen Zoo. | Ein Baby stellt einen Schuh in einen Zoo. | Einen Schuh stellt in einen Zoo. | Trotz des Schnees stellt ein Baby einen Schuh in einen Zoo.
-54 | Jetzt / legt / der Opa / den Toaster / auf einen Schrank. | Der Opa legt den Toaster auf einen Schrank. | Den Toaster legt auf einen Schrank. | Jetzt legt der Opa den Toaster auf einen Schrank.
-55 | Während des Spieles / legt / ein Nachbar / den Toaster / vor einen Tisch. | Ein Nachbar legt den Toaster vor einen Tisch. | Den Toaster legt vor einen Tisch. | Während des Spieles legt ein Nachbar den Toaster vor einen Tisch.
-56 | Trotz des Regens / stellt / eine Tante / einen Baum / in die Kühlschränke. | Eine Tante stellt einen Baum in die Kühlschränke. | Einen Baum stellt in die Kühlschränke. | Trotz des Regens stellt eine Tante einen Baum in die Kühlschränke.
-57 | Wegen des Windes / stellt / ein Lehrer / ein Kissen / über ein Regal. | Ein Lehrer stellt ein Kissen über ein Regal. | Ein Kissen stellt über ein Regal. | Wegen des Windes stellt ein Lehrer ein Kissen über ein Regal.
-58 | Manchmal / legt / ein Freund / die Tasse / an die Badewanne. | Ein Freund legt die Tasse an die Badewanne. | Die Tasse legt an die Badewanne. | Manchmal legt ein Freund die Tasse an die Badewanne.
-59 | Während eines Winters / legt / der Baum / den Ball / an eine Badewanne. | Der Baum legt den Ball an eine Badewanne. | Den Ball legt an eine Badewanne. | Während eines Winters legt der Baum den Ball an eine Badewanne.
-60 | Während des Konzertes / legt / eine Schwester / den Kakao / in die Betten. | Eine Schwester legt den Kakao in die Betten. | Den Kakao legt in die Betten. | Während des Konzertes legt eine Schwester den Kakao in die Betten.
-61 | Jetzt / legt / die Nachbarin / einen Hut / unter den Kühlschrank. | Die Nachbarin legt einen Hut unter den Kühlschrank. | Einen Hut legt unter den Kühlschrank. | Jetzt legt die Nachbarin einen Hut unter den Kühlschrank.
-62 | Morgen / legt / ein Onkel / das Klavier / unter das Bett. | Ein Onkel legt das Klavier unter das Bett. | Das Klavier legt unter das Bett. | Morgen legt ein Onkel das Klavier unter das Bett.
-63 | Heute / stellt / ein Hamster / einen Ball / zwischen die Klaviere. | Ein Hamster stellt einen Ball zwischen die Klaviere. | Einen Ball stellt zwischen die Klaviere. | Heute stellt ein Hamster einen Ball zwischen die Klaviere.
-64 | Manchmal / legt / der Freund / einen Regenschirm / unter ein Regal. | Der Freund legt einen Regenschirm unter ein Regal. | Einen Regenschirm legt unter ein Regal. | Manchmal legt der Freund einen Regenschirm unter ein Regal.
-65 | Bald / stellt / der Opa / die Rosen / hinter einen Tisch. | Der Opa stellt die Rosen hinter einen Tisch. | Die Rosen stellt hinter einen Tisch. | Bald stellt der Opa die Rosen hinter einen Tisch.
-66 | Manchmal / stellt / ein Nachbar / einen Regenschirm / über ein Sofa. | Ein Nachbar stellt einen Regenschirm über ein Sofa. | Einen Regenschirm stellt über ein Sofa. | Manchmal stellt ein Nachbar einen Regenschirm über ein Sofa.
-67 | Wegen des Schnees / stellt / ein Lehrer / den Regenschirm / an den Schrank. | Ein Lehrer stellt den Regenschirm an den Schrank. | Den Regenschirm stellt an den Schrank. | Wegen des Schnees stellt ein Lehrer den Regenschirm an den Schrank.
+1 | Trotz des Lärms / stellt / ein Freund / Toaster / vor die Seen. | Ein Freund stellt Toaster vor die Seen. | Toaster stellt vor die Seen. | Trotz des Lärms stellt ein Freund Toaster vor die Seen.
+2 | Trotz des Regens / legt / der Nachbar / Fahrräder / in ein Haus. | Der Nachbar legt Fahrräder in ein Haus. | Fahrräder legt in ein Haus. | Trotz des Regens legt der Nachbar Fahrräder in ein Haus.
+3 | Während des Spieles / legt / ein Hamster / ein Fahrrad / hinter die Wälder. | Ein Hamster legt ein Fahrrad hinter die Wälder. | Ein Fahrrad legt hinter die Wälder. | Während des Spieles legt ein Hamster ein Fahrrad hinter die Wälder.
+4 | Jetzt / legt / der Opa / die Möhren / zwischen die Kühlschränke. | Der Opa legt die Möhren zwischen die Kühlschränke. | Die Möhren legt zwischen die Kühlschränke. | Jetzt legt der Opa die Möhren zwischen die Kühlschränke.
+5 | Jetzt / legt / die Nachbarin / den Regenschirm / vor die Zoos. | Die Nachbarin legt den Regenschirm vor die Zoos. | Den Regenschirm legt vor die Zoos. | Jetzt legt die Nachbarin den Regenschirm vor die Zoos.
+6 | Trotz der Wolke / legt / ein Baum / ein Buch / über das Sofa. | Ein Baum legt ein Buch über das Sofa. | Ein Buch legt über das Sofa. | Trotz der Wolke legt ein Baum ein Buch über das Sofa.
+7 | Während eines Abends / stellt / der Esel / den Regenschirm / in die Kühlschränke. | Der Esel stellt den Regenschirm in die Kühlschränke. | Den Regenschirm stellt in die Kühlschränke. | Während eines Abends stellt der Esel den Regenschirm in die Kühlschränke.
+8 | Heute / legt / der Freund / eine Suppe / zwischen die Kissen. | Der Freund legt eine Suppe zwischen die Kissen. | Eine Suppe legt zwischen die Kissen. | Heute legt der Freund eine Suppe zwischen die Kissen.
+9 | Oft / legt / das Baby / den Ball / unter einen Stuhl. | Das Baby legt den Ball unter einen Stuhl. | Den Ball legt unter einen Stuhl. | Oft legt das Baby den Ball unter einen Stuhl.
+10 | Wegen des Gewitters / stellt / der Lehrer / die Blumen / hinter einen See. | Der Lehrer stellt die Blumen hinter einen See. | Die Blumen stellt hinter einen See. | Wegen des Gewitters stellt der Lehrer die Blumen hinter einen See.
+11 | Trotz des Regens / legt / der Freund / die Äpfel / hinter die Keller. | Der Freund legt die Äpfel hinter die Keller. | Die Äpfel legt hinter die Keller. | Trotz des Regens legt der Freund die Äpfel hinter die Keller.
+12 | Während einer Pause / stellt / die Tante / einen Rucksack / neben den Stuhl. | Die Tante stellt einen Rucksack neben den Stuhl. | Einen Rucksack stellt neben den Stuhl. | Während einer Pause stellt die Tante einen Rucksack neben den Stuhl.
+13 | Bald / legt / ein Freund / Gitarren / auf die Sofas. | Ein Freund legt Gitarren auf die Sofas. | Gitarren legt auf die Sofas. | Bald legt ein Freund Gitarren auf die Sofas.
+14 | Während eines Frühstücks / legt / eine Lehrerin / den Toaster / in den Garten. | Eine Lehrerin legt den Toaster in den Garten. | Den Toaster legt in den Garten. | Während eines Frühstücks legt eine Lehrerin den Toaster in den Garten.
+15 | Wegen eines Windes / stellt / ein Onkel / die Gitarre / über die Kühlschränke. | Ein Onkel stellt die Gitarre über die Kühlschränke. | Die Gitarre stellt über die Kühlschränke. | Wegen eines Windes stellt ein Onkel die Gitarre über die Kühlschränke.
+16 | Oft / stellt / ein Opa / Lampen / in ein Sofa. | Ein Opa stellt Lampen in ein Sofa. | Lampen stellt in ein Sofa. | Oft stellt ein Opa Lampen in ein Sofa.
+17 | Oft / stellt / der Nachbar / den Regenschirm / über das Sofa. | Der Nachbar stellt den Regenschirm über das Sofa. | Den Regenschirm stellt über das Sofa. | Oft stellt der Nachbar den Regenschirm über das Sofa.
+18 | Wegen einer Wolke / stellt / ein Ball / die Regenschirme / auf die Sofas. | Ein Ball stellt die Regenschirme auf die Sofas. | Die Regenschirme stellt auf die Sofas. | Wegen einer Wolke stellt ein Ball die Regenschirme auf die Sofas.
+19 | Wegen des Schnees / legt / die Nachbarin / den Apfel / an ein Bett. | Die Nachbarin legt den Apfel an ein Bett. | Den Apfel legt an ein Bett. | Wegen des Schnees legt die Nachbarin den Apfel an ein Bett.
+20 | Immer / stellt / ein Opa / die Kiste / in ein Regal. | Ein Opa stellt die Kiste in ein Regal. | Die Kiste stellt in ein Regal. | Immer stellt ein Opa die Kiste in ein Regal.
+21 | Heute / stellt / ein Kind / einen Rucksack / über einen Kühlschrank. | Ein Kind stellt einen Rucksack über einen Kühlschrank. | Einen Rucksack stellt über einen Kühlschrank. | Heute stellt ein Kind einen Rucksack über einen Kühlschrank.
+22 | Manchmal / stellt / eine Schwester / den Toaster / vor einen Stuhl. | Eine Schwester stellt den Toaster vor einen Stuhl. | Den Toaster stellt vor einen Stuhl. | Manchmal stellt eine Schwester den Toaster vor einen Stuhl.
+23 | Während des Frühstücks / legt / die Freundin / den Apfel / an den Schrank. | Die Freundin legt den Apfel an den Schrank. | Den Apfel legt an den Schrank. | Während des Frühstücks legt die Freundin den Apfel an den Schrank.
+24 | Wegen des Lärms / legt / ein Hut / den Rucksack / hinter die Regale. | Ein Hut legt den Rucksack hinter die Regale. | Den Rucksack legt hinter die Regale. | Wegen des Lärms legt ein Hut den Rucksack hinter die Regale.
+25 | Trotz einer Wolke / legt / ein Frosch / Regenschirme / in die Schränke. | Ein Frosch legt Regenschirme in die Schränke. | Regenschirme legt in die Schränke. | Trotz einer Wolke legt ein Frosch Regenschirme in die Schränke.
+26 | Manchmal / legt / ein Onkel / eine Tasse / vor das Bett. | Ein Onkel legt eine Tasse vor das Bett. | Eine Tasse legt vor das Bett. | Manchmal legt ein Onkel eine Tasse vor das Bett.
+27 | Trotz des Schnees / stellt / der Nachbar / Gitarren / hinter einen Kühlschrank. | Der Nachbar stellt Gitarren hinter einen Kühlschrank. | Gitarren stellt hinter einen Kühlschrank. | Trotz des Schnees stellt der Nachbar Gitarren hinter einen Kühlschrank.
+28 | Bald / stellt / ein Apfel / Mützen / auf einen Kühlschrank. | Ein Apfel stellt Mützen auf einen Kühlschrank. | Mützen stellt auf einen Kühlschrank. | Bald stellt ein Apfel Mützen auf einen Kühlschrank.
+29 | Wegen eines Windes / legt / der Opa / eine Lampe / zwischen die Schränke. | Der Opa legt eine Lampe zwischen die Schränke. | Eine Lampe legt zwischen die Schränke. | Wegen eines Windes legt der Opa eine Lampe zwischen die Schränke.
+30 | Heute / legt / der Freund / einen Brief / in ein Regal. | Der Freund legt einen Brief in ein Regal. | Einen Brief legt in ein Regal. | Heute legt der Freund einen Brief in ein Regal.
+31 | Jetzt / stellt / ein Opa / Lampen / auf die Regale. | Ein Opa stellt Lampen auf die Regale. | Lampen stellt auf die Regale. | Jetzt stellt ein Opa Lampen auf die Regale.
+32 | Oft / legt / eine Schwester / einen Rucksack / auf einen Schrank. | Eine Schwester legt einen Rucksack auf einen Schrank. | Einen Rucksack legt auf einen Schrank. | Oft legt eine Schwester einen Rucksack auf einen Schrank.
+33 | Jetzt / stellt / ein Hund / die Kakteen / an ein Bett. | Ein Hund stellt die Kakteen an ein Bett. | Die Kakteen stellt an ein Bett. | Jetzt stellt ein Hund die Kakteen an ein Bett.
+34 | Wegen des Lärms / stellt / der Hund / die Gitarre / in die Keller. | Der Hund stellt die Gitarre in die Keller. | Die Gitarre stellt in die Keller. | Wegen des Lärms stellt der Hund die Gitarre in die Keller.
+35 | Bald / legt / der Löwe / die Nudel / in eine Wiese. | Der Löwe legt die Nudel in eine Wiese. | Die Nudel legt in eine Wiese. | Bald legt der Löwe die Nudel in eine Wiese.
+36 | Trotz der Wolke / stellt / das Mädchen / einen Rucksack / unter ein Sofa. | Das Mädchen stellt einen Rucksack unter ein Sofa. | Einen Rucksack stellt unter ein Sofa. | Trotz der Wolke stellt das Mädchen einen Rucksack unter ein Sofa.
+37 | Manchmal / legt / der Onkel / ein Brot / zwischen die Bälle. | Der Onkel legt ein Brot zwischen die Bälle. | Ein Brot legt zwischen die Bälle. | Manchmal legt der Onkel ein Brot zwischen die Bälle.
+38 | Oft / legt / ein Onkel / das Ei / an den Kühlschrank. | Ein Onkel legt das Ei an den Kühlschrank. | Das Ei legt an den Kühlschrank. | Oft legt ein Onkel das Ei an den Kühlschrank.
+39 | Bald / stellt / der Lehrer / das Bild / in ein Bett. | Der Lehrer stellt das Bild in ein Bett. | Das Bild stellt in ein Bett. | Bald stellt der Lehrer das Bild in ein Bett.
+40 | Bald / legt / der Opa / das Klavier / hinter die Badewannen. | Der Opa legt das Klavier hinter die Badewannen. | Das Klavier legt hinter die Badewannen. | Bald legt der Opa das Klavier hinter die Badewannen.
+41 | Heute / stellt / die Tomate / den Toaster / an die Badewanne. | Die Tomate stellt den Toaster an die Badewanne. | Den Toaster stellt an die Badewanne. | Heute stellt die Tomate den Toaster an die Badewanne.
+42 | Trotz des Lärms / legt / der Esel / die Mützen / in den Kühlschrank. | Der Esel legt die Mützen in den Kühlschrank. | Die Mützen legt in den Kühlschrank. | Trotz des Lärms legt der Esel die Mützen in den Kühlschrank.
+43 | Jetzt / legt / der Frosch / die Nudel / vor ein Regal. | Der Frosch legt die Nudel vor ein Regal. | Die Nudel legt vor ein Regal. | Jetzt legt der Frosch die Nudel vor ein Regal.
+44 | Wegen einer Wolke / stellt / die Oma / einen Regenschirm / über das Sofa. | Die Oma stellt einen Regenschirm über das Sofa. | Einen Regenschirm stellt über das Sofa. | Wegen einer Wolke stellt die Oma einen Regenschirm über das Sofa.
+45 | Während eines Konzertes / stellt / der Onkel / den Ball / neben einen Tisch. | Der Onkel stellt den Ball neben einen Tisch. | Den Ball stellt neben einen Tisch. | Während eines Konzertes stellt der Onkel den Ball neben einen Tisch.
+46 | Trotz des Schnees / stellt / eine Lehrerin / den Baum / neben den See. | Eine Lehrerin stellt den Baum neben den See. | Den Baum stellt neben den See. | Trotz des Schnees stellt eine Lehrerin den Baum neben den See.
+47 | Während des Winters / legt / ein Esel / die Zeitung / zwischen die Toaster. | Ein Esel legt die Zeitung zwischen die Toaster. | Die Zeitung legt zwischen die Toaster. | Während des Winters legt ein Esel die Zeitung zwischen die Toaster.
+48 | Heute / stellt / der Opa / Regenschirme / hinter den Tisch. | Der Opa stellt Regenschirme hinter den Tisch. | Regenschirme stellt hinter den Tisch. | Heute stellt der Opa Regenschirme hinter den Tisch.
+49 | Morgen / legt / ein Nachbar / den Hut / auf einen Kühlschrank. | Ein Nachbar legt den Hut auf einen Kühlschrank. | Den Hut legt auf einen Kühlschrank. | Morgen legt ein Nachbar den Hut auf einen Kühlschrank.
+50 | Trotz der Wolke / legt / ein Nachbar / die Tomaten / über die Badewanne. | Ein Nachbar legt die Tomaten über die Badewanne. | Die Tomaten legt über die Badewanne. | Trotz der Wolke legt ein Nachbar die Tomaten über die Badewanne.
+51 | Während des Sommers / legt / ein Onkel / ein Brot / an die Badewanne. | Ein Onkel legt ein Brot an die Badewanne. | Ein Brot legt an die Badewanne. | Während des Sommers legt ein Onkel ein Brot an die Badewanne.
+52 | Wegen des Gewitters / stellt / eine Tante / einen Toaster / in die Stühle. | Eine Tante stellt einen Toaster in die Stühle. | Einen Toaster stellt in die Stühle. | Wegen des Gewitters stellt eine Tante einen Toaster in die Stühle.
+53 | Immer / stellt / ein Onkel / die Mütze / unter das Regal. | Ein Onkel stellt die Mütze unter das Regal. | Die Mütze stellt unter das Regal. | Immer stellt ein Onkel die Mütze unter das Regal.
+54 | Wegen eines Windes / legt / ein Onkel / einen Regenschirm / unter die Badewannen. | Ein Onkel legt einen Regenschirm unter die Badewannen. | Einen Regenschirm legt unter die Badewannen. | Wegen eines Windes legt ein Onkel einen Regenschirm unter die Badewannen.
+55 | Während eines Winters / stellt / ein Freund / einen Rucksack / an die Betten. | Ein Freund stellt einen Rucksack an die Betten. | Einen Rucksack stellt an die Betten. | Während eines Winters stellt ein Freund einen Rucksack an die Betten.
+56 | Wegen eines Gewitters / stellt / die Tante / den Ball / in einen Wald. | Die Tante stellt den Ball in einen Wald. | Den Ball stellt in einen Wald. | Wegen eines Gewitters stellt die Tante den Ball in einen Wald.
+57 | Wegen des Gewitters / stellt / der Freund / ein Klavier / über die Badewannen. | Der Freund stellt ein Klavier über die Badewannen. | Ein Klavier stellt über die Badewannen. | Wegen des Gewitters stellt der Freund ein Klavier über die Badewannen.
+58 | Wegen des Gewitters / stellt / ein Onkel / ein Bild / zwischen die Bälle. | Ein Onkel stellt ein Bild zwischen die Bälle. | Ein Bild stellt zwischen die Bälle. | Wegen des Gewitters stellt ein Onkel ein Bild zwischen die Bälle.
+59 | Trotz eines Windes / legt / die Lehrerin / den Apfel / auf einen Kühlschrank. | Die Lehrerin legt den Apfel auf einen Kühlschrank. | Den Apfel legt auf einen Kühlschrank. | Trotz eines Windes legt die Lehrerin den Apfel auf einen Kühlschrank.
+60 | Wegen des Regens / legt / die Freundin / den Kakao / an ein Bett. | Die Freundin legt den Kakao an ein Bett. | Den Kakao legt an ein Bett. | Wegen des Regens legt die Freundin den Kakao an ein Bett.
+61 | Bald / stellt / das Baby / einen Ball / vor ein Regal. | Das Baby stellt einen Ball vor ein Regal. | Einen Ball stellt vor ein Regal. | Bald stellt das Baby einen Ball vor ein Regal.
+62 | Wegen des Schnees / stellt / eine Schwester / einen Rucksack / an den Stuhl. | Eine Schwester stellt einen Rucksack an den Stuhl. | Einen Rucksack stellt an den Stuhl. | Wegen des Schnees stellt eine Schwester einen Rucksack an den Stuhl.
+63 | Immer / stellt / der Nachbar / einen Toaster / in einen Tisch. | Der Nachbar stellt einen Toaster in einen Tisch. | Einen Toaster stellt in einen Tisch. | Immer stellt der Nachbar einen Toaster in einen Tisch.
+64 | Trotz des Gewitters / legt / der Nachbar / die Eier / auf einen Schrank. | Der Nachbar legt die Eier auf einen Schrank. | Die Eier legt auf einen Schrank. | Trotz des Gewitters legt der Nachbar die Eier auf einen Schrank.
+65 | Trotz der Wolke / stellt / ein Nachbar / Mützen / unter das Bett. | Ein Nachbar stellt Mützen unter das Bett. | Mützen stellt unter das Bett. | Trotz der Wolke stellt ein Nachbar Mützen unter das Bett.
+66 | Heute / legt / der Toaster / den Kuchen / auf ein Bett. | Der Toaster legt den Kuchen auf ein Bett. | Den Kuchen legt auf ein Bett. | Heute legt der Toaster den Kuchen auf ein Bett.
+67 | Immer / stellt / die Lehrerin / den Schuh / unter den Stuhl. | Die Lehrerin stellt den Schuh unter den Stuhl. | Den Schuh stellt unter den Stuhl. | Immer stellt die Lehrerin den Schuh unter den Stuhl.
 ```
 
 ### Aufgabe was-muss-bleiben
