@@ -155,10 +155,14 @@ function zuruecksetzen(): void {
   ansage.value = "";
 }
 zuruecksetzen();
-watch(task, () => {
-  zuruecksetzen();
-  emit("answer", undefined);
-});
+// nur eine neue Aufgabe (neuer Seed) leert die Wahl, nicht „Prüfen“ (task kann dabei neu berechnet werden)
+watch(
+  () => props.seed,
+  () => {
+    zuruecksetzen();
+    emit("answer", undefined);
+  },
+);
 
 const anzeige = (id: number, pos: number) => {
   const e = task.value.einheiten[id];

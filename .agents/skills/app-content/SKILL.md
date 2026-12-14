@@ -153,4 +153,6 @@ kann den Satzbaukasten nicht laden. Jeder Modus steht in `src/components/SatzKar
 - „leider“ ist ein Kommentaradverb, keine Art und Weise; „gern“ ebenfalls meiden.
 - Das Prädikat ist ein Satzglied, das nie wandert: so in Text und Merke sagen, sonst denken Kinder, der Pfosten sei
   kein Satzglied (Lernprüfung der Musterseite).
+- Die Wahl des Kindes leert nur `watch(() => props.seed, …)`, nie `watch(task, …)`: Sonst kann „Prüfen“ die Antwort
+  löschen (Fund aus E04, Regel im README der Konzepte). `generate` liest kein `checked`.
 - Auswahl nie mit „✓“ markieren (Rahmen oder „➜“); `reason` verrät die Lösung nicht.
