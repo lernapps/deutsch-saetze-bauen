@@ -65,22 +65,40 @@ Voraussetzungen außerhalb (E01 Wortarten): je eine Wiederholungsseite `wiederho
   anderen Satzglieder ordnen.“ (VGGF zählt es nicht zu den Satzgliedern; der Text widerspricht dem nicht.)
 - Gemieden: Substantiv, Satzaussage/Satzgegenstand ohne Fachwort, Präpositionalobjekt und Prädikativ (nicht in diesem
   Explainer), Klassenstufen.
-- Glossar (`definition`-Blöcke): Satzglied, Pfosten, Prädikat, Subjekt, Objekt, Adverbiale, Attribut, Umstellprobe,
-  Ersatzprobe, Weglassprobe, Erweiterungsprobe, Satzart, Hauptsatz, Nebensatz, Satzreihe, Satzgefüge, Relativsatz.
+- Glossar (`definition`-Blöcke, je Begriff genau einer, auf der Seite, die ihn einführt): Pfosten, Aussagesatz,
+  Entscheidungsfrage (`satzarten/pfosten`); Ergänzungsfrage, Aufforderungssatz; Satzglied, Karte, Umstellprobe;
+  Ersatzprobe; Weglassprobe; Erweiterungsprobe; Prädikat, Konjugationsprobe; Subjekt; Übereinstimmungsprobe; Objekt;
+  Adverbiale; Hauptsatz, Nebensatz; Satzreihe, Satzgefüge; Attribut; Relativsatz, Relativpronomen.
 
 ## Exercise patterns
 
 Alle generierten Aufgaben kommen aus der Komponente `SatzKarten` (K-04) oder `WortProbe` (K-03); ein `generated`-Block
-kann den Satzbaukasten nicht laden.
+kann den Satzbaukasten nicht laden. Jeder Modus steht in `src/components/SatzKarten<Modus>.ts`, der Verteiler ist
+`SatzKarten.ts`, gemeinsame Teile in `SatzKartenKern.ts` (stabil halten, E04 kopiert ihn).
 
-- **Satzglieder entdecken** (grammatische-proben): `SatzKarten` `modus: umstellen`, `einheit: wort`. Fest: der Bauplan;
-  variiert: Satz, gesuchtes Wort. Beispiel `proben/umstellprobe`, Block `umstellen-einstieg`.
-- **Grenzen setzen**: `modus: schneiden`.
-- **Rolle bestimmen** (Kap. 3–6): `modus: rolle`, Prop `rollen` = die Rollen des Kapitels.
-- **Ersetzen / Weglassen / Erweitern**: `modus: ersetzen | weglassen | erweitern`.
-- **Satzart erkennen und umbauen** (Kap. 1, Verbindung in Kap. 5): `modus: satzart`.
-- **Satz bauen** (Kap. 5, 6): `modus: bauen`.
-- **Prädikat finden**: `WortProbe` `probe: konjugation`.
+| Modus (Prop `modus`) | weitere Props | Was das Kind tut | Seiten |
+|---|---|---|---|
+| `umstellen` | `einheit: wort\|karte`, `nebensatz: karte` | ein Wort oder eine Karte vor den Pfosten ziehen | proben/umstellprobe, attribute/attribute-finden, teilsaetze/nebensatz-umstellen |
+| `schneiden` | | Kartengrenzen setzen | proben/satzglieder-schneiden |
+| `ersetzen` | `ersatz: pronomen\|fragewort` | für die markierte Karte das passende Pronomen oder Fragewort wählen | proben/ersatzprobe, objekte-adverbiale/akkusativ-dativ, genitivobjekt |
+| `weglassen` | | Karten weglassen, bis der Satz gerade noch stimmt | proben/weglassprobe, objekte-adverbiale/objekt-oder-adverbiale |
+| `erweitern` | | eine neue Zeit- oder Ortskarte an eine erlaubte Stelle legen | proben/erweiterungsprobe |
+| `satzart` | `variante: erkennen\|umbauen\|verbindung`, `arten` | Satzart erkennen; aus drei Fassungen die richtige wählen; Satzreihe/Satzgefüge erkennen | satzarten/*, teilsaetze/satzreihe-satzgefuege |
+| `rolle` | `rollen`, `mehrteilig: trennbar\|perfekt\|beide`, `angabe: zeit-akk\|art` | Karten Rollen zuordnen | subjekt-praedikat/*, objekte-adverbiale/* |
+| `pfosten` | | alle gebeugten Verben eines Satzes antippen (zwei Pfosten: zwei Teilsätze) | teilsaetze/pfosten-zaehlen |
+| `bauen` | | aus Karten einen Satz legen (Regeln statt einer Lösung) | teilsaetze/verbinden, nebensatz-umstellen, attribute/relativsatz-bilden |
+| `attribut` | `variante: markieren\|ergaenzen\|relativpronomen`, `praep` | Unterkarten markieren, Attribut einsetzen, Relativpronomen wählen | attribute/* |
+
+- `zeichen` (E04) und `felder` (E17) sind nicht gebaut; der Verteiler hat für sie Platz.
+- **Prädikat finden**: `WortProbe` `probe: konjugation` (subjekt-praedikat/praedikat).
+- Satzbaukasten (K-15): Kern `Satzbaukasten.ts`, `Wortarten.ts` und `WortProbe` unverändert aus E01 (Kopfzeile nennt
+  den Commit). Erweiterungen nur als eigene Module, die den Satz über `zusammen`/`teileVon` neu bauen:
+  `SatzbaukastenSatzarten.ts` (Fragen, Aufforderung), `SatzbaukastenNebensatz.ts` (Stellung des Nebensatzes),
+  `SatzbaukastenTrennbar.ts` (Partikel am Ende), `SatzbaukastenAngaben.ts` (Zeit im Akkusativ, Art und Weise),
+  `SatzbaukastenAttribute.ts` (Attribute finden, Präpositionalattribut), `SatzbaukastenZeitformen.ts` (Perfekt, aus E03).
+- Eindeutigkeit: Eine Aufgabe darf nur eine richtige Lösung haben. `satzDerAufgabe` würfelt neu (Seed + k·7919), bis
+  die Filter `nomAkkMehrdeutig`, `nomAkkIrgendwo` (Subjekt und Akkusativobjekt sehen gleich aus) und `genDatMehrdeutig`
+  („der“/„einer“ als Genitiv oder Dativ, gleiches Nomen doppelt) nichts finden.
 - **Entscheiden mit Grund** (Pflichtübung): feste `single-choice`, `multiple-choice`, `true-false`, `matching` oder
   `ordering` zum typischen Fehler, mit `info` je Option.
 - Daten: Wortlisten `src/data/{nomen,verben,adjektive,adverbien,praepositionen,konjunktionen}.yaml`, Baupläne
@@ -112,13 +130,24 @@ kann den Satzbaukasten nicht laden.
 2. Ordner `src/<kapitel>/` mit `chapter.yaml`, in `src/app.yaml` unter `chapters` eintragen; braucht das Kapitel
    etwas von außen, eine Seite `wiederholung.yaml` mit `recap`.
 3. Baupläne in `src/data/bauplaene.yaml` ergänzen, neue Wörter mit allen Merkmalen in den Wortlisten; jeder Bauplan
-   läuft im Test `Satzbaukasten.test.ts` mit 1000 Seeds.
+   läuft im Test `Satzbaukasten.test.ts` mit 1000 Seeds. Ein neues Feld in den Wortlisten auch in der passenden Prop
+   von `SatzKarten.vue` deklarieren, sonst schneidet der Build es still weg.
 4. Seiten nach „Content structure“, Übungen nach „Exercise patterns“, mit `examples` (accepted, rejected) je
-   Komponentenblock.
+   Komponentenblock. Nach jeder Änderung an Daten oder Bauplänen die `examples` neu ausrechnen (Seed 1); ein
+   veraltetes Beispiel lässt den Build scheitern. Jeder neue Fall kommt in `FAELLE` von `SatzKarten.test.ts`
+   (300 Seeds).
 5. `npx --no -- lernapps check`, dann Commit.
 - Neuer Modus von `SatzKarten`: Datei `SatzKarten<Modus>.ts`, eine Zeile im Verteiler `SatzKarten.ts`, Test;
   Meldung an den Orchestrator (K-04).
 
 ## Rules learned from mistakes
 
-None yet.
+- Gleich aussehende Fälle machen eine richtige Antwort „falsch“: Subjekt und Akkusativobjekt im Femininum/Neutrum,
+  „der“/„einer“ als Genitiv oder Dativ, Plural nach „während/wegen/trotz“. Baupläne dann im Singular halten oder
+  filtern (siehe Eindeutigkeit).
+- Ein Relativsatz-Bauplan mit beliebigen Verben ergibt zu viele ungewollt unsinnige Sätze (Grenze im Kerntest 30 %):
+  `verb.ids` auf Verben mit belebtem Objekt beschränken, Bezugsnomen `gruppe: [person, tier]`.
+- „leider“ ist ein Kommentaradverb, keine Art und Weise; „gern“ ebenfalls meiden.
+- Das Prädikat ist ein Satzglied, das nie wandert: so in Text und Merke sagen, sonst denken Kinder, der Pfosten sei
+  kein Satzglied (Lernprüfung der Musterseite).
+- Auswahl nie mit „✓“ markieren (Rahmen oder „➜“); `reason` verrät die Lösung nicht.
