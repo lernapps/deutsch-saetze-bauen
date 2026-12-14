@@ -52,6 +52,27 @@ function pfeilVon(satz: Satz): Aufgabe["pfeil"] {
   return { von: von.text, zu: zu.text };
 }
 
+/**
+ * Ein Relativsatz ist ein Attribut, also Teil der Karte seines Nomens. Für „markieren“ wandern seine Wörter in diese
+ * Karte; nur der Pfosten des Hauptsatzes bekommt den Rahmen.
+ */
+function mitRelativsatzInKarte(satz: Satz, g: Gefuege): Gefuege {
+  const ti = satz.teilsaetze.findIndex((t) => t.bezug !== undefined);
+  const bezug = satz.teilsaetze[ti]?.bezug;
+  if (ti < 0 || bezug === undefined) return g;
+  const ziel = g.karten.findIndex((k) => k.teilsatz !== ti && k.einheiten.includes(bezug));
+  const zielKarte = g.karten[ziel];
+  if (!zielKarte) return g;
+  const rel = g.karten.filter((k) => k.teilsatz === ti).flatMap((k) => k.einheiten);
+  const karten = g.karten
+    .map((k, i) => (i === ziel ? { ...k, einheiten: [...k.einheiten, ...rel].sort((a, b) => a - b) } : k))
+    .filter((k) => k.teilsatz !== ti);
+  const neuIndex = new Map<number, number>();
+  karten.forEach((k, i) => k.einheiten.forEach((e) => neuIndex.set(e, i)));
+  const einheiten = g.einheiten.map((e, i) => ({ ...e, karte: neuIndex.get(i) ?? e.karte }));
+  return { ...g, karten, einheiten, pfostenAlle: [g.pfosten] };
+}
+
 export function generate(seed: number, d: AttributProps): Aufgabe {
   const lex = lexikon(d);
   const variante =
@@ -62,7 +83,7 @@ export function generate(seed: number, d: AttributProps): Aufgabe {
     const mitPraep = d.praep === "ja" && z.zahl() < 0.5;
     const umbau = (s: Satz) => (mitPraep ? (mitPraepAttribut(s, seed, lex) ?? s) : s);
     const satz = umbau(satzDerAufgabe(seed, d, (s) => ok(s) && attributeVon(umbau(s)).size > 0));
-    const g = gefuege(satz, "wort");
+    const g = mitRelativsatzInKarte(satz, gefuege(satz, "wort"));
     const attr = [...attributeVon(satz).keys()].sort((a, b) => a - b);
     // Wortindex des Satzes = Index der Einheit (einheit „wort“, alle Wörter in Reihenfolge)
     const pfeil = pfeilVon(satz);

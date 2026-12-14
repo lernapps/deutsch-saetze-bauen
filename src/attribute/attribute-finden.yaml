@@ -89,13 +89,13 @@ blocks:
             - { answer: [1, 6], seed: 1 }
       - type: matching
         id: attribut-art
-        text: Welche Art von Attribut ist fett gedruckt?
+        text: Welche Art von Attribut ist das Wort oder die Wortgruppe hinter dem Doppelpunkt?
         pairs:
-          - left: "die Lampe **des Lehrers**"
+          - left: "die Lampe des Lehrers: des Lehrers"
             right: Genitivattribut
-          - left: "die **helle** Lampe"
+          - left: "die helle Lampe: helle"
             right: Adjektivattribut
-          - left: "die Lampe **mit dem Schirm**"
+          - left: "die Lampe mit dem Schirm: mit dem Schirm"
             right: Präpositionalattribut
         explanation: Adjektiv vor dem Nomen, Genitiv oder Präposition dahinter.
       - type: single-choice

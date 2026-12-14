@@ -54,8 +54,8 @@ blocks:
       - type: definition
         term: Prädikat
         explanation: |
-          Das Prädikat ist das gebeugte Verb eines Satzes, der Pfosten. Es sagt, was geschieht oder was jemand tut.
-          Du findest es mit der Konjugationsprobe.
+          Das Prädikat sagt, was geschieht oder was jemand tut. Sein gebeugtes Verb ist der Pfosten. Hat das Prädikat
+          mehrere Teile, steht der Rest am Satzende. Du findest es mit der Konjugationsprobe.
       - type: definition
         term: Konjugationsprobe
         explanation: |
