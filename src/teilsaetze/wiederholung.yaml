@@ -30,3 +30,6 @@ blocks:
         correct: false
         info: "„und“ ist nebenordnend. Das Verb bleibt an zweiter Stelle."
     explanation: Nach unterordnenden Konjunktionen wie „weil“ steht das gebeugte Verb am Ende.
+  - type: text
+    text: |
+      Auf der nächsten Seite lernst du, wie du Hauptsatz und Nebensatz unterscheidest.

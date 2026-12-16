@@ -123,3 +123,6 @@ blocks:
         answer: false
         explanation: >-
           Die Form „spielen“ ist auch die Personalform für „wir“ und „sie“. In „Die Kinder spielen.“ passt sie zu „sie“ und ist das Prädikat.
+      - type: text
+        text: |
+          Auf der nächsten Seite lernst du, wie du das Subjekt findest.

@@ -9,7 +9,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Manche Karten sagen, wann, wo, wie oder warum etwas geschieht. Probier: Welche Rolle hat jede Karte?
+          Die Objekte kennst du jetzt. Manche Karten sagen, wann, wo, wie oder warum etwas geschieht. Probier:
+          Welche Rolle hat jede Karte?
       - type: vue-component
         id: rolle-adverbiale
         component: SatzKarten
@@ -38,7 +39,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Karten, die sagen, unter welchen Umständen etwas geschieht, heißen **adverbiale Bestimmungen**, kurz
+          Karten, die sagen, wann, wo, wie oder warum etwas geschieht, heißen **adverbiale Bestimmungen**, kurz
           **Adverbiale**. Du kennst sie schon: Die freien Angaben aus der Weglassprobe, etwa „heute“ oder „dort“, sind
           Adverbiale. Du findest sie mit vier Fragen.
       - type: table
@@ -121,3 +122,6 @@ blocks:
             correct: false
             info: "„Wen oder was?“ fragt nach einem Akkusativobjekt. „drinnen“ ist kein Objekt."
         explanation: "„drinnen“ antwortet auf „Wo?“. Es ist ein Adverbiale des Ortes."
+      - type: text
+        text: |
+          Auf der nächsten Seite lernst du, wie du Objekte und Adverbiale unterscheidest.

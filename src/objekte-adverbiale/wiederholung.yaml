@@ -29,3 +29,6 @@ blocks:
         correct: false
         info: "„Wessen?“ fragt nach dem Genitiv: des Hundes."
     explanation: Der Dativ antwortet auf „Wem?“.
+  - type: text
+    text: |
+      Auf der nächsten Seite lernst du das Akkusativobjekt und das Dativobjekt.

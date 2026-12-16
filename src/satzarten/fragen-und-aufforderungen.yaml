@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Fragen und Aufforderungen
-description: "Ergänzungsfrage, Entscheidungsfrage und Aufforderung an der Stellung des Pfostens erkennen."
+description: "Ergänzungsfrage, Entscheidungsfrage und Aufforderungssatz an der Stellung des Pfostens erkennen."
 competencies: [satzarten]
 blocks:
   - type: section
@@ -38,11 +38,11 @@ blocks:
       - type: text
         text: |
           Eine **Ergänzungsfrage** beginnt mit einem Fragewort wie „wer“, „was“, „wann“ oder „wem“. Der Pfosten steht
-          an zweiter Stelle, direkt hinter dem Fragewort. Die Antwort ist nicht „ja“ oder „nein“, sondern ergänzt
+          an zweiter Stelle, direkt hinter dem Fragewort. Man antwortet nicht mit „ja“ oder „nein“, sondern nennt
           etwas: „Wann kommt der Bus?“ – „Um acht.“
 
           Ein **Aufforderungssatz** fordert jemanden auf, etwas zu tun. Der Pfosten steht vorn, in der
-          **Befehlsform**: „Gib mir den Ball!“ „du“ steht nicht im Satz, denn du wirst angesprochen.
+          **Befehlsform**: „Gib mir den Ball!“ „du“ steht nicht im Satz, denn du bist direkt gemeint.
       - type: example
         title: Vier Satzarten mit dem Pfosten
         blocks:
@@ -69,7 +69,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Pfosten vorn heißt: Entscheidungsfrage oder Aufforderung. Den Unterschied zeigt die Form. „Holst du …?“
+              Pfosten vorn heißt: Entscheidungsfrage oder Aufforderungssatz. Den Unterschied zeigt die Form. „Holst du …?“
               fragt, „Hol …!“ fordert auf. Die Befehlsform hat kein „-st“ am Ende.
   - type: section
     id: uebung
@@ -125,3 +125,6 @@ blocks:
             correct: false
             info: Hier steht der Pfosten an zweiter Stelle. Das ist ein Aussagesatz, auch mit Ausrufezeichen.
         explanation: In der Aufforderung steht die Befehlsform vorn, ohne „du“.
+      - type: text
+        text: |
+          Auf der nächsten Seite baust du selbst um: Aus einem Aussagesatz machst du eine Frage oder einen Aufforderungssatz.

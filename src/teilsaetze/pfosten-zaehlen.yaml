@@ -117,3 +117,6 @@ blocks:
           - answer: 1
             message: "Nicht nur „glaubt“ ist ein gebeugtes Verb. Mach die Konjugationsprobe mit jedem Verb."
         explanation: "glaubt, singt und lacht: drei Pfosten, drei Teilsätze."
+      - type: text
+        text: |
+          Auf der nächsten Seite lernst du Satzreihe und Satzgefüge kennen.
