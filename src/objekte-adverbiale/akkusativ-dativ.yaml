@@ -117,4 +117,7 @@ blocks:
             right: der Nachbarin
           - left: Wen oder was leiht der Bruder?
             right: den Rucksack
-        explanation: Subjekt, Dativobjekt und Akkusativobjekt haben jedes ihre eigene Frage.
+        explanation: Jede Rolle hat eine eigene Frage.
+      - type: text
+        text: |
+          Auf der nächsten Seite lernst du das Genitivobjekt.

@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein Satz kann ein einziger Satz sein oder aus zwei Teilsätzen bestehen. Probier: Was für ein Satz ist es?
+          Manche Sätze haben einen Pfosten, andere bestehen aus zwei Teilsätzen. Probier: Was für ein Satz ist es?
           Zähl die Pfosten.
       - type: vue-component
         id: verbindung-einstieg
@@ -38,8 +38,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein Satz mit nur einem Pfosten ist ein **einfacher Satz**. Eine **Satzreihe** besteht aus zwei Hauptsätzen.
-          Beide Pfosten stehen an zweiter Stelle. Oft steht „und“, „oder“, „aber“ oder „denn“ dazwischen, manchmal nur
+          Ein Satz mit nur einem Pfosten ist ein **einfacher Satz**. Eine **Satzreihe** besteht nur aus Hauptsätzen.
+          Alle Pfosten stehen an zweiter Stelle. Oft steht „und“, „oder“, „aber“ oder „denn“ dazwischen, manchmal nur
           ein Komma.
 
           Ein **Satzgefüge** besteht aus Hauptsatz und Nebensatz. Im Nebensatz steht der Pfosten am Ende.
@@ -122,3 +122,6 @@ blocks:
             correct: false
             info: "„sind“ steht an zweiter Stelle: zwei Hauptsätze."
         explanation: In einem Satzgefüge steht der Pfosten eines Teilsatzes am Ende.
+      - type: text
+        text: |
+          Auf der nächsten Seite baust du selbst eine Satzreihe und ein Satzgefüge.

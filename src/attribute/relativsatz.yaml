@@ -129,3 +129,6 @@ blocks:
             correct: false
             info: "Die Konjunktion heißt „dass“, mit zwei s. Sie steht nicht für ein Nomen."
         explanation: Das zweite „das“ ist ein Relativpronomen. Es bezieht sich auf „das Buch“.
+      - type: text
+        text: |
+          Auf der nächsten Seite baust du selbst Sätze mit Relativsätzen.

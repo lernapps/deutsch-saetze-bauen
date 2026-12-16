@@ -25,3 +25,6 @@ blocks:
         correct: false
         info: "„Ich“ ist ein Personalpronomen."
     explanation: "„der“ leitet den Nebensatz ein und bezieht sich auf „Hund“."
+  - type: text
+    text: |
+      Auf der nächsten Seite lernst du, wie du Attribute erkennst.

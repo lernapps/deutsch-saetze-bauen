@@ -103,3 +103,6 @@ blocks:
         text: Ein Attribut ist ein eigenes Satzglied, weil es eine eigene Frage hat.
         answer: false
         explanation: Ein Attribut ist ein Teil eines Satzglieds. Es wandert immer mit seinem Nomen und steht nie allein vor dem Pfosten.
+      - type: text
+        text: |
+          Auf der nächsten Seite lernst du den Relativsatz kennen.

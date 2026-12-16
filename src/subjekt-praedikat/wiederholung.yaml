@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das brauchst du hier
-description: "Kurz wiederholt: Verben konjugieren, Grundform und Personalform."
+description: "Kurz wiederholt: Verben konjugieren, Grundform und Personalform unterscheiden."
 recap: deutsch/verb-konjugieren
 blocks:
   - type: text
@@ -27,8 +27,11 @@ blocks:
         info: "„lesen“ sieht aus wie die Grundform, passt hier aber zu „die Kinder“ (sie lesen). Es ist eine Personalform."
       - text: Kinder
         correct: false
-        info: "„Kinder“ ist ein Nomen. Es lässt sich nicht konjugieren."
+        info: "„Kinder“ ist ein Nomen – ein Wort für Mensch, Tier oder Sache. Es lässt sich nicht konjugieren."
       - text: Buch
         correct: false
         info: "„Buch“ ist ein Nomen."
     explanation: "„lesen“ passt hier zu „sie“ (die Kinder). Darum ist es eine Personalform, auch wenn es wie die Grundform aussieht."
+  - type: text
+    text: |
+      Auf der nächsten Seite lernst du, wie du das Prädikat findest.

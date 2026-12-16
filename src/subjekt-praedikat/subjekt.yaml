@@ -38,7 +38,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Das **Subjekt** findest du mit einer Frage: „Wer oder was“ und das Prädikat. Im Satz „Dort hilft der
+          Das **Subjekt** findest du mit einer Frage: „Wer oder was?“ plus das Prädikat. Im Satz „Dort hilft der
           Toaster den Lehrerinnen.“ fragst du: „Wer oder was hilft?“ Die Antwort ist „der Toaster“. Das ist das
           Subjekt.
 
@@ -52,7 +52,7 @@ blocks:
         title: "Das Subjekt an drei Stellen"
         blocks:
           - type: table
-            caption: "Das Subjekt ist fett. Gefragt wird immer: „Wer oder was holt?“"
+            caption: "Das Subjekt ist fett. Immer dieselbe Frage: „Wer oder was holt?“"
             header: [Satz, Stelle des Subjekts]
             rows:
               - ["**Der Hund** | holt | den Ball.", vorn]
@@ -122,3 +122,6 @@ blocks:
             right: die Löwen
         distractors: [den Zoo]
         explanation: "Die Frage „Wer oder was?“ mit dem Prädikat findet jedes Mal das Subjekt."
+      - type: text
+        text: |
+          Auf der nächsten Seite lernst du, wie Subjekt und Prädikat zusammenpassen.

@@ -104,3 +104,6 @@ blocks:
         text: Fast jedes Verb kann ein Genitivobjekt haben.
         answer: false
         explanation: Nur wenige Verben verlangen ein Genitivobjekt, zum Beispiel „bedürfen“ und „gedenken“. Viel häufiger sind Akkusativ- und Dativobjekt.
+      - type: text
+        text: |
+          Auf der nächsten Seite lernst du die adverbialen Bestimmungen.

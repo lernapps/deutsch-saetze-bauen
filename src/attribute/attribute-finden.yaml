@@ -114,3 +114,6 @@ blocks:
             correct: false
             info: "Hier ist „des Nachbarn“ vom Nomen getrennt. Der Satz klingt falsch."
         explanation: Ein Attribut wandert immer mit seinem Nomen.
+      - type: text
+        text: |
+          Auf der nächsten Seite legst du selbst eine Unterkarte zu einem Nomen hinzu.

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Der Pfosten im Satz
-description: "Das gebeugte Verb finden und an seiner Stelle Aussagesatz und Fragesatz unterscheiden."
+description: "Das gebeugte Verb finden und daran Aussagesatz und Fragesatz unterscheiden."
 competencies: [satzarten]
 blocks:
   - type: section
@@ -9,10 +9,10 @@ blocks:
     blocks:
       - type: text
         text: |
-          Auf dieser Seite lernst du, woran du einen Fragesatz erkennst, auch ohne Fragezeichen. Unten liegt ein Satz
-          als Reihe von Karten. Wörter, die zusammengehören, liegen auf einer Karte. Wie du sie findest, lernst du im
-          Kapitel „Grammatische Proben“. Das Satzzeichen am Ende fehlt. Eine Karte hat einen dicken Rahmen. Probier: Ist es
-          ein Aussagesatz oder ein Fragesatz?
+          Auf dieser Seite lernst du, wie du Aussagesatz und Fragesatz unterscheidest, auch ohne Fragezeichen. Unten
+          liegt ein Satz als Reihe von Karten. Wörter, die zusammengehören, liegen auf einer Karte. Wie du sie
+          findest, lernst du im Kapitel „Grammatische Proben“. Der Satz hat kein Satzzeichen am Ende. Eine Karte hat
+          einen dicken Rahmen. Probier: Ist es ein Aussagesatz oder ein Fragesatz?
       - type: vue-component
         id: satzart-einstieg
         component: SatzKarten
@@ -125,3 +125,6 @@ blocks:
         answer: false
         explanation: >-
           Die Stelle zählt Karten. „die freche kleine Ziege“ ist eine Karte. Der Pfosten „frisst“ steht an zweiter Stelle: ein Aussagesatz.
+      - type: text
+        text: |
+          Auf der nächsten Seite lernst du zwei weitere Satzarten: die Ergänzungsfrage und den Aufforderungssatz.

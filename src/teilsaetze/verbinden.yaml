@@ -37,7 +37,7 @@ blocks:
       - type: text
         text: |
           In einer Satzreihe baust du zwei Hauptsätze: In jedem steht genau eine Karte vor dem Pfosten. Das
-          Verbindungswort steht dazwischen und zählt nicht mit.
+          Verbindungswort steht dazwischen und gehört zu keinem der beiden Hauptsätze.
 
           In einem Satzgefüge beginnt der Nebensatz mit der Konjunktion, und sein Pfosten kommt ans Ende.
       - type: example
@@ -107,3 +107,6 @@ blocks:
           - einen Hut
           - trägt
         explanation: "„dass der Pinguin einen Hut trägt“: die Konjunktion vorn, der Pfosten am Ende."
+      - type: text
+        text: |
+          Auf der nächsten Seite stellst du den Nebensatz um.

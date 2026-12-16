@@ -64,7 +64,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Auch ein Pronomen kann Subjekt sein: „Ihr spielt.“ Setz es in eine andere Person: „Du spielst.“ Das
+              Auch ein Pronomen kann Subjekt sein: „Ihr spielt.“ Ändere die Person: „Du spielst.“ Das
               Prädikat ändert sich mit.
   - type: section
     id: uebung
@@ -117,3 +117,6 @@ blocks:
             right: esst
         distractors: [esse]
         explanation: "Das Prädikat richtet sich nach dem Subjekt: der Igel isst, die Igel essen, ihr esst."
+      - type: text
+        text: |
+          Auf der nächsten Seite lernst du Prädikate aus zwei Teilen.

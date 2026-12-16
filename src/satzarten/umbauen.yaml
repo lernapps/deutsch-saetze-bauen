@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Satzarten umbauen
-description: "Einen Aussagesatz in eine Frage oder eine Aufforderung umbauen, indem du den Pfosten versetzt."
+description: "Einen Aussagesatz in eine Frage oder einen Aufforderungssatz umbauen, indem du den Pfosten versetzt."
 competencies: [satzarten]
 blocks:
   - type: section
@@ -40,7 +40,7 @@ blocks:
         text: |
           Für eine Entscheidungsfrage holst du den Pfosten nach vorn. Für eine Ergänzungsfrage ersetzt du eine Karte
           durch ein Fragewort und stellst es vor den Pfosten. Für eine Aufforderung setzt du den Pfosten in die
-          Befehlsform, stellst ihn nach vorn und lässt „du“ weg. Ein anderes Satzzeichen allein reicht nie.
+          Befehlsform, stellst ihn nach vorn und lässt „du“ weg. Ein anderes Satzzeichen allein reicht nicht.
       - type: example
         title: Ein Satz, vier Satzarten
         blocks:
@@ -50,7 +50,7 @@ blocks:
             rows:
               - [Entscheidungsfrage, "**Fängt** die Katze eine Maus?"]
               - [Ergänzungsfrage, "Was **fängt** die Katze?"]
-              - [Aufforderung, "**Fang** eine Maus!"]
+              - [Aufforderungssatz, "**Fang** eine Maus!"]
   - type: section
     id: merke
     title: Worauf du achten musst
@@ -60,7 +60,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              „Kannst du das Fenster schließen?“ ist eine Bitte. Gebaut ist der Satz aber als Frage: Der Pfosten
+              „Kannst du das Fenster schließen?“ ist eine Bitte. Der Satz ist aber als Frage gebaut: Der Pfosten
               „kannst“ steht vorn, und „du“ steht im Satz. Für die Satzart zählt der Bau, nicht die Absicht.
   - type: section
     id: uebung
