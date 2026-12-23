@@ -7,8 +7,14 @@ pages: [wiederholung, praedikat, subjekt, uebereinstimmung, mehrteilig]
 selfAssessment:
   pages:
     - exercises:
+        - /subjekt-praedikat/praedikat/#rolle-praedikat
+        - /subjekt-praedikat/praedikat/#rolle-praedikat
+    - exercises:
         - /subjekt-praedikat/subjekt/#rolle-subjekt-hinten
         - /subjekt-praedikat/subjekt/#rolle-subjekt-hinten
+    - exercises:
+        - /subjekt-praedikat/uebereinstimmung/#verbform-ueben
+        - /subjekt-praedikat/uebereinstimmung/#verbform-ueben
     - exercises:
         - /subjekt-praedikat/mehrteilig/#rolle-mehrteilig-ueben
         - /subjekt-praedikat/mehrteilig/#rolle-mehrteilig-ueben
