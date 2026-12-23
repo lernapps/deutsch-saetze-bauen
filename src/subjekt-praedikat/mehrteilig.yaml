@@ -3,13 +3,7 @@ title: Prädikate aus zwei Teilen
 description: "Mehrteilige Prädikate: Der Pfosten steht vorn, der Rest am Satzende."
 competencies: [subjekt-und-praedikat]
 scope: >-
-  Die Seite zeigt Prädikate aus zwei Teilen: Beide Teile sind das Prädikat, der gebeugte Teil ist der Pfosten, der
-  Rest steht am Satzende. Es gibt zwei Arten: Verben wie „abholen“ („Der Opa holt das Kind ab.“) und das Perfekt
-  („Die Kinder haben Fußball gespielt.“). Beispiel: In „Heute räumt die Klasse das Zimmer auf.“ ist „räumt … auf“
-  das Prädikat. Typischer Fehler: denken, auch der Rest richte sich nach dem Subjekt; nur der Pfosten ändert sich
-  („ich habe gespielt“, „wir haben gespielt“), „gespielt“ bleibt gleich. Im Rückblick: Das Prädikat ist der
-  Pfosten, manchmal mit einem Rest am Satzende, das Subjekt antwortet auf „Wer oder was?“ und bestimmt die Form
-  des Pfostens.
+  Die Seite zeigt Prädikate aus zwei Teilen: Beide Teile sind das Prädikat, der gebeugte Teil ist der Pfosten, der Rest steht am Satzende. Es gibt zwei Arten: Verben wie „abholen“ („Der Opa holt das Kind ab.“) und das Perfekt („Die Kinder haben Fußball gespielt.“). Beispiel: In „Heute räumt die Klasse das Zimmer auf.“ ist „räumt … auf“ das Prädikat. Typischer Fehler: denken, auch der Rest richte sich nach dem Subjekt; nur der Pfosten ändert sich („ich habe gespielt“, „wir haben gespielt“), „gespielt“ bleibt gleich. Im Rückblick: Das Prädikat ist der Pfosten, manchmal mit einem Rest am Satzende, das Subjekt antwortet auf „Wer oder was?“ und bestimmt die Form des Pfostens.
 blocks:
   - type: section
     id: einstieg
@@ -98,6 +92,31 @@ blocks:
             - { answer: [0, 1, 2, 1], seed: 1 }
           rejected:
             - { answer: [1, 1, 2, 1], seed: 1 }
+      - type: text
+        text: |
+          Auch die Erweiterungsprobe kennt jetzt den Rest des Prädikats: Wo hat die neue Karte Platz?
+      - type: vue-component
+        id: erweitern-mehrteilig
+        component: SatzKarten
+        props:
+          runde: 48
+          modus: erweitern
+          mehrteilig: beide
+          plaene: [erweitern, erweitern-objekt-vorn]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2], seed: 1 }
+            - { answer: [3], seed: 1 }
+          rejected:
+            - { answer: [0], seed: 1 }
       - type: multiple-choice
         id: teile-finden
         text: "Satz: „Heute räumt die Klasse das Zimmer auf.“ Welche Wörter gehören zum Prädikat?"

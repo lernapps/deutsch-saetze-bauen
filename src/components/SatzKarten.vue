@@ -26,7 +26,7 @@ const props = defineProps<{
   variante?: string;
   /** satzart: die Satzarten zur Wahl. @verbatim */
   arten?: string[];
-  /** rolle: mehrteiliges Prädikat: trennbar, perfekt oder beide. @verbatim */
+  /** rolle, erweitern: mehrteiliges Prädikat: trennbar, perfekt oder beide. @verbatim */
   mehrteilig?: string;
   /** rolle: eine freie Angabe dazu: zeit-akk, art oder beide. @verbatim */
   angabe?: string;

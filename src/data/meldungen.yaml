@@ -364,6 +364,10 @@
   text: Stelle {n} von {m} für die neue Karte
 - id: sk.auftrag.erweitern
   text: Leg die Karte „{neu}“ in den Satz. Wo hat sie Platz?
+- id: sk.erweitern.rest
+  text: >-
+    „{rest}“ gehört zum Prädikat, wie „{pfosten}“. Der Rest des Prädikats steht ganz am Ende des Satzes. Hinter ihm
+    hat keine Karte Platz.
 - id: sk.erweitern.vorfeld
   text: >-
     Vor dem Pfosten „{pfosten}“ steht schon „{erste}“. Dort hat nur eine Karte Platz. Such eine Stelle hinter dem

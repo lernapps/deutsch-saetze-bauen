@@ -26,7 +26,7 @@ export interface Props extends KernProps {
   variante?: string | undefined;
   /** satzart: die Satzarten zur Wahl. */
   arten?: string[] | undefined;
-  /** rolle: mehrteiliges Prädikat (trennbar, perfekt, beide). */
+  /** rolle, erweitern: mehrteiliges Prädikat (trennbar, perfekt, beide). */
   mehrteilig?: string | undefined;
   /** rolle: eine freie Angabe dazu (zeit-akk, art, beide). */
   angabe?: string | undefined;

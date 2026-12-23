@@ -572,6 +572,17 @@
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }
+# Erweiterungsprobe mit einem Objekt vor dem Pfosten (Fable-Prüfung: nicht immer Subjekt | Pfosten | Dativ | Akkusativ).
+- id: erweitern-objekt-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
 # Kapitel 1 (Satzarten): ein Aussagesatz, den SatzbaukastenSatzarten.ts in Frage oder Aufforderung umbaut. Nur
 # Verben mit Befehlsform (Feld imperativ).
 - id: satzarten

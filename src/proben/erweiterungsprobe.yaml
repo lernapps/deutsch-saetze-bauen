@@ -83,7 +83,7 @@ blocks:
         props:
           runde: 16
           modus: erweitern
-          plaene: [erweitern]
+          plaene: [erweitern, erweitern-objekt-vorn]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }

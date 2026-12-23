@@ -49,7 +49,7 @@ export interface RolleProps extends Props {
 }
 
 /** Der Satz mit mehrteiligem Prädikat, oder undefined, wenn das bei diesem Verb nicht geht. */
-function mehrteiligVon(s: Satz, art: string, seed: number, lex: Lexikon): Satz | undefined {
+export function mehrteiligVon(s: Satz, art: string, seed: number, lex: Lexikon): Satz | undefined {
   const welche = art === "beide" ? (wahlFuer(seed).zahl() < 0.5 ? "trennbar" : "perfekt") : art;
   if (welche === "trennbar") return mitPartikel(s, seed, lex);
   if (welche === "perfekt") {

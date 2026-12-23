@@ -58,6 +58,7 @@ const FAELLE: Props[] = [
     plaene: ["rollen-subjekt-vorn", "rollen-subjekt-hinten", "rollen-objekt-vorn"],
   },
   { ...basis, modus: "erweitern", plaene: ["erweitern"] },
+  { ...basis, modus: "erweitern", mehrteilig: "beide", plaene: ["erweitern", "erweitern-objekt-vorn"] },
   { ...basis, modus: "satzart", plaene: ["satzarten"] },
   { ...basis, modus: "satzart", variante: "umbauen", plaene: ["satzarten"] },
   {
@@ -283,7 +284,7 @@ test("satzart umbauen: drei verschiedene Fassungen, die richtige hat den Pfosten
 });
 
 test("rolle mehrteilig: der Rest des Prädikats steht am Ende und ist Prädikat", () => {
-  const props = FAELLE.find((p) => p.mehrteilig) as Props;
+  const props = FAELLE.find((p) => p.modus === "rolle" && p.mehrteilig) as Props;
   let mehr = 0;
   for (let seed = 1; seed <= 200; seed++) {
     const task = generate(seed, props) as Rolle;
@@ -482,4 +483,15 @@ test("bauen mit stelle: der Nebensatz muss vorn oder in der Mitte stehen, hinten
   }
   expect(n.vorn).toBeGreaterThan(50);
   expect(n.mitte).toBeGreaterThan(50);
+});
+
+test("erweitern mit mehrteiligem Prädikat: hinter dem Rest hat keine Karte Platz", () => {
+  const props = FAELLE.find((p) => p.modus === "erweitern" && p.mehrteilig) as Props;
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, props) as Erweitern;
+    expect(task.restKarte).toBe(task.karten.length - 1);
+    expect(check(task, [task.karten.length])).toBe(false);
+    expect(check(task, [task.restKarte])).toBe(true);
+    fertig(reason(task, [task.karten.length], props, "de"));
+  }
 });
