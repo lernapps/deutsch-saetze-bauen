@@ -2,12 +2,14 @@
 # Baupläne des Satzbaukastens (K-15) für die Wortarten (E01). Jeder Bauplan steht in der Liste, die
 # Satzbaukasten.test.ts mit 1000 Seeds baut. Felder: siehe Typ Bauplan in src/components/Satzbaukasten.ts.
 # Das Prädikat steht bei verbstellung „zweit“ immer hinter dem ersten Glied, bei „end“ am Ende.
+# Absurde Sätze bleiben die Ausnahme (Regeln des Epics, E02): jeder Bauplan hat absurd: 0.05 statt 0.15 (Fable-Prüfung).
 
 # Kapitel 1: ein einfacher Satz mit ein bis drei Nominalgruppen
 - id: nominal
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -19,6 +21,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: adverbiale, form: [praepositionalgruppe], praep: [gen], vielleicht: 0.25 }
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
@@ -29,6 +32,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -38,6 +42,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { lage: wo }
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
@@ -47,6 +52,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { lage: wohin }
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
@@ -59,6 +65,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [pronomen, pronomen, nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb], infinitiv: 0.2 }
@@ -69,6 +76,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.9, begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -87,6 +95,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art, kommentar] }
     - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.4, begleiter: [bestimmt, unbestimmt] }
@@ -103,6 +112,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.5, begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -121,6 +131,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -129,6 +140,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { satz: dass }
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], gruppe: [person] }
@@ -137,6 +149,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { satz: ob }
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], gruppe: [person] }
@@ -145,24 +158,28 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verbunden: { art: nebenordnend, teile: [einfach, einfach] }
   glieder: []
 - id: verbunden-unter
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [einfach, einfach] }
   glieder: []
 - id: verbunden-dass
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verbunden: { art: unterordnend, bedeutung: [inhalt], teile: [meinen, einfach] }
   glieder: []
 - id: verbunden-ob
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verbunden: { art: unterordnend, bedeutung: [inhalt], teile: [fragen, einfach] }
   glieder: []
 
@@ -171,6 +188,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [pronomen], pronomen: personal, bezug: subjekt }
     - { rolle: praedikat, form: [verb] }
@@ -179,12 +197,14 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verbunden: { art: punkt, teile: [einfach-akk, ersatz-teil] }
   glieder: []
 - id: einfach-akk
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -193,6 +213,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { ids: [suchen, finden, sehen, holen, putzen, malen, tragen, reparieren] }
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
@@ -208,6 +229,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { ids: [gehoeren, gefallen] }
   glieder:
     - { rolle: subjekt, form: [pronomen], pronomen: demonstrativ, bezug: objekt }
@@ -217,12 +239,14 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verbunden: { art: punkt, teile: [einfach-ding, demonstrativ-teil] }
   glieder: []
 - id: begleiter
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [possessiv, demonstrativ, bestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -232,6 +256,7 @@
   satzart: aussage
   verbstellung: end
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [pronomen], pronomen: relativ }
     - { rolle: adverbiale, form: [adverb], adverbart: [ort, zeit], vielleicht: 0.6 }
@@ -241,6 +266,7 @@
   satzart: aussage
   verbstellung: end
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [pronomen], pronomen: relativ }
     - { rolle: adverbiale, form: [adverb], adverbart: [zeit], vielleicht: 0.4 }
@@ -250,6 +276,7 @@
   satzart: aussage
   verbstellung: end
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: objekt, form: [pronomen], pronomen: relativ, fall: akk }
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt, possessiv] }
@@ -259,6 +286,7 @@
   satzart: aussage
   verbstellung: end
   zeitform: praesens
+  absurd: 0.05
   verb: { ids: [helfen, danken, winken] }
   glieder:
     - { rolle: objekt, form: [pronomen], pronomen: relativ, fall: dat }
@@ -268,6 +296,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   relativ: { an: objekt, teil: relativ-nom }
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [demonstrativ, bestimmt, possessiv] }
@@ -277,6 +306,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   relativ: { an: objekt, teil: relativ-ding-teil }
   verb: { ids: [suchen, finden, sehen, holen, putzen, malen, tragen, reparieren, kaufen] }
   glieder:
@@ -293,6 +323,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   relativ: { an: objekt, teil: relativ-akk }
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [demonstrativ, bestimmt] }
@@ -304,6 +335,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -313,6 +345,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb:
     {
       ids:
@@ -349,12 +382,14 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verbunden: { art: unterordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
   glieder: []
 - id: verbunden-gg-neben
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verbunden: { art: nebenordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
   glieder: []
 
@@ -363,6 +398,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb:
     {
       ids:
@@ -397,6 +433,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - {
         rolle: adverbiale,
@@ -423,6 +460,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: adverbiale, form: [praepositionalgruppe], praep: [gen], numerus: [sg], vielleicht: 0.5 }
     - {
@@ -456,6 +494,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { ids: [finden, holen, reparieren] }
   glieder:
     - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
@@ -467,6 +506,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { ids: [gehoeren] }
   glieder:
     - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
@@ -477,6 +517,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { ids: [legen, stellen], lage: wohin }
   glieder:
     - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
@@ -489,6 +530,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { ids: [finden, holen, reparieren] }
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
@@ -500,6 +542,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { ids: [gehoeren] }
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
@@ -510,6 +553,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb: { ids: [legen, stellen], lage: wohin }
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
@@ -522,6 +566,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
     - { rolle: praedikat, form: [verb] }
@@ -533,6 +578,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verb:
     ids:
       [
@@ -587,6 +633,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - {
         rolle: subjekt,
@@ -602,6 +649,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit, ort] }
     - {
@@ -618,6 +666,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
@@ -627,6 +676,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl], adjektiv: 0.2 }
     - { rolle: praedikat, form: [verb] }
@@ -636,6 +686,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
     - { rolle: praedikat, form: [verb] }
@@ -656,6 +707,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit, ort] }
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
@@ -667,6 +719,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
     - { rolle: praedikat, form: [verb] }
@@ -675,12 +728,14 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verbunden: { art: nebenordnend, teile: [teil-kurz, teil-kurz] }
   glieder: []
 - id: satzgefuege
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [teil-kurz, teil-kurz] }
   glieder: []
 # Kapitel 6 (Attribute und Relativsatz). Relativsatz mit Subjekt-Relativpronomen: Bezugsnomen Mensch oder Tier, sonst
@@ -689,6 +744,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - {
         rolle: subjekt,
@@ -712,6 +768,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
     - { rolle: praedikat, form: [verb] }
@@ -720,6 +777,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   relativ: { an: objekt, teil: relativ-nom }
   verb: { ids: [suchen, malen, fuettern, finden, sehen, streicheln, rufen] }
   glieder:
@@ -730,6 +788,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   relativ: { an: objekt, teil: relativ-nom }
   verb: { ids: [helfen, danken, winken] }
   glieder:
@@ -740,6 +799,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   relativ: { an: objekt, teil: relativ-dat-teil }
   verb: { ids: [suchen, malen, fuettern, finden, sehen, streicheln, rufen] }
   glieder:
@@ -750,6 +810,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.05
   relativ: { an: objekt, teil: relativ-akk }
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
