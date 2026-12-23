@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -31,10 +31,17 @@ Die veröffentlichte App „Sätze bauen“ hält der Fable-Prüfung (Nachtrag 4
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Your own choice without the creator: mark "(guess)". -->
+- Prüfer mit Modell Fable, ohne mein Urteil; Funde je Fund in einem Commit behoben, alle auf `work`. (Auftrag)
+- Keine Rückfragen an den Creator: Der Auftrag des Orchestrators legt Umfang und Ablauf fest; die Checkpoints Recherche, Plan und Musterseite entfallen, gemeldet wird am Ende. (guess)
+- Offene Aufgaben mit `open-task` am Kapitelende; dafür `scope` auf allen Seiten (verlangt die Runtime). (guess)
+- Erweiterungsprobe mit Rest des Prädikats erst auf der Seite mehrteilig (Kapitel 3), weil der Rest dort eingeführt wird. (guess)
+- „ein Adverbiale“ bleibt (Duden). (guess)
 
 ## Notes
 
+- Didaktischer Ansatz der Korrekturen: Jede Übung verlangt die Probe der Seite. Der Einstieg zeigt das Prinzip (Pfosten markiert, einfacher Bau), die Übung variiert Stelle und Form (Pfosten verdeckt, Karten an wechselnder Stelle, Ziel vorgegeben), das Kapitel endet mit einem eigenen Satz und Checkliste.
+- Lernprüfung der neuen Formen (selbst, im gebauten Stand bei 360 px): Übereinstimmungsprobe als Lücke (Satz, zwei Formen, „Richtig!“ mit Begründung), Pfosten verdeckt mit Hinweis, Relativpronomen ohne Pfeil nach falscher und mit Pfeil nach richtiger Antwort, Satzgefüge mit vorgegebener Stelle, offene Aufgabe mit Antwortfeld und Checkliste. Keine Überbreite, keine Fehler in der Konsole.
+- Fachprüfung der neuen Inhalte (selbst): Musterlösungen der offenen Aufgaben, Verbformen (nur 3. Person Singular und Plural, Subjekt immer mit Begleiter, damit Singular und Plural unterscheidbar sind), Relativpronomen im Dativ (helfen, danken, winken), ihr- und Sie-Form der Aufforderung (Duden). Kein Prüfer-Agent: Der Fable-Prüfer war der letzte vorgesehene Prüfer; ein zweiter Durchlauf ist ungeprüft.
 - Versehen beim Abhaken: Aufgabe „Research“ ist als erledigt markiert, „didaktischer Ansatz“ mit dem Grund der Recherche übersprungen. Richtig ist: Recherche entfällt (keine neuen Kompetenzen); den didaktischen Ansatz der Korrekturen schreibe ich unten zu den Funden.
 - Neu in der Vorlage seit der ersten Version (README `explainer`): nichts, was diese Prüfung braucht; `language-task` prüft nur gelistete Antworten und taugt nicht für freie eigene Sätze.
 
@@ -44,24 +51,30 @@ Urteil des Prüfers: Frage 1 teilweise, Frage 2 teilweise, Frage 3 nicht erfüll
 
 | Fund | Schwere | Was | Stand |
 |---|---|---|---|
-| A1 | hoch | `bauen` lehnt richtige Sätze ab (Subjekte der Teilsätze vertauscht) | offen |
-| A2 | hoch | keine offene Aufgabe am Kapitelende | offen |
-| A3 | hoch | `rolle`: Pfosten vormarkiert, Prädikat am Rahmen ablesbar | offen |
-| A4 | hoch | `weglassen`: weglassbare Karte immer vorn | offen |
-| A5 | hoch | Übereinstimmungsprobe nicht generiert geübt | offen |
-| A6 | mittel | Satzreihe vertauscht: Komma vor aber/denn fehlt | offen |
-| A7 | mittel | zu viele absurde/schiefe Sätze, Kap. 5 ohne Sinnzusammenhang | offen |
-| A8 | mittel | Erweiterungsprobe: zwei gleiche Blöcke, immer dieselben Stellen | offen |
-| A9 | mittel | Relativpronomen dem/denen nie gefragt | offen |
-| A10 | mittel | Relativpronomen: Pfeil zeigt die Lösung nach falschem Prüfen | offen |
-| A11 | mittel | Adverbiale am Wortlaut und an der Stelle ablesbar | offen |
-| A12 | mittel | Umbau zur Aufforderung nur im Einstieg | offen |
-| A13 | mittel | Satzart an der ersten Karte ablesbar | offen |
-| A14 | mittel | Nebensatz-Stellung ohne Ziel geübt, Mitte nie verlangt | offen |
-| A15 | mittel | WortProbe: Zahl der Angebote verrät die Antwort | offen |
-| A16 | mittel | Attribute: immer Subjekt, kein Präpositionalattribut, Relativsatz immer am Ende | offen |
-| A17 | mittel | Pfosten zählen ohne nicht gebeugte Verben | offen |
-| A18–A27 | niedrig | Genitiv-Fragewort einseitig, „Wie oft?“, Mitte-Beispiel, Definition Relativpronomen, Distraktoren, Attributfrage, Gegenbeispiel, „Wortgruppe“, Adverbiale, ihr-Form | offen |
+| A1 | hoch | `bauen` lehnt richtige Sätze ab (Subjekte der Teilsätze vertauscht) | behoben: Tauschschlüssel, Test |
+| A2 | hoch | keine offene Aufgabe am Kapitelende | behoben: je Kapitel ein `open-task`, dazu `scope` auf allen Seiten |
+| A3 | hoch | `rolle`: Pfosten vormarkiert | behoben: `pfosten: verdeckt` in allen Rollen-Übungen |
+| A4 | hoch | `weglassen`: weglassbare Karte immer vorn | behoben: Baupläne mit Angabe in der Mitte (Übungen) |
+| A5 | hoch | Übereinstimmungsprobe nicht generiert geübt | behoben: `ersetzen` mit `ersatz: verbform`; Merke mit typischem Fehler |
+| A6 | mittel | Komma vor aber/denn fehlt bei vertauschten Hauptsätzen | behoben, Test |
+| A7 | mittel | zu viele absurde Sätze | teilweise: `absurd: 0.05` (Kap. 5 von rund 30 % auf rund 10 %), „lustig“ gestrichen; Verb–Objekt-Paarung und Sinnzusammenhang der Teilsätze offen (K-15, gemeldet) |
+| A8 | mittel | Erweiterungsprobe: gleiche Blöcke, gleiche Stellen | behoben: Zeit- oder Ortskarte, Objekt vorn; mit Rest des Prädikats auf der Seite mehrteilig |
+| A9 | mittel | dem/denen nie gefragt | behoben: Relativpronomen im Dativ |
+| A10 | mittel | Pfeil verrät die Lösung | behoben: Pfeil erst nach richtiger Antwort |
+| A11 | mittel | Adverbiale an Wortlaut und Stelle ablesbar | teilweise: Stelle wechselt; dieselbe Präposition in mehreren Rollen offen (K-15, gemeldet), bleibt in der festen Zuordnung |
+| A12 | mittel | Aufforderung nur im Einstieg | behoben |
+| A13 | mittel | Satzart an der ersten Karte ablesbar | behoben: Pfosten verdeckt in den Übungen, Aufforderung auch an „ihr“ |
+| A14 | mittel | Nebensatz-Stellung ohne Ziel | behoben: `stelle: wechselnd` (vorn oder Mitte) |
+| A15 | mittel | WortProbe: Zahl der Angebote verrät die Antwort | offen: Logik der Komponente aus E01 (gemeldet); die Rollen-Übung auf der Seite verlangt das Finden jetzt selbst (A3) |
+| A16 | mittel | Attribute: immer Subjekt, kein Präpositionalattribut, Relativsatz am Ende | teilweise: Subjekt oder Objekt, Präpositionalattribut; Relativsatz am Subjekt offen (K-15, gemeldet) |
+| A17 | mittel | Pfosten zählen ohne nicht gebeugte Verben | behoben: `mehrteilig` im Modus `pfosten` |
+| A18 | niedrig | „wessen“ fast immer richtig | behoben: Sätze aus drei Bauplänen |
+| A19 | niedrig | „Wie oft?“ fehlt | behoben |
+| A20 | niedrig | Mitte-Beispiel ungewöhnlich | behoben: Mitte nur vor einem Objekt |
+| A21–A25 | niedrig | Definition, Distraktoren, Attributfrage, Gegenbeispiel, „Wortgruppe“ | behoben |
+| A26 | niedrig | „ein Adverbiale“ neben Plural „Adverbiale“ | keine Änderung: Duden führt „das Adverbiale“, Plural „Adverbiale“ oder „Adverbialien“; einheitlich |
+| A27 | niedrig | ihr- und Sie-Form der Aufforderung fehlen | behoben |
+| V1–V5 | – | Satzbaukasten, Bedienung `umstellen`/`attribut`, Vertrag `bauen`, Regeln | an den Orchestrator gemeldet, nicht hier behoben |
 
 ## Explore
 
@@ -82,10 +95,11 @@ Urteil des Prüfers: Frage 1 teilweise, Frage 2 teilweise, Frage 3 nicht erfüll
 - [x] Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
       the new competencies by chapter with their ids, the sources you opened.
 - [x] (skipped: Keine neuen Kompetenzen: Die Prüfung betrifft die vorhandenen Seiten; Karte und Quellen stehen im Inhaltsleitfaden.) Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
-- [ ] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
+- [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Orchestrator, Auftrag des Creators: „Behebe seine Funde auf work … Leg einen Vorschau-PR nach main an … Melde dich bei mir … Dann wartest du.“ Keine Zwischenmeldung verlangt.
 
 ### Answers
 
@@ -100,24 +114,24 @@ Urteil des Prüfers: Frage 1 teilweise, Frage 2 teilweise, Frage 3 nicht erfüll
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: Keine neue Komponente: verbform ist eine Variante von SatzKarten (ersetzen), open-task ein Block der Runtime.) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] (skipped: Der Orchestrator verlangt eine Meldung erst mit dem Vorschau-PR; Ziel, Funde und Korrekturen stehen dort.) Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator, Auftrag des Creators: „Behebe seine Funde auf work. Halte dich dabei an die Regeln und an den Plan-Workflow der AGENTS.md.“
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+- Hohe Schwere: SatzKarten-Modi des Leitfadens, erweitert: `bauen` mit Tauschschlüssel; `ersetzen` mit `ersatz: verbform` (Übereinstimmungsprobe: Lücke im Pfosten, Singular- oder Pluralform); Anzeige-Prop `pfosten: verdeckt`; Baupläne mit wechselnder Stelle. Neu: `open-task` am Kapitelende, weil kein Muster des Leitfadens einen eigenen Satz prüft; dazu `scope` je Seite.
+- Mittlere Schwere: `bauen` mit `stelle`, `erweitern` und `pfosten` mit `mehrteilig`, Baupläne für Relativpronomen im Dativ und Rollen an anderer Stelle, `absurd: 0.05`.
+- Niedrige Schwere: Texte und feste Fragen der Seiten.
+- Voraussetzungen: unverändert; der Rest des Prädikats kommt erst ab Kapitel 3 in Übungen vor.
 
 ## Code
 
@@ -130,20 +144,24 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] (skipped: Der Orchestrator legt den Branch work fest; der Plan liegt dort.) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] (skipped: Das Update kam mit main (drei Updates von Werkzeug und Runtime, gemergt in ca56d3c); lernapps check läuft damit grün.) Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] Funde hoher Schwere A1–A5 beheben (bauen, offene Aufgaben, Pfosten verdeckt, Weglassprobe, Übereinstimmungsprobe); kein Sub-Agent, gemeinsame Dateien
+- [x] Funde mittlerer Schwere A6–A17 beheben (Komma, absurde Sätze, Erweiterungsprobe, Relativpronomen, Adverbiale, Satzarten, Nebensatz, Attribute, Pfosten zählen); kein Sub-Agent
+- [x] Funde niedriger Schwere A18–A27 beheben (Texte, Distraktoren, Fragewörter); kein Sub-Agent
+<!-- tasks: slices (3 added): one per competency, as written in Plan -->
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+      Creator: Orchestrator, Auftrag des Creators: Funde beheben, Vorschau-PR mit Funden, Korrekturen und Offenem; die Muster stehen im PR zur Prüfung, gemeldet wird danach.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 

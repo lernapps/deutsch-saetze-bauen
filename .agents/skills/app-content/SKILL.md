@@ -43,9 +43,15 @@ Voraussetzungen außerhalb (E01 Wortarten): je eine Wiederholungsseite `wiederho
   2. `erklaerung`: höchstens zwei Textblöcke, eine Definition, ein Beispiel als Tabelle mit Kartengrenzen.
   3. `merke`: ein `note` „Merke“ mit dem typischen Fehler der Seite.
   4. `uebung`: zwei SatzKarten-Blöcke (vom Erkennen zum Anwenden) und eine bis zwei feste Fragen mit `info` je
-     Option (Pflichtübung, Regeln Nachtrag 2). Mindestens vier Übungen je Seite, nicht alle einer Art.
+     Option (Pflichtübung, Regeln Nachtrag 2). Mindestens vier Übungen je Seite, nicht alle einer Art. Der
+     Übungsblock ist schwerer als der Einstieg (anderer Bauplan, Pfosten verdeckt, Ziel vorgegeben), nie derselbe.
+     Die letzte Seite jedes Kapitels endet mit einem `open-task` (eigener Satz, 4 Prüfpunkte mit `source` auf
+     `#erklaerung` der lehrenden Seite, Musterlösung; Regeln Nachtrag 4).
   5. `rueckblick` (nur letzte Seite eines Kapitels): was das Kartenmodell jetzt kann, was als Nächstes kommt.
 - Wiederholungsseite: `recap: deutsch/<id>`, kein `competencies`, höchstens zwei Fragen, nur Wiederholtes.
+- `scope`: in `src/app.yaml` (`text`, `out`) und auf jeder Seite (die Runtime verlangt es, sobald es ein `open-task`
+  gibt). Fließtext: Regel oder Probe der Seite, ein Beispielsatz der Seite, der typische Fehler aus dem Merke. Eine
+  neue Seite braucht ihren `scope`, eine geänderte Seite einen angepassten.
 - Länge: höchstens 350 Wörter Lesetext und 350 in Aufgaben je Seite.
 - Keine Geschichte, keine Figuren (Prämisse 3 des Epics). Die Sätze sind generiert, meist alltagsnah, manchmal absurd
   („Am Montag schenkt der Pinguin dem Kaktus einen Wollschal.“). Der Text sagt einmal (Startseite, Kap. 2), dass die
@@ -80,22 +86,29 @@ kann den Satzbaukasten nicht laden. Jeder Modus steht in `src/components/SatzKar
 |---|---|---|---|
 | `umstellen` | `einheit: wort\|karte`, `nebensatz: karte` | ein Wort oder eine Karte vor den Pfosten ziehen | proben/umstellprobe, attribute/attribute-finden, teilsaetze/nebensatz-umstellen |
 | `schneiden` | | Kartengrenzen setzen | proben/satzglieder-schneiden |
-| `ersetzen` | `ersatz: pronomen\|fragewort` | für die markierte Karte das passende Pronomen oder Fragewort wählen | proben/ersatzprobe, objekte-adverbiale/akkusativ-dativ, genitivobjekt |
+| `ersetzen` | `ersatz: pronomen\|fragewort\|verbform` | für die markierte Karte das passende Pronomen oder Fragewort wählen; `verbform`: der Pfosten ist eine Lücke, das Kind wählt Singular- oder Pluralform passend zum Subjekt (Übereinstimmungsprobe) | proben/ersatzprobe, objekte-adverbiale/akkusativ-dativ, genitivobjekt, subjekt-praedikat/uebereinstimmung |
 | `weglassen` | | Karten weglassen, bis der Satz gerade noch stimmt | proben/weglassprobe, objekte-adverbiale/objekt-oder-adverbiale |
-| `erweitern` | | eine neue Zeit- oder Ortskarte an eine erlaubte Stelle legen | proben/erweiterungsprobe |
+| `erweitern` | `mehrteilig` | eine neue Zeit- oder Ortskarte an eine erlaubte Stelle legen; mit `mehrteilig` nicht hinter den Rest des Prädikats | proben/erweiterungsprobe, subjekt-praedikat/mehrteilig |
 | `satzart` | `variante: erkennen\|umbauen\|verbindung`, `arten` | Satzart erkennen; aus drei Fassungen die richtige wählen; Satzreihe/Satzgefüge erkennen | satzarten/*, teilsaetze/satzreihe-satzgefuege |
 | `rolle` | `rollen`, `mehrteilig: trennbar\|perfekt\|beide`, `angabe: zeit-akk\|art` | Karten Rollen zuordnen | subjekt-praedikat/*, objekte-adverbiale/* |
-| `pfosten` | | alle gebeugten Verben eines Satzes antippen (zwei Pfosten: zwei Teilsätze) | teilsaetze/pfosten-zaehlen |
-| `bauen` | | aus Karten einen Satz legen (Regeln statt einer Lösung) | teilsaetze/verbinden, nebensatz-umstellen, attribute/relativsatz-bilden |
+| `pfosten` | `mehrteilig` | alle gebeugten Verben eines Satzes antippen (zwei Pfosten: zwei Teilsätze); mit `mehrteilig` steht ein nicht gebeugter Rest im Satz | teilsaetze/pfosten-zaehlen |
+| `bauen` | `stelle: vorn\|mitte\|wechselnd` | aus Karten einen Satz legen (Regeln statt einer Lösung); `stelle` verlangt die Stelle des Nebensatzes | teilsaetze/verbinden, nebensatz-umstellen, attribute/relativsatz-bilden |
 | `attribut` | `variante: markieren\|ergaenzen\|relativpronomen`, `praep` | Unterkarten markieren, Attribut einsetzen, Relativpronomen wählen | attribute/* |
 
 - `zeichen` (E04) und `felder` (E17) sind nicht gebaut; der Verteiler hat für sie Platz.
+- `pfosten: verdeckt` (nur Anzeige, `rolle` und `satzart`): Der Pfosten ist erst nach „Prüfen“ markiert, ein Hinweis
+  sagt, wie das Kind ihn findet. So in allen Rollen-Übungen und in den Satzart-Übungen nach dem Einstieg.
+- `runde`: jeder Block hat eine eigene Nummer (1–48), damit keine zwei Blöcke dieselben Sätze zeigen.
 - **Prädikat finden**: `WortProbe` `probe: konjugation` (subjekt-praedikat/praedikat).
 - Satzbaukasten (K-15): Kern `Satzbaukasten.ts`, `Wortarten.ts` und `WortProbe` unverändert aus E01 (Kopfzeile nennt
   den Commit). Erweiterungen nur als eigene Module, die den Satz über `zusammen`/`teileVon` neu bauen:
   `SatzbaukastenSatzarten.ts` (Fragen, Aufforderung), `SatzbaukastenNebensatz.ts` (Stellung des Nebensatzes),
   `SatzbaukastenTrennbar.ts` (Partikel am Ende), `SatzbaukastenAngaben.ts` (Zeit im Akkusativ, Art und Weise),
   `SatzbaukastenAttribute.ts` (Attribute finden, Präpositionalattribut), `SatzbaukastenZeitformen.ts` (Perfekt, aus E03).
+- Baupläne für wechselnde Stellen: `weglassen-*-mitte` (freie Angabe in der Mitte), `rollen-objekte-vorn`,
+  `rollen-dativ-vorn`, `rollen-adverbiale-mitte`, `erweitern-objekt-vorn`, Relativpronomen im Dativ
+  `relativsatz-dativ` mit `relativ-dat-teil`. Teil-Baupläne heißen `…-teil` (der Kerntest baut sie nicht allein).
+- `absurd: 0.05` in jedem Bauplan (Standard 0.15): Absurde Sätze bleiben die Ausnahme.
 - Eindeutigkeit: Eine Aufgabe darf nur eine richtige Lösung haben. `satzDerAufgabe` würfelt neu (Seed + k·7919), bis
   die Filter `nomAkkMehrdeutig`, `nomAkkIrgendwo` (Subjekt und Akkusativobjekt sehen gleich aus) und `genDatMehrdeutig`
   („der“/„einer“ als Genitiv oder Dativ, gleiches Nomen doppelt) nichts finden.
@@ -151,8 +164,17 @@ kann den Satzbaukasten nicht laden. Jeder Modus steht in `src/components/SatzKar
 - Ein Relativsatz-Bauplan mit beliebigen Verben ergibt zu viele ungewollt unsinnige Sätze (Grenze im Kerntest 30 %):
   `verb.ids` auf Verben mit belebtem Objekt beschränken, Bezugsnomen `gruppe: [person, tier]`.
 - „leider“ ist ein Kommentaradverb, keine Art und Weise; „gern“ ebenfalls meiden.
-- Das Prädikat ist ein Satzglied, das nie wandert: so in Text und Merke sagen, sonst denken Kinder, der Pfosten sei
+- Das Prädikat ist ein Satzglied, das beim Umstellen nie wandert: so in Text und Merke sagen, sonst denken Kinder, der Pfosten sei
   kein Satzglied (Lernprüfung der Musterseite).
 - Die Wahl des Kindes leert nur `watch(() => props.seed, …)`, nie `watch(task, …)`: Sonst kann „Prüfen“ die Antwort
   löschen (Fund aus E04, Regel im README der Konzepte). `generate` liest kein `checked`.
-- Auswahl nie mit „✓“ markieren (Rahmen oder „➜“); `reason` verrät die Lösung nicht.
+- Auswahl nie mit „✓“ markieren (Rahmen oder „➜“); `reason` verrät die Lösung nicht, auch keine Anzeige nach falschem
+  „Prüfen“ (der Pfeil Relativpronomen → Nomen erscheint erst nach richtiger Antwort).
+- `bauen` prüft den Bau, nicht die Zugehörigkeit: Karten mit gleichem Tauschschlüssel (Rolle, Fall, Numerus, Person)
+  dürfen den Teilsatz wechseln („Ein Bett rollt und das Fahrrad spielt.“ ist richtig). Fund der Fable-Prüfung.
+- Eine Übung darf nicht an Stelle, Rahmen oder Wortlaut lösbar sein (Fable-Prüfung): Baupläne mit wechselnder Stelle
+  mischen, den Pfosten verdecken, wo er gesucht wird, gleich viele glaubhafte Angebote.
+- In YAML-Flow-Maps (`- { text: …, source: … }`) Texte mit Komma immer in Anführungszeichen, sonst zerfällt der Text in
+  Schlüssel und die Seite passt nicht zum Schema.
+- Offen und gemeldet (K-15): Verb und Objekt, Präposition und Nomen wählt der Satzbaukasten frei; ein Relativsatz
+  hängt nur an der letzten Karte; die Rolle einer Präpositionalgruppe folgt aus der Präposition.
