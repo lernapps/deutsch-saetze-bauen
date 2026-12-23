@@ -17,6 +17,7 @@ blocks:
         props:
           runde: 22
           modus: rolle
+          pfosten: verdeckt
           rollen: [subjekt, praedikat, anderes]
           mehrteilig: beide
           plaene: [rollen-objekt-vorn, rollen-subjekt-vorn]
@@ -72,6 +73,7 @@ blocks:
         props:
           runde: 23
           modus: rolle
+          pfosten: verdeckt
           rollen: [subjekt, praedikat, anderes]
           mehrteilig: beide
           plaene: [rollen-subjekt-hinten, rollen-objekt-vorn, rollen-subjekt-vorn]

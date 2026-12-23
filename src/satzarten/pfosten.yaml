@@ -87,6 +87,7 @@ blocks:
         props:
           runde: 2
           modus: satzart
+          pfosten: verdeckt
           arten: [aussage, entscheidungsfrage]
           plaene: [satzarten]
           nomen: { data: nomen }

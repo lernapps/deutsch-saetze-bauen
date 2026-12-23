@@ -325,6 +325,14 @@
   text: Welches Pronomen passt?
 - id: sk.angebote.fragewort
   text: Welches Fragewort passt?
+- id: sk.angebote.verbform
+  text: Welche Form des Pfostens passt?
+- id: sk.auftrag.ersetzen.verbform
+  text: Der Pfosten fehlt. Such zuerst das Subjekt. Welche Form des Verbs passt zu ihm?
+- id: sk.ersetzen.verbform
+  text: >-
+    „{wahl}“ passt nicht zum Subjekt. Frag: Wer oder was tut das? Das ist das Subjekt. Steht es im Singular oder im
+    Plural? Der Pfosten richtet sich nach ihm, nicht nach der Karte, die ihm am nächsten steht.
 - id: sk.auftrag.ersetzen.pronomen
   text: Ersetz „{ziel}“ durch ein Pronomen.
 - id: sk.auftrag.ersetzen.fragewort
@@ -442,6 +450,10 @@
   text: Welche Rolle hat „{karte}“?
 - id: sk.rolle.ansage
   text: „{karte}“ ist jetzt {rolle}.
+- id: sk.hilfe.pfosten-verdeckt
+  text: >-
+    Hier ist der Pfosten nicht markiert. Such ihn selbst: Er ist das Wort, das sich ändert, wenn du die Person änderst
+    (ich, du, er, wir).
 - id: sk.hilfe.rolle
   text: >-
     Tipp eine Karte an, dann ihre Rolle. Danach ist die nächste Karte dran. Eine Rolle kannst du ändern: Karte noch

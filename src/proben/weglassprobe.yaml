@@ -73,7 +73,7 @@ blocks:
         props:
           runde: 14
           modus: weglassen
-          plaene: [weglassen-ort]
+          plaene: [weglassen-ort, weglassen-ort-mitte, weglassen-akk-mitte]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -84,7 +84,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0], seed: 1 }
+            - { answer: [2], seed: 1 }
           rejected:
             - { answer: [0, 2], seed: 1 }
             - { answer: [], seed: 1 }

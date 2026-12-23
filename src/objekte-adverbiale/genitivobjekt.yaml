@@ -17,6 +17,7 @@ blocks:
         props:
           runde: 26
           modus: rolle
+          pfosten: verdeckt
           rollen: [subjekt, praedikat, genitivobjekt, anderes]
           plaene: [rollen-genitiv]
           nomen: { data: nomen }

@@ -17,6 +17,7 @@ blocks:
         props:
           runde: 24
           modus: rolle
+          pfosten: verdeckt
           rollen: [subjekt, praedikat, akkusativobjekt, dativobjekt]
           plaene: [rollen-objekte, rollen-dativ]
           nomen: { data: nomen }

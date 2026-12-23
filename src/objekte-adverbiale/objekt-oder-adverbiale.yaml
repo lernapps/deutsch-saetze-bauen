@@ -17,7 +17,7 @@ blocks:
         props:
           runde: 30
           modus: weglassen
-          plaene: [weglassen-akk, weglassen-dat, weglassen-ort]
+          plaene: [weglassen-akk-mitte, weglassen-dat-mitte, weglassen-ort-mitte, weglassen-ort]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -28,10 +28,10 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 3], seed: 1 }
+            - { answer: [2], seed: 1 }
           rejected:
-            - { answer: [0, 2, 3], seed: 1 }
-            - { answer: [3], seed: 1 }
+            - { answer: [0, 2], seed: 1 }
+            - { answer: [], seed: 1 }
   - type: section
     id: erklaerung
     title: Das Verb verlangt Objekte
@@ -75,6 +75,7 @@ blocks:
         props:
           runde: 31
           modus: rolle
+          pfosten: verdeckt
           rollen:
             [
               subjekt,

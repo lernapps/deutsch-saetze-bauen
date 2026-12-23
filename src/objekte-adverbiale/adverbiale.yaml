@@ -16,6 +16,7 @@ blocks:
         props:
           runde: 28
           modus: rolle
+          pfosten: verdeckt
           rollen:
             [subjekt, praedikat, akkusativobjekt, adverbiale-zeit, adverbiale-ort, adverbiale-art, adverbiale-grund]
           plaene: [rollen-adverbiale]
@@ -77,6 +78,7 @@ blocks:
         props:
           runde: 29
           modus: rolle
+          pfosten: verdeckt
           rollen:
             [subjekt, praedikat, akkusativobjekt, adverbiale-zeit, adverbiale-ort, adverbiale-art, adverbiale-grund]
           angabe: art

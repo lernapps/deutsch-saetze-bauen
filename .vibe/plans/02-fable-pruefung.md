@@ -8,7 +8,7 @@ phase: explore
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Increment: fable-pruefung
@@ -35,7 +35,33 @@ Die veröffentlichte App „Sätze bauen“ hält der Fable-Prüfung (Nachtrag 4
 
 ## Notes
 
-<!-- New competencies by chapter (ids of the strand), didactic approach, scope, sources and licences, open questions. -->
+- Versehen beim Abhaken: Aufgabe „Research“ ist als erledigt markiert, „didaktischer Ansatz“ mit dem Grund der Recherche übersprungen. Richtig ist: Recherche entfällt (keine neuen Kompetenzen); den didaktischen Ansatz der Korrekturen schreibe ich unten zu den Funden.
+- Neu in der Vorlage seit der ersten Version (README `explainer`): nichts, was diese Prüfung braucht; `language-task` prüft nur gelistete Antworten und taugt nicht für freie eigene Sätze.
+
+### Funde der Fable-Prüfung (2026-12-23)
+
+Urteil des Prüfers: Frage 1 teilweise, Frage 2 teilweise, Frage 3 nicht erfüllt, Frage 4 nicht erfüllt. 27 Funde an der App (A1–A27), 5 an Vorlage, Konzept und Regeln (V1–V5). Den Stand je Fund trage ich hier ein.
+
+| Fund | Schwere | Was | Stand |
+|---|---|---|---|
+| A1 | hoch | `bauen` lehnt richtige Sätze ab (Subjekte der Teilsätze vertauscht) | offen |
+| A2 | hoch | keine offene Aufgabe am Kapitelende | offen |
+| A3 | hoch | `rolle`: Pfosten vormarkiert, Prädikat am Rahmen ablesbar | offen |
+| A4 | hoch | `weglassen`: weglassbare Karte immer vorn | offen |
+| A5 | hoch | Übereinstimmungsprobe nicht generiert geübt | offen |
+| A6 | mittel | Satzreihe vertauscht: Komma vor aber/denn fehlt | offen |
+| A7 | mittel | zu viele absurde/schiefe Sätze, Kap. 5 ohne Sinnzusammenhang | offen |
+| A8 | mittel | Erweiterungsprobe: zwei gleiche Blöcke, immer dieselben Stellen | offen |
+| A9 | mittel | Relativpronomen dem/denen nie gefragt | offen |
+| A10 | mittel | Relativpronomen: Pfeil zeigt die Lösung nach falschem Prüfen | offen |
+| A11 | mittel | Adverbiale am Wortlaut und an der Stelle ablesbar | offen |
+| A12 | mittel | Umbau zur Aufforderung nur im Einstieg | offen |
+| A13 | mittel | Satzart an der ersten Karte ablesbar | offen |
+| A14 | mittel | Nebensatz-Stellung ohne Ziel geübt, Mitte nie verlangt | offen |
+| A15 | mittel | WortProbe: Zahl der Angebote verrät die Antwort | offen |
+| A16 | mittel | Attribute: immer Subjekt, kein Präpositionalattribut, Relativsatz immer am Ende | offen |
+| A17 | mittel | Pfosten zählen ohne nicht gebeugte Verben | offen |
+| A18–A27 | niedrig | Genitiv-Fragewort einseitig, „Wie oft?“, Mitte-Beispiel, Definition Relativpronomen, Distraktoren, Attributfrage, Gegenbeispiel, „Wortgruppe“, Adverbiale, ihr-Form | offen |
 
 ## Explore
 

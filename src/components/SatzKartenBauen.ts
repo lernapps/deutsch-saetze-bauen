@@ -14,6 +14,9 @@
 //   bezieht, auch vor dem Pfosten des Hauptsatzes („Den Hund, der schläft, malt der Opa.“).
 // Die übrige Reihenfolge prüft check nicht; Sätze, in denen sie den Sinn ändert (Nominativ und Akkusativ gleich),
 // meidet der Generator.
+// Karten mit gleichem Tauschschlüssel (Rolle, Fall, Numerus, Person) dürfen den Teilsatz wechseln: „Ein Bett rollt und
+// das Fahrrad spielt.“ ist so richtig wie die Fassung des Generators (Fund der Fable-Prüfung). Fest bleiben Pfosten,
+// Konjunktion, Relativpronomen und das Nomen, auf das sich der Relativsatz bezieht.
 import { mische } from "./Wortarten.ts";
 import { genDatMehrdeutig, type Props, satzDerAufgabe, t } from "./SatzKartenKern.ts";
 import { type Gefuege, gefuege, nomAkkIrgendwo, verbindungVon } from "./SatzKartenTeilsaetze.ts";
@@ -32,6 +35,8 @@ export interface Aufgabe extends Gefuege {
   relativ: boolean;
   /** Relativsatz: die Karte mit dem Nomen, auf das er sich bezieht. */
   bezugKarte: number;
+  /** Je Karte ihr Tauschschlüssel; Karten mit gleichem Schlüssel dürfen den Teilsatz wechseln, „“ = fest. */
+  tausch: string[];
 }
 export type Antwort = number[];
 
@@ -50,6 +55,16 @@ export function generate(seed: number, d: Props): Aufgabe {
   const relativ = satz.teilsaetze[1]?.bezug !== undefined;
   const bezugKarte = relativ ? (satz.woerter[satz.teilsaetze[1]?.bezug ?? -1]?.karte ?? -1) : -1;
   const auftrag = t(d, relativ ? "sk.auftrag.bauen.relativ" : `sk.auftrag.bauen.${verbindung}`);
+  const finit = new Set(satz.teilsaetze.map((x) => x.finit));
+  const pronomen = relativ ? satz.teilsaetze[1]?.karten[0] : undefined;
+  const tausch = satz.karten.map((k, ki) => {
+    if (!["subjekt", "objekt", "adverbiale"].includes(k.rolle)) return "";
+    if (k.woerter.some((w) => finit.has(w)) || ki === pronomen || ki === bezugKarte) return "";
+    if (k.rolle === "adverbiale") return "adverbiale";
+    const kern = k.woerter.map((i) => satz.woerter[i]).find((w) => w?.wortart === "nomen" || w?.wortart === "pronomen");
+    const m = kern?.merkmale;
+    return `${k.rolle}:${k.fall ?? ""}:${m?.numerus ?? ""}:${m?.person ?? 3}`;
+  });
   return {
     modus: "bauen",
     einheit: "karte",
@@ -62,7 +77,40 @@ export function generate(seed: number, d: Props): Aufgabe {
     loesung,
     relativ,
     bezugKarte,
+    tausch,
   };
+}
+
+/**
+ * Alle erlaubten Zuordnungen der Karten zu den Teilsätzen: die des Generators zuerst, dann jede, in der Karten mit
+ * gleichem Tauschschlüssel den Teilsatz wechseln (je Teilsatz bleiben gleich viele Karten jedes Schlüssels).
+ */
+export function zuordnungen(task: Aufgabe): number[][] {
+  const start = task.karten.map((k) => k.teilsatz);
+  let alle = [start];
+  const schluessel = [...new Set((task.tausch ?? []).filter((x) => x))];
+  for (const s of schluessel) {
+    const ks = task.karten.map((_, i) => i).filter((i) => task.tausch[i] === s);
+    const n0 = ks.filter((k) => start[k] === 0).length;
+    if (n0 === 0 || n0 === ks.length) continue;
+    // alle Teilmengen von ks mit n0 Karten in Teilsatz 0
+    const teil: number[][] = [];
+    for (let m = 0; m < 1 << ks.length; m++) {
+      const in0 = ks.filter((_, j) => m & (1 << j));
+      if (in0.length === n0) teil.push(in0);
+    }
+    const neu: number[][] = [];
+    for (const z of alle)
+      for (const in0 of teil) {
+        const y = [...z];
+        for (const k of ks) y[k] = in0.includes(k) ? 0 : 1;
+        neu.push(y);
+      }
+    alle = neu.slice(0, 256);
+  }
+  // die des Generators bleibt die erste
+  const key = (z: number[]) => z.join();
+  return [start, ...alle.filter((z) => key(z) !== key(start))];
 }
 
 const gueltig = (task: Aufgabe, a: unknown): a is Antwort =>
@@ -73,8 +121,8 @@ const istPfosten = (task: Aufgabe, k: number) =>
 const istKonj = (task: Aufgabe, k: number) => task.karten[k]?.rolle === "konjunktion";
 
 /** Der erste Fehler im Bau, als id einer Meldung, oder undefined, wenn alles stimmt. */
-function fehler(task: Aufgabe, a: Antwort): string | undefined {
-  const ts = (k: number) => task.karten[k]?.teilsatz ?? 0;
+function fehlerBei(task: Aufgabe, a: Antwort, zu: number[]): string | undefined {
+  const ts = (k: number) => zu[k] ?? 0;
   const pos = (k: number | undefined) => a.indexOf(k ?? -1);
   const haupt = a.filter((k) => ts(k) === 0);
   const zweiter = a.filter((k) => ts(k) === 1);
@@ -102,7 +150,7 @@ function fehler(task: Aufgabe, a: Antwort): string | undefined {
   if (!stueck(neben)) return "sk.bauen.getrennt";
   if (task.relativ) {
     if (pos(erstes) !== pos(task.bezugKarte) + 1) return "sk.bauen.relativ-stelle";
-    const pronomen = task.loesung.find((k) => ts(k) === 1);
+    const pronomen = task.loesung.find((k) => task.karten[k]?.teilsatz === 1);
     if (erstes !== pronomen) return "sk.bauen.einleitung-relativ";
   } else if (!istKonj(task, erstes ?? -1)) return "sk.bauen.einleitung";
   if (!istPfosten(task, neben[neben.length - 1] ?? -1)) return "sk.bauen.nebensatz";
@@ -112,6 +160,27 @@ function fehler(task: Aufgabe, a: Antwort): string | undefined {
   // ein Nebensatz mit Konjunktion steht nicht zwischen der ersten Karte und dem Pfosten
   if (!task.relativ && pos(erstes) < pos(haupt[p])) return "sk.bauen.hauptsatz";
   return undefined;
+}
+
+const RANG = [
+  "sk.bauen.getrennt",
+  "sk.bauen.konjunktion",
+  "sk.bauen.relativ-stelle",
+  "sk.bauen.einleitung-relativ",
+  "sk.bauen.einleitung",
+  "sk.bauen.nebensatz",
+  "sk.bauen.hauptsatz-reihe",
+  "sk.bauen.hauptsatz",
+];
+/** Kein Fehler, wenn eine erlaubte Zuordnung passt; sonst der Fehler der Zuordnung, die am weitesten kommt. */
+function fehler(task: Aufgabe, a: Antwort): string | undefined {
+  let best: string | undefined;
+  for (const zu of zuordnungen(task)) {
+    const f = fehlerBei(task, a, zu);
+    if (f === undefined) return undefined;
+    if (best === undefined || RANG.indexOf(f) > RANG.indexOf(best)) best = f;
+  }
+  return best;
 }
 
 export const check = (task: Aufgabe, answer: Antwort | undefined): boolean =>
@@ -140,7 +209,10 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): st
 
 /** Der gelegte Satz als Text, mit Komma an der Grenze zum Nebensatz und vor „aber“ und „denn“. */
 export const satzAus = (task: Aufgabe, answer: Antwort) => {
-  const ts = (k: number | undefined) => task.karten[k ?? -1]?.teilsatz ?? -1;
+  // die Zuordnung der Karten zu den Teilsätzen, die zu diesem Bau passt (sonst die des Generators)
+  const zu =
+    zuordnungen(task).find((z) => fehlerBei(task, answer, z) === undefined) ?? task.karten.map((k) => k.teilsatz);
+  const ts = (k: number | undefined) => zu[k ?? -1] ?? -1;
   // Komma nur am Anfang und am Ende des (ersten zusammenhängenden) Nebensatzes
   const ersterN = answer.findIndex((k) => ts(k) === 1);
   let letzterN = ersterN;
@@ -151,11 +223,12 @@ export const satzAus = (task: Aufgabe, answer: Antwort) => {
       const anfang = i === 0 ? txt.charAt(0).toUpperCase() + txt.slice(1) : txt;
       const naechste = answer[i + 1];
       const grenze = naechste !== undefined && ts(naechste) !== ts(k);
+      // Satzreihe: das Komma gehört vor „aber“ und „denn“, gleich in welcher Reihenfolge die Hauptsätze stehen
       const komma =
-        grenze &&
-        (task.verbindung === "satzgefuege"
-          ? i + 1 === ersterN || i === letzterN
-          : /^(aber|denn)$/.test(task.einheiten[task.karten[naechste]?.einheiten[0] ?? -1]?.text ?? ""));
+        task.verbindung === "satzgefuege"
+          ? grenze && (i + 1 === ersterN || i === letzterN)
+          : naechste !== undefined &&
+            /^(aber|denn)$/.test(task.einheiten[task.karten[naechste]?.einheiten[0] ?? -1]?.text ?? "");
       return anfang + (komma ? "," : "");
     })
     .join(" ");

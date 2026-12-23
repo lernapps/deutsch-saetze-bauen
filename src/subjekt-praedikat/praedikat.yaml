@@ -85,6 +85,7 @@ blocks:
         props:
           runde: 17
           modus: rolle
+          pfosten: verdeckt
           rollen: [praedikat, anderes]
           plaene: [rollen-subjekt-vorn, rollen-subjekt-hinten, rollen-objekt-vorn]
           nomen: { data: nomen }

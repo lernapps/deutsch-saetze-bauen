@@ -46,6 +46,17 @@ const FAELLE: Props[] = [
   { ...basis, modus: "ersetzen", plaene: ["proben"] },
   { ...basis, modus: "ersetzen", ersatz: "fragewort", plaene: ["proben"] },
   { ...basis, modus: "weglassen", plaene: ["weglassen-akk", "weglassen-dat", "weglassen-ort"] },
+  {
+    ...basis,
+    modus: "weglassen",
+    plaene: ["weglassen-akk-mitte", "weglassen-dat-mitte", "weglassen-ort-mitte", "weglassen-ort"],
+  },
+  {
+    ...basis,
+    modus: "ersetzen",
+    ersatz: "verbform",
+    plaene: ["rollen-subjekt-vorn", "rollen-subjekt-hinten", "rollen-objekt-vorn"],
+  },
   { ...basis, modus: "erweitern", plaene: ["erweitern"] },
   { ...basis, modus: "satzart", plaene: ["satzarten"] },
   { ...basis, modus: "satzart", variante: "umbauen", plaene: ["satzarten"] },
@@ -384,4 +395,58 @@ test("attribut relativpronomen: nie eine Lücke, in die „der“ und „den“ 
       );
     }
   }
+});
+
+test("bauen: gleichwertige Karten dürfen den Teilsatz tauschen; Komma vor „aber“/„denn“ in jeder Reihenfolge", () => {
+  const props = FAELLE.find((p) => p.modus === "bauen") as Props;
+  let getauscht = 0;
+  let komma = 0;
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, props) as Bauen;
+    // „Ein Bett rollt und das Fahrrad spielt.“: die Subjekte (gleicher Schlüssel) tauschen die Plätze
+    const subj = task.karten.map((_, i) => i).filter((i) => task.tausch[i]?.startsWith("subjekt"));
+    const [a, b] = subj;
+    if (subj.length === 2 && a !== undefined && b !== undefined && task.tausch[a] === task.tausch[b]) {
+      const neu = task.loesung.map((k) => (k === a ? b : k === b ? a : k));
+      expect(check(task, neu), describe(task, props, "de").task).toBe(true);
+      getauscht++;
+    }
+    // Wie typische Fehler bleiben falsch: Pfosten im Nebensatz an zweiter Stelle
+    expect(check(task, wrong(task) as number[])).toBe(false);
+    if (task.verbindung === "satzreihe") {
+      const zweiter = task.loesung.filter((k) => task.karten[k]?.teilsatz === 1);
+      const haupt = task.loesung.filter((k) => task.karten[k]?.teilsatz === 0);
+      const [konj, ...rest] = zweiter;
+      const satz = show([...rest, konj as number, ...haupt], task, props, "de");
+      if (/ (aber|denn) /.test(satz)) {
+        expect(satz).toMatch(/, (aber|denn) /);
+        komma++;
+      }
+    }
+  }
+  expect(getauscht).toBeGreaterThan(30);
+  expect(komma).toBeGreaterThan(10);
+});
+
+test("ersetzen verbform: der Pfosten ist eine Lücke, eine andere Karte steht im anderen Numerus", () => {
+  const props = FAELLE.find((p) => p.ersatz === "verbform") as Props;
+  let hinten = 0;
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, props) as Ersetzen;
+    expect(task.ziel).toBe(task.karten.findIndex((k) => k.einheiten.includes(task.pfosten)));
+    expect(task.angebote.length).toBe(2);
+    expect(describe(task, props, "de").task).toContain("___");
+    if (task.karten.findIndex((k) => k.rolle === "subjekt") > 0) hinten++;
+  }
+  expect(hinten).toBeGreaterThan(100);
+});
+
+test("weglassen: die Karte, die weg muss, steht nicht immer vorn", () => {
+  const props = FAELLE.find((p) => p.modus === "weglassen" && p.plaene.includes("weglassen-akk-mitte")) as Props;
+  let mitte = 0;
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, props) as Weglassen;
+    if (!task.weg.includes(0)) mitte++;
+  }
+  expect(mitte).toBeGreaterThan(100);
 });

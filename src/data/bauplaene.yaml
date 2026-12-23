@@ -474,6 +474,39 @@
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
     - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+# Weglassprobe mit der freien Angabe in der Mitte (Fund der Fable-Prüfung: nicht immer die erste Karte).
+- id: weglassen-akk-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { ids: [finden, holen, reparieren] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }
+    - { rolle: adverbiale, form: [adverb], adverbart: [ort], vielleicht: 0.5 }
+- id: weglassen-dat-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { ids: [gehoeren] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+- id: weglassen-ort-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { ids: [legen, stellen], lage: wohin }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
 # Kapitel 2, Erweiterungsprobe: ein Satz ohne Angaben, mit zwei Objekten hinter dem Pfosten.
 - id: erweitern
   satzart: aussage
