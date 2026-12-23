@@ -39,6 +39,7 @@ Die veröffentlichte App „Sätze bauen“ hält der Fable-Prüfung (Nachtrag 4
 
 ## Notes
 
+- Vorschau-PR: https://github.com/lernapps/deutsch-saetze-bauen/pull/7 (Checks app und preview grün). Wartet auf den Orchestrator.
 - Didaktischer Ansatz der Korrekturen: Jede Übung verlangt die Probe der Seite. Der Einstieg zeigt das Prinzip (Pfosten markiert, einfacher Bau), die Übung variiert Stelle und Form (Pfosten verdeckt, Karten an wechselnder Stelle, Ziel vorgegeben), das Kapitel endet mit einem eigenen Satz und Checkliste.
 - Lernprüfung der neuen Formen (selbst, im gebauten Stand bei 360 px): Übereinstimmungsprobe als Lücke (Satz, zwei Formen, „Richtig!“ mit Begründung), Pfosten verdeckt mit Hinweis, Relativpronomen ohne Pfeil nach falscher und mit Pfeil nach richtiger Antwort, Satzgefüge mit vorgegebener Stelle, offene Aufgabe mit Antwortfeld und Checkliste. Keine Überbreite, keine Fehler in der Konsole.
 - Fachprüfung der neuen Inhalte (selbst): Musterlösungen der offenen Aufgaben, Verbformen (nur 3. Person Singular und Plural, Subjekt immer mit Begleiter, damit Singular und Plural unterscheidbar sind), Relativpronomen im Dativ (helfen, danken, winken), ihr- und Sie-Form der Aufforderung (Duden). Kein Prüfer-Agent: Der Fable-Prüfer war der letzte vorgesehene Prüfer; ein zweiter Durchlauf ist ungeprüft.
@@ -176,7 +177,7 @@ Urteil des Prüfers: Frage 1 teilweise, Frage 2 teilweise, Frage 3 nicht erfüll
 
 - [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
 - [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
