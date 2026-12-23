@@ -62,9 +62,9 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ein Artikel gehört immer zu seinem Nomen. Zwischen „der“ und „Esel“ liegt nie eine Grenze. Auch ein
-              Wort wie „des Lehrers“ hinter einem Nomen gehört meist noch dazu: „die Lampen des Lehrers“ wandert als
-              Ganzes.
+              Ein Artikel gehört immer zu seinem Nomen. Zwischen „der“ und „Esel“ liegt nie eine Grenze. Auch eine
+              Wortgruppe wie „des Lehrers“ hinter einem Nomen gehört meist noch dazu: „die Lampen des Lehrers“ wandert
+              als Ganzes.
   - type: section
     id: uebung
     title: Übung

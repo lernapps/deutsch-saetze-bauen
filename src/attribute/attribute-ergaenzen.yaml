@@ -107,6 +107,6 @@ blocks:
         explanation: "Der freche Hamster des Lehrers | frisst | die süßen Möhren: drei Satzglieder."
       - type: true-false
         id: attribut-satzglied
-        text: Ein Attribut ist ein eigenes Satzglied, weil es eine eigene Frage hat.
+        text: Ein Attribut ist ein eigenes Satzglied, weil es etwas Eigenes über das Nomen sagt.
         answer: false
         explanation: Ein Attribut ist ein Teil eines Satzglieds. Es wandert immer mit seinem Nomen und steht nie allein vor dem Pfosten.

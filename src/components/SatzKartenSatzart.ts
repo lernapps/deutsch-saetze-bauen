@@ -95,7 +95,7 @@ export function generate(seed: number, d: SatzartProps): Aufgabe {
   const wahlArten = (d.arten ?? SATZARTEN).filter((a): a is Satzart => (SATZARTEN as string[]).includes(a));
   if (variante === "erkennen") {
     const art = z.wahl(wahlArten) as Satzart;
-    const satz = inSatzart(grundsatz(seed, d, [art]), art, seed, lex) as Satz;
+    const satz = inSatzart(grundsatz(seed, d, [art]), art, seed, lex, true) as Satz;
     const g = einheitenAus(satz, "karte");
     const pfostenStelle = g.karten.findIndex((k) => k.einheiten.includes(g.pfosten)) + 1;
     return {

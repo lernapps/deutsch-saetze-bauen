@@ -71,7 +71,9 @@ blocks:
           - type: text
             text: |
               „mit der Feder“ kann ein Attribut oder ein eigenes Satzglied sein. Die Umstellprobe entscheidet: In „Der
-              Hut mit der Feder liegt dort.“ steht es mit „der Hut“ vor dem Pfosten. Es wandert mit: ein Attribut.
+              Hut mit der Feder liegt dort.“ steht es mit „der Hut“ vor dem Pfosten. Es wandert mit: ein Attribut. In
+              „Die Katze spielt mit der Feder.“ wandert es allein: „Mit der Feder spielt die Katze.“ Hier ist es ein
+              eigenes Satzglied.
   - type: section
     id: uebung
     title: Übung

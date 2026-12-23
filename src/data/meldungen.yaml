@@ -479,7 +479,7 @@
   text: " oder "
 - id: sk.rolle.hinweis.angabe
   text: >-
-    „{karte}“: Frag „Wann?“, „Wo?“, „Wie?“ oder „Warum?“. Und lass die Karte weg: Fehlt dem Satz dann etwas?
+    „{karte}“: Frag „Wann?“ (auch „Wie oft?“), „Wo?“, „Wie?“ oder „Warum?“. Und lass die Karte weg: Fehlt dem Satz dann etwas?
 - id: sk.rolle.hinweis.kein-verb
   text: >-
     „{karte}“: Mach die Konjugationsprobe. Verändert sich die Karte, wenn du „ich“, „du“ oder „wir“ davorsetzt? Wenn

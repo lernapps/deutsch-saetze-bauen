@@ -117,7 +117,11 @@ export function teileVon(satz: Satz): Teil[] {
  * Derselbe Satz in einer anderen Satzart, oder undefined, wenn das nicht geht (kein Aussagesatz mit einem Teilsatz,
  * keine Befehlsform, keine Karte, nach der man fragen kann). Derselbe Seed liefert dieselbe Wahl.
  */
-export function inSatzart(satz: Satz, art: Satzart, seed: number, lex: Lexikon): Satz | undefined {
+/**
+ * `ihr`: Eine Aufforderung darf auch an mehrere gehen (Befehlsform wie die ihr-Form: „Holt den Ball!“), in etwa einem
+ * Drittel der Fälle; sonst immer an „du“.
+ */
+export function inSatzart(satz: Satz, art: Satzart, seed: number, lex: Lexikon, ihr = false): Satz | undefined {
   const t0 = satz.teilsaetze[0];
   if (!t0 || satz.teilsaetze.length !== 1) return undefined;
   if (art === "aussage") return { ...satz, extra: { ...satz.extra, satzart: "aussage" } };
@@ -132,15 +136,18 @@ export function inSatzart(satz: Satz, art: Satzart, seed: number, lex: Lexikon):
   }
   if (art === "aufforderung") {
     const verb = satz.woerter[t0.finit];
-    const imp = imperativVon(lex, verb?.lex);
+    let imp = imperativVon(lex, verb?.lex);
     if (!imp || !verb) return undefined;
+    const v = lex.verben.find((x) => x.id === verb.lex);
+    const anIhr = ihr && v !== undefined && zufall(seed * 7907 + 1).zahl() < 0.35;
+    if (anIhr && v) imp = praesens(v, 2, "pl").split("|")[0] ?? imp;
     const befehl: Teil = {
       ...pfosten,
       woerter: [
         {
           ...(pfosten.woerter[0] as Omit<Wort, "i" | "karte">),
           text: imp,
-          merkmale: { ...verb.merkmale, person: 2, numerus: "sg", modus: "imperativ" },
+          merkmale: { ...verb.merkmale, person: 2, numerus: anIhr ? "pl" : "sg", modus: "imperativ" },
         },
       ],
     };
