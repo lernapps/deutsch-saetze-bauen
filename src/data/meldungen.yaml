@@ -510,6 +510,10 @@
   text: >-
     Mach die Konjugationsprobe mit „{woerter}“: Lässt sich das Wort mit „ich“, „du“, „wir“ verändern, und passt es zum
     Subjekt seines Teilsatzes?
+- id: sk.pfosten.rest
+  text: >-
+    „{woerter}“ gehört zum Prädikat, bleibt aber gleich, wenn du die Person änderst. Mach die Konjugationsprobe: Nur
+    das gebeugte Verb ist ein Pfosten.
 - id: sk.pfosten.fehlt
   text: >-
     Es fehlt noch ein Pfosten. Hat der Satz zwei Teile? Schau auch ans Ende eines Teils, hinter Wörter wie „weil“ oder

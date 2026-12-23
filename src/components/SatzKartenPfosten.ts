@@ -4,7 +4,12 @@
 // Aufgabe: ein Satz aus einem oder zwei Teilsätzen als Wortreihe; die Pfosten sind nicht hervorgehoben. Das Kind tippt
 // jedes gebeugte Verb an. Antwort: die Indizes der gewählten Wörter. check: genau die gebeugten Verben aller Teilsätze.
 // Zwei Pfosten heißen zwei Teilsätze; steht ein Pfosten am Ende, ist es ein Nebensatz.
+// Prop `mehrteilig` (trennbar, perfekt, beide): Ein Satz aus einem Teilsatz bekommt einen Rest des Prädikats
+// („hat … gespielt“, „holt … ab“); das nicht gebeugte Verb ist kein Pfosten (Fund der Fable-Prüfung).
+import type { Satz } from "./Satzbaukasten.ts";
 import { genDatMehrdeutig, type Props, satzDerAufgabe, t } from "./SatzKartenKern.ts";
+import { mehrteiligVon } from "./SatzKartenRolle.ts";
+import { lexikon } from "./Wortarten.ts";
 import { type Gefuege, gefuege, nomAkkIrgendwo } from "./SatzKartenTeilsaetze.ts";
 
 export interface Aufgabe extends Gefuege {
@@ -12,13 +17,23 @@ export interface Aufgabe extends Gefuege {
   einheit: "wort";
   auftrag: string;
   absurd: boolean;
+  /** Die Wörter des Prädikats, die keine Pfosten sind (Rest am Satzende). */
+  rest: number[];
 }
 export type Antwort = number[];
 
-export function generate(seed: number, d: Props): Aufgabe {
-  const satz = satzDerAufgabe(seed, d, (s) => !nomAkkIrgendwo(s) && !genDatMehrdeutig(s));
+export function generate(seed: number, d: Props & { mehrteilig?: string | undefined }): Aufgabe {
+  const art = d.mehrteilig ?? "";
+  const lex = lexikon(d);
+  const mehr = (s: Satz) => (art && s.teilsaetze.length === 1 ? mehrteiligVon(s, art, seed, lex) : s);
+  let satz = satzDerAufgabe(seed, d, (s) => !nomAkkIrgendwo(s) && !genDatMehrdeutig(s) && mehr(s) !== undefined);
+  satz = mehr(satz) ?? satz;
   const g = gefuege(satz, "wort");
-  return { modus: "pfosten", einheit: "wort", ...g, auftrag: t(d, "sk.auftrag.pfosten"), absurd: satz.absurd };
+  const rest = g.einheiten
+    .map((e, i) => ({ e, i }))
+    .filter(({ e, i }) => !g.pfostenAlle.includes(i) && g.karten[e.karte]?.rolle === "praedikat")
+    .map(({ i }) => i);
+  return { modus: "pfosten", einheit: "wort", ...g, auftrag: t(d, "sk.auftrag.pfosten"), absurd: satz.absurd, rest };
 }
 
 const gueltig = (task: Aufgabe, a: unknown): a is Antwort =>
@@ -30,15 +45,24 @@ export function check(task: Aufgabe, answer: Antwort | undefined): boolean {
   return a.size === task.pfostenAlle.length && task.pfostenAlle.every((p) => a.has(p));
 }
 export const solution = (task: Aufgabe): Antwort => [...task.pfostenAlle];
-/** Typischer Fehler: nur den ersten Pfosten gefunden. */
+/** Typischer Fehler: den Rest des Prädikats mitgetippt, sonst nur den ersten Pfosten gefunden. */
 export const wrong = (task: Aufgabe): Antwort =>
-  task.pfostenAlle.length > 1 ? task.pfostenAlle.slice(0, 1) : [task.pfostenAlle[0] === 0 ? 1 : 0];
+  (task.rest ?? []).length > 0
+    ? [...task.pfostenAlle, ...task.rest]
+    : task.pfostenAlle.length > 1
+      ? task.pfostenAlle.slice(0, 1)
+      : [task.pfostenAlle[0] === 0 ? 1 : 0];
 
 export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): string | undefined {
   if (!gueltig(task, answer) || check(task, answer)) return undefined;
   const falsch = answer
     .filter((x) => !task.pfostenAlle.includes(x))
     .map((x) => task.einheiten[x]?.text.replace(",", "") ?? "");
+  const rest = answer.filter((x) => (task.rest ?? []).includes(x));
+  if (rest.length > 0 && rest.length === falsch.length)
+    return t(d, "sk.pfosten.rest", {
+      woerter: rest.map((x) => task.einheiten[x]?.text.replace(",", "") ?? "").join("“, „"),
+    });
   if (falsch.length > 0) return t(d, "sk.pfosten.kein-verb", { woerter: falsch.join("“, „") });
   return t(d, "sk.pfosten.fehlt", { n: String(task.pfostenAlle.length - answer.length) });
 }

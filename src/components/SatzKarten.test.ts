@@ -19,6 +19,7 @@ import type { Aufgabe as Attribut } from "./SatzKartenAttribut.ts";
 import type { Aufgabe as Bauen } from "./SatzKartenBauen.ts";
 import type { Aufgabe as Ersetzen } from "./SatzKartenErsetzen.ts";
 import type { Aufgabe as Erweitern } from "./SatzKartenErweitern.ts";
+import type { Aufgabe as Pfosten } from "./SatzKartenPfosten.ts";
 import type { Aufgabe as Rolle } from "./SatzKartenRolle.ts";
 import type { Aufgabe as Satzart } from "./SatzKartenSatzart.ts";
 import type { Aufgabe as Schneiden } from "./SatzKartenSchneiden.ts";
@@ -98,6 +99,7 @@ const FAELLE: Props[] = [
   },
   { ...basis, modus: "ersetzen", ersatz: "fragewort", plaene: ["rollen-genitiv"] },
   { ...basis, modus: "pfosten", plaene: ["satzreihe", "satzgefuege", "rollen-objekte"] },
+  { ...basis, modus: "pfosten", mehrteilig: "beide", plaene: ["satzgefuege", "rollen-objekte", "rollen-dativ"] },
   { ...basis, modus: "satzart", variante: "verbindung", plaene: ["satzreihe", "satzgefuege", "rollen-objekte"] },
   { ...basis, modus: "bauen", plaene: ["satzreihe", "satzgefuege"] },
   { ...basis, modus: "bauen", stelle: "wechselnd", plaene: ["satzgefuege"] },
@@ -494,4 +496,17 @@ test("erweitern mit mehrteiligem Prädikat: hinter dem Rest hat keine Karte Plat
     expect(check(task, [task.restKarte])).toBe(true);
     fertig(reason(task, [task.karten.length], props, "de"));
   }
+});
+
+test("pfosten mit mehrteiligem Prädikat: der Rest ist kein Pfosten", () => {
+  const props = FAELLE.find((p) => p.modus === "pfosten" && p.mehrteilig) as Props;
+  let mitRest = 0;
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, props) as Pfosten;
+    if (task.rest.length === 0) continue;
+    mitRest++;
+    expect(check(task, [...task.pfostenAlle, ...task.rest])).toBe(false);
+    fertig(reason(task, [...task.pfostenAlle, ...task.rest], props, "de"));
+  }
+  expect(mitRest).toBeGreaterThan(60);
 });
