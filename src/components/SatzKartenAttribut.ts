@@ -140,16 +140,24 @@ export function generate(seed: number, d: AttributProps): Aufgabe {
   }
   // ergaenzen: Nominalgruppe (Subjekt oder Objekt) mit Begleiter und ohne Attribut
   const z = wahlFuer(seed);
-  const passend = (s: Satz) =>
-    s.karten.findIndex(
-      (k) =>
-        k.teilsatz === 0 &&
-        k.form === "nominalgruppe" &&
-        (k.rolle === "subjekt" || k.rolle === "objekt") &&
-        k.woerter.length === 2 &&
-        s.woerter[k.woerter[0] ?? -1]?.wortart === "artikel" &&
-        s.woerter[k.woerter[1] ?? -1]?.merkmale.numerus === "sg",
-    );
+  // alle passenden Karten; gewählt wird per Zufall, nicht immer das Subjekt (Fund der Fable-Prüfung)
+  const alleKarten = (s: Satz) =>
+    s.karten
+      .map((k, i) => ({ k, i }))
+      .filter(
+        ({ k }) =>
+          k.teilsatz === 0 &&
+          k.form === "nominalgruppe" &&
+          (k.rolle === "subjekt" || k.rolle === "objekt") &&
+          k.woerter.length === 2 &&
+          s.woerter[k.woerter[0] ?? -1]?.wortart === "artikel" &&
+          s.woerter[k.woerter[1] ?? -1]?.merkmale.numerus === "sg",
+      )
+      .map(({ i }) => i);
+  const passend = (s: Satz) => {
+    const alle = alleKarten(s);
+    return alle.length === 0 ? -1 : (alle[wahlFuer(seed + 17).ganz(alle.length)] ?? -1);
+  };
   const satz = satzDerAufgabe(seed, d, (s) => s.teilsaetze.length === 1 && ok(s) && passend(s) >= 0);
   const g = gefuege(satz, "wort");
   const k = satz.karten[passend(satz)];
@@ -167,6 +175,15 @@ export function generate(seed: number, d: AttributProps): Aufgabe {
     const beugung = artikel?.merkmale.artikelart === "unbestimmt" ? "gemischt" : "schwach";
     neu = a ? (adjektivForm(a, beugung, kasus, genus, "sg").split("|")[0] ?? "kleine") : "kleine";
     richtig = 1;
+  } else if (art < 0.7) {
+    // Präpositionalattribut mit „mit“: „der Hut mit der Feder“
+    const benutzt = new Set(satz.woerter.map((w) => w.lex));
+    const kandidat = lex.nomen.filter((n) => n.gruppe === "ding" && !benutzt.has(n.id));
+    const n = z.wahl(kandidat);
+    neu = n
+      ? `mit ${artikelForm("bestimmt", "dat", n.genus as "m" | "f" | "n", "sg")} ${nomenForm(n, "dat", "sg").split("|")[0] ?? ""}`
+      : "mit der Feder";
+    richtig = 2;
   } else {
     const benutzt = new Set(satz.woerter.map((w) => w.lex));
     const kandidat = lex.nomen.filter((n) => n.gruppe === "person" && !benutzt.has(n.id) && n.genus !== "f");
