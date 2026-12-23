@@ -714,6 +714,38 @@
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
     - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel], vielleicht: 0.5 }
+# Rollen an anderer Stelle (Fable-Prüfung: nicht immer „Subjekt | Prädikat | Objekt“ oder „Adverbiale | Prädikat …“).
+- id: rollen-objekte-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+- id: rollen-dativ-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+- id: rollen-adverbiale-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit, ort] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel], vielleicht: 0.5 }
 # Kapitel 5 (Haupt- und Nebensatz, Satzreihe und Satzgefüge): zwei kurze Teilsätze.
 - id: teil-kurz
   satzart: aussage
