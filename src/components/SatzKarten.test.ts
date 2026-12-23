@@ -99,17 +99,26 @@ const FAELLE: Props[] = [
   { ...basis, modus: "pfosten", plaene: ["satzreihe", "satzgefuege", "rollen-objekte"] },
   { ...basis, modus: "satzart", variante: "verbindung", plaene: ["satzreihe", "satzgefuege", "rollen-objekte"] },
   { ...basis, modus: "bauen", plaene: ["satzreihe", "satzgefuege"] },
+  { ...basis, modus: "bauen", stelle: "wechselnd", plaene: ["satzgefuege"] },
   { ...basis, modus: "umstellen", nebensatz: "karte", plaene: ["satzgefuege"] },
   { ...basis, modus: "attribut", praep: "ja", plaene: ["attribute"] },
-  { ...basis, modus: "attribut", plaene: ["relativsatz-akk", "relativsatz-dat", "relativsatz-objekt"] },
+  {
+    ...basis,
+    modus: "attribut",
+    plaene: ["relativsatz-akk", "relativsatz-dat", "relativsatz-objekt", "relativsatz-dativ"],
+  },
   { ...basis, modus: "attribut", variante: "ergaenzen", plaene: ["attribute-ohne"] },
   {
     ...basis,
     modus: "attribut",
     variante: "relativpronomen",
-    plaene: ["relativsatz-akk", "relativsatz-dat", "relativsatz-objekt"],
+    plaene: ["relativsatz-akk", "relativsatz-dat", "relativsatz-objekt", "relativsatz-dativ"],
   },
-  { ...basis, modus: "bauen", plaene: ["relativsatz-akk", "relativsatz-dat", "relativsatz-objekt"] },
+  {
+    ...basis,
+    modus: "bauen",
+    plaene: ["relativsatz-akk", "relativsatz-dat", "relativsatz-objekt", "relativsatz-dativ"],
+  },
 ];
 
 test.each(
@@ -388,8 +397,10 @@ test("attribut relativpronomen: nie eine Lücke, in die „der“ und „den“ 
     const task = generate(seed, props) as Attribut;
     const satz = describe(task, props, "de").task;
     // im Relativsatz keine Nominalgruppe mit „eine“/„die“/„das“/„ein“, wenn die Lücke „der“ oder „den“ sein kann
-    if (["der", "den"].includes(task.angebote[task.richtig] ?? "") && /, ___ /.test(satz)) {
-      const rel = satz.split(", ___ ")[1] ?? "";
+    const rel = satz.split(", ___ ")[1] ?? "";
+    // Dativ im Relativsatz (helfen, danken, winken): „der“ ist dann Femininum, „den“ passt nie
+    const dativ = /\b(hilft|dankt|winkt|helfen|danken|winken)\b/.test(rel);
+    if (["der", "den"].includes(task.angebote[task.richtig] ?? "") && /, ___ /.test(satz) && !dativ) {
       expect(/\b(eine|die|das|unsere|eure|meine|deine|ihre)\s+[A-ZÄÖÜ]/.test(rel.split(/[.?!]/)[0] ?? ""), satz).toBe(
         false,
       );
@@ -449,4 +460,26 @@ test("weglassen: die Karte, die weg muss, steht nicht immer vorn", () => {
     if (!task.weg.includes(0)) mitte++;
   }
   expect(mitte).toBeGreaterThan(100);
+});
+
+test("bauen mit stelle: der Nebensatz muss vorn oder in der Mitte stehen, hinten ist falsch", () => {
+  const props = FAELLE.find((p) => p.stelle === "wechselnd") as Props;
+  const n = { vorn: 0, mitte: 0 };
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, props) as Bauen;
+    if (!task.stelle) continue;
+    n[task.stelle]++;
+    expect(check(task, solution(task) as number[])).toBe(true);
+    const haupt = task.loesung.filter((k) => task.karten[k]?.teilsatz === 0);
+    const neben = task.loesung.filter((k) => task.karten[k]?.teilsatz === 1);
+    // gleiche Karten, Nebensatz hinten: richtig gebaut, aber nicht an der verlangten Stelle
+    const p = haupt.findIndex((k) => task.karten[k]?.einheiten.some((e) => task.pfostenAlle.includes(e)));
+    const hauptGerade =
+      task.stelle === "vorn" ? [haupt[p + 1] as number, haupt[p] as number, ...haupt.slice(p + 2)] : haupt;
+    const hinten = [...(task.stelle === "vorn" ? hauptGerade : haupt), ...neben];
+    expect(check(task, hinten), describe(task, props, "de").task).toBe(false);
+    fertig(reason(task, hinten, props, "de"));
+  }
+  expect(n.vorn).toBeGreaterThan(50);
+  expect(n.mitte).toBeGreaterThan(50);
 });

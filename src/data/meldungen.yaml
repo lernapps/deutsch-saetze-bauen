@@ -516,6 +516,16 @@
   text: Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen.
 - id: sk.auftrag.bauen.satzgefuege
   text: Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz.
+- id: sk.auftrag.bauen.satzgefuege-vorn
+  text: Bau aus den Karten ein Satzgefüge. Der Nebensatz soll vorn stehen.
+- id: sk.auftrag.bauen.satzgefuege-mitte
+  text: Bau aus den Karten ein Satzgefüge. Der Nebensatz soll mitten im Hauptsatz stehen, direkt hinter seinem Pfosten.
+- id: sk.bauen.stelle-vorn
+  text: Der Satz ist richtig gebaut, aber der Nebensatz steht nicht vorn. Stell ihn als Ganzes an den Anfang.
+- id: sk.bauen.stelle-mitte
+  text: >-
+    Der Satz ist richtig gebaut, aber der Nebensatz steht nicht in der Mitte. Er gehört direkt hinter den Pfosten des
+    Hauptsatzes, vor die übrigen Karten.
 - id: sk.auftrag.bauen.relativ
   text: Bau aus den Karten einen Satz mit einem Relativsatz.
 - id: sk.hilfe.bauen

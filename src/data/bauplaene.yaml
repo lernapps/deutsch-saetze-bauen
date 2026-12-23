@@ -254,6 +254,16 @@
     - { rolle: objekt, form: [pronomen], pronomen: relativ, fall: akk }
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt, possessiv] }
     - { rolle: praedikat, form: [verb] }
+# Relativpronomen im Dativ (dem, der, denen): Fund der Fable-Prüfung, die Seite erklärt „dem“ und „denen“.
+- id: relativ-dat-teil
+  satzart: aussage
+  verbstellung: end
+  zeitform: praesens
+  verb: { ids: [helfen, danken, winken] }
+  glieder:
+    - { rolle: objekt, form: [pronomen], pronomen: relativ, fall: dat }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt, possessiv], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
 - id: relativ
   satzart: aussage
   verbstellung: zweit
@@ -726,6 +736,16 @@
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt], gruppe: [person, tier] }
+- id: relativsatz-dativ
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  relativ: { an: objekt, teil: relativ-dat-teil }
+  verb: { ids: [suchen, malen, fuettern, finden, sehen, streicheln, rufen] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt], gruppe: [person, tier] }
 - id: relativsatz-objekt
   satzart: aussage
   verbstellung: zweit

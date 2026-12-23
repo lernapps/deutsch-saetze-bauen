@@ -17,6 +17,7 @@
 // Karten mit gleichem Tauschschlüssel (Rolle, Fall, Numerus, Person) dürfen den Teilsatz wechseln: „Ein Bett rollt und
 // das Fahrrad spielt.“ ist so richtig wie die Fassung des Generators (Fund der Fable-Prüfung). Fest bleiben Pfosten,
 // Konjunktion, Relativpronomen und das Nomen, auf das sich der Relativsatz bezieht.
+import type { Satz } from "./Satzbaukasten.ts";
 import { mische } from "./Wortarten.ts";
 import { genDatMehrdeutig, type Props, satzDerAufgabe, t } from "./SatzKartenKern.ts";
 import { type Gefuege, gefuege, nomAkkIrgendwo, verbindungVon } from "./SatzKartenTeilsaetze.ts";
@@ -35,13 +36,34 @@ export interface Aufgabe extends Gefuege {
   relativ: boolean;
   /** Relativsatz: die Karte mit dem Nomen, auf das er sich bezieht. */
   bezugKarte: number;
+  /** Satzgefüge: wo der Nebensatz stehen soll (vorn, mitte), sonst frei. */
+  stelle?: "vorn" | "mitte" | undefined;
   /** Je Karte ihr Tauschschlüssel; Karten mit gleichem Schlüssel dürfen den Teilsatz wechseln, „“ = fest. */
   tausch: string[];
 }
 export type Antwort = number[];
 
-export function generate(seed: number, d: Props): Aufgabe {
-  const satz = satzDerAufgabe(seed, d, (s) => s.teilsaetze.length === 2 && !nomAkkIrgendwo(s) && !genDatMehrdeutig(s));
+export function generate(seed: number, d: Props & { stelle?: string | undefined }): Aufgabe {
+  const stelle =
+    d.stelle === "vorn" || d.stelle === "mitte"
+      ? d.stelle
+      : d.stelle === "wechselnd"
+        ? seed % 2 === 0
+          ? "mitte"
+          : "vorn"
+        : undefined;
+  // „mitte“: hinter dem Pfosten des Hauptsatzes steht ein Objekt, vor das der Nebensatz rücken kann
+  const mitteGeht = (s: Satz) => {
+    const t0 = s.teilsaetze[0]?.karten ?? [];
+    const p = t0.findIndex((ki) => s.karten[ki]?.woerter.includes(s.teilsaetze[0]?.finit ?? -1));
+    return t0.slice(p + 1).some((ki) => s.karten[ki]?.rolle === "objekt");
+  };
+  const satz = satzDerAufgabe(
+    seed,
+    d,
+    (s) =>
+      s.teilsaetze.length === 2 && !nomAkkIrgendwo(s) && !genDatMehrdeutig(s) && (stelle !== "mitte" || mitteGeht(s)),
+  );
   const g = gefuege(satz, "karte");
   // ohne Komma in den Karten: Das Kind baut den Satz, die Zeichen sind nicht gefragt
   const einheiten = g.einheiten.map((e) => ({
@@ -49,12 +71,29 @@ export function generate(seed: number, d: Props): Aufgabe {
     text: e.text.replace(/,$/, ""),
     gross: e.gross.replace(/,$/, ""),
   }));
-  const loesung = g.karten.map((_, i) => i);
+  let loesung = g.karten.map((_, i) => i);
+  if (stelle && verbindungVon(satz) === "satzgefuege" && satz.teilsaetze[1]?.bezug === undefined) {
+    const haupt = loesung.filter((k) => g.karten[k]?.teilsatz === 0);
+    const neben = loesung.filter((k) => g.karten[k]?.teilsatz === 1);
+    const p = haupt.findIndex((k) => g.karten[k]?.einheiten.some((e) => g.pfostenAlle.includes(e)));
+    loesung =
+      stelle === "vorn"
+        ? [...neben, ...haupt.slice(p, p + 1), ...haupt.slice(0, p), ...haupt.slice(p + 1)]
+        : [...haupt.slice(0, p + 1), ...neben, ...haupt.slice(p + 1)];
+  }
   const vorrat = mische(loesung, seed);
   const verbindung = verbindungVon(satz) === "satzgefuege" ? "satzgefuege" : "satzreihe";
   const relativ = satz.teilsaetze[1]?.bezug !== undefined;
   const bezugKarte = relativ ? (satz.woerter[satz.teilsaetze[1]?.bezug ?? -1]?.karte ?? -1) : -1;
-  const auftrag = t(d, relativ ? "sk.auftrag.bauen.relativ" : `sk.auftrag.bauen.${verbindung}`);
+  const mitStelle = stelle && verbindung === "satzgefuege" && !(satz.teilsaetze[1]?.bezug !== undefined);
+  const auftrag = t(
+    d,
+    relativ
+      ? "sk.auftrag.bauen.relativ"
+      : mitStelle
+        ? `sk.auftrag.bauen.satzgefuege-${stelle}`
+        : `sk.auftrag.bauen.${verbindung}`,
+  );
   const finit = new Set(satz.teilsaetze.map((x) => x.finit));
   const pronomen = relativ ? satz.teilsaetze[1]?.karten[0] : undefined;
   const tausch = satz.karten.map((k, ki) => {
@@ -78,6 +117,7 @@ export function generate(seed: number, d: Props): Aufgabe {
     relativ,
     bezugKarte,
     tausch,
+    ...(mitStelle ? { stelle } : {}),
   };
 }
 
@@ -171,12 +211,21 @@ const RANG = [
   "sk.bauen.nebensatz",
   "sk.bauen.hauptsatz-reihe",
   "sk.bauen.hauptsatz",
+  "sk.bauen.stelle-vorn",
+  "sk.bauen.stelle-mitte",
 ];
 /** Kein Fehler, wenn eine erlaubte Zuordnung passt; sonst der Fehler der Zuordnung, die am weitesten kommt. */
 function fehler(task: Aufgabe, a: Antwort): string | undefined {
   let best: string | undefined;
   for (const zu of zuordnungen(task)) {
-    const f = fehlerBei(task, a, zu);
+    let f = fehlerBei(task, a, zu);
+    if (f === undefined && task.stelle) {
+      const neben = a.filter((k) => zu[k] === 1);
+      const erster = a.indexOf(neben[0] ?? -1);
+      const letzter = a.indexOf(neben[neben.length - 1] ?? -1);
+      const ort = erster === 0 ? "vorn" : letzter === a.length - 1 ? "hinten" : "mitte";
+      if (ort !== task.stelle) f = `sk.bauen.stelle-${task.stelle}`;
+    }
     if (f === undefined) return undefined;
     if (best === undefined || RANG.indexOf(f) > RANG.indexOf(best)) best = f;
   }

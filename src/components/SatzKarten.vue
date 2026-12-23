@@ -5,7 +5,7 @@
 // antippen, dann die Stelle antippen; Knöpfe „nach vorn“ und „nach hinten“; Tab und Pfeiltasten. Die Logik ist in
 // SatzKarten.ts; „Prüfen“, Rückmeldung und „Lösung zeigen“ zeichnet die Runtime.
 import { computed, nextTick, ref, watch } from "vue";
-import { generate, type Answer } from "./SatzKarten.ts";
+import { check, generate, type Answer } from "./SatzKarten.ts";
 import { satzText } from "./SatzKartenKern.ts";
 import { mitAngebot } from "./SatzKartenErsetzen.ts";
 import { mitNeu } from "./SatzKartenErweitern.ts";
@@ -36,6 +36,8 @@ const props = defineProps<{
   praep?: string;
   /** Eine eigene Folge von Sätzen für diesen Block (verschiebt den Seed). */
   runde?: number;
+  /** bauen (Satzgefüge): vorn, mitte oder wechselnd: wo der Nebensatz stehen soll. @verbatim */
+  stelle?: string;
   /** rolle, satzart: „verdeckt“ zeigt den Pfosten erst nach „Prüfen“ (das Kind findet ihn selbst). @verbatim */
   pfosten?: string;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
@@ -122,6 +124,12 @@ const props = defineProps<{
   checked: boolean;
 }>();
 const emit = defineEmits<{ answer: [Answer | undefined] }>();
+/** Die zuletzt gemeldete Antwort (für den Pfeil, der erst nach einer richtigen Antwort erscheint). */
+const letzte = ref<Answer | undefined>(undefined);
+function gib(a: Answer | undefined): void {
+  letzte.value = a;
+  emit("answer", a);
+}
 
 const task = computed(() => generate(props.seed, props));
 const t = (key: string, werte: Record<string, string> = {}) =>
@@ -162,7 +170,7 @@ watch(
   () => props.seed,
   () => {
     zuruecksetzen();
-    emit("answer", undefined);
+    gib(undefined);
   },
 );
 
@@ -194,7 +202,7 @@ function lege(vorPos: number): void {
   const p = Math.max(0, Math.min(rest.length, vorPos));
   reihe.value = [...rest.slice(0, p), ...gewaehlt, ...rest.slice(p)];
   ansage.value = t("sk.ansage", { satz: satzText(task.value, reihe.value) });
-  emit("answer", [...reihe.value]);
+  gib([...reihe.value]);
   const erster = gewaehlt[0];
   void nextTick(() => wurzel.value?.querySelector<HTMLElement>(`[data-einheit="${erster}"]`)?.focus());
 }
@@ -228,14 +236,14 @@ function schalte(i: number): void {
   grenzen.value = grenzen.value.includes(i)
     ? grenzen.value.filter((x) => x !== i)
     : [...grenzen.value, i].sort((a, b) => a - b);
-  emit("answer", [...grenzen.value]);
+  gib([...grenzen.value]);
 }
 function waehleAngebot(i: number): void {
   wahl.value = i;
   const tk = task.value;
   if (tk.modus === "ersetzen") ansage.value = t("sk.ansage", { satz: mitAngebot(tk, tk.angebote[i]) });
   if (tk.modus === "erweitern") ansage.value = t("sk.ansage", { satz: mitNeu(tk, i) });
-  emit("answer", [i]);
+  gib([i]);
 }
 function gibRolle(r: number): void {
   const tk = task.value;
@@ -247,7 +255,7 @@ function gibRolle(r: number): void {
     karte: karteText(karteGewaehlt.value),
     rolle: t(`sk.rolle.${tk.rollen[r] ?? ""}`),
   });
-  emit("answer", [...neu]);
+  gib([...neu]);
   // weiter zur nächsten Karte ohne Rolle
   const naechste = neu.findIndex((x, i) => x < 0 && i > karteGewaehlt.value);
   const erste = neu.findIndex((x) => x < 0);
@@ -272,7 +280,7 @@ function schalteWeg(k: number): void {
   weg.value = weg.value.includes(k) ? weg.value.filter((x) => x !== k) : [...weg.value, k].sort((a, b) => a - b);
   const tk = task.value;
   if (tk.modus === "weglassen") ansage.value = t("sk.ansage", { satz: ohne(tk, weg.value) });
-  emit("answer", [...weg.value]);
+  gib([...weg.value]);
 }
 /** Text einer Karte; am Satzanfang groß, außer etwas Neues steht davor (`klein`). */
 const karteText = (k: number, klein = false) => {
@@ -292,7 +300,7 @@ function lege2(k: number): void {
   const tk = task.value;
   if (tk.modus === "bauen") {
     ansage.value = t("sk.ansage", { satz: gelegt.value.map((x) => karteText(x, true)).join(" ") });
-    emit("answer", gelegt.value.length === tk.karten.length ? [...gelegt.value] : undefined);
+    gib(gelegt.value.length === tk.karten.length ? [...gelegt.value] : undefined);
   }
 }
 function schiebeGelegt(pos: number, r: -1 | 1): void {
@@ -303,7 +311,7 @@ function schiebeGelegt(pos: number, r: -1 | 1): void {
   gelegt.value = neu;
   const tk = task.value;
   ansage.value = t("sk.ansage", { satz: neu.map((x) => karteText(x, true)).join(" ") });
-  if (tk.modus === "bauen" && neu.length === tk.karten.length) emit("answer", [...neu]);
+  if (tk.modus === "bauen" && neu.length === tk.karten.length) gib([...neu]);
 }
 
 const grenzeName = (i: number) =>
@@ -652,7 +660,7 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
           {{ mitUnterkarte(task, wahl) }}
         </p>
       </template>
-      <p v-if="checked && task.pfeil" class="sk-pfeil">
+      <p v-if="checked && task.pfeil && check(task, letzte)" class="sk-pfeil">
         {{ t("sk.pfeil", { von: task.pfeil.von, zu: task.pfeil.zu }) }}
       </p>
     </template>

@@ -81,7 +81,7 @@ blocks:
           runde: 6
           modus: satzart
           variante: umbauen
-          arten: [entscheidungsfrage, ergaenzungsfrage]
+          arten: [entscheidungsfrage, ergaenzungsfrage, aufforderung]
           plaene: [satzarten]
           nomen: { data: nomen }
           verben: { data: verben }

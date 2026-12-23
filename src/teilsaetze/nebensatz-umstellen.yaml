@@ -3,12 +3,7 @@ title: Den Nebensatz umstellen
 description: "Den Nebensatz vor, hinter und in den Hauptsatz stellen."
 competencies: [satzreihe-und-satzgefuege]
 scope: >-
-  Die Seite zeigt, dass der ganze Nebensatz wie eine Karte wandert: Er kann hinten, vorn oder mitten im Hauptsatz
-  direkt hinter dem Pfosten stehen (das klingt etwas steif, ist aber richtig, mit Komma davor und dahinter). Steht
-  er vorn, besetzt er den Platz vor dem Pfosten des Hauptsatzes, und sofort folgt der Pfosten. Beispiel: „Die Kuh
-  liest die Zeitung, weil das Sofa schnarcht.“, „Weil das Sofa schnarcht, liest die Kuh die Zeitung.“, „Die Kuh
-  liest, weil das Sofa schnarcht, die Zeitung.“ Typischer Fehler: nach einem vorangestellten Nebensatz noch eine
-  Karte vor den Pfosten stellen; „Weil das Sofa schnarcht, die Kuh liest.“ ist falsch.
+  Die Seite zeigt, dass der ganze Nebensatz wie eine Karte wandert: Er kann hinten, vorn oder mitten im Hauptsatz direkt hinter dem Pfosten stehen (das klingt etwas steif, ist aber richtig, mit Komma davor und dahinter). Steht er vorn, besetzt er den Platz vor dem Pfosten des Hauptsatzes, und sofort folgt der Pfosten. Beispiel: „Die Kuh liest die Zeitung, weil das Sofa schnarcht.“, „Weil das Sofa schnarcht, liest die Kuh die Zeitung.“, „Die Kuh liest, weil das Sofa schnarcht, die Zeitung.“ Typischer Fehler: nach einem vorangestellten Nebensatz noch eine Karte vor den Pfosten stellen; „Weil das Sofa schnarcht, die Kuh liest.“ ist falsch.
 blocks:
   - type: section
     id: einstieg
@@ -81,6 +76,7 @@ blocks:
         props:
           runde: 39
           modus: bauen
+          stelle: wechselnd
           plaene: [satzgefuege]
           nomen: { data: nomen }
           verben: { data: verben }
@@ -92,9 +88,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 1, 2, 3, 4, 5], seed: 1 }
+            - { answer: [0, 1, 3, 4, 5, 2], seed: 1 }
           rejected:
-            - { answer: [0, 1, 2, 3, 5, 4], seed: 1 }
+            - { answer: [0, 1, 3, 5, 4, 2], seed: 1 }
       - type: single-choice
         id: vorn-pfosten
         text: "Welcher Satz ist richtig gebaut?"

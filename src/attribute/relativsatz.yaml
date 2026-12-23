@@ -3,14 +3,7 @@ title: Der Relativsatz
 description: "Relativsätze als Attribut mit eigenem Pfosten erkennen und das passende Relativpronomen wählen."
 competencies: [relativsatz]
 scope: >-
-  Die Seite lehrt den Relativsatz: einen Nebensatz, der ein Nomen genauer beschreibt und damit ein Attribut ist;
-  er steht direkt hinter dem Nomen, beginnt mit einem Relativpronomen wie „der“, „die“, „das“, „den“ oder „dem“,
-  und sein Pfosten steht am Ende. Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen (der Hut,
-  der …; die Feder, die …; die Hüte, die …); den Fall bestimmt der Relativsatz selbst, du fragst in ihm („der
-  Brief, den die Giraffe holt“ – Wen oder was holt die Giraffe?; „der Freund, dem sie hilft“; im Dativ Plural
-  „denen“). Beispiel: „Die Kuh liest die Zeitung, die auf dem Tisch liegt.“ – „die“ zeigt auf „Zeitung“, Pfosten
-  „liegt“. Typischer Fehler: „das“ als Artikel und als Relativpronomen verwechseln; in „das Buch, das dort liegt“
-  ist das zweite „das“ das Relativpronomen.
+  Die Seite lehrt den Relativsatz: einen Nebensatz, der ein Nomen genauer beschreibt und damit ein Attribut ist; er steht direkt hinter dem Nomen, beginnt mit einem Relativpronomen wie „der“, „die“, „das“, „den“ oder „dem“, und sein Pfosten steht am Ende. Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen (der Hut, der …; die Feder, die …; die Hüte, die …); den Fall bestimmt der Relativsatz selbst, du fragst in ihm („der Brief, den die Giraffe holt“ – Wen oder was holt die Giraffe?; „der Freund, dem sie hilft“; im Dativ Plural „denen“). Beispiel: „Die Kuh liest die Zeitung, die auf dem Tisch liegt.“ – „die“ zeigt auf „Zeitung“, Pfosten „liegt“. Typischer Fehler: „das“ als Artikel und als Relativpronomen verwechseln; in „das Buch, das dort liegt“ ist das zweite „das“ das Relativpronomen.
 blocks:
   - type: section
     id: einstieg
@@ -26,7 +19,7 @@ blocks:
         props:
           runde: 44
           modus: attribut
-          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt]
+          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt, relativsatz-dativ]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -37,9 +30,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [5, 6, 7], seed: 1 }
+            - { answer: [5, 6, 7, 8], seed: 1 }
           rejected:
-            - { answer: [5, 6], seed: 1 }
+            - { answer: [5, 6, 7], seed: 1 }
   - type: section
     id: erklaerung
     title: Das Relativpronomen zeigt auf das Nomen
@@ -93,7 +86,7 @@ blocks:
           runde: 45
           modus: attribut
           variante: relativpronomen
-          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt]
+          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt, relativsatz-dativ]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -104,9 +97,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1], seed: 1 }
+            - { answer: [5], seed: 1 }
           rejected:
-            - { answer: [0], seed: 1 }
+            - { answer: [1], seed: 1 }
       - type: multiple-choice
         id: relativ-genus
         text: Welche Relativpronomen passen?

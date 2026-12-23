@@ -36,6 +36,10 @@ export interface Props extends KernProps {
   praep?: string | undefined;
   /** Eine eigene Folge von Sätzen je Block: verschiebt den Seed, damit zwei Blöcke nicht dieselben Sätze zeigen. */
   runde?: number | undefined;
+  /** bauen (Satzgefüge): wo der Nebensatz stehen soll: vorn, mitte oder wechselnd (je Aufgabe); ohne: frei. */
+  stelle?: string | undefined;
+  /** rolle, satzart: verdeckt zeigt den Pfosten erst nach „Prüfen“ (nur Anzeige). */
+  pfosten?: string | undefined;
 }
 export type Task =
   | umstellen.Aufgabe
