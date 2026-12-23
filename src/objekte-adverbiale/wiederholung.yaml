@@ -2,6 +2,10 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: die vier Fälle und ihre Fragen."
 recap: deutsch/kasus
+scope: >-
+  Die Wiederholungsseite frischt aus der Wortarten-Lehre auf, dass man die vier Fälle mit der Frageprobe bestimmen
+  und Nomen richtig deklinieren kann: Nominativ „Wer oder was?“ (der Hund), Genitiv „Wessen?“ (des Hundes), Dativ
+  „Wem?“ (dem Hund), Akkusativ „Wen oder was?“ (den Hund). Beispielfrage: Den Dativ findest du mit „Wem?“.
 blocks:
   - type: text
     text: |

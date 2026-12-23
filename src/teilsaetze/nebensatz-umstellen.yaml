@@ -2,6 +2,13 @@
 title: Den Nebensatz umstellen
 description: "Den Nebensatz vor, hinter und in den Hauptsatz stellen."
 competencies: [satzreihe-und-satzgefuege]
+scope: >-
+  Die Seite zeigt, dass der ganze Nebensatz wie eine Karte wandert: Er kann hinten, vorn oder mitten im Hauptsatz
+  direkt hinter dem Pfosten stehen (das klingt etwas steif, ist aber richtig, mit Komma davor und dahinter). Steht
+  er vorn, besetzt er den Platz vor dem Pfosten des Hauptsatzes, und sofort folgt der Pfosten. Beispiel: „Die Kuh
+  liest die Zeitung, weil das Sofa schnarcht.“, „Weil das Sofa schnarcht, liest die Kuh die Zeitung.“, „Die Kuh
+  liest, weil das Sofa schnarcht, die Zeitung.“ Typischer Fehler: nach einem vorangestellten Nebensatz noch eine
+  Karte vor den Pfosten stellen; „Weil das Sofa schnarcht, die Kuh liest.“ ist falsch.
 blocks:
   - type: section
     id: einstieg
@@ -107,6 +114,24 @@ blocks:
         text: "„Der Hund bellt, weil die Katze faucht, laut.“ Ein Nebensatz darf auch mitten im Hauptsatz stehen."
         answer: true
         explanation: Der Nebensatz kann hinter dem Pfosten mitten im Hauptsatz stehen. Davor und dahinter steht ein Komma.
+      - type: open-task
+        id: eigene-saetze-verbinden
+        task: Schreib zwei kurze eigene Sätze, die zusammenpassen. Verbinde sie einmal mit „denn“ und einmal mit „weil“. Stell den weil-Satz danach an den Anfang.
+        points:
+          - {
+              text: "Nach „denn“ steht der Pfosten an zweiter Stelle: Das ist eine Satzreihe.",
+              source: /teilsaetze/satzreihe-satzgefuege/#erklaerung,
+            }
+          - {
+              text: "Im weil-Satz steht der Pfosten am Ende: Das ist ein Satzgefüge.",
+              source: /teilsaetze/satzreihe-satzgefuege/#erklaerung,
+            }
+          - {
+              text: "Steht der weil-Satz vorn, folgt direkt danach der Pfosten des Hauptsatzes.",
+              source: /teilsaetze/nebensatz-umstellen/#erklaerung,
+            }
+          - { text: "Zwischen den Teilsätzen steht ein Komma.", kind: form }
+        solution: "Zum Beispiel: „Der Hund bellt. Der Briefträger kommt.“ – „Der Hund bellt, denn der Briefträger kommt.“ – „Der Hund bellt, weil der Briefträger kommt.“ – „Weil der Briefträger kommt, bellt der Hund.“"
   - type: section
     id: rueckblick
     title: Rückblick

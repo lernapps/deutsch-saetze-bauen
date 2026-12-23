@@ -2,6 +2,11 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: nebenordnende und unterordnende Konjunktionen."
 recap: deutsch/konjunktionen
+scope: >-
+  Die Wiederholungsseite frischt aus der Wortarten-Lehre auf, dass man nebenordnende und unterordnende
+  Konjunktionen unterscheiden und Sätze damit verbinden kann: Nach „und“, „oder“, „aber“ und „denn“ bleibt das
+  gebeugte Verb an zweiter Stelle, nach „weil“, „dass“, „wenn“, „ob“, „obwohl“ und „bevor“ wandert es ans Ende.
+  Beispiel: „Die Kuh liest, denn das Sofa schnarcht.“ gegenüber „Die Kuh liest, weil das Sofa schnarcht.“
 blocks:
   - type: text
     text: |
