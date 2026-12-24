@@ -2,6 +2,12 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: Verben konjugieren, Grundform und Personalform."
 recap: deutsch/verb-konjugieren
+scope: >-
+  Die Wiederholungsseite frischt aus der Wortarten-Lehre auf, dass man Verben konjugieren und Grundform
+  (Infinitiv) und Personalform unterscheiden kann. Die Grundform steht im Wörterbuch („spielen“), im Satz steht
+  das Verb meist in einer Personalform, die zur Person passt: ich helfe, du hilfst, er hilft, wir helfen.
+  Beispiel: In „Die Kinder lesen ein Buch.“ ist „lesen“ eine Personalform, weil es zu „sie“ passt, auch wenn es
+  wie die Grundform aussieht.
 blocks:
   - type: text
     text: |

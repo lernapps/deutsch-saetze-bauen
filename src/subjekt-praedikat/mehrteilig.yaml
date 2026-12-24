@@ -2,6 +2,8 @@
 title: Prädikate aus zwei Teilen
 description: "Mehrteilige Prädikate: Der Pfosten steht vorn, der Rest am Satzende."
 competencies: [subjekt-und-praedikat]
+scope: >-
+  Die Seite zeigt Prädikate aus zwei Teilen: Beide Teile sind das Prädikat, der gebeugte Teil ist der Pfosten, der Rest steht am Satzende. Es gibt zwei Arten: Verben wie „abholen“ („Der Opa holt das Kind ab.“) und das Perfekt („Die Kinder haben Fußball gespielt.“). Beispiel: In „Heute räumt die Klasse das Zimmer auf.“ ist „räumt … auf“ das Prädikat. Typischer Fehler: denken, auch der Rest richte sich nach dem Subjekt; nur der Pfosten ändert sich („ich habe gespielt“, „wir haben gespielt“), „gespielt“ bleibt gleich. Im Rückblick: Das Prädikat ist der Pfosten, manchmal mit einem Rest am Satzende, das Subjekt antwortet auf „Wer oder was?“ und bestimmt die Form des Pfostens.
 blocks:
   - type: section
     id: einstieg
@@ -17,6 +19,7 @@ blocks:
         props:
           runde: 22
           modus: rolle
+          pfosten: verdeckt
           rollen: [subjekt, praedikat, anderes]
           mehrteilig: beide
           plaene: [rollen-objekt-vorn, rollen-subjekt-vorn]
@@ -72,6 +75,7 @@ blocks:
         props:
           runde: 23
           modus: rolle
+          pfosten: verdeckt
           rollen: [subjekt, praedikat, anderes]
           mehrteilig: beide
           plaene: [rollen-subjekt-hinten, rollen-objekt-vorn, rollen-subjekt-vorn]
@@ -88,6 +92,31 @@ blocks:
             - { answer: [0, 1, 2, 1], seed: 1 }
           rejected:
             - { answer: [1, 1, 2, 1], seed: 1 }
+      - type: text
+        text: |
+          Auch die Erweiterungsprobe kennt jetzt den Rest des Prädikats: Wo hat die neue Karte Platz?
+      - type: vue-component
+        id: erweitern-mehrteilig
+        component: SatzKarten
+        props:
+          runde: 48
+          modus: erweitern
+          mehrteilig: beide
+          plaene: [erweitern, erweitern-objekt-vorn]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2], seed: 1 }
+            - { answer: [3], seed: 1 }
+          rejected:
+            - { answer: [0], seed: 1 }
       - type: multiple-choice
         id: teile-finden
         text: "Satz: „Heute räumt die Klasse das Zimmer auf.“ Welche Wörter gehören zum Prädikat?"
@@ -111,6 +140,24 @@ blocks:
         answer: false
         explanation: >-
           Nach dem Subjekt richtet sich nur der Pfosten „haben“. „getanzt“ bleibt gleich: „die Ziege hat getanzt“, „die Ziegen haben getanzt“.
+      - type: open-task
+        id: eigene-saetze-praedikat
+        task: "Schreib zwei eigene Sätze: einen mit einem Verb wie „abholen“ oder „aufräumen“ und einen im Perfekt. Stell in einem Satz eine andere Karte als das Subjekt an den Anfang. Schreib zu jedem Satz auf, was das Subjekt und was das Prädikat ist."
+        points:
+          - {
+              text: "Das Subjekt antwortet auf die Frage „Wer oder was?“ mit dem Prädikat.",
+              source: /subjekt-praedikat/subjekt/#erklaerung,
+            }
+          - {
+              text: "Zum Prädikat gehören beide Teile: der Pfosten und der Rest am Satzende.",
+              source: /subjekt-praedikat/mehrteilig/#erklaerung,
+            }
+          - {
+              text: "Setzt du das Subjekt in den Plural, ändert sich der Pfosten mit, der Rest bleibt gleich.",
+              source: /subjekt-praedikat/uebereinstimmung/#erklaerung,
+            }
+          - { text: "Vor dem Pfosten steht in jedem Satz genau eine Karte.", source: /proben/umstellprobe/#erklaerung }
+        solution: "Zum Beispiel: „Am Nachmittag holt der Opa das Kind ab.“ Subjekt: „der Opa“ (Wer oder was holt ab?), Prädikat: „holt … ab“. Im Plural: „Am Nachmittag holen die Opas das Kind ab.“ – „Die Kinder haben im Garten Fußball gespielt.“ Subjekt: „die Kinder“, Prädikat: „haben … gespielt“."
   - type: section
     id: rueckblick
     title: Rückblick

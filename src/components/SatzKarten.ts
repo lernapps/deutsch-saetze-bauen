@@ -26,7 +26,7 @@ export interface Props extends KernProps {
   variante?: string | undefined;
   /** satzart: die Satzarten zur Wahl. */
   arten?: string[] | undefined;
-  /** rolle: mehrteiliges Prädikat (trennbar, perfekt, beide). */
+  /** rolle, erweitern: mehrteiliges Prädikat (trennbar, perfekt, beide). */
   mehrteilig?: string | undefined;
   /** rolle: eine freie Angabe dazu (zeit-akk, art, beide). */
   angabe?: string | undefined;
@@ -36,6 +36,10 @@ export interface Props extends KernProps {
   praep?: string | undefined;
   /** Eine eigene Folge von Sätzen je Block: verschiebt den Seed, damit zwei Blöcke nicht dieselben Sätze zeigen. */
   runde?: number | undefined;
+  /** bauen (Satzgefüge): wo der Nebensatz stehen soll: vorn, mitte oder wechselnd (je Aufgabe); ohne: frei. */
+  stelle?: string | undefined;
+  /** rolle, satzart: verdeckt zeigt den Pfosten erst nach „Prüfen“ (nur Anzeige). */
+  pfosten?: string | undefined;
 }
 export type Task =
   | umstellen.Aufgabe

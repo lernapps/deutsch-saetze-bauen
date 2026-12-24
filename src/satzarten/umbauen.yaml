@@ -2,6 +2,14 @@
 title: Satzarten umbauen
 description: "Einen Aussagesatz in eine Frage oder eine Aufforderung umbauen, indem du den Pfosten versetzt."
 competencies: [satzarten]
+scope: >-
+  Die Seite zeigt, wie du einen Aussagesatz in eine andere Satzart umbaust, vor allem indem du den Pfosten
+  versetzt: Für die Entscheidungsfrage holst du ihn nach vorn; für die Ergänzungsfrage ersetzt du eine Karte durch
+  ein Fragewort und stellst es vor den Pfosten; für die Aufforderung setzt du ihn in die Befehlsform, stellst ihn
+  nach vorn und lässt „du“ weg. Ein anderes Satzzeichen allein reicht nie („Der Hund schläft?“ ist falsch, richtig
+  ist „Schläft der Hund?“). Beispiel: „Die Katze fängt eine Maus.“ wird zu „Fängt die Katze eine Maus?“, „Was
+  fängt die Katze?“, „Fang eine Maus!“. Typischer Fehler: nach der Absicht statt nach dem Bau urteilen; „Kannst du
+  das Fenster schließen?“ ist eine Bitte, aber als Frage gebaut (Pfosten vorn, „du“ im Satz).
 blocks:
   - type: section
     id: einstieg
@@ -73,7 +81,7 @@ blocks:
           runde: 6
           modus: satzart
           variante: umbauen
-          arten: [entscheidungsfrage, ergaenzungsfrage]
+          arten: [entscheidungsfrage, ergaenzungsfrage, aufforderung]
           plaene: [satzarten]
           nomen: { data: nomen }
           verben: { data: verben }
@@ -108,6 +116,27 @@ blocks:
             correct: false
             info: Das ist eine Aufforderung, keine Frage.
         explanation: Satzarten baut man mit dem Pfosten. Das Satzzeichen kommt dazu.
+      - type: open-task
+        id: eigener-satz-umbauen
+        task: "Schreib einen eigenen Aussagesatz mit mindestens drei Karten. Bau ihn dann dreimal um: in eine Entscheidungsfrage, in eine Ergänzungsfrage und in eine Aufforderung an „du“. Schreib alle vier Sätze auf."
+        points:
+          - {
+              text: "Im Aussagesatz und in der Ergänzungsfrage steht der Pfosten an zweiter Stelle.",
+              source: /satzarten/fragen-und-aufforderungen/#erklaerung,
+            }
+          - {
+              text: "In der Entscheidungsfrage und in der Aufforderung steht der Pfosten vorn.",
+              source: /satzarten/umbauen/#erklaerung,
+            }
+          - {
+              text: "Die Aufforderung hat die Befehlsform, und „du“ steht nicht im Satz.",
+              source: /satzarten/fragen-und-aufforderungen/#erklaerung,
+            }
+          - {
+              text: "Jeder Satz hat das passende Zeichen am Ende: Punkt, Fragezeichen oder Ausrufezeichen.",
+              kind: form,
+            }
+        solution: "Zum Beispiel: „Der Hund holt am Morgen die Zeitung.“ – „Holt der Hund am Morgen die Zeitung?“ – „Was holt der Hund am Morgen?“ – „Hol am Morgen die Zeitung!“"
   - type: section
     id: rueckblick
     title: Rückblick

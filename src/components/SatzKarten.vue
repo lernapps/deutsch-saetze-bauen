@@ -5,7 +5,7 @@
 // antippen, dann die Stelle antippen; Knöpfe „nach vorn“ und „nach hinten“; Tab und Pfeiltasten. Die Logik ist in
 // SatzKarten.ts; „Prüfen“, Rückmeldung und „Lösung zeigen“ zeichnet die Runtime.
 import { computed, nextTick, ref, watch } from "vue";
-import { generate, type Answer } from "./SatzKarten.ts";
+import { check, generate, type Answer } from "./SatzKarten.ts";
 import { satzText } from "./SatzKartenKern.ts";
 import { mitAngebot } from "./SatzKartenErsetzen.ts";
 import { mitNeu } from "./SatzKartenErweitern.ts";
@@ -26,7 +26,7 @@ const props = defineProps<{
   variante?: string;
   /** satzart: die Satzarten zur Wahl. @verbatim */
   arten?: string[];
-  /** rolle: mehrteiliges Prädikat: trennbar, perfekt oder beide. @verbatim */
+  /** rolle, erweitern: mehrteiliges Prädikat: trennbar, perfekt oder beide. @verbatim */
   mehrteilig?: string;
   /** rolle: eine freie Angabe dazu: zeit-akk, art oder beide. @verbatim */
   angabe?: string;
@@ -36,6 +36,10 @@ const props = defineProps<{
   praep?: string;
   /** Eine eigene Folge von Sätzen für diesen Block (verschiebt den Seed). */
   runde?: number;
+  /** bauen (Satzgefüge): vorn, mitte oder wechselnd: wo der Nebensatz stehen soll. @verbatim */
+  stelle?: string;
+  /** rolle, satzart: „verdeckt“ zeigt den Pfosten erst nach „Prüfen“ (das Kind findet ihn selbst). @verbatim */
+  pfosten?: string;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
@@ -120,6 +124,12 @@ const props = defineProps<{
   checked: boolean;
 }>();
 const emit = defineEmits<{ answer: [Answer | undefined] }>();
+/** Die zuletzt gemeldete Antwort (für den Pfeil, der erst nach einer richtigen Antwort erscheint). */
+const letzte = ref<Answer | undefined>(undefined);
+function gib(a: Answer | undefined): void {
+  letzte.value = a;
+  emit("answer", a);
+}
 
 const task = computed(() => generate(props.seed, props));
 const t = (key: string, werte: Record<string, string> = {}) =>
@@ -160,7 +170,7 @@ watch(
   () => props.seed,
   () => {
     zuruecksetzen();
-    emit("answer", undefined);
+    gib(undefined);
   },
 );
 
@@ -192,7 +202,7 @@ function lege(vorPos: number): void {
   const p = Math.max(0, Math.min(rest.length, vorPos));
   reihe.value = [...rest.slice(0, p), ...gewaehlt, ...rest.slice(p)];
   ansage.value = t("sk.ansage", { satz: satzText(task.value, reihe.value) });
-  emit("answer", [...reihe.value]);
+  gib([...reihe.value]);
   const erster = gewaehlt[0];
   void nextTick(() => wurzel.value?.querySelector<HTMLElement>(`[data-einheit="${erster}"]`)?.focus());
 }
@@ -226,14 +236,14 @@ function schalte(i: number): void {
   grenzen.value = grenzen.value.includes(i)
     ? grenzen.value.filter((x) => x !== i)
     : [...grenzen.value, i].sort((a, b) => a - b);
-  emit("answer", [...grenzen.value]);
+  gib([...grenzen.value]);
 }
 function waehleAngebot(i: number): void {
   wahl.value = i;
   const tk = task.value;
   if (tk.modus === "ersetzen") ansage.value = t("sk.ansage", { satz: mitAngebot(tk, tk.angebote[i]) });
   if (tk.modus === "erweitern") ansage.value = t("sk.ansage", { satz: mitNeu(tk, i) });
-  emit("answer", [i]);
+  gib([i]);
 }
 function gibRolle(r: number): void {
   const tk = task.value;
@@ -245,7 +255,7 @@ function gibRolle(r: number): void {
     karte: karteText(karteGewaehlt.value),
     rolle: t(`sk.rolle.${tk.rollen[r] ?? ""}`),
   });
-  emit("answer", [...neu]);
+  gib([...neu]);
   // weiter zur nächsten Karte ohne Rolle
   const naechste = neu.findIndex((x, i) => x < 0 && i > karteGewaehlt.value);
   const erste = neu.findIndex((x) => x < 0);
@@ -270,7 +280,7 @@ function schalteWeg(k: number): void {
   weg.value = weg.value.includes(k) ? weg.value.filter((x) => x !== k) : [...weg.value, k].sort((a, b) => a - b);
   const tk = task.value;
   if (tk.modus === "weglassen") ansage.value = t("sk.ansage", { satz: ohne(tk, weg.value) });
-  emit("answer", [...weg.value]);
+  gib([...weg.value]);
 }
 /** Text einer Karte; am Satzanfang groß, außer etwas Neues steht davor (`klein`). */
 const karteText = (k: number, klein = false) => {
@@ -278,6 +288,8 @@ const karteText = (k: number, klein = false) => {
   const ids = tk.karten[k]?.einheiten ?? [];
   return ids.map((id) => (id === 0 && !klein ? tk.einheiten[id]?.gross : tk.einheiten[id]?.text) ?? "").join(" ");
 };
+/** Pfosten zeigen: nicht, solange er verdeckt ist und noch nicht geprüft wurde. */
+const zeigePfosten = (k: number) => istPfostenKarte(k) && (props.pfosten !== "verdeckt" || props.checked);
 const istPfostenKarte = (k: number) => {
   const tk = task.value;
   const alle = "pfostenAlle" in tk && tk.pfostenAlle ? tk.pfostenAlle : [tk.pfosten];
@@ -288,7 +300,7 @@ function lege2(k: number): void {
   const tk = task.value;
   if (tk.modus === "bauen") {
     ansage.value = t("sk.ansage", { satz: gelegt.value.map((x) => karteText(x, true)).join(" ") });
-    emit("answer", gelegt.value.length === tk.karten.length ? [...gelegt.value] : undefined);
+    gib(gelegt.value.length === tk.karten.length ? [...gelegt.value] : undefined);
   }
 }
 function schiebeGelegt(pos: number, r: -1 | 1): void {
@@ -299,7 +311,7 @@ function schiebeGelegt(pos: number, r: -1 | 1): void {
   gelegt.value = neu;
   const tk = task.value;
   ansage.value = t("sk.ansage", { satz: neu.map((x) => karteText(x, true)).join(" ") });
-  if (tk.modus === "bauen" && neu.length === tk.karten.length) emit("answer", [...neu]);
+  if (tk.modus === "bauen" && neu.length === tk.karten.length) gib([...neu]);
 }
 
 const grenzeName = (i: number) =>
@@ -407,12 +419,13 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
       <ol class="sk-reihe" :aria-label="t('sk.liste')">
         <li v-for="(_, i) in task.karten" :key="i" class="sk-platz">
           <span class="sk-karte sk-fest" :class="{ 'sk-pfosten': istPfostenKarte(i), 'sk-markiert': i === task.ziel }"
-            ><span v-if="i === task.ziel" class="sk-sr">{{ t("sk.markiert") }}: </span>{{ karteText(i) }}</span
+            ><span v-if="i === task.ziel" class="sk-sr">{{ t("sk.markiert") }}: </span
+            >{{ task.ersatz === "verbform" && i === task.ziel ? "___" : karteText(i) }}</span
           ><span v-if="i === task.karten.length - 1" class="sk-ende">{{ task.ende === "?" ? "." : task.ende }}</span>
         </li>
       </ol>
       <fieldset class="sk-feld">
-        <legend>{{ t(task.ersatz === "fragewort" ? "sk.angebote.fragewort" : "sk.angebote.pronomen") }}</legend>
+        <legend>{{ t(`sk.angebote.${task.ersatz}`) }}</legend>
         <div class="sk-wahl">
           <label v-for="(a, i) in task.angebote" :key="a" class="sk-option">
             <input type="radio" :name="name" :checked="wahl === i" @change="waehleAngebot(i)" />
@@ -464,10 +477,11 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
     </template>
 
     <template v-else-if="task.modus === 'satzart'">
+      <p v-if="props.pfosten === 'verdeckt'" class="sk-hilfe">{{ t("sk.hilfe.pfosten-verdeckt") }}</p>
       <ol class="sk-reihe" :aria-label="t('sk.liste')">
         <li v-for="(_, i) in task.karten" :key="i" class="sk-platz">
-          <span class="sk-karte sk-fest" :class="{ 'sk-pfosten': istPfostenKarte(i) }"
-            >{{ karteText(i) }}<span v-if="istPfostenKarte(i)" class="sk-sr">, {{ t("sk.pfosten") }}</span></span
+          <span class="sk-karte sk-fest" :class="{ 'sk-pfosten': zeigePfosten(i) }"
+            >{{ karteText(i) }}<span v-if="zeigePfosten(i)" class="sk-sr">, {{ t("sk.pfosten") }}</span></span
           ><span v-if="i === task.karten.length - 1 && task.ende" class="sk-ende">{{ task.ende }}</span>
         </li>
       </ol>
@@ -494,6 +508,7 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 
     <template v-else-if="task.modus === 'rolle'">
       <p class="sk-hilfe">{{ t("sk.hilfe.rolle") }}</p>
+      <p v-if="props.pfosten === 'verdeckt'" class="sk-hilfe">{{ t("sk.hilfe.pfosten-verdeckt") }}</p>
       <ol class="sk-reihe" :aria-label="t('sk.liste')">
         <li v-for="(_, i) in task.karten" :key="i" class="sk-platz">
           <button
@@ -501,7 +516,7 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
             class="sk-karte sk-rolle-karte"
             :class="[
               `sk-art-${rollenArt(task.rollen[rollenWahl[i] ?? -1])}`,
-              { 'sk-gewaehlt-rahmen': karteGewaehlt === i, 'sk-pfosten': istPfostenKarte(i) },
+              { 'sk-gewaehlt-rahmen': karteGewaehlt === i, 'sk-pfosten': zeigePfosten(i) },
             ]"
             :aria-pressed="karteGewaehlt === i"
             :aria-label="`${karteText(i)}, ${t('sk.stelle.karte', { n: String(i + 1), m: String(task.karten.length) })}, ${(rollenWahl[i] ?? -1) >= 0 ? t(`sk.rolle.${task.rollen[rollenWahl[i] ?? -1]}`) : t('sk.rolle.keine')}`"
@@ -645,7 +660,7 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
           {{ mitUnterkarte(task, wahl) }}
         </p>
       </template>
-      <p v-if="checked && task.pfeil" class="sk-pfeil">
+      <p v-if="checked && task.pfeil && check(task, letzte)" class="sk-pfeil">
         {{ t("sk.pfeil", { von: task.pfeil.von, zu: task.pfeil.zu }) }}
       </p>
     </template>

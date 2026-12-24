@@ -2,6 +2,14 @@
 title: Mit Relativsätzen beschreiben
 description: "Ein Nomen mit einem Relativsatz genauer beschreiben: den Satz selbst bauen."
 competencies: [relativsatz]
+scope: >-
+  Auf dieser Seite baust du selbst einen Satz mit Relativsatz und beschreibst damit ein Nomen genauer: Aus zwei
+  Sätzen wird einer, „Der Opa malt den Hund. Der Hund schläft.“ wird zu „Der Opa malt den Hund, der schläft.“ Der
+  Relativsatz steht direkt hinter dem Nomen, das er beschreibt, sonst bezieht er sich auf ein falsches Nomen, und
+  wie in jedem Nebensatz steht sein Pfosten am Ende („…, das dort Gitarre spielt“). Typischer Fehler: vergessen,
+  dass der Relativsatz ein Attribut ist; wanderst du mit dem Nomen, wandert er mit: „Den Hund, der schläft, malt
+  der Opa.“ Im Rückblick: Der Pfosten zeigt die Satzart und trennt Haupt- und Nebensatz, die Proben schneiden den
+  Satz in Karten, jede Karte hat eine Rolle, und manche tragen Unterkarten: Attribute und Relativsätze.
 blocks:
   - type: section
     id: einstieg
@@ -69,7 +77,7 @@ blocks:
         props:
           runde: 47
           modus: bauen
-          plaene: [relativsatz-objekt, relativsatz-akk]
+          plaene: [relativsatz-objekt, relativsatz-akk, relativsatz-dativ]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -106,6 +114,27 @@ blocks:
           - Gitarre
           - spielt
         explanation: "„…, das dort Gitarre spielt.“ Das Relativpronomen vorn, der Pfosten am Ende."
+      - type: open-task
+        id: eigenes-nomen-beschreiben
+        task: "Wähl ein Nomen, zum Beispiel einen Gegenstand aus deinem Zimmer. Schreib zwei Sätze darüber: Im ersten beschreibst du es mit einem Adjektivattribut und einem Genitiv- oder Präpositionalattribut, im zweiten mit einem Relativsatz."
+        points:
+          - {
+              text: "Das Adjektivattribut steht zwischen Begleiter und Nomen, das Genitiv- oder Präpositionalattribut hinter dem Nomen.",
+              source: /attribute/attribute-ergaenzen/#erklaerung,
+            }
+          - {
+              text: "Der Relativsatz steht direkt hinter dem Nomen und beginnt mit dem Relativpronomen.",
+              source: /attribute/relativsatz/#erklaerung,
+            }
+          - {
+              text: "Das Relativpronomen passt in Genus und Numerus zum Nomen, sein Fall zum Relativsatz.",
+              source: /attribute/relativsatz/#erklaerung,
+            }
+          - {
+              text: "Im Relativsatz steht der Pfosten am Ende, und Kommas trennen ihn vom Hauptsatz ab.",
+              source: /attribute/relativsatz-bilden/#erklaerung,
+            }
+        solution: "Zum Beispiel: „Auf meinem Regal steht die alte Lampe meiner Oma.“ – „Ich mag die Lampe, die nachts leuchtet.“ Adjektivattribut „alte“, Genitivattribut „meiner Oma“, Relativsatz „die nachts leuchtet“: „die“ passt zu „Lampe“ (weiblich, Singular) und ist im Relativsatz das Subjekt (Wer oder was leuchtet?)."
   - type: section
     id: rueckblick
     title: Rückblick

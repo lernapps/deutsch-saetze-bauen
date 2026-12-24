@@ -2,6 +2,14 @@
 title: Fragen und Aufforderungen
 description: "Ergänzungsfrage, Entscheidungsfrage und Aufforderung an der Stellung des Pfostens erkennen."
 competencies: [satzarten]
+scope: >-
+  Die Seite ergänzt zu Aussagesatz und Entscheidungsfrage zwei Satzarten. Die Ergänzungsfrage beginnt mit einem
+  Fragewort wie „wer“, „was“, „wann“ oder „wem“, der Pfosten steht an zweiter Stelle direkt dahinter, und die
+  Antwort ergänzt etwas statt „ja“ oder „nein“. Der Aufforderungssatz fordert zu etwas auf; der Pfosten steht vorn
+  in der Befehlsform, „du“ steht nicht im Satz, am Ende oft ein Ausrufezeichen. Beispiele: „Der Hund holt den
+  Ball.“, „Holt der Hund den Ball?“, „Was holt der Hund?“, „Hol den Ball!“. Typischer Fehler: Pfosten vorn gibt es
+  bei Entscheidungsfrage und Aufforderung; den Unterschied zeigt die Form: „Holst du …?“ fragt, „Hol …!“ fordert
+  auf, die Befehlsform hat kein „-st“ am Ende.
 blocks:
   - type: section
     id: einstieg
@@ -70,7 +78,8 @@ blocks:
           - type: text
             text: |
               Pfosten vorn heißt: Entscheidungsfrage oder Aufforderung. Den Unterschied zeigt die Form. „Holst du …?“
-              fragt, „Hol …!“ fordert auf. Die Befehlsform hat kein „-st“ am Ende.
+              fragt, „Hol …!“ fordert auf. Die Befehlsform hat kein „-st“ am Ende. An mehrere Personen heißt sie wie
+              die ihr-Form: „Holt den Ball!“ Höflich steht „Sie“ hinter dem Pfosten: „Holen Sie den Ball!“
   - type: section
     id: uebung
     title: Übung
@@ -81,6 +90,7 @@ blocks:
         props:
           runde: 4
           modus: satzart
+          pfosten: verdeckt
           plaene: [satzarten]
           nomen: { data: nomen }
           verben: { data: verben }
@@ -110,18 +120,18 @@ blocks:
         explanation: "Steht der Pfosten vorn und dahinter „du“ oder jemand anderes, ist es eine Frage. Steht der Pfosten vorn in der Befehlsform, fordert der Satz auf. Ein Fragewort vorn macht eine Ergänzungsfrage."
       - type: multiple-choice
         id: befehlsform
-        text: Welche Sätze sind richtig gebaute Aufforderungen an „du“?
+        text: Welche Sätze sind richtig gebaute Aufforderungen?
         options:
           - text: Lies das Buch!
             correct: true
             info: "„lies“ ist die Befehlsform von „lesen“. Sie steht vorn."
-          - text: Iss den Apfel!
+          - text: Lest das Buch!
             correct: true
-            info: "„iss“ ist die Befehlsform von „essen“."
+            info: "Eine Aufforderung an mehrere (ihr): Die Befehlsform heißt wie die ihr-Form, „lest“. Sie steht vorn."
           - text: Liest das Buch!
             correct: false
-            info: "„liest“ ist keine Befehlsform. Mit „du“ heißt es „Liest du das Buch?“, eine Frage."
+            info: "„liest“ ist keine Befehlsform: An „du“ heißt sie „lies“, an „ihr“ „lest“. „Liest du das Buch?“ ist eine Frage."
           - text: Du isst den Apfel!
             correct: false
             info: Hier steht der Pfosten an zweiter Stelle. Das ist ein Aussagesatz, auch mit Ausrufezeichen.
-        explanation: In der Aufforderung steht die Befehlsform vorn, ohne „du“.
+        explanation: In der Aufforderung steht die Befehlsform vorn, ohne „du“ oder „ihr“.

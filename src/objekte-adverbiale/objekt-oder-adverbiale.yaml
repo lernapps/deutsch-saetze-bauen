@@ -2,6 +2,8 @@
 title: Objekt oder Adverbiale?
 description: "Mit der Weglassprobe Objekte und Adverbiale unterscheiden, auch bei „jeden Morgen“."
 competencies: [adverbiale]
+scope: >-
+  Die Seite zeigt, wie du Objekte und Adverbiale unterscheidest, die beide hinter dem Pfosten stehen: Objekte verlangt das Verb, ohne sie fehlt etwas („Der Onkel findet.“), Adverbiale kannst du meist weglassen. Aber nicht immer: In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben und ist trotzdem ein Adverbiale des Ortes, denn es antwortet auf „Wohin?“; die Weglassprobe zeigt, was der Satz braucht, die Frage zeigt die Rolle. Bist du unsicher, stell beide Fragen, etwa „Wen oder was?“ und „Wann?“. Typischer Fehler: nach dem Fall entscheiden; „jeden Abend“ in „Jeden Abend liest der Opa ein Buch.“ steht im Akkusativ, antwortet aber auf „Wann?“ und ist ein Adverbiale der Zeit, kein Akkusativobjekt.
 blocks:
   - type: section
     id: einstieg
@@ -17,7 +19,7 @@ blocks:
         props:
           runde: 30
           modus: weglassen
-          plaene: [weglassen-akk, weglassen-dat, weglassen-ort]
+          plaene: [weglassen-akk-mitte, weglassen-dat-mitte, weglassen-ort-mitte, weglassen-ort]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -28,10 +30,10 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 3], seed: 1 }
+            - { answer: [2], seed: 1 }
           rejected:
-            - { answer: [0, 2, 3], seed: 1 }
-            - { answer: [3], seed: 1 }
+            - { answer: [0, 2], seed: 1 }
+            - { answer: [], seed: 1 }
   - type: section
     id: erklaerung
     title: Das Verb verlangt Objekte
@@ -75,6 +77,7 @@ blocks:
         props:
           runde: 31
           modus: rolle
+          pfosten: verdeckt
           rollen:
             [
               subjekt,
@@ -87,7 +90,7 @@ blocks:
               adverbiale-grund,
             ]
           angabe: zeit-akk
-          plaene: [rollen-objekte, rollen-adverbiale]
+          plaene: [rollen-objekte, rollen-adverbiale, rollen-objekte-vorn, rollen-adverbiale-mitte]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -98,9 +101,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [5, 1, 4, 0, 2], seed: 1 }
+            - { answer: [2, 1, 4, 0, 3], seed: 1 }
           rejected:
-            - { answer: [0, 1, 4, 5, 2], seed: 1 }
+            - { answer: [0, 1, 4, 2, 3], seed: 1 }
       - type: single-choice
         id: jeden-morgen
         text: "Satz: „Jeden Morgen füttert die Oma den Hund.“ Welche Rolle hat „jeden Morgen“?"
@@ -121,6 +124,27 @@ blocks:
         answer: false
         explanation: >-
           „Der Igel bringt der Maus einen Apfel.“ ist vollständig. „jeden Tag“ ist ein Adverbiale, das man weglassen kann.
+      - type: open-task
+        id: eigener-satz-rollen
+        task: "Schreib einen eigenen Satz mit Subjekt, Prädikat, Dativobjekt, Akkusativobjekt und zwei Adverbialen: eins der Zeit und eins des Ortes oder des Grundes. Schreib zu jeder Karte die Frage auf, mit der du ihre Rolle findest."
+        points:
+          - {
+              text: "Das Dativobjekt antwortet auf „Wem?“, das Akkusativobjekt auf „Wen oder was?“.",
+              source: /objekte-adverbiale/akkusativ-dativ/#erklaerung,
+            }
+          - {
+              text: "Jedes Adverbiale antwortet auf „Wann?“, „Wo?“, „Wie?“ oder „Warum?“.",
+              source: /objekte-adverbiale/adverbiale/#erklaerung,
+            }
+          - {
+              text: "Ohne die beiden Adverbiale ist der Satz noch vollständig, ohne ein Objekt nicht.",
+              source: /objekte-adverbiale/objekt-oder-adverbiale/#erklaerung,
+            }
+          - {
+              text: "Jede Karte ist ein ganzes Satzglied: Sie kann allein vor den Pfosten wandern.",
+              source: /proben/umstellprobe/#erklaerung,
+            }
+        solution: "Zum Beispiel: „Am Sonntag schenkt die Tante dem Jungen im Park einen Drachen.“ – „am Sonntag“: Wann? (Adverbiale der Zeit); „schenkt“: Prädikat; „die Tante“: Wer oder was schenkt? (Subjekt); „dem Jungen“: Wem? (Dativobjekt); „im Park“: Wo? (Adverbiale des Ortes); „einen Drachen“: Wen oder was? (Akkusativobjekt). Ohne „am Sonntag“ und „im Park“ ist der Satz noch vollständig."
   - type: section
     id: rueckblick
     title: Rückblick

@@ -2,6 +2,8 @@
 title: Der Relativsatz
 description: "Relativsätze als Attribut mit eigenem Pfosten erkennen und das passende Relativpronomen wählen."
 competencies: [relativsatz]
+scope: >-
+  Die Seite lehrt den Relativsatz: einen Nebensatz, der ein Nomen genauer beschreibt und damit ein Attribut ist; er steht direkt hinter dem Nomen, beginnt mit einem Relativpronomen wie „der“, „die“, „das“, „den“ oder „dem“, und sein Pfosten steht am Ende. Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen (der Hut, der …; die Feder, die …; die Hüte, die …); den Fall bestimmt der Relativsatz selbst, du fragst in ihm („der Brief, den die Giraffe holt“ – Wen oder was holt die Giraffe?; „der Freund, dem sie hilft“; im Dativ Plural „denen“). Beispiel: „Die Kuh liest die Zeitung, die auf dem Tisch liegt.“ – „die“ zeigt auf „Zeitung“, Pfosten „liegt“. Typischer Fehler: „das“ als Artikel und als Relativpronomen verwechseln; in „das Buch, das dort liegt“ ist das zweite „das“ das Relativpronomen.
 blocks:
   - type: section
     id: einstieg
@@ -17,7 +19,7 @@ blocks:
         props:
           runde: 44
           modus: attribut
-          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt]
+          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt, relativsatz-dativ]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -28,9 +30,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [5, 6, 7], seed: 1 }
+            - { answer: [5, 6, 7, 8], seed: 1 }
           rejected:
-            - { answer: [5, 6], seed: 1 }
+            - { answer: [5, 6, 7], seed: 1 }
   - type: section
     id: erklaerung
     title: Das Relativpronomen zeigt auf das Nomen
@@ -60,8 +62,8 @@ blocks:
       - type: definition
         term: Relativpronomen
         explanation: |
-          Das erste Wort eines Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt auf das Nomen
-          davor und richtet sich nach ihm.
+          Ein Pronomen am Anfang des Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt auf
+          das Nomen davor und richtet sich in Genus und Numerus nach ihm.
   - type: section
     id: merke
     title: Worauf du achten musst
@@ -84,7 +86,7 @@ blocks:
           runde: 45
           modus: attribut
           variante: relativpronomen
-          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt]
+          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt, relativsatz-dativ]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -95,26 +97,26 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1], seed: 1 }
+            - { answer: [5], seed: 1 }
           rejected:
-            - { answer: [0], seed: 1 }
+            - { answer: [1], seed: 1 }
       - type: multiple-choice
         id: relativ-genus
-        text: Welche Relativpronomen passen?
+        text: Welche Relativpronomen passen? Achte auf das Nomen und auf den Fall im Relativsatz.
         options:
-          - text: "die Ziege, die singt"
+          - text: "der Hund, den ich sehe"
             correct: true
-            info: "„Ziege“ ist feminin: die Ziege, die …"
-          - text: "der Hund, der bellt"
+            info: "„Hund“ ist maskulin. Im Relativsatz fragst du: Wen oder was sehe ich? Akkusativ: den."
+          - text: "die Kinder, denen ich helfe"
             correct: true
-            info: "„Hund“ ist maskulin: der Hund, der …"
-          - text: "das Pferd, der läuft"
+            info: "„Kinder“ steht im Plural. Im Relativsatz fragst du: Wem helfe ich? Dativ Plural: denen."
+          - text: "der Hund, der ich sehe"
             correct: false
-            info: "„Pferd“ ist sächlich (Neutrum). Es heißt: das Pferd, das läuft."
-          - text: "die Kinder, das spielen"
+            info: "Genus und Numerus stimmen, aber nicht der Fall: Wen oder was sehe ich? Es heißt: der Hund, den ich sehe."
+          - text: "die Ziege, die ich helfe"
             correct: false
-            info: "„Kinder“ steht im Plural. Es heißt: die Kinder, die spielen."
-        explanation: Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen.
+            info: "„helfen“ verlangt den Dativ: Wem helfe ich? Es heißt: die Ziege, der ich helfe."
+        explanation: Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen. Den Fall bestimmt der Relativsatz.
       - type: single-choice
         id: das-relativ
         text: "Satz: „Ich lese das Buch, das du mir geschenkt hast.“ Was ist das zweite „das“?"

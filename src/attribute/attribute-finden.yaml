@@ -2,6 +2,14 @@
 title: Attribute finden
 description: "Adjektiv-, Genitiv- und Präpositionalattribut als Unterkarten einer Karte erkennen."
 competencies: [attribut]
+scope: >-
+  Die Seite lehrt, Attribute zu erkennen: Ein Attribut beschreibt ein Nomen genauer, ist kein eigenes Satzglied,
+  sondern eine Unterkarte in der Karte, und wandert darum beim Umstellen immer mit seinem Nomen. Drei Arten:
+  Adjektivattribut („der grüne Hut“), Genitivattribut („der Hut des Igels“), Präpositionalattribut („der Hut mit
+  der Feder“). Beispiel: „Laut bellt der Hund des Nachbarn.“ zeigt, dass „des Nachbarn“ mit „der Hund“ wandert.
+  Typischer Fehler: eine Wortgruppe wie „mit der Feder“ ohne Probe einordnen; sie kann Attribut oder eigenes
+  Satzglied sein, die Umstellprobe entscheidet: In „Der Hut mit der Feder liegt dort.“ steht sie mit „der Hut“ vor
+  dem Pfosten, also ist sie ein Attribut.
 blocks:
   - type: section
     id: einstieg
@@ -63,7 +71,9 @@ blocks:
           - type: text
             text: |
               „mit der Feder“ kann ein Attribut oder ein eigenes Satzglied sein. Die Umstellprobe entscheidet: In „Der
-              Hut mit der Feder liegt dort.“ steht es mit „der Hut“ vor dem Pfosten. Es wandert mit: ein Attribut.
+              Hut mit der Feder liegt dort.“ steht es mit „der Hut“ vor dem Pfosten. Es wandert mit: ein Attribut. In
+              „Die Katze spielt mit der Feder.“ wandert es allein: „Mit der Feder spielt die Katze.“ Hier ist es ein
+              eigenes Satzglied.
   - type: section
     id: uebung
     title: Übung

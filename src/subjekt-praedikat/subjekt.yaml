@@ -2,6 +2,12 @@
 title: Das Subjekt finden
 description: "Mit „Wer oder was?“ das Subjekt finden, auch wenn es nicht vorn steht."
 competencies: [subjekt-und-praedikat]
+scope: >-
+  Die Seite lehrt, das Subjekt zu finden: Es antwortet auf die Frage „Wer oder was?“ mit dem Prädikat und steht im
+  Nominativ, oft vorn, aber nicht immer. Beispiel: „Dort hilft der Toaster den Lehrerinnen.“ – „Wer oder was
+  hilft?“ – „der Toaster“; ebenso kann es hinter dem Pfosten stehen („Heute holt der Hund den Ball.“). Alle
+  anderen Karten heißen hier nur „anderes Satzglied“. Typischer Fehler: die erste Karte für das Subjekt halten; in
+  „Den Ball holt der Hund.“ steht „den Ball“ vorn, aber „Wer oder was holt?“ ergibt „der Hund“.
 blocks:
   - type: section
     id: einstieg
@@ -17,6 +23,7 @@ blocks:
         props:
           runde: 18
           modus: rolle
+          pfosten: verdeckt
           rollen: [subjekt, praedikat, anderes]
           plaene: [rollen-subjekt-vorn, rollen-subjekt-hinten, rollen-objekt-vorn]
           nomen: { data: nomen }
@@ -81,6 +88,7 @@ blocks:
         props:
           runde: 19
           modus: rolle
+          pfosten: verdeckt
           rollen: [subjekt, praedikat, anderes]
           plaene: [rollen-subjekt-hinten, rollen-objekt-vorn]
           nomen: { data: nomen }

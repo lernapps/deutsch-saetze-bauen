@@ -2,6 +2,8 @@
 title: Akkusativobjekt und Dativobjekt
 description: "Mit „Wen oder was?“ und „Wem?“ die Objekte bestimmen."
 competencies: [objekte]
+scope: >-
+  Die Seite lehrt Akkusativobjekt und Dativobjekt: Viele Verben brauchen außer dem Subjekt noch eine Karte, ein Objekt, das das Verb verlangt und das nach seinem Fall heißt. Du fragst mit Prädikat und Subjekt: „Wen oder was?“ findet das Akkusativobjekt, „Wem?“ das Dativobjekt. Beispiel: „Der Lehrer gibt den Kindern ein Fahrrad.“ – „Wem gibt der Lehrer ein Fahrrad?“ – „den Kindern“ (Dativobjekt); „Wen oder was gibt er?“ – „ein Fahrrad“ (Akkusativobjekt). Typischer Fehler: „Wem?“ und „Wen?“ verwechseln, weil sie ähnlich klingen; ersetz die Karte durch ein Pronomen: „ihm“ steht für ein Dativobjekt, „ihn“ für ein Akkusativobjekt.
 blocks:
   - type: section
     id: einstieg
@@ -17,8 +19,9 @@ blocks:
         props:
           runde: 24
           modus: rolle
+          pfosten: verdeckt
           rollen: [subjekt, praedikat, akkusativobjekt, dativobjekt]
-          plaene: [rollen-objekte, rollen-dativ]
+          plaene: [rollen-objekte, rollen-dativ, rollen-objekte-vorn, rollen-dativ-vorn]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -29,9 +32,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 1, 3, 2], seed: 1 }
+            - { answer: [3, 1, 0, 2], seed: 1 }
           rejected:
-            - { answer: [1, 1, 3, 2], seed: 1 }
+            - { answer: [0, 1, 3, 2], seed: 1 }
   - type: section
     id: erklaerung
     title: Jedes Objekt hat seine Frage

@@ -4,7 +4,7 @@
 archetype: explainer
 phase: commit
 prePushFailures: 0
-failedChecks: { checks-pass: 3 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: deutsch-saetze-bauen, first version
@@ -467,15 +467,16 @@ page, which a link. -->
 - [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
       Creator: Freigabe des Menschen (über den Orchestrator): Deine App darf online gehen.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: Den Katalogeintrag legt der Orchestrator in lernapps/apps an; die Felder habe ich ihm gemeldet.) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Fill the retrospective.
+- [x] (skipped: Der Orchestrator will auf main nur den Squash-Commit; der Plan bleibt auf work.) Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Orchestrator: Den Katalogeintrag legt der Orchestrator in lernapps/apps an; neuer Auftrag: Fable-Prüfung der veröffentlichten App.
+- [x] (skipped: Der Orchestrator will auf main nur den Squash-Commit; der Plan bleibt auf work und kommt mit dem nächsten PR nach main.) If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -486,16 +487,32 @@ page, which a link. -->
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit. Checkpoints passiert: Recherche, Plan, Musterseite (Zwischenstand), Veröffentlichen (Freigabe über den
+Orchestrator). Online unter https://lernapps.net/deutsch-saetze-bauen/ (main 1b33f21). Den Katalogeintrag macht der
+Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Der Mensch sprach über den Orchestrator. Nach der Bestätigung des Plans kamen 1 Nachricht des Menschen
+(„Weiter“) und 8 Nachrichten des Orchestrators:
+- Freigabe der Musterseite
+- Kern stabil halten
+- Fund aus E04: Wer-Fragen im Plural
+- Fund aus E04: Zurücksetzen beim Prüfen (zweimal)
+- Freigabe des Menschen
+- Merge übernimmt der Orchestrator
+- Merge erledigt
+Dazu kamen 2 Antworten auf Fachfragen vor der Musterseite (Modus bauen, Genitivobjekt).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Suchbegriffe für den Eintrag („Finding the app“): geraten, an den Orchestrator gemeldet.
+- Selbsteinschätzung: je Kapitel zwei Kernseiten. Damit sind es 24 Aufgaben, etwas über den empfohlenen 15–20.
+- Erweiterungsprobe: Die Stelle ganz am Ende gilt jetzt als richtig. K-04 hatte sie als falsch vorgesehen; die
+  Prüfungen zeigten, dass sie grammatisch richtig ist.
+- Prop `runde` (eigene Satzfolge je Block): selbst entschieden, dem Orchestrator gemeldet.
+- fitness.thirdParty im Eintrag: offen gelassen, weil ungeprüft, ob der KI-Tutor erst nach einem Klick einen Server
+  aufruft.
+- Der Squash-Merge war in dieser Sitzung nicht erlaubt. Der Orchestrator hat ihn mit meiner Nachricht gemacht.

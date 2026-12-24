@@ -325,6 +325,14 @@
   text: Welches Pronomen passt?
 - id: sk.angebote.fragewort
   text: Welches Fragewort passt?
+- id: sk.angebote.verbform
+  text: Welche Form des Pfostens passt?
+- id: sk.auftrag.ersetzen.verbform
+  text: Der Pfosten fehlt. Such zuerst das Subjekt. Welche Form des Verbs passt zu ihm?
+- id: sk.ersetzen.verbform
+  text: >-
+    „{wahl}“ passt nicht zum Subjekt. Frag: Wer oder was tut das? Das ist das Subjekt. Steht es im Singular oder im
+    Plural? Der Pfosten richtet sich nach ihm, nicht nach der Karte, die ihm am nächsten steht.
 - id: sk.auftrag.ersetzen.pronomen
   text: Ersetz „{ziel}“ durch ein Pronomen.
 - id: sk.auftrag.ersetzen.fragewort
@@ -356,6 +364,10 @@
   text: Stelle {n} von {m} für die neue Karte
 - id: sk.auftrag.erweitern
   text: Leg die Karte „{neu}“ in den Satz. Wo hat sie Platz?
+- id: sk.erweitern.rest
+  text: >-
+    „{rest}“ gehört zum Prädikat, wie „{pfosten}“. Der Rest des Prädikats steht ganz am Ende des Satzes. Hinter ihm
+    hat keine Karte Platz.
 - id: sk.erweitern.vorfeld
   text: >-
     Vor dem Pfosten „{pfosten}“ steht schon „{erste}“. Dort hat nur eine Karte Platz. Such eine Stelle hinter dem
@@ -442,6 +454,10 @@
   text: Welche Rolle hat „{karte}“?
 - id: sk.rolle.ansage
   text: „{karte}“ ist jetzt {rolle}.
+- id: sk.hilfe.pfosten-verdeckt
+  text: >-
+    Hier ist der Pfosten nicht markiert. Such ihn selbst: Er ist das Wort, das sich ändert, wenn du die Person änderst
+    (ich, du, er, wir).
 - id: sk.hilfe.rolle
   text: >-
     Tipp eine Karte an, dann ihre Rolle. Danach ist die nächste Karte dran. Eine Rolle kannst du ändern: Karte noch
@@ -463,7 +479,7 @@
   text: " oder "
 - id: sk.rolle.hinweis.angabe
   text: >-
-    „{karte}“: Frag „Wann?“, „Wo?“, „Wie?“ oder „Warum?“. Und lass die Karte weg: Fehlt dem Satz dann etwas?
+    „{karte}“: Frag „Wann?“ (auch „Wie oft?“), „Wo?“, „Wie?“ oder „Warum?“. Und lass die Karte weg: Fehlt dem Satz dann etwas?
 - id: sk.rolle.hinweis.kein-verb
   text: >-
     „{karte}“: Mach die Konjugationsprobe. Verändert sich die Karte, wenn du „ich“, „du“ oder „wir“ davorsetzt? Wenn
@@ -494,6 +510,10 @@
   text: >-
     Mach die Konjugationsprobe mit „{woerter}“: Lässt sich das Wort mit „ich“, „du“, „wir“ verändern, und passt es zum
     Subjekt seines Teilsatzes?
+- id: sk.pfosten.rest
+  text: >-
+    „{woerter}“ gehört zum Prädikat, bleibt aber gleich, wenn du die Person änderst. Mach die Konjugationsprobe: Nur
+    das gebeugte Verb ist ein Pfosten.
 - id: sk.pfosten.fehlt
   text: >-
     Es fehlt noch ein Pfosten. Hat der Satz zwei Teile? Schau auch ans Ende eines Teils, hinter Wörter wie „weil“ oder
@@ -504,6 +524,16 @@
   text: Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen.
 - id: sk.auftrag.bauen.satzgefuege
   text: Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz.
+- id: sk.auftrag.bauen.satzgefuege-vorn
+  text: Bau aus den Karten ein Satzgefüge. Der Nebensatz soll vorn stehen.
+- id: sk.auftrag.bauen.satzgefuege-mitte
+  text: Bau aus den Karten ein Satzgefüge. Der Nebensatz soll mitten im Hauptsatz stehen, direkt hinter seinem Pfosten.
+- id: sk.bauen.stelle-vorn
+  text: Der Satz ist richtig gebaut, aber der Nebensatz steht nicht vorn. Stell ihn als Ganzes an den Anfang.
+- id: sk.bauen.stelle-mitte
+  text: >-
+    Der Satz ist richtig gebaut, aber der Nebensatz steht nicht in der Mitte. Er gehört direkt hinter den Pfosten des
+    Hauptsatzes, vor die übrigen Karten.
 - id: sk.auftrag.bauen.relativ
   text: Bau aus den Karten einen Satz mit einem Relativsatz.
 - id: sk.hilfe.bauen

@@ -2,6 +2,12 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: Adjektive und Pronomen, vor allem das Relativpronomen."
 recap: [deutsch/adjektiv-und-steigerung, deutsch/pronomen]
+scope: >-
+  Die Wiederholungsseite frischt aus der Wortarten-Lehre auf, dass man Adjektive erkennen und mit Positiv,
+  Komparativ und Superlativ steigern sowie Personal-, Possessiv-, Demonstrativ- und Relativpronomen unterscheiden
+  kann. Ein Adjektiv sagt, wie etwas ist („der gelbe Hut“); ein Relativpronomen wie „der“, „die“ oder „das“ leitet
+  einen Nebensatz ein und steht für ein Nomen davor („der Hut, der auf dem Tisch liegt“). Beispiel: In „Ich sehe
+  den Hund, der bellt.“ ist „der“ das Relativpronomen.
 blocks:
   - type: text
     text: |

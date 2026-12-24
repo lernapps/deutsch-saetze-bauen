@@ -17,3 +17,22 @@ tutor:
     Konjugationsprobe, Fragen wie „Wer oder was?“, „Wem?“), statt die Rolle zu nennen. Fachwörter: Subjekt, Prädikat,
     Objekt (Akkusativ-, Dativ-, Genitivobjekt), adverbiale Bestimmung (Adverbiale), Attribut, Hauptsatz, Nebensatz,
     Satzreihe, Satzgefüge, Relativsatz. Präpositionalobjekte und Prädikative kommen in dieser App nicht vor.
+scope:
+  text: >-
+    Die App zeigt, wie ein deutscher Satz gebaut ist, mit dem Kartenmodell: Das gebeugte Verb ist ein fester
+    Pfosten, jedes Satzglied ist eine Karte, ein Attribut ist eine Unterkarte. Mit der Stellung des Pfostens
+    unterscheidest du Aussagesatz, Entscheidungsfrage, Ergänzungsfrage und Aufforderungssatz sowie Hauptsatz und
+    Nebensatz, Satzreihe und Satzgefüge. Mit Umstell-, Ersatz-, Weglass- und Erweiterungsprobe,
+    Konjugationsprobe, Übereinstimmungsprobe und Fragen wie „Wer oder was?“, „Wem?“, „Wann?“ findest du
+    Satzglieder und bestimmst Subjekt, Prädikat, Akkusativ-, Dativ- und Genitivobjekt, Adverbiale der Zeit, des
+    Ortes, der Art und Weise und des Grundes, Adjektiv-, Genitiv- und Präpositionalattribut und den Relativsatz.
+    Die Proben prüfen den Bau eines Satzes, nicht seinen Sinn; die Sätze dürfen absichtlich verrückt sein.
+  out:
+    - "Präpositionalobjekt und Prädikativ (Satzergänzung bei „sein“, „werden“, „bleiben“)"
+    - "Zeichensetzung im Einzelnen (Kommaregeln über das Komma zwischen Teilsätzen hinaus)"
+    - "Wortarten im Einzelnen (Wortarten bestimmen, deklinieren, konjugieren, steigern; nur kurz wiederholt)"
+    - "Zeitformen außer dem Perfekt als zweiteiligem Prädikat, Aktiv und Passiv, Konjunktiv"
+    - "Stellungsfelder (Vorfeld, Mittelfeld, Nachfeld) und Satzklammer als Fachbegriffe"
+    - "Weitere Nebensatzarten nach ihrer Funktion (Subjekt-, Objekt-, Adverbialsatz) und Infinitivgruppen"
+    - "Ausrufesatz und Wunschsatz als eigene Satzarten"
+    - "Stil und Textarbeit (Sätze verbessern, Aufsatz, Rechtschreibung)"

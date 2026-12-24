@@ -13,7 +13,7 @@ export type Angabe = "zeit-akk" | "art";
 
 /** Nomen für „jeden …“ (Sachgruppe zeit) und Adjektive, die als Art und Weise zu vielen Verben passen. */
 const ZEIT_NOMEN = ["abend", "sommer", "winter", "woche"];
-const ART_ADJEKTIVE = ["laut", "leise", "schnell", "langsam", "lustig"];
+const ART_ADJEKTIVE = ["laut", "leise", "schnell", "langsam"];
 const JEDER: Record<string, string> = { m: "jeden", f: "jede", n: "jedes" };
 
 /** Derselbe Satz mit einer freien Angabe, oder undefined, wenn das nicht geht. */

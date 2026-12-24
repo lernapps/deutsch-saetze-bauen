@@ -2,6 +2,13 @@
 title: Subjekt und Prädikat passen zusammen
 description: "Die Übereinstimmungsprobe: Steht das Subjekt im Plural, ändert sich das Prädikat mit."
 competencies: [subjekt-und-praedikat]
+scope: >-
+  Die Seite lehrt die Übereinstimmungsprobe als zweite Probe für das Subjekt: Subjekt und Prädikat passen
+  zusammen; setzt du eine Karte in den Plural und ändert sich das Prädikat mit, ist sie das Subjekt, bei jeder
+  anderen Karte bleibt der Pfosten gleich. Beispiel: „Jeden Abend spielt das Sofa Trompete.“ wird zu „Jeden Abend
+  spielen die Sofas Trompete.“, aber „… spielt das Sofa Trompeten.“ Typischer Fehler: den Pfosten nach der Karte
+  richten, die ihm am nächsten steht; in „Den Kindern bringt der Bote ein Paket.“ steht „den Kindern“ im Plural,
+  das Subjekt „der Bote“ im Singular, darum „bringt“. Auch ein Pronomen kann Subjekt sein („Ihr spielt.“).
 blocks:
   - type: section
     id: einstieg
@@ -17,8 +24,9 @@ blocks:
         props:
           runde: 20
           modus: rolle
+          pfosten: verdeckt
           rollen: [subjekt, praedikat, anderes]
-          plaene: [rollen-subjekt-hinten]
+          plaene: [rollen-subjekt-vorn, rollen-subjekt-hinten, rollen-objekt-vorn]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -64,19 +72,21 @@ blocks:
         blocks:
           - type: text
             text: |
-              Auch ein Pronomen kann Subjekt sein: „Ihr spielt.“ Setz es in eine andere Person: „Du spielst.“ Das
-              Prädikat ändert sich mit.
+              Der Pfosten richtet sich nach dem Subjekt, nicht nach der Karte, die ihm am nächsten steht: „Den Kindern
+              **bringt** der Bote ein Paket.“ Hier steht „den Kindern“ vorn und im Plural, das Subjekt „der Bote“ aber
+              im Singular. Auch ein Pronomen kann Subjekt sein: „Ihr spielt.“ Setz es in eine andere Person: „Du
+              spielst.“ Das Prädikat ändert sich mit.
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: vue-component
-        id: rolle-uebereinstimmung-ueben
+        id: verbform-ueben
         component: SatzKarten
         props:
           runde: 21
-          modus: rolle
-          rollen: [subjekt, praedikat, anderes]
+          modus: ersetzen
+          ersatz: verbform
           plaene: [rollen-subjekt-vorn, rollen-subjekt-hinten, rollen-objekt-vorn]
           nomen: { data: nomen }
           verben: { data: verben }
@@ -88,9 +98,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 1, 0, 2], seed: 1 }
+            - { answer: [1], seed: 1 }
           rejected:
-            - { answer: [0, 1, 2, 2], seed: 1 }
+            - { answer: [0], seed: 1 }
       - type: single-choice
         id: plural-probe
         text: "Satz: „Am Morgen bringt der Bote den Kindern ein Paket.“ Welche Karte ändert den Pfosten, wenn du sie in den Plural setzt?"

@@ -2,6 +2,8 @@
 title: Pfosten zählen
 description: "Gebeugte Verben zählen und an ihrer Stelle Hauptsatz und Nebensatz unterscheiden."
 competencies: [hauptsatz-und-nebensatz]
+scope: >-
+  Die Seite lehrt, Pfosten zu zählen und mit der Konjugationsprobe alle gebeugten Verben eines Satzes zu finden: Jeder Pfosten gehört zu einem eigenen Teilsatz, zwei Pfosten bedeuten zwei Teilsätze. Steht der Pfosten an zweiter Stelle (in Fragen und Aufforderungen vorn), ist der Teilsatz ein Hauptsatz und kann allein stehen; steht er am Ende, ist es ein Nebensatz, der meist mit einer Konjunktion wie „weil“ oder „wenn“ beginnt und nicht allein stehen kann. Beispiel: „Die Katze schläft, weil der Hund bellt.“ – „schläft“ an zweiter Stelle (Hauptsatz), „bellt“ am Ende (Nebensatz). Typischer Fehler: ein Komma für ein Zeichen des Nebensatzes halten; in „Die Kuh liest, denn das Sofa schnarcht.“ stehen beide Pfosten an zweiter Stelle, es sind zwei Hauptsätze.
 blocks:
   - type: section
     id: einstieg
@@ -72,13 +74,18 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: |
+          Denk an Prädikate aus zwei Teilen wie „hat … gespielt“ oder „holt … ab“: Nur der gebeugte Teil ist ein
+          Pfosten.
       - type: vue-component
         id: pfosten-ueben
         component: SatzKarten
         props:
           runde: 33
           modus: pfosten
-          plaene: [satzgefuege, satzreihe]
+          mehrteilig: beide
+          plaene: [satzgefuege, satzreihe, rollen-objekte, rollen-dativ]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -89,9 +96,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 6], seed: 1 }
-          rejected:
             - { answer: [2], seed: 1 }
+          rejected:
+            - { answer: [2, 5], seed: 1 }
       - type: single-choice
         id: welcher-nebensatz
         text: "Satz: „Der Opa lacht, wenn die Ziege tanzt.“ Welcher Teil ist der Nebensatz?"

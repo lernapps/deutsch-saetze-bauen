@@ -2,6 +2,13 @@
 title: Die Erweiterungsprobe
 description: "Eine neue Karte in den Satz legen und die Stellen finden, an denen sie Platz hat."
 competencies: [grammatische-proben]
+scope: >-
+  Die Seite lehrt die Erweiterungsprobe: Du fügst ein neues Satzglied in den Satz ein und siehst, wo der Satz
+  wachsen kann. Vor dem Pfosten hat nur eine Karte Platz, und dort steht schon eine; hinter dem Pfosten passt eine
+  Angabe wie „heute“ zwischen alle Karten und ans Ende. Beispiel: „Der Opa kauft heute dem Kind ein Eis.“ passt,
+  „Heute der Opa kauft dem Kind ein Eis.“ nicht, weil zwei Karten vor dem Pfosten stehen. Typischer Fehler: die
+  neue Karte einfach vorn dazulegen; soll sie nach vorn, muss die alte nach hinten („Heute kauft der Opa dem Kind
+  ein Eis.“), das ist die Umstellprobe. Die Seite ordnet zum Schluss jeder der vier Proben ihre Frage zu.
 blocks:
   - type: section
     id: einstieg
@@ -76,7 +83,7 @@ blocks:
         props:
           runde: 16
           modus: erweitern
-          plaene: [erweitern]
+          plaene: [erweitern, erweitern-objekt-vorn]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -118,6 +125,27 @@ blocks:
           - left: "Wo im Satz hat „morgen“ noch Platz?"
             right: Erweiterungsprobe
         explanation: Jede Probe beantwortet eine andere Frage. Wähl das Werkzeug nach der Frage.
+      - type: open-task
+        id: eigener-satz-proben
+        task: "Schreib einen eigenen Aussagesatz mit drei oder vier Karten. Wende dann jede Probe einmal an: Stell ihn um. Ersetz eine Karte durch ein Pronomen. Lass eine Karte weg, die weg kann. Erweitere ihn um eine Zeit- oder Ortskarte. Schreib jeden neuen Satz auf."
+        points:
+          - {
+              text: "Beim Umstellen steht genau eine Karte vor dem Pfosten, und der Satz sagt dasselbe.",
+              source: /proben/umstellprobe/#erklaerung,
+            }
+          - {
+              text: "Das Pronomen steht im selben Fall wie die Karte, die es ersetzt (er, ihn, ihm).",
+              source: /proben/ersatzprobe/#erklaerung,
+            }
+          - {
+              text: "Weggelassen ist nur eine Karte, ohne die der Satz noch vollständig ist.",
+              source: /proben/weglassprobe/#erklaerung,
+            }
+          - {
+              text: "Die neue Karte steht hinter dem Pfosten, oder sie steht vorn und die alte Karte ist nach hinten gerückt.",
+              source: /proben/erweiterungsprobe/#erklaerung,
+            }
+        solution: "Zum Beispiel mit „Heute schenkt die Oma dem Kind ein Buch.“: umgestellt „Die Oma schenkt heute dem Kind ein Buch.“; ersetzt „Heute schenkt sie dem Kind ein Buch.“; weggelassen „Die Oma schenkt dem Kind ein Buch.“; erweitert „Heute schenkt die Oma dem Kind im Garten ein Buch.“"
   - type: section
     id: rueckblick
     title: Rückblick
