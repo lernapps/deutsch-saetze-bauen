@@ -8,7 +8,7 @@ phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Increment: ueberarbeitung
@@ -160,16 +160,17 @@ page, which a link. -->
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Weitergegeben vom Orchestrator, Worte des Creators: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: entry unchanged) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Kein Push auf main (Auftrag); der Plan geht mit dem Nachlauf-PR nach main) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -181,11 +182,12 @@ page, which a link. -->
 
 ### Phases reached
 
-commit; Vorschau-PR offen, Freigabe und Merge beim Orchestrator.
+commit. PR #8 vom Orchestrator freigegeben und per Squash in `main` gemergt. Nachlauf mit eigenem PR: generierte Sätze
+alltagsnäher (40er-Stichprobe schräg vorher 13, nachher 5 und bei zweiten Seeds 4; eigenes Urteil).
 
 ### Creator turns after the plan
 
-Keine vom Creator. Eine Nachricht des Orchestrators: keine weiteren Zwischenstopps.
+Keine direkt vom Creator. Zwei Nachrichten des Orchestrators: keine weiteren Zwischenstopps; Nachlauf mit Freigabe.
 
 ### Where I had to guess
 

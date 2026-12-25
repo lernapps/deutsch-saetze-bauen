@@ -592,9 +592,13 @@
   text: "„{von}“ → „{zu}“: Das Relativpronomen bezieht sich auf dieses Nomen."
 - id: sk.attribut.zuviel
   text: >-
-    Prüf „{woerter}“: Beschreibt es ein Nomen genauer? Oder ist es der Kern einer Karte, ein Begleiter oder ein eigenes
-    Satzglied? Mach die Umstellprobe.
+    Prüf „{woerter}“: Beschreibt es ein Nomen genauer? Oder ist es selbst das beschriebene Nomen, ein Artikel, ein
+    Wort wie „mein“ oder ein eigenes Satzglied? Mach die Umstellprobe.
 - id: sk.attribut.fehlt
+  text: >-
+    Es fehlt noch ein Attribut. Schau in jede Karte: Steht vor oder hinter einem Nomen noch etwas, das es genauer
+    beschreibt?
+- id: sk.attribut.fehlt.relativ
   text: >-
     Es fehlt noch ein Attribut. Schau in jede Karte: Steht vor oder hinter einem Nomen noch etwas, das es genauer
     beschreibt? Auch ein ganzer Nebensatz kann ein Attribut sein.

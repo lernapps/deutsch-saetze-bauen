@@ -124,11 +124,11 @@ blocks:
         examples:
           accepted:
             - answer:
-                - 1
+                - 0
               seed: 1
           rejected:
             - answer:
-                - 2
+                - 1
               seed: 1
       - type: matching
         id: pronomen-zuordnen

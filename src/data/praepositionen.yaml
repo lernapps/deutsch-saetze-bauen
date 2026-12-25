@@ -10,13 +10,13 @@
 - { id: aus, wort: aus, fall: dat, gruppen: [ort, moebel] }
 - { id: bei, wort: bei, fall: dat, gruppen: [person], verschmilzt: [dem] }
 - { id: mit, wort: mit, fall: dat, gruppen: [person, tier, ding] }
-- { id: nach, wort: nach, fall: dat, gruppen: [zeit] }
-- { id: seit, wort: seit, fall: dat, gruppen: [zeit] }
+- { id: nach, wort: nach, fall: dat, gruppen: [zeit, anlass] }
+- { id: seit, wort: seit, fall: dat, gruppen: [zeit, anlass] }
 - { id: von, wort: von, fall: dat, gruppen: [person], verschmilzt: [dem] }
 - { id: zu, wort: zu, fall: dat, gruppen: [person], verschmilzt: [dem, der] }
 - { id: wegen, wort: wegen, fall: gen, gruppen: [wetter] }
 - { id: trotz, wort: trotz, fall: gen, gruppen: [wetter] }
-- { id: waehrend, wort: während, fall: gen, gruppen: [zeit] }
+- { id: waehrend, wort: während, fall: gen, gruppen: [anlass] }
 - { id: an, wort: an, fall: wechsel, gruppen: [moebel], verschmilzt: [dem, das] }
 - { id: auf, wort: auf, fall: wechsel, gruppen: [moebel] }
 - { id: hinter, wort: hinter, fall: wechsel, gruppen: [moebel, ort] }

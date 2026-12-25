@@ -108,15 +108,21 @@ kann den Satzbaukasten nicht laden. Jeder Modus steht in `src/components/SatzKar
   sagt, wie das Kind ihn findet. So in allen Rollen-Übungen und in den Satzart-Übungen nach dem Einstieg.
 - `runde`: jeder Block hat eine eigene Nummer (1–48), damit keine zwei Blöcke dieselben Sätze zeigen.
 - **Prädikat finden**: `WortProbe` `probe: konjugation` (subjekt-praedikat/praedikat).
-- Satzbaukasten (K-15): Kern `Satzbaukasten.ts`, `Wortarten.ts` und `WortProbe` unverändert aus E01 (Kopfzeile nennt
-  den Commit). Erweiterungen nur als eigene Module, die den Satz über `zusammen`/`teileVon` neu bauen:
+- Satzbaukasten (K-15): Kern `Satzbaukasten.ts`, `Wortarten.ts` und `WortProbe` aus E01 (Kopfzeile nennt den Commit;
+  im Kern mit „E02“ markiert: Verbfeld `ohne`, Wechselpräposition ohne Verb der Lage nur mit Orten, Genitivattribut
+  nur von Menschen). Erweiterungen nur als eigene Module, die den Satz über `zusammen`/`teileVon` neu bauen:
   `SatzbaukastenSatzarten.ts` (Fragen, Aufforderung), `SatzbaukastenNebensatz.ts` (Stellung des Nebensatzes),
   `SatzbaukastenTrennbar.ts` (Partikel am Ende), `SatzbaukastenAngaben.ts` (Zeit im Akkusativ, Art und Weise),
   `SatzbaukastenAttribute.ts` (Attribute finden, Präpositionalattribut), `SatzbaukastenZeitformen.ts` (Perfekt, aus E03).
 - Baupläne für wechselnde Stellen: `weglassen-*-mitte` (freie Angabe in der Mitte), `rollen-objekte-vorn`,
   `rollen-dativ-vorn`, `rollen-adverbiale-mitte`, `erweitern-objekt-vorn`, Relativpronomen im Dativ
   `relativsatz-dativ` mit `relativ-dat-teil`. Teil-Baupläne heißen `…-teil` (der Kerntest baut sie nicht allein).
-- `absurd: 0.05` in jedem Bauplan (Standard 0.15): Absurde Sätze bleiben die Ausnahme.
+- `absurd: 0.05` (Teilsätze 0.03) in jedem Bauplan (Standard 0.15): Absurde Sätze bleiben die Ausnahme.
+- Alltagsnähe (höchstens etwa jeder siebte Satz schräg): Verben nennen nur Subjekte und Sachgruppen, die alltagsnah
+  passen; einzelne Nomen schließt `ohne` aus (kein „fängt ein Klavier“). Sachgruppen `getraenk`, `anlass` (nach
+  „während“, „nach“, „seit“) und `himmel` (nicht nach „wegen“, „trotz“). Satzreihe und Satzgefüge bauen aus
+  `teil-kurz` und `teil-neben` (nur Menschen, alltägliche Tätigkeiten). Geprüft im Test „Stichproben“ in
+  `Satzbaukasten.test.ts`; nach neuen Wörtern zusätzlich 40 Sätze lesen.
 - Eindeutigkeit: Eine Aufgabe darf nur eine richtige Lösung haben. `satzDerAufgabe` würfelt neu (Seed + k·7919), bis
   die Filter `nomAkkMehrdeutig`, `nomAkkIrgendwo` (Subjekt und Akkusativobjekt sehen gleich aus) und `genDatMehrdeutig`
   („der“/„einer“ als Genitiv oder Dativ, gleiches Nomen doppelt) nichts finden.
@@ -186,5 +192,6 @@ kann den Satzbaukasten nicht laden. Jeder Modus steht in `src/components/SatzKar
   mischen, den Pfosten verdecken, wo er gesucht wird, gleich viele glaubhafte Angebote.
 - In YAML-Flow-Maps (`- { text: …, source: … }`) Texte mit Komma immer in Anführungszeichen, sonst zerfällt der Text in
   Schlüssel und die Seite passt nicht zum Schema.
-- Offen und gemeldet (K-15): Verb und Objekt, Präposition und Nomen wählt der Satzbaukasten frei; ein Relativsatz
+- Offen und gemeldet (K-15): Die Verbindung zweier Teilsätze prüft keinen Sinn („obwohl“ wirkt manchmal schief), ebenso
+  Zeit- und Grundangaben mit Genitiv („Während eines Spieles wirft …“). Ein Relativsatz
   hängt nur an der letzten Karte; die Rolle einer Präpositionalgruppe folgt aus der Präposition.

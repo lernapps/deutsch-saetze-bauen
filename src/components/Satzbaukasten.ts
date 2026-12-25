@@ -79,6 +79,8 @@ export type VerbEintrag = {
   valenz: string[];
   subjekt: string[];
   akk?: string[] | undefined;
+  /** E02: ids der Nomen, die als Objekt nicht alltagsnah sind. */
+  ohne?: string[] | undefined;
   dat?: string[] | undefined;
   lage?: string | undefined;
   satz?: string | undefined;
@@ -593,7 +595,7 @@ class Bauer {
     woerter.push(nomen);
     // Genitivattribut nur an einem Nomen im Singular („die Kiste des Bruders“, nicht „Elefanten des Pferdes“)
     if (g.genitiv && numerus === "sg" && this.z.zahl() < g.genitiv) {
-      const attr = this.nominalgruppe({ rolle: "attribut", form: [] }, "gen", ["person", "tier"], {
+      const attr = this.nominalgruppe({ rolle: "attribut", form: [] }, "gen", ["person"], {
         ohne: [...(opt.ohne ?? []), ...this.benutzt, eintrag.id],
         begleiter: ["bestimmt"],
         numerus: "sg",
@@ -817,7 +819,10 @@ function baueTeil(
       }
       const gruppenVerb = (kasus === "dat" ? verb.dat : verb.akk) ?? ["ding"];
       const schnitt = gruppenVerb.filter((x) => !g.gruppe || g.gruppe.includes(x));
-      const ng = b.nominalgruppe(g, kasus, schnitt.length > 0 ? schnitt : gruppenVerb, { ohne: benutzt });
+      // E02: Nomen, die zu diesem Verb nicht passen, scheiden aus
+      const ng = b.nominalgruppe(g, kasus, schnitt.length > 0 ? schnitt : gruppenVerb, {
+        ohne: [...benutzt, ...(verb.ohne ?? [])],
+      });
       benutzt.push(ng.eintrag.id);
       gruppen[`objekt.${kasus}`] = ng;
       gruppen["objekt"] = ng;
@@ -839,10 +844,14 @@ function baueTeil(
         if (fall === "wechsel") {
           lage = verb.lage === "wohin" ? "wohin" : "wo";
         }
-        const praep = z.wahl(b.lex.praepositionen.filter((p) => p.fall === fall));
+        // E02: Ohne Verb der Lage oder Richtung nur Orte („im Garten“), nicht „gießt den Baum auf der Badewanne“
+        const nurOrt = !!lage && !verb.lage;
+        const praep = z.wahl(
+          b.lex.praepositionen.filter((p) => p.fall === fall && (!nurOrt || p.gruppen.includes("ort"))),
+        );
         if (fall === "wechsel") fall = lage === "wohin" ? "akk" : "dat";
         const kasus = fall as Kasus;
-        const ng = b.nominalgruppe(g, kasus, praep.gruppen, {
+        const ng = b.nominalgruppe(g, kasus, nurOrt ? ["ort"] : praep.gruppen, {
           ohne: benutzt,
           praep,
           begleiter: g.begleiter ?? ["bestimmt", "unbestimmt"],

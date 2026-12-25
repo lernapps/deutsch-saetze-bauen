@@ -263,3 +263,58 @@ test("Formen nach Regel: Konjugation, Adjektivbeugung, Nomen", () => {
   expect(nomenForm(kuh, "dat", "pl")).toBe("Kühen");
   expect(haupt(nomenForm(lexikon.nomen.find((n) => n.id === "hund") ?? kuh, "gen", "sg"))).toBe("Hundes");
 });
+
+// E02: Stichproben sind alltagsnah (Nachtrag 6: höchstens etwa jeder siebte Satz schräg, und dann mit Absicht).
+// Geprüft über alle Baupläne: Der gewollt absurde Anteil bleibt klein, und bekannte schiefe Verbindungen
+// („fängt ein Klavier“, „gießt den Baum auf der Badewanne“) kommen nicht vor.
+const NIE: [string, string[]][] = [
+  ["fangen", ["Klavier", "Toaster", "Fahrrad", "Lampe", "Kiste"]],
+  ["werfen", ["Klavier", "Toaster", "Fahrrad", "Lampe", "Kiste"]],
+  ["essen", ["Kakao"]],
+  ["trinken", ["Banane", "Brot", "Ei", "Kuchen", "Nudel", "Apfel"]],
+  ["backen", ["Kakao", "Banane", "Suppe"]],
+  ["waschen", ["Klavier", "Toaster"]],
+];
+const NUR_PERSONEN = ["putzen", "tragen", "holen", "bringen", "trinken"];
+
+test("Stichproben: selten absurd, keine bekannten schiefen Verbindungen", () => {
+  let alle = 0;
+  let absurd = 0;
+  for (const plan of plaene) {
+    for (let seed = 1; seed <= 300; seed++) {
+      const satz = baue(plan, seed, lexikon, plaene);
+      alle++;
+      if (satz.absurd) absurd++;
+      const ort = `${plan.id} #${seed}: ${satz.text}`;
+      for (const t of satz.teilsaetze) {
+        const verb = satz.woerter[t.finit]?.lex ?? "";
+        const karten = t.karten.flatMap((k) => satz.karten[k] ?? []);
+        const nomenIn = (k: (typeof karten)[number]) =>
+          k.woerter.flatMap((i) => (satz.woerter[i]?.wortart === "nomen" ? [satz.woerter[i]] : []));
+        const gruppe = (lex: string | undefined) => lexikon.nomen.find((n) => n.id === lex)?.gruppe;
+        for (const k of karten) {
+          const kopf = nomenIn(k)[0];
+          if (k.rolle === "objekt" && kopf)
+            expect(
+              NIE.some(([v, n]) => v === verb && n.includes(kopf.grund)),
+              ort,
+            ).toBe(false);
+          if (k.rolle === "subjekt" && kopf && !satz.absurd && NUR_PERSONEN.includes(verb))
+            expect(gruppe(kopf.lex), ort).toBe("person");
+          // Ein Genitivattribut gehört zu einem Menschen
+          for (const attribut of nomenIn(k).slice(1))
+            if (attribut.merkmale.kasus === "gen" && !k.woerter.some((i) => satz.woerter[i]?.grund === "als"))
+              expect(gruppe(attribut.lex), ort).toBe("person");
+          // Ohne Verb der Lage oder Richtung steht nach der Wechselpräposition ein Ort
+          if (
+            k.form === "praepositionalgruppe" &&
+            satz.woerter[k.woerter[0] ?? -1]?.merkmale.lage &&
+            !lexikon.verben.find((v) => v.id === verb)?.lage
+          )
+            expect(gruppe(kopf?.lex), ort).toBe("ort");
+        }
+      }
+    }
+  }
+  expect(absurd / alle).toBeLessThan(1 / 7);
+});
