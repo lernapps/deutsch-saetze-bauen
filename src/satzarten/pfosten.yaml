@@ -8,7 +8,7 @@ scope:
   Im Aussagesatz steht der Pfosten an zweiter Stelle, vor ihm genau eine Karte; in der Entscheidungsfrage, einer Frage
   ohne Fragewort, auf die man mit „ja“ oder „nein“ antwortet, steht er ganz vorn. Beispiel: „Oma holt heute den Hund.“
   (Aussagesatz) und „Holt Oma heute den Hund?“ (Entscheidungsfrage). Typischer Fehler: Wörter statt Karten zählen; in
-  „Ein kleines Baby repariert …“ stehen drei Wörter, aber nur eine Karte vor dem Pfosten, er steht also an zweiter Stelle."
+  „Unsere alte Oma holt …“ stehen drei Wörter, aber nur eine Karte vor dem Pfosten, er steht also an zweiter Stelle."
 blocks:
   - type: text
     text:
@@ -50,20 +50,20 @@ blocks:
 
           „Zweite Stelle“ heißt nicht zweites Wort. Wörter, die zusammengehören, liegen in der App auf einer **Karte**, und gezählt werden Karten. Wie du Karten selbst findest, lernst du im Kapitel „Grammatische Proben“.
 
-          **Merke: Schau, wo der Pfosten steht: An zweiter Stelle teilt der Satz etwas mit, vorn fragt er.**
+          **Merke: Schau, wo der Pfosten steht. Bei diesen beiden Satzarten gilt: An zweiter Stelle teilt der Satz etwas mit, vorn fragt er.**
       - type: table
         caption: Karten zählen, nicht Wörter. Der Pfosten ist fett.
         header:
           - Satz
           - Satzart
         rows:
-          - - Ein kleines Baby | **repariert** | den Regenschirm.
+          - - Unsere alte Oma | **holt** | den Hund.
             - "Aussagesatz: drei Wörter davor, aber eine Karte"
-          - - "**Repariert** | ein kleines Baby | den Regenschirm?"
+          - - "**Holt** | unsere alte Oma | den Hund?"
             - "Entscheidungsfrage: Pfosten vorn"
       - type: definition
         term: Pfosten
-        explanation: "Der Pfosten ist das gebeugte Verb eines Satzes, die Form, die zur Person passt: „repariert“ zu „er“."
+        explanation: "Der Pfosten ist das gebeugte Verb eines Satzes, die Form, die zur Person passt: „holt“ zu „Oma“."
       - type: definition
         term: Aussagesatz
         explanation: Ein Aussagesatz teilt etwas mit. Der Pfosten steht an zweiter Stelle. Am Ende steht ein Punkt.

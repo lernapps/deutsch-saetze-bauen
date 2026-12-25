@@ -37,7 +37,7 @@ blocks:
           - text: "Es gehört zum Verb: Erst am Ende erfährst du, ob Tim kommen darf."
             correct: true
             info: „einladen“ und „ausladen“ sind zwei Verben.
-        explanation: Ein Verb kann aus zwei Teilen bestehen, die weit auseinander stehen.
+        explanation: Ein Verb kann aus zwei Teilen bestehen, die weit voneinander entfernt stehen.
   - type: section
     id: erklaerung
     title: Pfosten vorn, Rest hinten
@@ -243,7 +243,7 @@ blocks:
           "„Satz eins ist richtig: Subjekt ist ‚unsere Staffel‘, Prädikat ‚hat gewonnen‘. In Satz zwei bestimmt nicht
           ‚den Siegern‘ die Form, sondern das Subjekt ‚die Rektorin‘: ‚Den Siegern gratuliert die Rektorin.‘ Das Prädikat
           ist ‚gratuliert‘. In Satz drei ist ‚die Klasse‘ das Subjekt und nur eine: ‚Danach räumt die Klasse den Platz auf.‘
-          Prädikat ist ‚räumt auf‘.“"
+          Prädikat ist ‚räumt auf‘. Deine Regel stimmt also nicht: Der Pfosten richtet sich immer nach dem Subjekt.“"
   - type: section
     id: rueckblick
     title: Rückblick

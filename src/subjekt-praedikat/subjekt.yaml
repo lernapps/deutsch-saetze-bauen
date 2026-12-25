@@ -4,14 +4,12 @@ description: Mit „Wer oder was?“ das Subjekt finden, auch wenn es nicht vorn
 competencies:
   - subjekt-und-praedikat
 scope: "Die Seite lehrt, das Subjekt zu finden: Es antwortet auf die Frage „Wer oder was?“ mit dem Prädikat und steht
-  im Nominativ, oft vorn, aber nicht immer. Beispiel: „Dort hilft der Toaster den Lehrerinnen.“ – „Wer oder was hilft?“
-  – „der Toaster“; ebenso kann es hinter dem Pfosten stehen („Heute holt der Hund den Ball.“). Alle anderen Karten heißen
-  hier nur „anderes Satzglied“. Typischer Fehler: die erste Karte für das Subjekt halten; in „Den Ball holt der Hund.“
-  steht „den Ball“ vorn, aber „Wer oder was holt?“ ergibt „der Hund“."
+  im Nominativ, oft vorn, aber nicht immer. Beispiel: „Den Hund jagt die Katze.“ – „Wer oder was jagt?“ – „die Katze“.
+  Alle anderen Karten heißen hier nur „anderes Satzglied“. Typischer Fehler: die erste Karte für das Subjekt halten."
 blocks:
   - type: text
-    text: Du findest das Prädikat. Dazu gehört jemand oder etwas, der das tut. Verwechselst du das, verstehst du einen
-      Satz genau verkehrt herum.
+    text: Du findest das Prädikat. Dazu gehört immer, wer oder was das tut. Verwechselst du das, verstehst du einen Satz
+      genau verkehrt herum.
   - type: section
     id: einstieg
     title: Wer jagt wen?
@@ -49,8 +47,8 @@ blocks:
       - type: definition
         term: Subjekt
         explanation:
-          Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ und das Prädikat antwortet. Es steht
-          im Nominativ.
+          Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ zusammen mit dem Prädikat antwortet
+          („Wer oder was jagt?“). Es steht im Nominativ.
   - type: section
     id: uebung
     title: Übung
@@ -158,16 +156,20 @@ blocks:
             correct: false
             info: „isst“ ist das Prädikat. Das Subjekt ist die Karte, die auf „Wer oder was isst?“ antwortet.
         explanation: Frag mit dem Prädikat nach dem Subjekt. Hier antwortet „die Maus“.
-      - type: matching
+      - type: multiple-choice
         id: subjekt-zuordnen
-        text: Welche Karte ist in jedem Satz das Subjekt?
-        pairs:
-          - left: Morgen besucht die Tante den Zoo.
-            right: die Tante
-          - left: Den Zoo besucht der Onkel.
-            right: der Onkel
-          - left: Im Zoo schlafen die Löwen.
-            right: die Löwen
-        distractors:
-          - den Zoo
-        explanation: Die Frage „Wer oder was?“ mit dem Prädikat findet jedes Mal das Subjekt.
+        text: In welchen Sätzen ist „der Onkel“ das Subjekt?
+        options:
+          - text: „Die Tante besucht den Onkel.“
+            correct: false
+            info: „Wer oder was besucht?“ – „die Tante“.
+          - text: „Die Tante besucht der Onkel.“
+            correct: true
+            info: „Wer oder was besucht?“ – „der Onkel“, auch wenn er hinten steht.
+          - text: „Den Onkel besucht die Tante.“
+            correct: false
+            info: Es heißt „den Onkel“, nicht „der Onkel“.
+          - text: „Morgen besucht der Onkel die Tante.“
+            correct: true
+            info: „Wer oder was besucht?“ – „der Onkel“, hier hinter dem Pfosten.
+        explanation: Die Form „der Onkel“ und die Frage „Wer oder was?“ zeigen das Subjekt, nicht die Stelle.

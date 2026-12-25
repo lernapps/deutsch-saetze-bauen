@@ -1,15 +1,15 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Objekt oder Adverbiale?
-description: Mit der Weglassprobe Objekte und Adverbiale unterscheiden, auch bei „jeden Morgen“.
+description: Mit der Frage Objekte und Adverbiale unterscheiden, auch bei „jeden Abend“.
 competencies:
   - adverbiale
 scope:
   "Die Seite zeigt, wie du Objekte und Adverbiale unterscheidest, die beide hinter dem Pfosten stehen: Objekte verlangt
-  das Verb, ohne sie fehlt etwas („Der Onkel findet.“), Adverbiale kannst du meist weglassen. Aber nicht immer: In „Der
-  Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben und ist trotzdem ein Adverbiale des Ortes, denn
-  es antwortet auf „Wohin?“; die Weglassprobe zeigt, was der Satz braucht, die Frage zeigt die Rolle. Bist du unsicher,
+  oft das Verb, ohne sie fehlt dann etwas („Der Onkel findet.“), Adverbiale kannst du meist weglassen. Aber nicht immer:
+  In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben und ist trotzdem ein Adverbiale des Ortes,
+  denn es antwortet auf „Wohin?“; die Weglassprobe zeigt, was der Satz braucht, die Frage zeigt die Rolle. Bist du unsicher,
   stell beide Fragen, etwa „Wen oder was?“ und „Wann?“. Typischer Fehler: nach dem Fall entscheiden; „jeden Abend“ in
-  „Jeden Abend liest der Opa ein Buch.“ steht im Akkusativ, antwortet aber auf „Wann?“ und ist ein Adverbiale der Zeit,
+  „Jeden Abend bürstet der Opa den Hund.“ steht im Akkusativ, antwortet aber auf „Wann?“ und ist ein Adverbiale der Zeit,
   kein Akkusativobjekt."
 blocks:
   - type: text
@@ -23,17 +23,17 @@ blocks:
         title: Ein Satz (ausgedacht)
         blocks:
           - type: text
-            text: „Jeden Abend liest der Opa ein Buch.“
+            text: „Jeden Abend bürstet der Opa den Hund.“
       - type: single-choice
         id: fund-abend
-        text: „jeden Abend“ und „ein Buch“ stehen beide im Akkusativ. Wie zeigst du, dass sie verschieden sind?
+        text: „jeden Abend“ und „den Hund“ stehen beide im Akkusativ. Wie zeigst du, dass sie verschieden sind?
         options:
           - text: "Ich schaue nur auf den Fall: Beide sind Akkusativ, also sind beide Objekte."
             correct: false
             info: Der Fall sagt nicht, was eine Karte tut.
-          - text: "Ich frage: „Wann liest er?“ und „Wen oder was liest er?“"
+          - text: "Ich frage: „Wann bürstet er?“ und „Wen oder was bürstet er?“"
             correct: true
-            info: „jeden Abend“ sagt, wann; „ein Buch“, was er liest.
+            info: „jeden Abend“ sagt, wann; „den Hund“, wen er bürstet.
           - text: Ich zähle die Wörter in jeder Karte.
             correct: false
             info: Die Länge sagt nichts über die Rolle.
@@ -44,9 +44,9 @@ blocks:
     blocks:
       - type: text
         text: |-
-          „ein Buch“ ist ein Akkusativobjekt. „jeden Abend“ antwortet auf „Wann?“ und ist ein Adverbiale der Zeit, obwohl es im Akkusativ steht.
+          „den Hund“ ist ein Akkusativobjekt. „jeden Abend“ antwortet auf „Wann?“ und ist ein Adverbiale der Zeit, obwohl es im Akkusativ steht.
 
-          Die Weglassprobe hilft, entscheidet aber nicht allein. Objekte verlangt das Verb: „Der Onkel findet.“ ist nicht vollständig. Adverbiale kann man meist streichen, manche verlangt das Verb trotzdem. In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben. Es antwortet auf „Wohin?“ und bleibt darum ein Adverbiale des Ortes.
+          Hilft hier die Weglassprobe? Nur halb. Viele Objekte verlangt das Verb: „Der Onkel findet.“ ist nicht vollständig. Manche Objekte dürfen aber fehlen („Der Opa liest.“). Und Adverbiale kann man meist streichen, manche verlangt das Verb trotzdem. In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben. Es antwortet auf „Wohin?“ und bleibt darum ein Adverbiale des Ortes.
 
           **Merke: Die Weglassprobe zeigt, was der Satz braucht; die Frage zeigt die Rolle.**
   - type: section
@@ -177,7 +177,7 @@ blocks:
         task:
           "Ihr seid eine Woche weg, und Frau Wolf aus dem Nachbarhaus hilft euch. Dein kleiner Bruder hat ihr diese Nachricht
           geschrieben. Verbessere sie und erkläre ihm in vier bis fünf Sätzen: Welche Sätze sind unvollständig, was fehlt,
-          und darf im dritten Satz etwas weg?"
+          und welche Karte könnte im dritten Satz nach dem Bau weg, und warum lässt du sie trotzdem stehen?"
         material:
           - type: text
             text: |-
@@ -189,17 +189,18 @@ blocks:
               "Satz eins: Es fehlt ein Akkusativobjekt („Wen oder was?“, z. B. „unseren Kater“). „jeden Tag“ ist nicht
               das Objekt, sondern ein Adverbiale der Zeit."
             source: /objekte-adverbiale/objekt-oder-adverbiale/#erklaerung
-          - text: "Satz zwei: Es fehlt, wohin („auf den Küchentisch“). „legen“ verlangt dieses Adverbiale des Ortes."
+          - text: "Satz zwei: Es fehlt, wohin (z. B. „auf den Küchentisch“). „legen“ verlangt dieses Adverbiale des Ortes."
             source: /objekte-adverbiale/objekt-oder-adverbiale/#erklaerung
           - text:
               "Satz drei ist vollständig: „am Mittwoch“ kann nach dem Bau weg. Für Frau Wolf ist es trotzdem wichtig und
               soll bleiben."
             source: /proben/weglassprobe/#erklaerung
         solution:
-          "„Im ersten Satz fehlt, wen Frau Wolf füttern soll: ‚Füttern Sie bitte jeden Tag unseren Kater.‘ ‚jeden
-          Tag‘ sagt nur, wann. Im zweiten Satz fehlt, wohin: ‚Den Briefkastenschlüssel legen Sie bitte auf den Küchentisch.‘
-          ‚legen‘ braucht diese Angabe. Der dritte Satz ist vollständig; man könnte ‚am Mittwoch‘ weglassen, aber dann weiß
-          Frau Wolf nicht, wann sie gießen soll.“"
+          "„Im ersten Satz fehlt, wen Frau Wolf füttern soll: ‚Füttern Sie bitte jeden Tag unseren Kater.‘ ‚unseren
+          Kater‘ ist das Akkusativobjekt. ‚jeden Tag‘ ist kein Objekt, sondern ein Adverbiale der Zeit. Im zweiten Satz fehlt,
+          wohin: ‚Den Briefkastenschlüssel legen Sie bitte auf den Küchentisch.‘ ‚legen‘ verlangt dieses Adverbiale des Ortes.
+          Der dritte Satz ist vollständig; man könnte ‚am Mittwoch‘ weglassen, aber dann weiß Frau Wolf nicht, wann sie gießen
+          soll.“"
   - type: section
     id: rueckblick
     title: Rückblick

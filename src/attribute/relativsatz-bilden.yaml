@@ -164,10 +164,9 @@ blocks:
         text: "Bring den Relativsatz in die richtige Reihenfolge: „Ich kenne das Mädchen, …“"
         items:
           - das
-          - dort
           - Gitarre
           - spielt
-        explanation: „…, das dort Gitarre spielt.“ Das Relativpronomen vorn, der Pfosten am Ende.
+        explanation: „…, das Gitarre spielt.“ Das Relativpronomen vorn, der Pfosten am Ende.
   - type: section
     id: selbst
     title: Der Sportbeutel im Fundbüro
@@ -208,11 +207,11 @@ blocks:
             source: /attribute/attribute-ergaenzen/#erklaerung
           - text:
               Der Relativsatz steht direkt hinter seinem Nomen, das Pronomen passt dazu (der Beutel, der … / den ich …),
-              und der Pfosten steht am Ende.
+              der Pfosten steht am Ende, und er sagt etwas über den Beutel.
             source: /attribute/relativsatz/#erklaerung
         solution:
-          „Liebe Frau Aydin, ich suche meinen blauen Beutel mit dem Fuchs-Anhänger. Der Beutel, den ich meine, hat
-          einen Riss. Ich hole ihn gern bei Ihnen ab.“
+          „Liebe Frau Aydin, ich suche meinen blauen Beutel mit dem Fuchs-Anhänger. Der Beutel, den ich am Montag
+          in der Halle vergessen habe, hat einen Riss. Ich hole ihn gern bei Ihnen ab.“
   - type: section
     id: rueckblick
     title: Rückblick

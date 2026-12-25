@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Nomen mit Attributen erweitern
-description: Eine Nominalgruppe um ein Attribut erweitern und die richtige Stelle finden.
+description: Ein Nomen um ein Attribut erweitern und die richtige Stelle finden.
 competencies:
   - attribut
 scope: "Die Seite zeigt, wie du ein Nomen um eine Unterkarte erweiterst: Ein Adjektivattribut steht zwischen Begleiter
@@ -22,10 +22,12 @@ blocks:
             text: |-
               **Zettel 1:** „Wir suchen den Hund.“
 
-              **Zettel 2:** „Wir suchen den kleinen Hund des Nachbarn mit dem roten Halsband.“
+              **Zettel 2:** „Wir suchen den kleinen Hund mit dem roten Halsband.“
+
+              **Zettel 3:** „Wir suchen den Hund des Nachbarn.“
       - type: single-choice
         id: fund-zettel-hund
-        text: Wo stehen auf Zettel 2 die neuen Angaben zum Hund?
+        text: Wo stehen auf Zettel 2 und 3 die neuen Angaben zum Hund?
         options:
           - text: Alle vor „Hund“.
             correct: false
@@ -33,7 +35,7 @@ blocks:
           - text: Alle hinter „Hund“.
             correct: false
             info: Lies, was zwischen „den“ und „Hund“ steht.
-          - text: „kleinen“ davor, „des Nachbarn“ und „mit dem roten Halsband“ dahinter.
+          - text: „kleinen“ davor, „mit dem roten Halsband“ und „des Nachbarn“ dahinter.
             correct: true
             info: Jede Art von Attribut hat ihren Platz.
         explanation: Die Form einer Angabe entscheidet, wo sie steht.
@@ -47,7 +49,7 @@ blocks:
 
           Die Karte wird länger, bleibt aber eine Karte.
 
-          **Merke: Auch mit vielen Unterkarten steht vor dem Pfosten nur ein Satzglied.**
+          **Merke: Das Adjektiv steht vor dem Nomen, Genitiv und Gruppe mit Präposition dahinter, und alles bleibt eine Karte.**
   - type: section
     id: uebung
     title: Übung

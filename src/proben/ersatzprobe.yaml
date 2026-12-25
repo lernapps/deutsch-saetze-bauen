@@ -11,7 +11,8 @@ scope: "Die Seite lehrt die Ersatzprobe: Du ersetzt ein Satzglied durch ein Pron
 blocks:
   - type: text
     text: "Du kannst Sätze in Satzglieder schneiden. Beim Schreiben merkst du oft: Dasselbe lange Satzglied kommt immer
-      wieder. Dafür gibt es kurze Wörter, man muss nur das richtige nehmen."
+      wieder. Dafür gibt es kurze Wörter, man muss nur das richtige nehmen. Nebenbei prüfst du damit, ob eine Gruppe wirklich
+      ein Satzglied ist."
   - type: section
     id: einstieg
     title: Paul wiederholt sich
@@ -157,5 +158,5 @@ blocks:
             info: „ihm“ antwortet auf „Wem?“. Nach „suchen“ fragst du aber „Wen oder was?“.
           - text: Falsch. Richtig ist „er“, weil „Schlüssel“ männlich ist.
             correct: false
-            info: „er“ steht für ein Subjekt (Wer oder was?). „den Schlüssel“ ist nicht das Subjekt.
+            info: „er“ antwortet auf „Wer oder was?“. Nach „den Schlüssel“ fragst du aber „Wen oder was?“.
         explanation: Das Pronomen steht im selben Fall wie die Karte. „den Schlüssel“ wird zu „ihn“.

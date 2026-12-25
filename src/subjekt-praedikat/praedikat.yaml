@@ -6,9 +6,9 @@ competencies:
 scope: "Die Seite lehrt, das Prädikat zu finden: Es sagt, was geschieht oder was jemand tut, und sein gebeugtes Verb
   ist der Pfosten; oft ist das Prädikat nur dieses eine Wort, und um es ordnen sich alle anderen Karten. Die Konjugationsprobe:
   Setz „ich“, „du“ oder „wir“ vor ein Wort; ändert es sich passend, ist es ein Verb, und das Verb, das zur Person im
-  Satz passt, ist der Pfosten. Beispiel: In „Der warme Toaster hilft einem Hund.“ geht nur „ich helfe, du hilfst“, nicht
-  „ich toaster“ oder „ich warme“. Typischer Fehler: ein Prädikat, das wie die Grundform aussieht, nicht als Prädikat
-  erkennen; in „Die Kinder spielen.“ passt „spielen“ zu „sie“ und ist das Prädikat."
+  Satz passt, ist der Pfosten. Beispiel: In „In der Pause spielen die Kinder Verstecken.“ richtet sich nur „spielen“
+  nach der Person. Typischer Fehler: ein Prädikat, das wie die Grundform aussieht, nicht als Prädikat erkennen; in „Die
+  Kinder spielen.“ passt „spielen“ zu „sie“ und ist das Prädikat."
 blocks:
   - type: text
     text:
@@ -45,9 +45,9 @@ blocks:
     blocks:
       - type: text
         text: |-
-          „spielen“ passt sich an die Person an: die Kinder spielen, ein Kind spielt. „Verstecken“ bleibt gleich; es ist hier der Name eines Spiels. Das Wort, das sich anpasst, ist der Pfosten, und er ist das **Prädikat** des Satzes (bei Prädikaten aus zwei Teilen nur der erste Teil; die kommen später).
+          „spielen“ passt sich an die Person an: die Kinder spielen, ein Kind spielt. „Verstecken“ bleibt gleich. „ich verstecke“ gibt es zwar auch, aber in diesem Satz ändert sich das Wort nicht, wenn die Person wechselt, und es ist großgeschrieben: Hier ist es ein Nomen, der Name eines Spiels. Das Verb, das sich im Satz nach der Person richtet, ist der Pfosten, und er ist das **Prädikat** des Satzes (bei Prädikaten aus zwei Teilen nur der erste Teil; die kommen später).
 
-          Ob ein Wort überhaupt ein Verb ist, zeigt die **Konjugationsprobe**: „ich spiele, du spielst“ geht. Bei „Kinder“ geht es nicht: „ich kinder“ gibt es nicht. Das Verb, das zur Person im Satz passt, ist der Pfosten.
+          Ob ein Wort überhaupt ein Verb ist, zeigt die **Konjugationsprobe**: „ich spiele, du spielst“ geht. Bei „Kinder“ geht es nicht: „ich kinder“ gibt es nicht.
 
           **Merke: Das Prädikat kann wie die Grundform aussehen. Entscheidend ist, dass es zur Person passt.**
       - type: definition

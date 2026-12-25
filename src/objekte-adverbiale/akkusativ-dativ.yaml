@@ -11,8 +11,8 @@ scope: "Die Seite lehrt Akkusativobjekt und Dativobjekt: Viele Verben verlangen 
 blocks:
   - type: text
     text:
-      "Du kennst Subjekt und Prädikat. Die übrigen Karten sagen, wen etwas trifft. Liest du sie falsch, gibst du eine
-      Nachricht verdreht weiter: Wer lernt wen kennen?"
+      "Du kennst Subjekt und Prädikat. Viele der übrigen Karten sagen, wen oder was etwas trifft. Liest du sie falsch,
+      gibst du eine Nachricht verdreht weiter: Wer lernt wen kennen?"
   - type: section
     id: einstieg
     title: Ein Satz aus dem Klassenbuch
@@ -144,7 +144,7 @@ blocks:
         id: wem-oder-wen
         text: „Die Oma zeigt dem Kind einen Vogel.“ Welche Rolle hat „dem Kind“, und warum?
         options:
-          - text: Akkusativobjekt, weil das Kind etwas angeschaut.
+          - text: Akkusativobjekt, weil das Kind etwas anschaut.
             correct: false
             info: „Wen oder was zeigt die Oma?“ – „einen Vogel“.
           - text: Subjekt, weil das Kind eine Person ist.

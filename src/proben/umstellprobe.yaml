@@ -6,9 +6,9 @@ competencies:
 scope: "Die Seite lehrt die Umstellprobe: Du stellst einen Satz um, ohne Wörter wegzulassen oder dazuzunehmen; Wörter,
   die dabei immer zusammenbleiben, bilden ein Satzglied, in der App eine Karte. Im Aussagesatz hat vor dem Pfosten genau
   eine Karte Platz; jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen. Der Pfosten ist ebenfalls
-  ein Satzglied, wandert beim Umstellen einer Mitteilung nicht und gehört zum Prädikat. Beispiel: „Der Bruder | leiht
-  | dem Opa | ein schönes Buch.“ hat vier Karten. Typischer Fehler: ein langes Satzglied zerreißen; „Die Kissen wirft
-  der Onkel des Hundes.“ klingt richtig, sagt aber etwas anderes als „Der Onkel wirft die Kissen des Hundes.“"
+  ein Satzglied und wandert beim Umstellen einer Mitteilung nicht. Beispiel: „Der Bruder | leiht | dem Opa | ein schönes
+  Buch.“ hat vier Karten. Typischer Fehler: ein langes Satzglied zerreißen; „Die Kissen wirft der Onkel des Hundes.“
+  klingt richtig, sagt aber etwas anderes als „Der Onkel wirft die Kissen des Hundes.“"
 blocks:
   - type: text
     text:
@@ -48,7 +48,7 @@ blocks:
         text: |-
           „die Kissen des Hundes“ gehört zusammen. Welche Wörter zusammengehören, prüfst du mit der **Umstellprobe**: Du stellst um und schaust, was mitwandern muss, damit der Satz richtig klingt und dasselbe sagt. So eine Gruppe ist ein **Satzglied**, in der App eine **Karte**.
 
-          In einem Satz, der etwas mitteilt, hat vor dem Pfosten genau eine Karte Platz. Holst du eine nach vorn, rückt die alte hinter den Pfosten. Auch der Pfosten ist ein Satzglied, aber ein besonderes: Solange der Satz eine Mitteilung bleibt, wandert er nicht. Er gehört zum **Prädikat**, oft ist er das ganze Prädikat.
+          In einem Satz, der etwas mitteilt, hat vor dem Pfosten genau eine Karte Platz. Holst du eine nach vorn, rückt die alte hinter den Pfosten. Auch der Pfosten ist ein Satzglied, aber ein besonderes: Solange der Satz eine Mitteilung bleibt, wandert er nicht.
 
           **Merke: Ein umgestellter Satz muss richtig klingen und dasselbe sagen wie vorher.**
       - type: table
@@ -277,7 +277,7 @@ blocks:
         mistakes:
           - answer: 4
             message: Hast du den Pfosten „bringt“ vergessen? Er ist auch ein Satzglied, nur ein festes.
-          - answer: 9
+          - answer: 11
             message: Du hast die Wörter gezählt. Zähl die Gruppen, die beim Umstellen zusammen wandern.
           - answer: 3
             message: "„dem Opa“ und „ein Buch“ wandern getrennt. Probier: „Dem Opa bringt …“ und „Ein Buch bringt …“."

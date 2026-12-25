@@ -23,9 +23,9 @@ blocks:
         blocks:
           - type: text
             text: |-
-              **A:** „Der Hund bellt, und die Katze schläft, und der Vogel singt.“
+              **A:** „Der Hund bellt, und die Katze schläft.“
 
-              **B:** „Der Hund bellt, obwohl die Katze schläft, und der Vogel singt.“
+              **B:** „Der Hund bellt, obwohl die Katze schläft.“
       - type: single-choice
         id: fund-ketten
         text: In welcher Erzählung könnte jeder Teil ganz allein als Satz stehen?
@@ -38,7 +38,7 @@ blocks:
             info: In B gibt es einen Teil, der auf den Rest wartet.
           - text: Nur in A.
             correct: true
-            info: „Der Hund bellt.“, „Die Katze schläft.“, „Der Vogel singt.“ gehen allein.
+            info: „Der Hund bellt.“ und „Die Katze schläft.“ gehen beide allein.
         explanation: Ein Wort wie „obwohl“ macht einen Teil vom anderen abhängig.
   - type: section
     id: erklaerung

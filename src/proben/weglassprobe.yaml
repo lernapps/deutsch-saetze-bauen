@@ -4,10 +4,10 @@ description: Satzglieder weglassen und sehen, was der Satz unbedingt braucht.
 competencies:
   - grammatische-proben
 scope: "Die Seite lehrt die Weglassprobe: Du lässt Satzglieder weg; was der Satz unbedingt braucht, muss bleiben, was
-  ohne Lücke wegfallen kann, ist eine freie Angabe. Der Pfosten bestimmt, was der Satz braucht: „findet“ braucht jemanden,
-  der findet, und etwas, das gefunden wird; „stellen“ braucht auch eine Angabe, wohin („Papa stellt die Suppe in den
-  Kühlschrank.“). Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn. Typischer Fehler: nach Wichtigkeit
-  statt nach dem Bau fragen; „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig."
+  ohne Lücke wegfallen kann, ist eine freie Angabe. Der Pfosten bestimmt, was der Satz braucht: „stellen“ braucht jemanden,
+  der stellt, etwas, das gestellt wird, und eine Angabe, wohin („Papa stellt die Suppe in den Kühlschrank.“). Fällt die
+  Karte vor dem Pfosten weg, rückt eine andere nach vorn. Typischer Fehler: nach Wichtigkeit statt nach dem Bau fragen;
+  „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig."
 blocks:
   - type: text
     text: "Du findest Satzglieder und kannst sie ersetzen. Nun fragst du: Welche braucht ein Satz überhaupt? Das hilft,
@@ -46,9 +46,9 @@ blocks:
     blocks:
       - type: text
         text: |-
-          Zettel B klingt unfertig, weil „stellen“ sagen muss, wohin etwas kommt. „Heute Abend“ und „schnell“ darf man streichen, der Satz bleibt vollständig. So prüfst du mit der **Weglassprobe**, was der Pfosten braucht: „findet“ braucht jemanden, der findet, und etwas, das gefunden wird.
+          Zettel B klingt unfertig, weil „stellen“ sagen muss, wohin etwas kommt. „Heute Abend“ und „schnell“ darf man streichen, der Satz bleibt vollständig. So prüfst du mit der **Weglassprobe**, was der Pfosten braucht: „stellt“ braucht, wer stellt („Papa“), was er stellt („die Suppe“) und wohin („in den Kühlschrank“).
 
-          Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn: „Heute findet der Onkel einen Schlüssel.“ wird zu „Der Onkel findet einen Schlüssel.“
+          Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn: „Heute Abend stellt Papa …“ wird zu „Papa stellt …“.
 
           **Merke: Frag nach dem Bau, nicht nach der Wichtigkeit.** „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig.
       - type: definition

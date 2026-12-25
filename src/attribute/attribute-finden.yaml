@@ -30,9 +30,9 @@ blocks:
           - text: "Sie bleiben bei „Jacke“: Sie gehören zur selben Karte."
             correct: true
             info: „Im Flur hängt die rote Jacke mit der Kapuze.“
-          - text: Sie können wegfallen, weil sie nichts verändern.
+          - text: „mit der Kapuze“ bleibt allein am Satzende stehen.
             correct: false
-            info: Ohne sie weißt du nicht, welche Jacke gemeint ist.
+            info: „Im Flur hängt die rote Jacke mit der Kapuze.“ Es bleibt direkt hinter „Jacke“.
         explanation: Manche Wörter gehören fest zu einem Nomen.
   - type: section
     id: erklaerung
@@ -161,7 +161,7 @@ blocks:
         explanation: Adjektiv vor dem Nomen, Genitiv oder Präposition dahinter.
       - type: single-choice
         id: attribut-umstellen
-        text: "Satz: „Der Hund des Nachbarn bellt laut.“ Welche Umstellung zeigt, dass „des Nachbarn“ ein Attribut ist?"
+        text: "Satz: „Der Hund des Nachbarn bellt laut.“ Du probierst Umstellungen aus. Welche ist ein richtiger Satz?"
         options:
           - text: Laut bellt der Hund des Nachbarn.
             correct: true
@@ -172,4 +172,4 @@ blocks:
           - text: Der Hund bellt laut des Nachbarn.
             correct: false
             info: Hier ist „des Nachbarn“ vom Nomen getrennt. Der Satz klingt falsch.
-        explanation: Ein Attribut wandert immer mit seinem Nomen.
+        explanation: Allein kann „des Nachbarn“ nicht nach vorn, nur zusammen mit „der Hund“. Also ist es ein Attribut.

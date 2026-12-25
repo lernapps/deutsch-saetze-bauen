@@ -181,16 +181,18 @@ blocks:
               "Das „Weil“-Gefüge: „habe“ steht im Nebensatz am Ende, gleich danach der Pfosten „komme“: „Weil ich Zahnschmerzen
               habe, komme ich heute nicht.“"
             source: /teilsaetze/nebensatz-umstellen/#erklaerung
-          - text: "Die Satzreihe: zwei Hauptsätze, beide Pfosten an zweiter Stelle, z. B. mit „denn“ oder „und“."
+          - text:
+              "Die Satzreihe aus den letzten zwei Sätzen: „Am Freitag komme ich wieder, denn der Zahnarzt erlaubt es.“
+              „komme“ und „erlaubt“ stehen an zweiter Stelle, „denn“ zählt nicht mit."
             source: /teilsaetze/satzreihe-satzgefuege/#erklaerung
           - text:
               "Fehler 1: Im Nebensatz gehört „habe“ ans Ende. Fehler 2: Vor „komme“ stehen zwei Karten, der Nebensatz und
               „ich“."
             source: /teilsaetze/nebensatz-umstellen/#erklaerung
         solution:
-          "„Hallo Herr Demir, weil ich Zahnschmerzen habe, komme ich heute nicht. Am Freitag komme ich wieder, denn
-          der Zahnarzt erlaubt es.“ – „Du hast zwei Fehler: ‚habe‘ gehört im Weil-Satz ans Ende. Und vor ‚komme‘ darf nur
-          der Weil-Satz stehen, nicht auch noch ‚ich‘.“"
+          "„Hallo Herr Demir! Weil ich Zahnschmerzen habe, komme ich heute nicht. Am Freitag komme ich wieder, denn
+          der Zahnarzt erlaubt es.“ – „In deinem Satz stecken zwei Fehler: ‚habe‘ gehört im weil-Satz ans Ende. Und vor ‚komme‘
+          darf nur der weil-Satz stehen, nicht auch noch ‚ich‘.“"
   - type: section
     id: rueckblick
     title: Rückblick

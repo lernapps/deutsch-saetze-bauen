@@ -34,8 +34,8 @@ blocks:
         text: Vergleiche, wie Linas zwei Sätze anfangen. Was ist verschieden?
         options:
           - text:
-              Beim ersten steht vor dem Pfosten ein Wort, nach dem Ben etwas sagen muss. Beim zweiten steht der Pfosten
-              ganz vorn.
+              Der erste beginnt mit einem Wort, das nach etwas fragt, erst dann kommt der Pfosten. Der zweite beginnt mit
+              dem Pfosten.
             correct: true
             info: „Wann“ steht vor „beginnt“; „Bring“ steht ganz am Anfang.
           - text: Nur die Satzzeichen. Gebaut sind beide Sätze gleich.
@@ -77,7 +77,7 @@ blocks:
         term: Aufforderungssatz
         explanation:
           Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein
-          Ausrufezeichen.
+          Ausrufezeichen. Nur in der höflichen Form steht „Sie“ dabei.
   - type: section
     id: uebung
     title: Übung

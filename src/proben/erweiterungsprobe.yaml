@@ -26,7 +26,9 @@ blocks:
               **Bisher:** „Die Klasse spielt ein Theaterstück.“
 
               **1:** „Am Freitag die Klasse spielt ein Theaterstück.“
+
               **2:** „Die Klasse spielt am Freitag ein Theaterstück.“
+
               **3:** „Die Klasse spielt ein Theaterstück am Freitag.“
       - type: multiple-choice
         id: fund-einladung
@@ -175,10 +177,10 @@ blocks:
       - type: open-task
         id: theater-ankuendigung
         task:
-          "Mia schreibt für die Schulwebsite. Herr Kaya von der Redaktion will: Der Tag soll am Anfang stehen, die Aula
-          soll hinein, für das Plakat braucht er eine ganz kurze, vollständige Fassung. Und Mias zweiter Satz wiederholt
-          zu viel. Schreib Herrn Kaya alle drei Fassungen und den neuen zweiten Satz, je mit einem Wort dazu, welche Probe
-          du benutzt hast."
+          "Mia schreibt für die Schulwebsite. Herr Kaya von der Redaktion will: Der Tag soll am Anfang stehen, in diese
+          Fassung soll auch „in der Aula“, für das Plakat braucht er eine ganz kurze, vollständige Fassung. Und Mias zweiter
+          Satz wiederholt zu viel. Schreib Herrn Kaya alle drei Fassungen und den neuen zweiten Satz, je mit einem Wort dazu,
+          welche Probe du benutzt hast."
         material:
           - type: text
             text: |-
@@ -190,7 +192,9 @@ blocks:
               "Umstellprobe: „Am Freitag zeigt die Theatergruppe den Eltern ein neues Stück.“ Vor „zeigt“ steht nur „am
               Freitag“."
             source: /proben/umstellprobe/#erklaerung
-          - text: "Erweiterungsprobe: „in der Aula“ steht hinter dem Pfosten, z. B. „… den Eltern in der Aula ein neues Stück.“"
+          - text:
+              "Erweiterungsprobe: „in der Aula“ steht hinter „zeigt“, nicht zusätzlich vor „am Freitag“, z. B. „… den Eltern
+              in der Aula ein neues Stück.“"
             source: /proben/erweiterungsprobe/#erklaerung
           - text:
               "Weglassprobe: „Die Theatergruppe zeigt ein neues Stück.“ ist vollständig. „den Eltern“ und „am Freitag“

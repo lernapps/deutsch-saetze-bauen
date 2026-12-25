@@ -5,8 +5,8 @@ competencies:
   - grammatische-proben
 scope: "Die Seite zeigt, wie du mit der Umstellprobe die Grenzen zwischen Satzgliedern findest und einen ganzen Satz
   in Karten schneidest: Wandern zwei Wörter getrennt vor den Pfosten, liegt eine Grenze zwischen ihnen; wandern sie nur
-  zusammen, gehören sie zu einem Satzglied. Am Pfosten liegt immer eine Grenze. Beispiel: „Der Esel | bringt | dem Onkel
-  | ein Buch.“ – „Dem Onkel bringt der Esel ein Buch.“ zeigt die Grenze nach „Onkel“. Typischer Fehler: eine Grenze zwischen
+  zusammen, gehören sie zu einem Satzglied. Am Pfosten liegt immer eine Grenze. Beispiel: „Der Bote | bringt | dem Onkel
+  | ein Buch.“ – „Dem Onkel bringt der Bote ein Buch.“ zeigt die Grenze nach „Onkel“. Typischer Fehler: eine Grenze zwischen
   Artikel und Nomen setzen oder einen Genitiv abtrennen; zwischen „der“ und „Esel“ liegt nie eine Grenze, und „die Lampen
   des Lehrers“ wandert als Ganzes."
 blocks:
@@ -22,9 +22,9 @@ blocks:
         blocks:
           - type: text
             text: |-
-              **Ali:** „Der Esel | bringt | dem Onkel ein Buch.“
+              **Ali:** „Der Bote | bringt | dem Onkel ein Buch.“
 
-              **Juna:** „Der Esel | bringt | dem Onkel | ein Buch.“
+              **Juna:** „Der Bote | bringt | dem Onkel | ein Buch.“
       - type: single-choice
         id: fund-schnitt
         text: Wie kannst du prüfen, wer recht hat?
@@ -45,11 +45,11 @@ blocks:
     blocks:
       - type: text
         text: |-
-          „Dem Onkel bringt der Esel ein Buch.“ ist richtig: „dem Onkel“ wandert allein. Also liegt hinter „Onkel“ eine Grenze, und Juna hat recht.
+          „Dem Onkel bringt der Bote ein Buch.“ ist richtig: „dem Onkel“ wandert allein. Also liegt hinter „Onkel“ eine Grenze, und Juna hat recht.
 
-          So prüfst du jede Stelle: Lassen sich die Wörter links und rechts getrennt vor den Pfosten holen, liegt dort eine Grenze. Wandern sie nur gemeinsam, gehören sie zu einem Satzglied. Am Pfosten liegt immer eine Grenze. Ein Artikel bleibt bei seinem Nomen, und eine Genitivgruppe dahinter meist auch: „die Lampen des Lehrers“ wandert als Ganzes.
+          So prüfst du jede Stelle: Kann die Gruppe links ohne die Wörter rechts vor den Pfosten, liegt dort eine Grenze. Geht das nicht, gehören die Wörter zusammen. Am Pfosten liegt immer eine Grenze. Ein Artikel bleibt bei seinem Nomen, und eine Genitivgruppe dahinter meist auch: „die Lampen des Lehrers“ wandert als Ganzes.
 
-          **Merke: Eine Grenze liegt dort, wo sich die Wörter getrennt umstellen lassen.**
+          **Merke: Eine Grenze liegt dort, wo eine Gruppe ohne ihren Nachbarn wandern kann.**
   - type: section
     id: uebung
     title: Übung
@@ -142,14 +142,20 @@ blocks:
             correct: false
             info: Grenzen hängen nicht an der Wortart. Die Umstellprobe zeigt sie.
         explanation: Am Pfosten liegt immer eine Grenze. Der Satz hat vier Satzglieder.
-      - type: matching
+      - type: multiple-choice
         id: grenze-oder-nicht
-        text: "Satz: „Die kleine Maus zeigt dem Hund einen Käse.“ Ordne jeder Stelle zu: Grenze oder keine Grenze?"
-        pairs:
-          - left: zwischen „kleine“ und „Maus“
-            right: keine Grenze
-          - left: zwischen „Hund“ und „einen“
-            right: Grenze
-          - left: zwischen „Maus“ und „zeigt“
-            right: Grenze am Pfosten
-        explanation: Die kleine Maus | zeigt | dem Hund | einen Käse. „kleine Maus“ wandert nur mit „die“.
+        text: "Satz: „Die kleine Maus zeigt dem Hund einen Käse.“ An welchen Stellen liegt eine Grenze?"
+        options:
+          - text: zwischen „kleine“ und „Maus“
+            correct: false
+            info: „Die kleine“ kann nicht ohne „Maus“ wandern.
+          - text: zwischen „Maus“ und „zeigt“
+            correct: true
+            info: „zeigt“ ist der Pfosten.
+          - text: zwischen „dem“ und „Hund“
+            correct: false
+            info: Der Artikel bleibt bei seinem Nomen.
+          - text: zwischen „Hund“ und „einen“
+            correct: true
+            info: „Dem Hund zeigt die kleine Maus einen Käse.“
+        explanation: Die kleine Maus | zeigt | dem Hund | einen Käse.
