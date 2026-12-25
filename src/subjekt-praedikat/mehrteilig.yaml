@@ -1,18 +1,58 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Prädikate aus zwei Teilen
 description: "Mehrteilige Prädikate: Der Pfosten steht vorn, der Rest am Satzende."
-competencies: [subjekt-und-praedikat]
-scope: >-
-  Die Seite zeigt Prädikate aus zwei Teilen: Beide Teile sind das Prädikat, der gebeugte Teil ist der Pfosten, der Rest steht am Satzende. Es gibt zwei Arten: Verben wie „abholen“ („Der Opa holt das Kind ab.“) und das Perfekt („Die Kinder haben Fußball gespielt.“). Beispiel: In „Heute räumt die Klasse das Zimmer auf.“ ist „räumt … auf“ das Prädikat. Typischer Fehler: denken, auch der Rest richte sich nach dem Subjekt; nur der Pfosten ändert sich („ich habe gespielt“, „wir haben gespielt“), „gespielt“ bleibt gleich. Im Rückblick: Das Prädikat ist der Pfosten, manchmal mit einem Rest am Satzende, das Subjekt antwortet auf „Wer oder was?“ und bestimmt die Form des Pfostens.
+competencies:
+  - subjekt-und-praedikat
+scope: "Die Seite zeigt Prädikate aus zwei Teilen: Beide Teile sind das Prädikat, der gebeugte Teil ist der Pfosten,
+  der Rest steht am Satzende. Es gibt Verben wie „einladen“ („Ich lade Tim ein.“) und das Perfekt („Die Kinder haben
+  Fußball gespielt.“). Typischer Fehler: denken, auch der Rest richte sich nach dem Subjekt; nur der Pfosten ändert sich
+  („ich habe gespielt“, „wir haben gespielt“). Im Rückblick: Das Subjekt antwortet auf „Wer oder was?“ und bestimmt die
+  Form des Pfostens."
 blocks:
+  - type: text
+    text: Bisher war das Prädikat ein einziges Wort. Beim Erzählen sagst du aber „Ich habe gespielt“ oder „Er holt mich
+      ab“. Überliest du den zweiten Teil, verstehst du eine Nachricht falsch.
   - type: section
     id: einstieg
-    title: Ein Prädikat, zwei Karten
+    title: Ein Wort am Ende
+    blocks:
+      - type: example
+        title: Zwei Nachrichten (ausgedacht)
+        blocks:
+          - type: text
+            text: |-
+              **A:** „Ich lade Tim zu meinem Geburtstag ein.“
+
+              **B:** „Ich lade Tim zu meinem Geburtstag aus.“
+      - type: single-choice
+        id: fund-einladen
+        text: Nur ein Wort ist verschieden, und es steht ganz am Ende. Was bewirkt es?
+        options:
+          - text: Es gehört zum Geburtstag und beschreibt ihn.
+            correct: false
+            info: Der Geburtstag ist in beiden Nachrichten derselbe.
+          - text: "Es ist das Subjekt: Es sagt, wer etwas tut."
+            correct: false
+            info: „Wer oder was lädt?“ – „ich“.
+          - text: "Es gehört zum Verb: Erst am Ende erfährst du, ob Tim kommen darf."
+            correct: true
+            info: „einladen“ und „ausladen“ sind zwei Verben.
+        explanation: Ein Verb kann aus zwei Teilen bestehen, die weit auseinander stehen.
+  - type: section
+    id: erklaerung
+    title: Pfosten vorn, Rest hinten
     blocks:
       - type: text
-        text: |
-          Manchmal besteht das Prädikat aus zwei Teilen. Probier: Gib jeder Karte ihre Rolle. Achte auf die letzte
-          Karte.
+        text: |-
+          „lade“ und „ein“ gehören zusammen: „einladen“. Beide Teile sind das Prädikat. Nur der gebeugte Teil ist der Pfosten; der Rest steht am Satzende.
+
+          So ist es auch beim Perfekt: „Die Kinder **haben** Fußball **gespielt**.“ Setzt du „ein Kind“ ein, heißt es „hat … gespielt“. Nur „haben“ richtet sich nach dem Subjekt, „gespielt“ bleibt.
+
+          **Merke: Lies bis zum Satzende, bevor du das Prädikat nennst.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: rolle-mehrteilig
         component: SatzKarten
@@ -20,55 +60,45 @@ blocks:
           runde: 22
           modus: rolle
           pfosten: verdeckt
-          rollen: [subjekt, praedikat, anderes]
+          rollen:
+            - subjekt
+            - praedikat
+            - anderes
           mehrteilig: beide
-          plaene: [rollen-objekt-vorn, rollen-subjekt-vorn]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - rollen-objekt-vorn
+            - rollen-subjekt-vorn
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2, 1, 0, 1], seed: 1 }
+            - answer:
+                - 2
+                - 1
+                - 0
+                - 1
+              seed: 1
           rejected:
-            - { answer: [0, 1, 2, 1], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Pfosten vorn, Rest hinten
-    blocks:
-      - type: text
-        text: |
-          Im Satz „Der Opa **holt** das Kind **ab**.“ gehören „holt“ und „ab“ zusammen: „abholen“. In „Die Kinder
-          **haben** Fußball **gespielt**.“ gehören „haben“ und „gespielt“ zusammen. Beide Teile sind das Prädikat. Der
-          gebeugte Teil ist der Pfosten. Der Rest steht am Satzende.
-      - type: example
-        title: Zwei Arten von mehrteiligen Prädikaten
-        blocks:
-          - type: table
-            caption: Die Teile des Prädikats sind fett.
-            header: [Satz, Prädikat]
-            rows:
-              - ["Der Opa **holt** das Kind **ab**.", abholen]
-              - ["Die Kinder **haben** Fußball **gespielt**.", Perfekt von spielen]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Nur der gebeugte Teil ist der Pfosten. Er richtet sich nach dem Subjekt: „ich habe gespielt“, „wir
-              haben gespielt“. Der Rest bleibt gleich.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 1
+              seed: 1
       - type: vue-component
         id: rolle-mehrteilig-ueben
         component: SatzKarten
@@ -76,25 +106,48 @@ blocks:
           runde: 23
           modus: rolle
           pfosten: verdeckt
-          rollen: [subjekt, praedikat, anderes]
+          rollen:
+            - subjekt
+            - praedikat
+            - anderes
           mehrteilig: beide
-          plaene: [rollen-subjekt-hinten, rollen-objekt-vorn, rollen-subjekt-vorn]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - rollen-subjekt-hinten
+            - rollen-objekt-vorn
+            - rollen-subjekt-vorn
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 2, 1], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 1
+              seed: 1
           rejected:
-            - { answer: [1, 1, 2, 1], seed: 1 }
+            - answer:
+                - 1
+                - 1
+                - 2
+                - 1
+              seed: 1
       - type: text
-        text: |
-          Auch die Erweiterungsprobe kennt jetzt den Rest des Prädikats: Wo hat die neue Karte Platz?
+        text: "Auch die Erweiterungsprobe kennt jetzt den Rest des Prädikats: Wo hat die neue Karte Platz?"
       - type: vue-component
         id: erweitern-mehrteilig
         component: SatzKarten
@@ -102,68 +155,100 @@ blocks:
           runde: 48
           modus: erweitern
           mehrteilig: beide
-          plaene: [erweitern, erweitern-objekt-vorn]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - erweitern
+            - erweitern-objekt-vorn
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2], seed: 1 }
-            - { answer: [3], seed: 1 }
+            - answer:
+                - 2
+              seed: 1
+            - answer:
+                - 3
+              seed: 1
           rejected:
-            - { answer: [0], seed: 1 }
+            - answer:
+                - 0
+              seed: 1
       - type: multiple-choice
         id: teile-finden
         text: "Satz: „Heute räumt die Klasse das Zimmer auf.“ Welche Wörter gehören zum Prädikat?"
         options:
           - text: räumt
             correct: true
-            info: "„räumt“ ist der gebeugte Teil, der Pfosten."
+            info: „räumt“ ist der gebeugte Teil, der Pfosten.
           - text: auf
             correct: true
             info: "„auf“ gehört zu „räumt“: „aufräumen“. Es steht am Satzende."
           - text: Zimmer
             correct: false
-            info: "„Zimmer“ ist ein Nomen. Es gehört zu „das Zimmer“."
+            info: „Zimmer“ ist ein Nomen. Es gehört zu „das Zimmer“.
           - text: Heute
             correct: false
-            info: "„heute“ sagt, wann. Es gehört nicht zum Prädikat."
+            info: „heute“ sagt, wann. Es gehört nicht zum Prädikat.
         explanation: "„räumt … auf“ ist das Prädikat: aufräumen."
       - type: true-false
         id: rest-subjekt
-        text: "In „Die Ziegen haben getanzt.“ richtet sich „getanzt“ nach dem Subjekt."
+        text: In „Die Ziegen haben getanzt.“ richtet sich „getanzt“ nach dem Subjekt.
         answer: false
-        explanation: >-
-          Nach dem Subjekt richtet sich nur der Pfosten „haben“. „getanzt“ bleibt gleich: „die Ziege hat getanzt“, „die Ziegen haben getanzt“.
+        explanation:
+          "Nach dem Subjekt richtet sich nur der Pfosten „haben“. „getanzt“ bleibt gleich: „die Ziege hat getanzt“,
+          „die Ziegen haben getanzt“."
+  - type: section
+    id: selbst
+    title: Timos Sportbericht
+    blocks:
       - type: open-task
-        id: eigene-saetze-praedikat
-        task: "Schreib zwei eigene Sätze: einen mit einem Verb wie „abholen“ oder „aufräumen“ und einen im Perfekt. Stell in einem Satz eine andere Karte als das Subjekt an den Anfang. Schreib zu jedem Satz auf, was das Subjekt und was das Prädikat ist."
+        id: sportbericht-timo
+        task:
+          "Timo will seinen Bericht an die Schülerzeitung schicken und sagt: „Im zweiten Satz steht ‚den Siegern‘, das
+          ist Mehrzahl, also ‚gratulieren‘.“ Antworte ihm in vier bis sechs Sätzen: Nenne in jedem Satz Subjekt und Prädikat,
+          verbessere, was falsch ist, und erkläre, warum."
+        material:
+          - type: text
+            text: |-
+              **Timos Entwurf (ausgedacht)**
+
+              „Am Montag hat unsere Staffel gewonnen. Den Siegern gratulieren die Rektorin. Danach räumen die Klasse den Platz auf.“
         points:
-          - {
-              text: "Das Subjekt antwortet auf die Frage „Wer oder was?“ mit dem Prädikat.",
-              source: /subjekt-praedikat/subjekt/#erklaerung,
-            }
-          - {
-              text: "Zum Prädikat gehören beide Teile: der Pfosten und der Rest am Satzende.",
-              source: /subjekt-praedikat/mehrteilig/#erklaerung,
-            }
-          - {
-              text: "Setzt du das Subjekt in den Plural, ändert sich der Pfosten mit, der Rest bleibt gleich.",
-              source: /subjekt-praedikat/uebereinstimmung/#erklaerung,
-            }
-          - { text: "Vor dem Pfosten steht in jedem Satz genau eine Karte.", source: /proben/umstellprobe/#erklaerung }
-        solution: "Zum Beispiel: „Am Nachmittag holt der Opa das Kind ab.“ Subjekt: „der Opa“ (Wer oder was holt ab?), Prädikat: „holt … ab“. Im Plural: „Am Nachmittag holen die Opas das Kind ab.“ – „Die Kinder haben im Garten Fußball gespielt.“ Subjekt: „die Kinder“, Prädikat: „haben … gespielt“."
+          - text: "Satz eins: Subjekt „unsere Staffel“, Prädikat „hat … gewonnen“ mit beiden Teilen. Er ist richtig."
+            source: /subjekt-praedikat/mehrteilig/#erklaerung
+          - text: "Satz zwei: Subjekt ist „die Rektorin“, nicht „den Siegern“. Darum heißt es „gratuliert“."
+            source: /subjekt-praedikat/uebereinstimmung/#erklaerung
+          - text:
+              "Satz drei: „die Klasse“ ist Einzahl: „Danach räumt die Klasse den Platz auf.“ Das Prädikat ist „räumt …
+              auf“."
+            source: /subjekt-praedikat/mehrteilig/#erklaerung
+          - text:
+              "Timos Regel stimmt nicht: Der Pfosten richtet sich nach dem Subjekt, nicht nach einer anderen Karte in der
+              Mehrzahl."
+            source: /subjekt-praedikat/uebereinstimmung/#erklaerung
+        solution:
+          "„Satz eins ist richtig: Subjekt ist ‚unsere Staffel‘, Prädikat ‚hat gewonnen‘. In Satz zwei bestimmt nicht
+          ‚den Siegern‘ die Form, sondern das Subjekt ‚die Rektorin‘: ‚Den Siegern gratuliert die Rektorin.‘ Das Prädikat
+          ist ‚gratuliert‘. In Satz drei ist ‚die Klasse‘ das Subjekt und nur eine: ‚Danach räumt die Klasse den Platz auf.‘
+          Prädikat ist ‚räumt auf‘.“"
   - type: section
     id: rueckblick
     title: Rückblick
     blocks:
       - type: text
-        text: |
-          Zwei Karten haben jetzt Namen. Das **Prädikat** ist der Pfosten, manchmal mit einem Rest am Satzende. Das
-          **Subjekt** antwortet auf „Wer oder was?“ und bestimmt die Form des Pfostens. Im nächsten Kapitel bekommen
-          die übrigen Karten ihre Namen: Objekte und Adverbiale.
+        text:
+          Das **Prädikat** ist der Pfosten, manchmal mit einem Rest am Satzende. Das **Subjekt** antwortet auf „Wer oder
+          was?“ und bestimmt die Form des Pfostens. Im nächsten Kapitel bekommen die übrigen Karten Namen.

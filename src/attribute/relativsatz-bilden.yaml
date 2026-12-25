@@ -1,109 +1,163 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Mit Relativsätzen beschreiben
 description: "Ein Nomen mit einem Relativsatz genauer beschreiben: den Satz selbst bauen."
-competencies: [relativsatz]
-scope: >-
-  Auf dieser Seite baust du selbst einen Satz mit Relativsatz und beschreibst damit ein Nomen genauer: Aus zwei
-  Sätzen wird einer, „Der Opa malt den Hund. Der Hund schläft.“ wird zu „Der Opa malt den Hund, der schläft.“ Der
-  Relativsatz steht direkt hinter dem Nomen, das er beschreibt, sonst bezieht er sich auf ein falsches Nomen, und
-  wie in jedem Nebensatz steht sein Pfosten am Ende („…, das dort Gitarre spielt“). Typischer Fehler: vergessen,
-  dass der Relativsatz ein Attribut ist; wanderst du mit dem Nomen, wandert er mit: „Den Hund, der schläft, malt
-  der Opa.“ Im Rückblick: Der Pfosten zeigt die Satzart und trennt Haupt- und Nebensatz, die Proben schneiden den
-  Satz in Karten, jede Karte hat eine Rolle, und manche tragen Unterkarten: Attribute und Relativsätze.
+competencies:
+  - relativsatz
+scope: "Auf dieser Seite baust du selbst Sätze mit Relativsatz: Der Relativsatz steht direkt hinter dem Nomen, das er
+  beschreibt, sonst beschreibt er ein anderes; sein Pfosten steht am Ende, Kommas trennen ihn ab, und als Attribut wandert
+  er mit. Beispiel: „Der Junge holt den Ball, der im Garten liegt.“ gegen „Der Junge, der im Garten liegt, holt den Ball.“
+  Im Rückblick: Der Pfosten zeigt die Satzart und trennt Haupt- und Nebensatz, die Proben schneiden den Satz in Karten,
+  jede Karte hat eine Rolle, und manche tragen Unterkarten."
 blocks:
+  - type: text
+    text: Du wählst das richtige Relativpronomen. Jetzt baust du den ganzen Satz. Wo der Relativsatz steht, entscheidet,
+      wen du meinst.
   - type: section
     id: einstieg
-    title: Ein Nomen genauer beschreiben
+    title: Wer liegt im Garten?
+    blocks:
+      - type: example
+        title: Zwei Sätze (ausgedacht)
+        blocks:
+          - type: text
+            text: |-
+              **1:** „Der Junge holt den Ball, der im Garten liegt.“
+
+              **2:** „Der Junge, der im Garten liegt, holt den Ball.“
+      - type: single-choice
+        id: fund-garten
+        text: Wer liegt in Satz 2 im Garten?
+        options:
+          - text: Der Ball.
+            correct: false
+            info: In Satz 2 steht der Relativsatz direkt hinter „Der Junge“.
+          - text: Beide, der Junge und der Ball.
+            correct: false
+            info: Ein Relativsatz beschreibt hier nur ein Nomen.
+          - text: Der Junge.
+            correct: true
+            info: Der Relativsatz steht hinter „Der Junge“.
+        explanation: Die Stelle entscheidet, welches Nomen beschrieben wird.
+  - type: section
+    id: erklaerung
+    title: Direkt hinter dem Nomen
     blocks:
       - type: text
-        text: |
-          Jetzt baust du selbst einen Satz mit Relativsatz. Leg die Karten so, dass der Relativsatz das richtige Nomen
-          beschreibt.
+        text: |-
+          Der Relativsatz steht direkt hinter dem Nomen, das er beschreibt. Rückt er hinter ein anderes Nomen, beschreibt er auf einmal dieses.
+
+          So wird aus zwei Sätzen einer: „Der Opa malt den Hund. Der Hund schläft.“ wird zu „Der Opa malt den Hund, der schläft.“ Wie in jedem Nebensatz steht der Pfosten am Ende, und Kommas trennen den Relativsatz ab. Weil er ein Attribut ist, wandert er mit: „Den Hund, der schläft, malt der Opa.“
+
+          **Merke: Setz den Relativsatz direkt hinter das Nomen, das du meinst.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Leg die Karten so, dass der Relativsatz das richtige Nomen beschreibt.
       - type: vue-component
         id: bauen-relativ
         component: SatzKarten
         props:
           runde: 46
           modus: bauen
-          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - relativsatz-akk
+            - relativsatz-dat
+            - relativsatz-objekt
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 2, 3, 4, 5], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 3
+                - 4
+                - 5
+              seed: 1
           rejected:
-            - { answer: [0, 1, 2, 3, 5, 4], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Direkt hinter dem Nomen
-    blocks:
-      - type: text
-        text: |
-          Der Relativsatz steht direkt hinter dem Nomen, das er beschreibt. Sonst bezieht er sich auf ein falsches Nomen.
-          Wie in jedem Nebensatz steht sein Pfosten am Ende.
-      - type: example
-        title: Aus zwei Sätzen wird einer
-        blocks:
-          - type: table
-            caption: Der zweite Satz wird zum Relativsatz.
-            header: [vorher, nachher]
-            rows:
-              - ["Der Opa malt den Hund. Der Hund schläft.", "Der Opa malt den Hund, der schläft."]
-              - ["Die Kuh sucht die Brille. Die Brille ist rund.", "Die Kuh sucht die Brille, die rund ist."]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Der Relativsatz ist ein Attribut. Wanderst du mit dem Nomen, wandert er mit: „Den Hund, der schläft,
-              malt der Opa.“
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 3
+                - 5
+                - 4
+              seed: 1
       - type: vue-component
         id: bauen-relativ-ueben
         component: SatzKarten
         props:
           runde: 47
           modus: bauen
-          plaene: [relativsatz-objekt, relativsatz-akk, relativsatz-dativ]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - relativsatz-objekt
+            - relativsatz-akk
+            - relativsatz-dativ
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 2, 3, 4, 5], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 3
+                - 4
+                - 5
+              seed: 1
           rejected:
-            - { answer: [0, 1, 2, 3, 5, 4], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 3
+                - 5
+                - 4
+              seed: 1
       - type: single-choice
         id: relativ-stelle
-        text: "Welcher Satz beschreibt den Ball mit einem Relativsatz?"
+        text: Du willst sagen, dass der Hund bellt, nicht die Frau. Welcher Satz tut das?
         options:
-          - text: "Der Junge holt den Ball, der im Garten liegt."
+          - text: „Die Frau, die bellt, ruft den Hund.“
+            correct: false
+            info: Hier beschreibt der Relativsatz die Frau.
+          - text: „Die Frau ruft den Hund, weil er bellt.“
+            correct: false
+            info: „weil“ leitet keinen Relativsatz ein, sondern nennt einen Grund.
+          - text: „Die Frau ruft den Hund, der bellt.“
             correct: true
-            info: "„der“ steht direkt hinter „den Ball“ und bezieht sich auf ihn."
-          - text: "Der Junge, der im Garten liegt, holt den Ball."
-            correct: false
-            info: "Hier beschreibt der Relativsatz „der Junge“, nicht den Ball."
-          - text: "Der Junge holt den Ball, weil er im Garten liegt."
-            correct: false
-            info: "„weil“ leitet keinen Relativsatz ein, sondern einen Grund."
+            info: „der“ steht direkt hinter „den Hund“.
         explanation: Der Relativsatz steht direkt hinter dem Nomen, das er beschreibt.
       - type: ordering
         id: relativ-ordnen
@@ -113,35 +167,58 @@ blocks:
           - dort
           - Gitarre
           - spielt
-        explanation: "„…, das dort Gitarre spielt.“ Das Relativpronomen vorn, der Pfosten am Ende."
+        explanation: „…, das dort Gitarre spielt.“ Das Relativpronomen vorn, der Pfosten am Ende.
+  - type: section
+    id: selbst
+    title: Der Sportbeutel im Fundbüro
+    blocks:
       - type: open-task
-        id: eigenes-nomen-beschreiben
-        task: "Wähl ein Nomen, zum Beispiel einen Gegenstand aus deinem Zimmer. Schreib zwei Sätze darüber: Im ersten beschreibst du es mit einem Adjektivattribut und einem Genitiv- oder Präpositionalattribut, im zweiten mit einem Relativsatz."
+        id: sportbeutel
+        task:
+          Dein Sportbeutel ist weg. Bei Hausmeisterin Aydin liegen drei ähnliche. Deiner ist Beutel 2. Schreib ihr zwei
+          bis drei Sätze, mit denen sie genau deinen findet. Benutze ein Adjektivattribut, ein Präpositionalattribut und
+          einen Relativsatz.
+        material:
+          - type: table
+            caption: Die drei Beutel im Fundbüro (ausgedacht)
+            header:
+              - Beutel
+              - Farbe
+              - Anhänger
+              - Riss
+            rows:
+              - - "1"
+                - blau
+                - Stern
+                - ja
+              - - "2"
+                - blau
+                - Fuchs
+                - ja
+              - - "3"
+                - grün
+                - Fuchs
+                - nein
         points:
-          - {
-              text: "Das Adjektivattribut steht zwischen Begleiter und Nomen, das Genitiv- oder Präpositionalattribut hinter dem Nomen.",
-              source: /attribute/attribute-ergaenzen/#erklaerung,
-            }
-          - {
-              text: "Der Relativsatz steht direkt hinter dem Nomen und beginnt mit dem Relativpronomen.",
-              source: /attribute/relativsatz/#erklaerung,
-            }
-          - {
-              text: "Das Relativpronomen passt in Genus und Numerus zum Nomen, sein Fall zum Relativsatz.",
-              source: /attribute/relativsatz/#erklaerung,
-            }
-          - {
-              text: "Im Relativsatz steht der Pfosten am Ende, und Kommas trennen ihn vom Hauptsatz ab.",
-              source: /attribute/relativsatz-bilden/#erklaerung,
-            }
-        solution: "Zum Beispiel: „Auf meinem Regal steht die alte Lampe meiner Oma.“ – „Ich mag die Lampe, die nachts leuchtet.“ Adjektivattribut „alte“, Genitivattribut „meiner Oma“, Relativsatz „die nachts leuchtet“: „die“ passt zu „Lampe“ (weiblich, Singular) und ist im Relativsatz das Subjekt (Wer oder was leuchtet?)."
+          - text:
+              "Meine Merkmale treffen nur Beutel 2: „blau“ und „Fuchs“ zusammen, denn jedes allein passt auch auf einen
+              anderen Beutel."
+            source: /attribute/attribute-ergaenzen/#erklaerung
+          - text: "Das Adjektiv steht vor „Beutel“, die Gruppe mit „mit“ dahinter: „den blauen Beutel mit dem Fuchs-Anhänger“."
+            source: /attribute/attribute-ergaenzen/#erklaerung
+          - text:
+              Der Relativsatz steht direkt hinter seinem Nomen, das Pronomen passt dazu (der Beutel, der … / den ich …),
+              und der Pfosten steht am Ende.
+            source: /attribute/relativsatz/#erklaerung
+        solution:
+          „Liebe Frau Aydin, ich suche meinen blauen Beutel mit dem Fuchs-Anhänger. Der Beutel, den ich meine, hat
+          einen Riss. Ich hole ihn gern bei Ihnen ab.“
   - type: section
     id: rueckblick
     title: Rückblick
     blocks:
       - type: text
-        text: |
-          Du kennst jetzt das ganze Kartenmodell: Der Pfosten zeigt die Satzart und trennt Haupt- und Nebensatz. Mit
-          den Proben schneidest du einen Satz in Karten. Jede Karte hat eine Rolle, und manche Karten tragen
-          Unterkarten: Attribute und Relativsätze. Damit kannst du jeden Satz dieser App auseinandernehmen und neu
-          bauen.
+        text:
+          "Jetzt kennst du das ganze Kartenmodell: Der Pfosten zeigt die Satzart und trennt Haupt- und Nebensatz. Mit
+          den Proben schneidest du einen Satz in Karten. Jede Karte hat eine Rolle, und manche tragen Unterkarten: Attribute
+          und Relativsätze."

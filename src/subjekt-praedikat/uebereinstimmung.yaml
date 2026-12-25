@@ -1,23 +1,62 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Subjekt und Prädikat passen zusammen
 description: "Die Übereinstimmungsprobe: Steht das Subjekt im Plural, ändert sich das Prädikat mit."
-competencies: [subjekt-und-praedikat]
-scope: >-
-  Die Seite lehrt die Übereinstimmungsprobe als zweite Probe für das Subjekt: Subjekt und Prädikat passen
-  zusammen; setzt du eine Karte in den Plural und ändert sich das Prädikat mit, ist sie das Subjekt, bei jeder
-  anderen Karte bleibt der Pfosten gleich. Beispiel: „Jeden Abend spielt das Sofa Trompete.“ wird zu „Jeden Abend
-  spielen die Sofas Trompete.“, aber „… spielt das Sofa Trompeten.“ Typischer Fehler: den Pfosten nach der Karte
-  richten, die ihm am nächsten steht; in „Den Kindern bringt der Bote ein Paket.“ steht „den Kindern“ im Plural,
-  das Subjekt „der Bote“ im Singular, darum „bringt“. Auch ein Pronomen kann Subjekt sein („Ihr spielt.“).
+competencies:
+  - subjekt-und-praedikat
+scope: "Die Seite lehrt die Übereinstimmungsprobe als zweite Probe für das Subjekt: Setzt du eine Karte in den Plural
+  und ändert sich das Prädikat mit, ist sie das Subjekt, bei jeder anderen Karte bleibt der Pfosten gleich. Beispiel:
+  „Den Kindern schmeckt der Kuchen.“ – „die Kuchen schmecken“, aber „dem Kind schmeckt“. Typischer Fehler: den Pfosten
+  nach der Karte richten, die vorn oder im Plural steht. Auch ein Pronomen kann Subjekt sein („Ihr spielt.“)."
 blocks:
+  - type: text
+    text: Du findest das Subjekt mit „Wer oder was?“. Beim Korrigieren eigener Texte stolperst du trotzdem über Sätze,
+      die seltsam klingen. Dann hilft eine zweite Probe.
   - type: section
     id: einstieg
-    title: Wer bestimmt die Form des Pfostens?
+    title: Jans Satz
     blocks:
+      - type: example
+        title: Aus Jans Text (ausgedacht)
+        blocks:
+          - type: text
+            text: |-
+              „Den Kindern schmecken der Kuchen.“
+
+              Jan sagt: „‚Den Kindern‘ ist Mehrzahl, also ‚schmecken‘.“
+      - type: single-choice
+        id: fund-kuchen
+        text: Was stimmt bei Jans Begründung nicht?
+        options:
+          - text: Vor dem Pfosten muss immer die Mehrzahl gewinnen, Jan hat also recht.
+            correct: false
+            info: Welche Karte vorn steht, sagt nichts über die Form des Pfostens.
+          - text: "Die Form richtet sich nach „der Kuchen“, und der ist Einzahl: „schmeckt“."
+            correct: true
+            info: „Wer oder was schmeckt?“ – „der Kuchen“.
+          - text: Nach „den“ steht immer „schmeckt“.
+            correct: false
+            info: Die Form hängt nicht an „den“, sondern am Subjekt.
+        explanation: Der Pfosten richtet sich nach dem Subjekt.
+  - type: section
+    id: erklaerung
+    title: Die Übereinstimmungsprobe
+    blocks:
+      - type: definition
+        term: Übereinstimmungsprobe
+        explanation:
+          Bei der Übereinstimmungsprobe setzt du eine Karte in den Plural. Ändert sich das Prädikat mit, ist die
+          Karte das Subjekt.
       - type: text
-        text: |
-          Auf dieser Seite lernst du eine zweite Probe für das Subjekt. Probier erst wie bisher: Welche Karte ist das
-          Subjekt?
+        text: |-
+          Der Pfosten richtet sich nach dem Subjekt, nicht nach der Karte, die vorn steht oder ihm am nächsten ist. Darum heißt es: „Den Kindern schmeckt der Kuchen.“
+
+          Das kannst du ausnutzen: Setz eine Karte in den Plural (Mehrzahl). „die Kuchen schmecken“: Der Pfosten ändert sich mit, also ist „der Kuchen“ das Subjekt. „dem Kind schmeckt“: Der Pfosten bleibt, also ist „dem Kind“ nicht das Subjekt. Das ist die **Übereinstimmungsprobe**. Auch ein Pronomen kann Subjekt sein: „Ihr spielt.“, „Du spielst.“
+
+          **Merke: Nur beim Subjekt ändert sich der Pfosten mit.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: rolle-uebereinstimmung
         component: SatzKarten
@@ -25,61 +64,45 @@ blocks:
           runde: 20
           modus: rolle
           pfosten: verdeckt
-          rollen: [subjekt, praedikat, anderes]
-          plaene: [rollen-subjekt-vorn, rollen-subjekt-hinten, rollen-objekt-vorn]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          rollen:
+            - subjekt
+            - praedikat
+            - anderes
+          plaene:
+            - rollen-subjekt-vorn
+            - rollen-subjekt-hinten
+            - rollen-objekt-vorn
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2, 1, 0, 2], seed: 1 }
+            - answer:
+                - 2
+                - 1
+                - 0
+                - 2
+              seed: 1
           rejected:
-            - { answer: [0, 1, 2, 2], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Die Übereinstimmungsprobe
-    blocks:
-      - type: text
-        text: |
-          Subjekt und Prädikat passen zusammen. Setzt du das Subjekt in den Plural, ändert sich das Prädikat mit:
-          „Das Sofa spielt.“ wird zu „Die Sofas spielen.“ Setzt du eine andere Karte in den Plural, bleibt das
-          Prädikat gleich. So prüfst du, welche Karte das Subjekt ist.
-      - type: definition
-        term: Übereinstimmungsprobe
-        explanation: |
-          Bei der Übereinstimmungsprobe setzt du eine Karte in den Plural. Ändert sich das Prädikat mit, ist die Karte
-          das Subjekt.
-      - type: example
-        title: "Die Probe am Satz „Jeden Abend spielt das Sofa Trompete.“"
-        blocks:
-          - type: table
-            caption: Nur beim Subjekt ändert sich der Pfosten.
-            header: [Karte im Plural, Satz]
-            rows:
-              - [das Sofa → die Sofas, "Jeden Abend **spielen** die Sofas Trompete."]
-              - [Trompete → Trompeten, "Jeden Abend **spielt** das Sofa Trompeten."]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Der Pfosten richtet sich nach dem Subjekt, nicht nach der Karte, die ihm am nächsten steht: „Den Kindern
-              **bringt** der Bote ein Paket.“ Hier steht „den Kindern“ vorn und im Plural, das Subjekt „der Bote“ aber
-              im Singular. Auch ein Pronomen kann Subjekt sein: „Ihr spielt.“ Setz es in eine andere Person: „Du
-              spielst.“ Das Prädikat ändert sich mit.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 2
+              seed: 1
       - type: vue-component
         id: verbform-ueben
         component: SatzKarten
@@ -87,33 +110,50 @@ blocks:
           runde: 21
           modus: ersetzen
           ersatz: verbform
-          plaene: [rollen-subjekt-vorn, rollen-subjekt-hinten, rollen-objekt-vorn]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - rollen-subjekt-vorn
+            - rollen-subjekt-hinten
+            - rollen-objekt-vorn
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1], seed: 1 }
+            - answer:
+                - 1
+              seed: 1
           rejected:
-            - { answer: [0], seed: 1 }
+            - answer:
+                - 0
+              seed: 1
       - type: single-choice
         id: plural-probe
-        text: "Satz: „Am Morgen bringt der Bote den Kindern ein Paket.“ Welche Karte ändert den Pfosten, wenn du sie in den Plural setzt?"
+        text:
+          "Satz: „Am Morgen bringt der Bote den Kindern ein Paket.“ Welche Karte ändert den Pfosten, wenn du sie in den
+          Plural setzt?"
         options:
           - text: der Bote
             correct: true
             info: "„Am Morgen bringen die Boten …“: Der Pfosten ändert sich mit. „der Bote“ ist das Subjekt."
           - text: ein Paket
             correct: false
-            info: "„… bringt der Bote den Kindern Pakete.“ Der Pfosten bleibt „bringt“."
+            info: „… bringt der Bote den Kindern Pakete.“ Der Pfosten bleibt „bringt“.
           - text: den Kindern
             correct: false
-            info: "„den Kindern“ steht schon im Plural, und der Pfosten heißt trotzdem „bringt“."
+            info: „den Kindern“ steht schon im Plural, und der Pfosten heißt trotzdem „bringt“.
         explanation: Nur das Subjekt bestimmt die Form des Prädikats.
       - type: matching
         id: form-passend
@@ -125,5 +165,6 @@ blocks:
             right: essen
           - left: Ihr … einen Apfel.
             right: esst
-        distractors: [esse]
+        distractors:
+          - esse
         explanation: "Das Prädikat richtet sich nach dem Subjekt: der Igel isst, die Igel essen, ihr esst."

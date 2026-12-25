@@ -1,84 +1,98 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die Ersatzprobe
-description: "Ein Satzglied durch ein Pronomen oder ein Fragewort ersetzen."
-competencies: [grammatische-proben]
-scope: >-
-  Die Seite lehrt die Ersatzprobe: Du ersetzt ein Satzglied durch ein Pronomen wie „er“, „ihn“ oder „ihm“ oder
-  fragst mit einem Fragewort nach ihm, das dann vorn steht; der Satz muss richtig bleiben, und so zeigt sich, dass
-  die ganze Gruppe ein Satzglied ist. Das Pronomen steht im selben Fall wie die Karte. Beispiel: In „Der Pinguin
-  schenkt dem Kaktus einen Wollschal.“ wird „der Pinguin“ zu „er“ (wer?), „dem Kaktus“ zu „ihm“ (wem?), „einen
-  Wollschal“ zu „ihn“ (wen oder was?). Typischer Fehler: „ihm“ und „ihn“ verwechseln („Der Igel sucht ihm.“ statt
-  „ihn“); außerdem fragt „wer“ nach Menschen und Tieren, „was“ nach Sachen.
+description: Ein Satzglied durch ein Pronomen oder ein Fragewort ersetzen.
+competencies:
+  - grammatische-proben
+scope: "Die Seite lehrt die Ersatzprobe: Du ersetzt ein Satzglied durch ein Pronomen wie „er“, „ihn“ oder „ihm“ oder
+  fragst mit einem Fragewort nach ihm, das dann vorn steht; der Satz muss richtig bleiben, und so zeigt sich, dass die
+  ganze Gruppe ein Satzglied ist. Das Pronomen steht im selben Fall wie die Karte. Beispiel: „Der neue Trainer“ wird
+  zu „er“ (wer?), „den neuen Trainer“ zu „ihn“ (wen?), „dem neuen Trainer“ zu „ihm“ (wem?). Typischer Fehler: „ihm“ und
+  „ihn“ verwechseln; „wer“ fragt nach Menschen und Tieren, „was“ nach Sachen."
 blocks:
+  - type: text
+    text: "Du kannst Sätze in Satzglieder schneiden. Beim Schreiben merkst du oft: Dasselbe lange Satzglied kommt immer
+      wieder. Dafür gibt es kurze Wörter, man muss nur das richtige nehmen."
   - type: section
     id: einstieg
-    title: Ein kurzes Wort für eine ganze Karte
+    title: Paul wiederholt sich
     blocks:
+      - type: example
+        title: Aus Pauls Bericht (ausgedacht)
+        blocks:
+          - type: text
+            text:
+              „Der neue Trainer kommt um vier. Alle begrüßen den neuen Trainer. Die Kapitänin gibt dem neuen Trainer den
+              Ball.“
+      - type: multiple-choice
+        id: fund-trainer
+        text: Paul will nicht dreimal „Trainer“ schreiben. Welche neuen Sätze klingen richtig?
+        options:
+          - text: „Er kommt um vier.“
+            correct: true
+            info: Hier passt „er“.
+          - text: „Alle begrüßen ihm.“
+            correct: false
+            info: "Frag: Wen begrüßen alle? Nach „Wen?“ passt „ihm“ nicht."
+          - text: „Alle begrüßen ihn.“
+            correct: true
+            info: Hier passt „ihn“.
+          - text: „Die Kapitänin gibt ihm den Ball.“
+            correct: true
+            info: Hier passt „ihm“.
+        explanation: Derselbe Trainer, und doch passt jedes Mal ein anderes Wort.
+  - type: section
+    id: erklaerung
+    title: Die Ersatzprobe
+    blocks:
+      - type: definition
+        term: Ersatzprobe
+        explanation:
+          Bei der Ersatzprobe ersetzt du ein Satzglied durch ein anderes Wort, zum Beispiel durch ein Pronomen
+          oder ein Fragewort. Der Satz muss dabei richtig bleiben.
       - type: text
-        text: |
-          Ein Satzglied kann lang sein. Trotzdem kannst du es oft durch ein einziges kurzes Wort ersetzen. Probier es:
-          Welches Wort passt an die Stelle der markierten Karte? Unter dem Satz siehst du, wie er dann heißt.
+        text: |-
+          Es ist immer derselbe Mann, aber das Pronomen richtet sich nach dem Fall der Gruppe, die es ersetzt: Wer? „er“. Wen? „ihn“. Wem? „ihm“. Dass du eine ganze Gruppe durch ein Wort ersetzen kannst, zeigt noch einmal: Sie ist ein Satzglied. Das ist die **Ersatzprobe**.
+
+          Du kannst auch mit einem Fragewort nach der Gruppe fragen, das dann vorn steht: „Wem gibt die Kapitänin den Ball?“ Nach Menschen und Tieren fragst du mit „wer“, „wen“, „wem“, nach Sachen mit „was“.
+
+          **Merke: Erst fragen (Wer? Wen? Wem?), dann das Pronomen nehmen, das zum Fall passt.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: ersetzen-einstieg
         component: SatzKarten
         props:
           runde: 11
           modus: ersetzen
-          plaene: [proben]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - proben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [3], seed: 1 }
+            - answer:
+                - 3
+              seed: 1
           rejected:
-            - { answer: [2], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Die Ersatzprobe
-    blocks:
-      - type: text
-        text: |
-          Wenn du ein Satzglied durch ein **Pronomen** wie „er“, „ihn“ oder „ihm“ ersetzt, bleibt der Satz richtig. So
-          siehst du noch einmal: Die ganze Gruppe ist ein Satzglied. Das Pronomen muss genau passen. Es steht im
-          selben Fall wie die Karte.
-
-          Du kannst auch mit einem **Fragewort** nach der Karte fragen. Das Fragewort steht dann vorn.
-      - type: definition
-        term: Ersatzprobe
-        explanation: |
-          Bei der Ersatzprobe ersetzt du ein Satzglied durch ein anderes Wort, zum Beispiel durch ein Pronomen oder
-          ein Fragewort. Der Satz muss dabei richtig bleiben.
-      - type: example
-        title: Ersatzprobe am Satz „Der Pinguin schenkt dem Kaktus einen Wollschal.“
-        blocks:
-          - type: table
-            caption: Jede Karte bekommt ihr eigenes Ersatzwort.
-            header: [Karte, Pronomen, Fragewort]
-            rows:
-              - [der Pinguin, er, wer?]
-              - [dem Kaktus, ihm, wem?]
-              - [einen Wollschal, ihn, wen oder was?]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              „ihm“ und „ihn“ sehen fast gleich aus, sind aber verschieden: „ihm“ steht für „dem Kaktus“ (Wem?),
-              „ihn“ für „einen Wollschal“ (Wen oder was?). „wer“ fragt nach Menschen und Tieren, „was“ nach Sachen.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 2
+              seed: 1
       - type: text
         text: Jetzt fragst du nach der Karte. Das Fragewort kommt an den Anfang.
       - type: vue-component
@@ -88,20 +102,33 @@ blocks:
           runde: 12
           modus: ersetzen
           ersatz: fragewort
-          plaene: [proben]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - proben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1], seed: 1 }
+            - answer:
+                - 1
+              seed: 1
           rejected:
-            - { answer: [2], seed: 1 }
+            - answer:
+                - 2
+              seed: 1
       - type: matching
         id: pronomen-zuordnen
         text: "Satz: „Der Opa leiht dem Bruder einen Hut.“ Welches Pronomen ersetzt welche Karte?"
@@ -112,19 +139,23 @@ blocks:
             right: ihm
           - left: einen Hut
             right: ihn
-        distractors: [es]
-        explanation: "Zusammen heißt es „Er leiht ihn ihm.“: Zwei Pronomen stehen im Akkusativ vor dem Dativ. Jede Karte lässt sich durch ein Wort ersetzen."
+        distractors:
+          - es
+        explanation: "Zusammen heißt es „Er leiht ihn ihm.“: Zwei Pronomen stehen im Akkusativ vor dem Dativ. Jede Karte
+          lässt sich durch ein Wort ersetzen."
       - type: single-choice
         id: fehler-ihm
-        text: "Tim ersetzt in „Der Igel sucht den Schlüssel.“ die Karte „den Schlüssel“ und schreibt: „Der Igel sucht ihm.“ Was stimmt?"
+        text:
+          "Tim ersetzt in „Der Igel sucht den Schlüssel.“ die Karte „den Schlüssel“ und schreibt: „Der Igel sucht ihm.“
+          Was stimmt?"
         options:
           - text: Falsch. „den Schlüssel“ antwortet auf „Wen oder was?“. Richtig ist „ihn“.
             correct: true
-            info: "„Wen oder was sucht der Igel? Den Schlüssel.“ Dazu passt „ihn“."
+            info: „Wen oder was sucht der Igel? Den Schlüssel.“ Dazu passt „ihn“.
           - text: Richtig. „ihm“ steht für alles, was männlich ist.
             correct: false
-            info: "„ihm“ antwortet auf „Wem?“. Nach „suchen“ fragst du aber „Wen oder was?“."
+            info: „ihm“ antwortet auf „Wem?“. Nach „suchen“ fragst du aber „Wen oder was?“.
           - text: Falsch. Richtig ist „er“, weil „Schlüssel“ männlich ist.
             correct: false
-            info: "„er“ steht für ein Subjekt (Wer oder was?). „den Schlüssel“ ist nicht das Subjekt."
+            info: „er“ steht für ein Subjekt (Wer oder was?). „den Schlüssel“ ist nicht das Subjekt.
         explanation: Das Pronomen steht im selben Fall wie die Karte. „den Schlüssel“ wird zu „ihn“.

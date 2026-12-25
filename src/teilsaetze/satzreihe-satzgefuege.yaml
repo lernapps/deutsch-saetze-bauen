@@ -1,24 +1,66 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Satzreihe und Satzgefüge
 description: "Sätze aus zwei Teilsätzen sortieren: zwei Hauptsätze oder Hauptsatz und Nebensatz."
-competencies: [satzreihe-und-satzgefuege]
-scope: >-
-  Die Seite lehrt, Sätze nach ihren Teilsätzen zu sortieren: Ein Satz mit nur einem Pfosten ist ein einfacher
-  Satz; eine Satzreihe besteht aus zwei oder mehr Hauptsätzen, beide Pfosten an zweiter Stelle, oft mit „und“,
-  „oder“, „aber“ oder „denn“ dazwischen, manchmal nur mit Komma; ein Satzgefüge besteht aus einem Hauptsatz und
-  mindestens einem Nebensatz, in dem der Pfosten am Ende steht. Beispiel: „Die Kuh liest, denn das Sofa
-  schnarcht.“ (Satzreihe) und „Die Kuh liest, weil das Sofa schnarcht.“ (Satzgefüge). Typischer Fehler: „denn“ und
-  „weil“ gleich behandeln, weil beide einen Grund sagen; nach „denn“ steht der Pfosten an zweiter Stelle, nach
-  „weil“ am Ende.
+competencies:
+  - satzreihe-und-satzgefuege
+scope:
+  "Die Seite lehrt, Sätze nach ihren Teilsätzen zu sortieren: Ein Satz mit nur einem Pfosten ist ein einfacher Satz;
+  eine Satzreihe besteht aus Hauptsätzen, alle Pfosten an zweiter Stelle, oft mit „und“, „oder“, „aber“ oder „denn“ dazwischen;
+  ein Satzgefüge besteht aus einem Hauptsatz und mindestens einem Nebensatz, in dem der Pfosten am Ende steht. Beispiel:
+  „Der Hund bellt, und die Katze schläft.“ (Satzreihe) und „Der Hund bellt, obwohl die Katze schläft.“ (Satzgefüge).
+  Typischer Fehler: „denn“ und „weil“ gleich behandeln."
 blocks:
+  - type: text
+    text:
+      Du unterscheidest Haupt- und Nebensatz. Daraus siehst du, wie Teilsätze zusammengehören. Das hilft beim Überarbeiten,
+      wenn eine Erzählung nur aus „und dann … und dann“ besteht.
   - type: section
     id: einstieg
-    title: Was für ein Satz ist es?
+    title: Zwei Erzählungen
     blocks:
+      - type: example
+        title: Zwei Erzählungen (ausgedacht)
+        blocks:
+          - type: text
+            text: |-
+              **A:** „Der Hund bellt, und die Katze schläft, und der Vogel singt.“
+
+              **B:** „Der Hund bellt, obwohl die Katze schläft, und der Vogel singt.“
+      - type: single-choice
+        id: fund-ketten
+        text: In welcher Erzählung könnte jeder Teil ganz allein als Satz stehen?
+        options:
+          - text: In beiden.
+            correct: false
+            info: "Lies „obwohl die Katze schläft“ allein: Da fehlt etwas."
+          - text: Nur in B.
+            correct: false
+            info: In B gibt es einen Teil, der auf den Rest wartet.
+          - text: Nur in A.
+            correct: true
+            info: „Der Hund bellt.“, „Die Katze schläft.“, „Der Vogel singt.“ gehen allein.
+        explanation: Ein Wort wie „obwohl“ macht einen Teil vom anderen abhängig.
+  - type: section
+    id: erklaerung
+    title: Satzreihe und Satzgefüge
+    blocks:
+      - type: definition
+        term: Satzreihe
+        explanation: Ein Satz aus zwei oder mehr Hauptsätzen.
+      - type: definition
+        term: Satzgefüge
+        explanation: Ein Satz aus einem Hauptsatz und mindestens einem Nebensatz.
       - type: text
-        text: |
-          Ein Satz kann ein einziger Satz sein oder aus zwei Teilsätzen bestehen. Probier: Was für ein Satz ist es?
-          Zähl die Pfosten.
+        text: |-
+          In A stehen alle Pfosten an zweiter Stelle: lauter Hauptsätze. Eine solche Folge heißt **Satzreihe**. Zwischen den Teilen steht oft „und“, „oder“, „aber“ oder „denn“, manchmal nur ein Komma.
+
+          In B steht in „obwohl die Katze schläft“ der Pfosten am Ende. Ein Hauptsatz mit mindestens einem Nebensatz ist ein **Satzgefüge**. Ein Satz mit nur einem Pfosten ist ein **einfacher Satz**.
+
+          **Merke: Zähl die Pfosten und schau, ob einer am Ende steht.** „denn“ und „weil“ nennen beide einen Grund, bauen aber verschieden.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: verbindung-einstieg
         component: SatzKarten
@@ -26,61 +68,35 @@ blocks:
           runde: 34
           modus: satzart
           variante: verbindung
-          plaene: [satzreihe, satzgefuege, rollen-objekte]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - satzreihe
+            - satzgefuege
+            - rollen-objekte
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0], seed: 1 }
+            - answer:
+                - 0
+              seed: 1
           rejected:
-            - { answer: [1], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Satzreihe und Satzgefüge
-    blocks:
-      - type: text
-        text: |
-          Ein Satz mit nur einem Pfosten ist ein **einfacher Satz**. Eine **Satzreihe** besteht aus zwei Hauptsätzen.
-          Beide Pfosten stehen an zweiter Stelle. Oft steht „und“, „oder“, „aber“ oder „denn“ dazwischen, manchmal nur
-          ein Komma.
-
-          Ein **Satzgefüge** besteht aus Hauptsatz und Nebensatz. Im Nebensatz steht der Pfosten am Ende.
-      - type: example
-        title: Zwei Sätze im Vergleich
-        blocks:
-          - type: table
-            caption: Die Pfosten sind fett.
-            header: [Satz, Art]
-            rows:
-              - ["Die Kuh **liest**, denn das Sofa **schnarcht**.", Satzreihe]
-              - ["Die Kuh **liest**, weil das Sofa **schnarcht**.", Satzgefüge]
-      - type: definition
-        term: Satzreihe
-        explanation: Ein Satz aus zwei oder mehr Hauptsätzen.
-      - type: definition
-        term: Satzgefüge
-        explanation: Ein Satz aus einem Hauptsatz und mindestens einem Nebensatz.
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              „denn“ und „weil“ sagen beide einen Grund. Trotzdem bauen sie verschiedene Sätze: Nach „denn“ steht der
-              Pfosten an zweiter Stelle, nach „weil“ am Ende.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 1
+              seed: 1
       - type: vue-component
         id: verbindung-ueben
         component: SatzKarten
@@ -88,45 +104,59 @@ blocks:
           runde: 35
           modus: satzart
           variante: verbindung
-          plaene: [satzreihe, satzgefuege]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - satzreihe
+            - satzgefuege
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2], seed: 1 }
+            - answer:
+                - 2
+              seed: 1
           rejected:
-            - { answer: [0], seed: 1 }
+            - answer:
+                - 0
+              seed: 1
       - type: matching
         id: reihe-oder-gefuege
         text: Ordne jedem Satz seine Art zu.
         pairs:
-          - left: "Der Hund bellt, aber die Katze schläft."
+          - left: Der Hund bellt, aber die Katze schläft.
             right: Satzreihe
-          - left: "Der Hund bellt, obwohl die Katze schläft."
+          - left: Der Hund bellt, obwohl die Katze schläft.
             right: Satzgefüge
-          - left: "Der Hund bellt laut."
+          - left: Der Hund bellt laut.
             right: einfacher Satz
         explanation: Zähl die Pfosten und schau, ob einer am Ende steht.
       - type: multiple-choice
         id: und-satzreihe
         text: Welche Sätze sind Satzgefüge?
         options:
-          - text: "Ich bleibe hier, wenn es regnet."
+          - text: Ich bleibe hier, wenn es regnet.
             correct: true
             info: "„regnet“ steht am Ende: ein Nebensatz."
-          - text: "Ich glaube, dass du recht hast."
+          - text: Ich glaube, dass du recht hast.
             correct: true
             info: "„hast“ steht am Ende: ein Nebensatz mit „dass“."
-          - text: "Ich bleibe hier und du gehst."
+          - text: Ich bleibe hier und du gehst.
             correct: false
             info: "Beide Pfosten stehen an zweiter Stelle: eine Satzreihe."
-          - text: "Es regnet, denn die Wolken sind dunkel."
+          - text: Es regnet, denn die Wolken sind dunkel.
             correct: false
             info: "„sind“ steht an zweiter Stelle: zwei Hauptsätze."
         explanation: In einem Satzgefüge steht der Pfosten eines Teilsatzes am Ende.

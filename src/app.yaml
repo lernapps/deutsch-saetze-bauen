@@ -3,11 +3,11 @@ format: 2
 strand: deutsch/sprache
 title: Sätze bauen
 intro: |
-  Ein Satz ist aus Teilen gebaut. Du findest sie mit **Proben**: Du stellst Wörter um, ersetzt, lässt weg oder fügst
-  etwas hinzu und schaust, was passiert. Was beim Umstellen zusammenbleibt, wird eine **Karte**. Das gebeugte Verb ist
-  ein fester **Pfosten**, um den sich die Karten ordnen. Die Sätze baut die App immer neu. Manche sind ein bisschen
-  verrückt: „Am Montag schenkt der Pinguin dem Kaktus einen Wollschal.“ Das ist Absicht. Die Proben prüfen den Bau
-  eines Satzes, nicht seinen Sinn.
+  Dieselben Wörter können eine Frage sein oder eine Bitte, und ein umgestellter Satz kann plötzlich etwas anderes
+  sagen. Wenn du weißt, wie ein Satz gebaut ist, merkst du das und schreibst genau, was du meinst. Du untersuchst
+  Sätze mit **Proben**: Du stellst um, ersetzt, lässt weg oder fügst hinzu. Die Übungssätze baut die App immer neu.
+  Manche sind ein bisschen verrückt, zum Beispiel „Am Montag schenkt der Pinguin dem Kaktus einen Wollschal.“ Die
+  Proben prüfen den Bau eines Satzes, nicht seinen Sinn.
 languages: [de]
 chapters: [satzarten, proben, subjekt-praedikat, objekte-adverbiale, teilsaetze, attribute]
 tutor:

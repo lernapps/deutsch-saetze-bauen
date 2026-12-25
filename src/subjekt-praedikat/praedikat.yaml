@@ -1,90 +1,107 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das Prädikat finden
 description: "Mit der Konjugationsprobe das Prädikat finden: Sein gebeugtes Verb ist der Pfosten des Satzes."
-competencies: [subjekt-und-praedikat]
-scope: >-
-  Die Seite lehrt, das Prädikat zu finden: Es sagt, was geschieht oder was jemand tut, und sein gebeugtes Verb ist
-  der Pfosten; oft ist das Prädikat nur dieses eine Wort, und um es ordnen sich alle anderen Karten. Die
-  Konjugationsprobe: Setz „ich“, „du“ oder „wir“ vor ein Wort; ändert es sich passend, ist es ein Verb, und das
-  Verb, das zur Person im Satz passt, ist der Pfosten. Beispiel: In „Der warme Toaster hilft einem Hund.“ geht nur
-  „ich helfe, du hilfst“, nicht „ich toaster“ oder „ich warme“. Typischer Fehler: ein Prädikat, das wie die
-  Grundform aussieht, nicht als Prädikat erkennen; in „Die Kinder spielen.“ passt „spielen“ zu „sie“ und ist das
-  Prädikat.
+competencies:
+  - subjekt-und-praedikat
+scope: "Die Seite lehrt, das Prädikat zu finden: Es sagt, was geschieht oder was jemand tut, und sein gebeugtes Verb
+  ist der Pfosten; oft ist das Prädikat nur dieses eine Wort, und um es ordnen sich alle anderen Karten. Die Konjugationsprobe:
+  Setz „ich“, „du“ oder „wir“ vor ein Wort; ändert es sich passend, ist es ein Verb, und das Verb, das zur Person im
+  Satz passt, ist der Pfosten. Beispiel: In „Der warme Toaster hilft einem Hund.“ geht nur „ich helfe, du hilfst“, nicht
+  „ich toaster“ oder „ich warme“. Typischer Fehler: ein Prädikat, das wie die Grundform aussieht, nicht als Prädikat
+  erkennen; in „Die Kinder spielen.“ passt „spielen“ zu „sie“ und ist das Prädikat."
 blocks:
+  - type: text
+    text:
+      "Du schneidest Sätze in Karten. Jetzt bekommen die Karten Namen, zuerst die wichtigste. Sie hilft dir bei langen
+      Aufgabentexten: Findest du sie, weißt du, was überhaupt passiert oder was du tun sollst."
   - type: section
     id: einstieg
-    title: Welches Wort lässt sich konjugieren?
+    title: Zwei Wörter auf -en
+    blocks:
+      - type: example
+        title: Ein Satz (ausgedacht)
+        blocks:
+          - type: text
+            text: „In der Pause spielen die Kinder Verstecken.“
+      - type: single-choice
+        id: fund-pause
+        text:
+          „spielen“ und „Verstecken“ sehen beide wie eine Grundform aus. Sag statt „die Kinder“ nur „ein Kind“. Welches
+          Wort ändert sich?
+        options:
+          - text: „Verstecken“
+            correct: false
+            info: "„ein Kind spielt Verstecken“: „Verstecken“ bleibt, wie es ist."
+          - text: „spielen“
+            correct: true
+            info: "„ein Kind spielt Verstecken“: Das Wort passt sich an."
+          - text: beide
+            correct: false
+            info: "Sag den neuen Satz laut: Nur eines der zwei Wörter klingt danach anders."
+        explanation: Nur eines der Wörter richtet sich nach der Person.
+  - type: section
+    id: erklaerung
+    title: Der Pfosten ist das Prädikat
+    blocks:
+      - type: definition
+        term: Prädikat
+        explanation:
+          Das Prädikat sagt, was geschieht oder was jemand tut. Sein gebeugtes Verb ist der Pfosten. Hat das Prädikat
+          mehrere Teile, steht der Rest am Satzende. Du findest es mit der Konjugationsprobe.
+      - type: definition
+        term: Konjugationsprobe
+        explanation:
+          Bei der Konjugationsprobe setzt du „ich“, „du“ oder „wir“ vor ein Wort. Lässt es sich passend verändern
+          (ich helfe, du hilfst), ist es ein Verb.
+      - type: text
+        text: |-
+          „spielen“ passt sich an die Person an: die Kinder spielen, ein Kind spielt. „Verstecken“ bleibt gleich; es ist hier der Name eines Spiels. Das Wort, das sich anpasst, ist der Pfosten, und er ist das **Prädikat** des Satzes (bei Prädikaten aus zwei Teilen nur der erste Teil; die kommen später).
+
+          Ob ein Wort überhaupt ein Verb ist, zeigt die **Konjugationsprobe**: „ich spiele, du spielst“ geht. Bei „Kinder“ geht es nicht: „ich kinder“ gibt es nicht. Das Verb, das zur Person im Satz passt, ist der Pfosten.
+
+          **Merke: Das Prädikat kann wie die Grundform aussehen. Entscheidend ist, dass es zur Person passt.**
+  - type: section
+    id: uebung
+    title: Übung
     blocks:
       - type: text
-        text: |
-          Du weißt schon: Der Pfosten ist das Prädikat. Hier lernst du, wie du ihn sicher findest. Erst prüfst du ein
-          Wort: Kannst du „ich“ davorsetzen und es passend verändern? Dann ist es ein Verb.
+        text: Prüf zuerst ein einzelnes Wort mit der Konjugationsprobe.
       - type: vue-component
         id: probe-konjugation
         component: WortProbe
         props:
           probe: konjugation
-          plaene: [rollen-subjekt-vorn, rollen-subjekt-hinten, rollen-objekt-vorn]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - rollen-subjekt-vorn
+            - rollen-subjekt-hinten
+            - rollen-objekt-vorn
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: { ergebnis: "nein", schluss: "nomen" }, seed: 1 }
+            - answer:
+                ergebnis: nein
+                schluss: nomen
+              seed: 1
           rejected:
-            - { answer: { ergebnis: "nein", schluss: "verb" }, seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Der Pfosten ist das Prädikat
-    blocks:
-      - type: text
-        text: |
-          Das **Prädikat** sagt, was geschieht. Sein gebeugtes Verb ist der Pfosten. Oft ist das Prädikat nur dieses eine
-          Wort. Ein zweiter Teil am Satzende kommt auf der Seite „Prädikate aus zwei Teilen“. Den Pfosten findest du mit
-          der **Konjugationsprobe**: Setz „ich“, „du“ oder „wir“ davor. Ändert sich das Wort passend, ist es ein Verb.
-          Das Verb, das zur Person im Satz passt, ist der Pfosten.
-
-          Das Prädikat ist ein Satzglied, aber ein besonderes: Um es ordnen sich alle anderen Karten.
-      - type: example
-        title: "Die Konjugationsprobe im Satz „Der warme Toaster hilft einem Hund.“"
-        blocks:
-          - type: table
-            caption: Nur „hilft“ lässt sich konjugieren.
-            header: [Wort, Probe]
-            rows:
-              - [hilft, "ich helfe, du hilfst: geht"]
-              - [Toaster, "ich toaster: geht nicht"]
-              - [warme, "ich warme: geht nicht"]
-      - type: definition
-        term: Prädikat
-        explanation: |
-          Das Prädikat sagt, was geschieht oder was jemand tut. Sein gebeugtes Verb ist der Pfosten. Hat das Prädikat
-          mehrere Teile, steht der Rest am Satzende. Du findest es mit der Konjugationsprobe.
-      - type: definition
-        term: Konjugationsprobe
-        explanation: |
-          Bei der Konjugationsprobe setzt du „ich“, „du“ oder „wir“ vor ein Wort. Lässt es sich passend verändern
-          (ich helfe, du hilfst), ist es ein Verb.
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Das Prädikat sieht manchmal aus wie die Grundform: „Die Kinder **spielen**.“ Es passt aber zu „sie“ (die
-              Kinder). Darum ist es trotzdem das Prädikat.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                ergebnis: nein
+                schluss: verb
+              seed: 1
       - type: text
         text: Jetzt gibst du den Karten Rollen. Welche Karte ist das Prädikat?
       - type: vue-component
@@ -94,41 +111,60 @@ blocks:
           runde: 17
           modus: rolle
           pfosten: verdeckt
-          rollen: [praedikat, anderes]
-          plaene: [rollen-subjekt-vorn, rollen-subjekt-hinten, rollen-objekt-vorn]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          rollen:
+            - praedikat
+            - anderes
+          plaene:
+            - rollen-subjekt-vorn
+            - rollen-subjekt-hinten
+            - rollen-objekt-vorn
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1, 0, 1], seed: 1 }
+            - answer:
+                - 1
+                - 0
+                - 1
+              seed: 1
           rejected:
-            - { answer: [0, 0, 1], seed: 1 }
+            - answer:
+                - 0
+                - 0
+                - 1
+              seed: 1
       - type: single-choice
         id: praedikat-grundform
-        text: "Im Satz „Heute spielen die Kinder Fußball.“ – welches Wort ist das Prädikat?"
+        text: „Heute spielen die Kinder Fußball.“ Welches Wort ist das Prädikat, und warum?
         options:
-          - text: spielen
+          - text: „Fußball“, weil man beim Spielen einen Ball braucht.
+            correct: false
+            info: „Fußball“ ist ein Nomen. Es richtet sich nicht nach der Person.
+          - text: „spielen“, weil es sich ändert, wenn nur ein Kind spielt.
             correct: true
-            info: "„spielen“ passt zu „die Kinder“ (sie spielen). Es ist das gebeugte Verb."
-          - text: Heute
+            info: "„ein Kind spielt“: Das Wort passt zur Person, es ist das gebeugte Verb."
+          - text: „Heute“, weil es an erster Stelle steht.
             correct: false
-            info: "„heute“ lässt sich nicht konjugieren. Es ist kein Verb."
-          - text: Kinder
-            correct: false
-            info: "„Kinder“ ist ein Nomen. Die Kinder tun etwas, aber das Prädikat ist das Verb."
-          - text: Fußball
-            correct: false
-            info: "„Fußball“ ist ein Nomen. Ein Prädikat ist immer ein Verb."
-        explanation: "„spielen“ steht an zweiter Stelle und passt zum Subjekt. Es ist das Prädikat."
+            info: An erster Stelle kann jedes Satzglied stehen. „heute“ lässt sich nicht beugen.
+        explanation: Das Prädikat ist das Verb, das zur Person im Satz passt.
       - type: true-false
         id: grundform-kein-praedikat
-        text: "„spielen“ ist die Grundform. Darum kann „spielen“ in „Die Kinder spielen.“ nicht das Prädikat sein."
+        text: „spielen“ ist die Grundform. Darum kann „spielen“ in „Die Kinder spielen.“ nicht das Prädikat sein.
         answer: false
-        explanation: >-
-          Die Form „spielen“ ist auch die Personalform für „wir“ und „sie“. In „Die Kinder spielen.“ passt sie zu „sie“ und ist das Prädikat.
+        explanation:
+          Die Form „spielen“ ist auch die Personalform für „wir“ und „sie“. In „Die Kinder spielen.“ passt sie
+          zu „sie“ und ist das Prädikat.

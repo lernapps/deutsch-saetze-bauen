@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Increment: ueberarbeitung
@@ -34,6 +34,7 @@ Lernende verstehen auf jeder Seite, wozu sie da ist und wie ihre Teile zusammenh
 - Branch `ueberarbeitung`, früh gepusht, PR nach `main`; den Merge macht der Orchestrator. (Auftrag)
 - Alle 24 Inhaltsseiten werden umgebaut; die 4 Wiederholungsseiten bekommen nur einen neuen ersten Absatz. Kein Kapitel, keine Seite kommt dazu oder fällt weg.
 - Übungskomponenten, Baupläne und ihre `examples` bleiben unverändert; der frühere Einstiegsblock wird die erste, leichteste Übung. (guess)
+- `scope` bleibt: Die App hat `open-task`; die Texte je Seite werden angepasst.
 - Ein Merksatz im Fließtext statt der Box „Merke“; Definitionskarten nur für neue Fachwörter. (Nachtrag 7)
 
 ## Notes
@@ -112,20 +113,20 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Satzarten (satzarten) umbauen; kein Sub-Agent
-- [ ] Proben (grammatische-proben) umbauen; kein Sub-Agent
-- [ ] Subjekt und Prädikat (subjekt-und-praedikat) umbauen; kein Sub-Agent
-- [ ] Objekte und Adverbiale (objekte, adverbiale) umbauen; kein Sub-Agent
-- [ ] Teilsätze (hauptsatz-und-nebensatz, satzreihe-und-satzgefuege) umbauen; kein Sub-Agent
-- [ ] Attribute und Relativsatz (attribut, relativsatz) umbauen; kein Sub-Agent
+- [x] Satzarten (satzarten) umbauen; kein Sub-Agent
+- [x] Proben (grammatische-proben) umbauen; kein Sub-Agent
+- [x] Subjekt und Prädikat (subjekt-und-praedikat) umbauen; kein Sub-Agent
+- [x] Objekte und Adverbiale (objekte, adverbiale) umbauen; kein Sub-Agent
+- [x] Teilsätze (hauptsatz-und-nebensatz, satzreihe-und-satzgefuege) umbauen; kein Sub-Agent
+- [x] Attribute und Relativsatz (attribut, relativsatz) umbauen; kein Sub-Agent
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its

@@ -1,124 +1,166 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die Weglassprobe
-description: "Satzglieder weglassen und sehen, was der Satz unbedingt braucht."
-competencies: [grammatische-proben]
-scope: >-
-  Die Seite lehrt die Weglassprobe: Du lässt Satzglieder weg; was der Satz unbedingt braucht, muss bleiben, was
-  ohne Lücke wegfallen kann, ist eine freie Angabe. Der Pfosten bestimmt, was der Satz braucht: „findet“ braucht
-  jemanden, der findet, und etwas, das gefunden wird, „Der Onkel findet.“ ist nicht vollständig; manche Verben wie
-  „stellen“ brauchen auch eine Ortsangabe („Die Tante stellt eine Vase auf den Tisch.“). Fällt die Karte vor dem
-  Pfosten weg, rückt eine andere nach vorn: „Heute findet der Onkel einen Schlüssel.“ wird zu „Der Onkel findet
-  einen Schlüssel.“ Typischer Fehler: nach Wichtigkeit statt nach dem Bau fragen; „heute“ kann wichtig sein, der
-  Satz ist ohne es trotzdem vollständig, und „Der Opa liest.“ ist ein vollständiger Satz.
+description: Satzglieder weglassen und sehen, was der Satz unbedingt braucht.
+competencies:
+  - grammatische-proben
+scope: "Die Seite lehrt die Weglassprobe: Du lässt Satzglieder weg; was der Satz unbedingt braucht, muss bleiben, was
+  ohne Lücke wegfallen kann, ist eine freie Angabe. Der Pfosten bestimmt, was der Satz braucht: „findet“ braucht jemanden,
+  der findet, und etwas, das gefunden wird; „stellen“ braucht auch eine Angabe, wohin („Papa stellt die Suppe in den
+  Kühlschrank.“). Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn. Typischer Fehler: nach Wichtigkeit
+  statt nach dem Bau fragen; „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig."
 blocks:
+  - type: text
+    text: "Du findest Satzglieder und kannst sie ersetzen. Nun fragst du: Welche braucht ein Satz überhaupt? Das hilft,
+      wenn du kürzen musst, etwa auf einem kleinen Zettel, ohne dass die Nachricht unverständlich wird."
   - type: section
     id: einstieg
-    title: Was kann weg?
+    title: Zwei gekürzte Zettel
+    blocks:
+      - type: example
+        title: Ein Zettel ist zu lang (ausgedacht)
+        blocks:
+          - type: text
+            text: |-
+              **Ganz:** „Heute Abend stellt Papa die Suppe schnell in den Kühlschrank.“
+
+              **Zettel A:** „Papa stellt die Suppe in den Kühlschrank.“
+
+              **Zettel B:** „Heute Abend stellt Papa schnell die Suppe.“
+      - type: single-choice
+        id: fund-zettel
+        text: Welcher gekürzte Zettel ist noch ein vollständiger Satz?
+        options:
+          - text: Nur Zettel B.
+            correct: false
+            info: "Lies Zettel B: Wohin stellt Papa die Suppe?"
+          - text: Beide.
+            correct: false
+            info: Lies beide laut. Bei einem wartest du auf den Rest.
+          - text: Nur Zettel A.
+            correct: true
+            info: Zettel A ist kurz, und es fehlt nichts.
+        explanation: "Kurz ist nicht gleich vollständig: Manche Satzglieder müssen bleiben."
+  - type: section
+    id: erklaerung
+    title: Was der Pfosten braucht
+    blocks:
+      - type: definition
+        term: Weglassprobe
+        explanation: Bei der Weglassprobe lässt du Satzglieder weg. Was der Satz unbedingt braucht, muss bleiben. Was du
+          weglassen kannst, ohne dass etwas fehlt, ist eine freie Angabe.
+      - type: text
+        text: |-
+          Zettel B klingt unfertig, weil „stellen“ sagen muss, wohin etwas kommt. „Heute Abend“ und „schnell“ darf man streichen, der Satz bleibt vollständig. So prüfst du mit der **Weglassprobe**, was der Pfosten braucht: „findet“ braucht jemanden, der findet, und etwas, das gefunden wird.
+
+          Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn: „Heute findet der Onkel einen Schlüssel.“ wird zu „Der Onkel findet einen Schlüssel.“
+
+          **Merke: Frag nach dem Bau, nicht nach der Wichtigkeit.** „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig.
+  - type: section
+    id: uebung
+    title: Übung
     blocks:
       - type: text
-        text: |
-          Nicht jedes Satzglied ist gleich wichtig. Probier aus, wie kurz der Satz werden kann: Hak die Karten an, die
-          weg sollen. Unter dem Satz steht, was übrig bleibt. Ist der Satz dann noch vollständig?
+        text: "Hak die Karten an, die weg können. Unter dem Satz steht, was übrig bleibt: Ist er noch vollständig?"
       - type: vue-component
         id: weglassen-einstieg
         component: SatzKarten
         props:
           runde: 13
           modus: weglassen
-          plaene: [weglassen-akk, weglassen-dat, weglassen-ort]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - weglassen-akk
+            - weglassen-dat
+            - weglassen-ort
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0], seed: 1 }
+            - answer:
+                - 0
+              seed: 1
           rejected:
-            - { answer: [0, 2], seed: 1 }
-            - { answer: [], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Was der Pfosten braucht
-    blocks:
-      - type: text
-        text: |
-          Der Pfosten bestimmt, was ein Satz braucht. „findet“ braucht jemanden, der findet, und etwas, das gefunden
-          wird. „Der Onkel findet.“ ist nicht vollständig. Angaben zu Zeit und Ort wie „heute“ oder „unten“ kannst du
-          dagegen meist weglassen.
-
-          Fällt die Karte vor dem Pfosten weg, rückt eine andere Karte nach vorn: „Heute findet der Onkel einen
-          Schlüssel.“ wird zu „Der Onkel findet einen Schlüssel.“
-      - type: definition
-        term: Weglassprobe
-        explanation: |
-          Bei der Weglassprobe lässt du Satzglieder weg. Was der Satz unbedingt braucht, muss bleiben. Was du
-          weglassen kannst, ohne dass etwas fehlt, ist eine freie Angabe.
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Frag nach dem Bau, nicht nach der Wichtigkeit. „heute“ kann für dich wichtig sein. Der Satz ist ohne
-              „heute“ aber trotzdem vollständig. Manche Verben brauchen wenig: „Der Opa liest.“ ist ein vollständiger
-              Satz.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
-      - type: text
-        text: In diesen Sätzen braucht der Pfosten auch eine Angabe zum Ort. Prüf genau, was bleiben muss.
+            - answer:
+                - 0
+                - 2
+              seed: 1
+            - answer: []
+              seed: 1
       - type: vue-component
         id: weglassen-ort
         component: SatzKarten
         props:
           runde: 14
           modus: weglassen
-          plaene: [weglassen-ort, weglassen-ort-mitte, weglassen-akk-mitte]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - weglassen-ort
+            - weglassen-ort-mitte
+            - weglassen-akk-mitte
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2], seed: 1 }
+            - answer:
+                - 2
+              seed: 1
           rejected:
-            - { answer: [0, 2], seed: 1 }
-            - { answer: [], seed: 1 }
+            - answer:
+                - 0
+                - 2
+              seed: 1
+            - answer: []
+              seed: 1
       - type: multiple-choice
         id: was-muss-bleiben
         text: "Satz: „Am Abend stellt die Tante leise eine Vase auf den Tisch.“ Welche Karten muss der Satz behalten?"
         options:
           - text: die Tante
             correct: true
-            info: "Ohne „die Tante“ fehlt, wer etwas stellt."
+            info: Ohne „die Tante“ fehlt, wer etwas stellt.
           - text: eine Vase
             correct: true
-            info: "„Die Tante stellt auf den Tisch.“ Da fehlt, was sie stellt."
+            info: „Die Tante stellt auf den Tisch.“ Da fehlt, was sie stellt.
           - text: auf den Tisch
             correct: true
             info: "„Die Tante stellt eine Vase.“ klingt unfertig: „stellen“ braucht eine Angabe, wohin."
           - text: am Abend
             correct: false
-            info: "„Die Tante stellt leise eine Vase auf den Tisch.“ ist vollständig. Die Zeit kann weg."
+            info: „Die Tante stellt leise eine Vase auf den Tisch.“ ist vollständig. Die Zeit kann weg.
           - text: leise
             correct: false
-            info: "Ohne „leise“ ist der Satz immer noch vollständig."
+            info: Ohne „leise“ ist der Satz immer noch vollständig.
         explanation: "„Die Tante stellt eine Vase auf den Tisch.“ Das braucht „stellen“: wer, was und wohin."
       - type: true-false
         id: absurd-vollstaendig
-        text: "„Der Kühlschrank holt den Mond.“ Dieser Satz ist vollständig, auch wenn er keinen Sinn ergibt."
+        text: „Der Kühlschrank holt den Mond.“ Dieser Satz ist vollständig, auch wenn er keinen Sinn ergibt.
         answer: true
-        explanation: >-
-          Die Weglassprobe prüft den Bau. „holt“ braucht jemanden, der holt, und etwas, das geholt wird. Beides ist da. Dass ein Kühlschrank nichts holen kann, spielt für den Bau keine Rolle.
+        explanation:
+          Die Weglassprobe prüft den Bau. „holt“ braucht jemanden, der holt, und etwas, das geholt wird. Beides
+          ist da. Dass ein Kühlschrank nichts holen kann, spielt für den Bau keine Rolle.
