@@ -127,26 +127,26 @@ Karten zählen, nicht Wörter. Der Pfosten ist fett.:
 
 ```
 Nr. | Karten | Lösung | F7
-1 | Tanzt / eine Tante / oft | Fragesatz (Entscheidungsfrage) | Aussagesatz
-2 | Trotz des Gewitters / isst / ein Elefant / ein Ei | Aussagesatz | Fragesatz (Entscheidungsfrage)
+1 | Trägt / die Lehrerin / den Ball | Fragesatz (Entscheidungsfrage) | Aussagesatz
+2 | Trotz des Gewitters / isst / ein Elefant / eine Nudel | Aussagesatz | Fragesatz (Entscheidungsfrage)
 3 | Tanzt / ein Nachbar | Fragesatz (Entscheidungsfrage) | Aussagesatz
 4 | Tanzt / die Freundin | Fragesatz (Entscheidungsfrage) | Aussagesatz
-5 | Oft / singt / eine gelbe Suppe | Aussagesatz | Fragesatz (Entscheidungsfrage)
+5 | Oft / singt / ein gelber Kuchen | Aussagesatz | Fragesatz (Entscheidungsfrage)
 6 | Der schnelle Freund / streichelt / Hamster | Aussagesatz | Fragesatz (Entscheidungsfrage)
 7 | Morgen / kauft / der Freund / den Babys / die Tomate | Aussagesatz | Fragesatz (Entscheidungsfrage)
-8 | Sucht / ein Opa / oft / die Tasse | Fragesatz (Entscheidungsfrage) | Aussagesatz
+8 | Sucht / ein Opa / oft / die Kiste | Fragesatz (Entscheidungsfrage) | Aussagesatz
 9 | Ein lauter Freund / gießt / eine Blume | Aussagesatz | Fragesatz (Entscheidungsfrage)
-10 | Singt / eine Tante / wegen des Regens | Fragesatz (Entscheidungsfrage) | Aussagesatz
+10 | Singt / eine Tante / wegen des Gewitters | Fragesatz (Entscheidungsfrage) | Aussagesatz
 11 | Sucht / das Buch / einen Opa | Fragesatz (Entscheidungsfrage) | Aussagesatz
-12 | Trotz der Wolke / tanzt / die Nachbarin | Aussagesatz | Fragesatz (Entscheidungsfrage)
-13 | Ein Baby / kocht / den Kakao | Aussagesatz | Fragesatz (Entscheidungsfrage)
+12 | Trotz des Regens / tanzt / die Nachbarin | Aussagesatz | Fragesatz (Entscheidungsfrage)
+13 | Der Freund / trägt / den Toaster | Aussagesatz | Fragesatz (Entscheidungsfrage)
 14 | Winkt / ein Bruder / jetzt / einem Onkel | Fragesatz (Entscheidungsfrage) | Aussagesatz
-15 | Repariert / der Freund / wegen der Wolke / einen Schrank | Fragesatz (Entscheidungsfrage) | Aussagesatz
+15 | Repariert / der Freund / wegen des Regens / einen Schrank | Fragesatz (Entscheidungsfrage) | Aussagesatz
 16 | Kauft / ein Freund / den Nachbarinnen / die Bücher | Fragesatz (Entscheidungsfrage) | Aussagesatz
-17 | Hilft / die leise Nachbarin / wegen des Schnees / den Opas | Fragesatz (Entscheidungsfrage) | Aussagesatz
+17 | Hilft / die leise Nachbarin / wegen eines Windes / den Opas | Fragesatz (Entscheidungsfrage) | Aussagesatz
 18 | Singt / die laute Schwester / oft | Fragesatz (Entscheidungsfrage) | Aussagesatz
 19 | Leiht / ein Nachbar / einem Kind / die Lampe | Fragesatz (Entscheidungsfrage) | Aussagesatz
-20 | Schenkt / ein großer Opa / den Mädchen / die Möhre | Fragesatz (Entscheidungsfrage) | Aussagesatz
+20 | Schenkt / ein großer Opa / den Mädchen / die Tomate | Fragesatz (Entscheidungsfrage) | Aussagesatz
 21 | Der Affe / spielt | Aussagesatz | Fragesatz (Entscheidungsfrage)
 22 | Eine Tante / winkt / einem Lehrer | Aussagesatz | Fragesatz (Entscheidungsfrage)
 23 | Jetzt / füttert / ein Onkel / den Hamster | Aussagesatz | Fragesatz (Entscheidungsfrage)
@@ -155,43 +155,43 @@ Nr. | Karten | Lösung | F7
 26 | Tanzt / die Nachbarin | Fragesatz (Entscheidungsfrage) | Aussagesatz
 27 | Wirft / der Lehrer / das Kissen | Fragesatz (Entscheidungsfrage) | Aussagesatz
 28 | Ein Mädchen / repariert / den Schuh | Aussagesatz | Fragesatz (Entscheidungsfrage)
-29 | Bringt / der Elefant / heute / den Brüdern / eine Banane | Fragesatz (Entscheidungsfrage) | Aussagesatz
-30 | Bringt / der Igel / den Freundinnen / die Mütze | Fragesatz (Entscheidungsfrage) | Aussagesatz
-31 | Repariert / ein Lehrer / trotz des Regens / den Kühlschrank | Fragesatz (Entscheidungsfrage) | Aussagesatz
-32 | Manchmal / baut / ein junger Freund / Schränke | Aussagesatz | Fragesatz (Entscheidungsfrage)
-33 | Manchmal / baut / ein Bruder / den Schrank | Aussagesatz | Fragesatz (Entscheidungsfrage)
+29 | Trägt / ein Freund / trotz des Schnees / die Lampen | Fragesatz (Entscheidungsfrage) | Aussagesatz
+30 | Bringt / der Onkel / den Freundinnen / die Mütze | Fragesatz (Entscheidungsfrage) | Aussagesatz
+31 | Repariert / ein Lehrer / trotz des Gewitters / den Kühlschrank | Fragesatz (Entscheidungsfrage) | Aussagesatz
+32 | Manchmal / baut / ein junger Freund / Betten | Aussagesatz | Fragesatz (Entscheidungsfrage)
+33 | Manchmal / baut / ein Bruder / das Bett | Aussagesatz | Fragesatz (Entscheidungsfrage)
 34 | Spielt / der lustige Nachbar / oft | Fragesatz (Entscheidungsfrage) | Aussagesatz
 35 | Kauft / die Lehrerin / wegen des Lärms / den Schuh | Fragesatz (Entscheidungsfrage) | Aussagesatz
-36 | Während eines Frühstücks / gibt / der Freund / den Lehrerinnen / die Tassen | Aussagesatz | Fragesatz (Entscheidungsfrage)
+36 | Eine Tante / holt / den Ball | Aussagesatz | Fragesatz (Entscheidungsfrage)
 37 | Eine Tante / lacht | Aussagesatz | Fragesatz (Entscheidungsfrage)
 38 | Ein großer Freund / streichelt / das Krokodil | Aussagesatz | Fragesatz (Entscheidungsfrage)
-39 | Ein Kind / tanzt | Aussagesatz | Fragesatz (Entscheidungsfrage)
+39 | Während eines Frühstücks / fängt / eine Lehrerin / einen Hut | Aussagesatz | Fragesatz (Entscheidungsfrage)
 40 | Eine Schwester / tanzt | Aussagesatz | Fragesatz (Entscheidungsfrage)
 41 | Hilft / ein Onkel / oft / den Lehrern | Fragesatz (Entscheidungsfrage) | Aussagesatz
-42 | Wegen der Wolke / streichelt / eine Freundin / einen Igel | Aussagesatz | Fragesatz (Entscheidungsfrage)
-43 | Wäscht / eine Schwester / morgen / den Regenschirm | Fragesatz (Entscheidungsfrage) | Aussagesatz
-44 | Während eines Sommers / zeigt / ein Bruder / den Freunden / eine Blume | Aussagesatz | Fragesatz (Entscheidungsfrage)
-45 | Ein Nachbar / schickt / den Lehrern / ein Buch | Aussagesatz | Fragesatz (Entscheidungsfrage)
-46 | Trotz eines Windes / fängt / der leise Frosch / das Bild | Aussagesatz | Fragesatz (Entscheidungsfrage)
+42 | Wegen des Regens / streichelt / eine Freundin / einen Igel | Aussagesatz | Fragesatz (Entscheidungsfrage)
+43 | Streichelt / ein Opa / morgen / Elefanten | Fragesatz (Entscheidungsfrage) | Aussagesatz
+44 | Während eines Konzertes / zeigt / ein Bruder / den Freunden / eine Blume | Aussagesatz | Fragesatz (Entscheidungsfrage)
+45 | Jetzt / holt / der Nachbar / eine Mütze | Aussagesatz | Fragesatz (Entscheidungsfrage)
+46 | Trotz eines Windes / fängt / der leise Frosch / das Kissen | Aussagesatz | Fragesatz (Entscheidungsfrage)
 47 | Ein Bruder / liest / die Zeitungen | Aussagesatz | Fragesatz (Entscheidungsfrage)
 48 | Winkt / das starke Mädchen / den Ziegen | Fragesatz (Entscheidungsfrage) | Aussagesatz
-49 | Holt / der Onkel / den Kakao | Fragesatz (Entscheidungsfrage) | Aussagesatz
+49 | Holt / der Lehrer / ein Ei | Fragesatz (Entscheidungsfrage) | Aussagesatz
 50 | Tanzt / eine Freundin | Fragesatz (Entscheidungsfrage) | Aussagesatz
 51 | Manchmal / singt / der Opa | Aussagesatz | Fragesatz (Entscheidungsfrage)
 52 | Eine langsame Oma / findet / einen Bruder | Aussagesatz | Fragesatz (Entscheidungsfrage)
 53 | Singt / die Schwester | Fragesatz (Entscheidungsfrage) | Aussagesatz
 54 | Der Nachbar / leiht / den Lehrerinnen / das Klavier | Aussagesatz | Fragesatz (Entscheidungsfrage)
-55 | Holt / eine süße Ziege / einen Ball | Fragesatz (Entscheidungsfrage) | Aussagesatz
+55 | Holt / ein kluger Nachbar / einen Ball | Fragesatz (Entscheidungsfrage) | Aussagesatz
 56 | Bald / tanzt / das Mädchen | Aussagesatz | Fragesatz (Entscheidungsfrage)
-57 | Trägt / ein Lehrer / ein Bild | Fragesatz (Entscheidungsfrage) | Aussagesatz
+57 | Trägt / der kluge Opa / immer / die Kiste | Fragesatz (Entscheidungsfrage) | Aussagesatz
 58 | Zeigt / der Nachbar / wegen des Windes / dem Opa / Bilder | Fragesatz (Entscheidungsfrage) | Aussagesatz
-59 | Wegen des Regens / schwimmt / ein schneller Lehrer | Aussagesatz | Fragesatz (Entscheidungsfrage)
+59 | Wegen eines Gewitters / schwimmt / ein schneller Lehrer | Aussagesatz | Fragesatz (Entscheidungsfrage)
 60 | Immer / tanzt / ein Onkel | Aussagesatz | Fragesatz (Entscheidungsfrage)
-61 | Winkt / die kleine Freundin / den Babys | Fragesatz (Entscheidungsfrage) | Aussagesatz
+61 | Holt / der Onkel / trotz des Gewitters / das Buch | Fragesatz (Entscheidungsfrage) | Aussagesatz
 62 | Hilft / der lustige Bruder / einem Affen | Fragesatz (Entscheidungsfrage) | Aussagesatz
-63 | Winkt / ein Kind / wegen der Wolke / einem Affen | Fragesatz (Entscheidungsfrage) | Aussagesatz
-64 | Heute / baut / die Oma / den Schrank | Aussagesatz | Fragesatz (Entscheidungsfrage)
-65 | Der Onkel / spielt | Aussagesatz | Fragesatz (Entscheidungsfrage)
+63 | Winkt / ein Kind / wegen des Regens / einem Affen | Fragesatz (Entscheidungsfrage) | Aussagesatz
+64 | Ein Opa / gießt / einen Kaktus | Aussagesatz | Fragesatz (Entscheidungsfrage)
+65 | Ein starkes Mädchen / wäscht / den Igel | Aussagesatz | Fragesatz (Entscheidungsfrage)
 66 | Kauft / der Bruder / einem Mädchen / Klaviere | Fragesatz (Entscheidungsfrage) | Aussagesatz
 67 | Sucht / eine Nachbarin / einen Hamster | Fragesatz (Entscheidungsfrage) | Aussagesatz
 ```
@@ -220,72 +220,72 @@ Nr. | Karten | Lösung | F7
 ```
 Nr. | Karten | Lösung | F7
 1 | Ein starker Bruder / schenkt / den Nachbarinnen / die Rose | Aussagesatz | Fragesatz (Entscheidungsfrage)
-2 | Sucht / der Onkel / jetzt / die Kuchen | Fragesatz (Entscheidungsfrage) | Aussagesatz
-3 | Bald / schenkt / der freche Bruder / dem Nachbarn / den Kakao | Aussagesatz | Fragesatz (Entscheidungsfrage)
-4 | Isst / ein Onkel / manchmal / den Kakao | Fragesatz (Entscheidungsfrage) | Aussagesatz
-5 | Eine Nachbarin / wäscht / den Hamster | Aussagesatz | Fragesatz (Entscheidungsfrage)
-6 | Bringt / ein Igel / den Omas / das Bild | Fragesatz (Entscheidungsfrage) | Aussagesatz
-7 | Heute / baut / die junge Tante / einen Schrank | Aussagesatz | Fragesatz (Entscheidungsfrage)
+2 | Sucht / der Onkel / jetzt / die Äpfel | Fragesatz (Entscheidungsfrage) | Aussagesatz
+3 | Bald / schenkt / der freche Bruder / dem Nachbarn / ein Ei | Aussagesatz | Fragesatz (Entscheidungsfrage)
+4 | Isst / ein Onkel / manchmal / ein Ei | Fragesatz (Entscheidungsfrage) | Aussagesatz
+5 | Der Bruder / trägt / die Briefe | Aussagesatz | Fragesatz (Entscheidungsfrage)
+6 | Bringt / ein Onkel / den Opas / das Bild | Fragesatz (Entscheidungsfrage) | Aussagesatz
+7 | Der Nachbar / winkt / einem Onkel | Aussagesatz | Fragesatz (Entscheidungsfrage)
 8 | Zeigt / ein Onkel / dem Bruder / den Brief | Fragesatz (Entscheidungsfrage) | Aussagesatz
-9 | Trotz des Regens / wäscht / ein guter Onkel / ein Bild | Aussagesatz | Fragesatz (Entscheidungsfrage)
+9 | Trotz eines Gewitters / wäscht / ein guter Onkel / einen Rucksack | Aussagesatz | Fragesatz (Entscheidungsfrage)
 10 | Zeigt / die Oma / morgen / dem Mädchen / einen Esel | Fragesatz (Entscheidungsfrage) | Aussagesatz
 11 | Eine Nachbarin / hilft / einem Affen | Aussagesatz | Fragesatz (Entscheidungsfrage)
 12 | Eine Oma / schwimmt | Aussagesatz | Fragesatz (Entscheidungsfrage)
-13 | Schenkt / ein Nachbar / einem Mädchen / Kuchen | Fragesatz (Entscheidungsfrage) | Aussagesatz
+13 | Schenkt / ein Nachbar / einem Mädchen / Äpfel | Fragesatz (Entscheidungsfrage) | Aussagesatz
 14 | Bald / streichelt / der Opa / den Hund | Aussagesatz | Fragesatz (Entscheidungsfrage)
 15 | Schwimmt / die Blume | Fragesatz (Entscheidungsfrage) | Aussagesatz
 16 | Wartet / ein Hamster / trotz des Windes | Fragesatz (Entscheidungsfrage) | Aussagesatz
 17 | Leiht / ein Onkel / oft / einem Lehrer / ein Buch | Fragesatz (Entscheidungsfrage) | Aussagesatz
 18 | Der Bruder / schwimmt | Aussagesatz | Fragesatz (Entscheidungsfrage)
 19 | Streichelt / der Freund / bald / Krokodile | Fragesatz (Entscheidungsfrage) | Aussagesatz
-20 | Trotz des Gewitters / wäscht / das Kind / einen Pinguin | Aussagesatz | Fragesatz (Entscheidungsfrage)
-21 | Baut / ein Onkel / während des Sommers / das Bett | Fragesatz (Entscheidungsfrage) | Aussagesatz
-22 | Während eines Abends / sucht / ein Kind / den Hund | Aussagesatz | Fragesatz (Entscheidungsfrage)
-23 | Sucht / der Igel / die Möhre | Fragesatz (Entscheidungsfrage) | Aussagesatz
+20 | Trotz des Schnees / wäscht / das Kind / einen Pinguin | Aussagesatz | Fragesatz (Entscheidungsfrage)
+21 | Baut / ein Onkel / während des Konzertes / das Sofa | Fragesatz (Entscheidungsfrage) | Aussagesatz
+22 | Während eines Frühstücks / sucht / ein Kind / den Hund | Aussagesatz | Fragesatz (Entscheidungsfrage)
+23 | Sucht / der Igel / die Tomate | Fragesatz (Entscheidungsfrage) | Aussagesatz
 24 | Füttert / ein großer Kaktus / wegen des Schnees / Pinguine | Fragesatz (Entscheidungsfrage) | Aussagesatz
-25 | Oft / wirft / ein Opa / Fahrräder | Aussagesatz | Fragesatz (Entscheidungsfrage)
+25 | Oft / wirft / ein Opa / Bälle | Aussagesatz | Fragesatz (Entscheidungsfrage)
 26 | Ein Lehrer / leiht / den Babys / Regenschirme | Aussagesatz | Fragesatz (Entscheidungsfrage)
-27 | Jetzt / gießt / der Hund / Bäume | Aussagesatz | Fragesatz (Entscheidungsfrage)
+27 | Trotz eines Windes / schickt / eine Nachbarin / dem Lehrer / den Rucksack | Aussagesatz | Fragesatz (Entscheidungsfrage)
 28 | Ein kluger Onkel / wirft / einen Ball | Aussagesatz | Fragesatz (Entscheidungsfrage)
 29 | Gießt / der Opa / den Kaktus | Fragesatz (Entscheidungsfrage) | Aussagesatz
 30 | Malt / die Nachbarin / einen Stuhl | Fragesatz (Entscheidungsfrage) | Aussagesatz
-31 | Holt / eine Nachbarin / einen Brief | Fragesatz (Entscheidungsfrage) | Aussagesatz
+31 | Holt / ein Mädchen / einen Brief | Fragesatz (Entscheidungsfrage) | Aussagesatz
 32 | Kauft / die freche Tante / einem Bruder / den Regenschirm | Fragesatz (Entscheidungsfrage) | Aussagesatz
 33 | Spielt / die Eule / wegen des Schnees | Fragesatz (Entscheidungsfrage) | Aussagesatz
 34 | Manchmal / schenkt / ein langsamer Bruder / einem Nachbarn / eine Mütze | Aussagesatz | Fragesatz (Entscheidungsfrage)
-35 | Wirft / der Onkel / Kisten | Fragesatz (Entscheidungsfrage) | Aussagesatz
+35 | Wirft / der Onkel / Schuhe | Fragesatz (Entscheidungsfrage) | Aussagesatz
 36 | Die Möhre / wartet | Aussagesatz | Fragesatz (Entscheidungsfrage)
-37 | Wegen des Schnees / schwimmt / ein Kind | Aussagesatz | Fragesatz (Entscheidungsfrage)
+37 | Wegen eines Windes / schwimmt / ein Kind | Aussagesatz | Fragesatz (Entscheidungsfrage)
 38 | Ein Onkel / leiht / einem Kind / die Lampen | Aussagesatz | Fragesatz (Entscheidungsfrage)
 39 | Bald / kauft / ein langsamer Lehrer / die Suppe | Aussagesatz | Fragesatz (Entscheidungsfrage)
-40 | Wartet / die Oma / während eines Winters | Fragesatz (Entscheidungsfrage) | Aussagesatz
+40 | Wartet / die Oma / während eines Konzertes | Fragesatz (Entscheidungsfrage) | Aussagesatz
 41 | Winkt / das Kind / einem Lehrer | Fragesatz (Entscheidungsfrage) | Aussagesatz
-42 | Findet / ein Igel / oft / die Bälle | Fragesatz (Entscheidungsfrage) | Aussagesatz
-43 | Putzt / der kleine Hund / Badewannen | Fragesatz (Entscheidungsfrage) | Aussagesatz
+42 | Findet / ein Igel / oft / die Zeitungen | Fragesatz (Entscheidungsfrage) | Aussagesatz
+43 | Schwimmt / eine Katze | Fragesatz (Entscheidungsfrage) | Aussagesatz
 44 | Jetzt / spielt / die Maus | Aussagesatz | Fragesatz (Entscheidungsfrage)
 45 | Das Baby / leiht / dem Nachbarn / einen Schuh | Aussagesatz | Fragesatz (Entscheidungsfrage)
 46 | Trotz des Lärms / kauft / ein junger Opa / den Lehrern / einen Apfel | Aussagesatz | Fragesatz (Entscheidungsfrage)
-47 | Wegen eines Windes / winkt / der Onkel / den Opas | Aussagesatz | Fragesatz (Entscheidungsfrage)
-48 | Während des Winters / wirft / ein Kind / den Schuh | Aussagesatz | Fragesatz (Entscheidungsfrage)
-49 | Hilft / der Opa / dem Kaninchen | Fragesatz (Entscheidungsfrage) | Aussagesatz
+47 | Wegen des Lärms / winkt / der Onkel / den Opas | Aussagesatz | Fragesatz (Entscheidungsfrage)
+48 | Während des Konzertes / wirft / ein Kind / den Hut | Aussagesatz | Fragesatz (Entscheidungsfrage)
+49 | Holt / ein Bruder / das Brot | Fragesatz (Entscheidungsfrage) | Aussagesatz
 50 | Gibt / der kluge Onkel / dem Hamster / die Äpfel | Fragesatz (Entscheidungsfrage) | Aussagesatz
 51 | Jetzt / lacht / der Nachbar | Aussagesatz | Fragesatz (Entscheidungsfrage)
-52 | Winkt / ein Opa / manchmal / den Omas | Fragesatz (Entscheidungsfrage) | Aussagesatz
+52 | Wirft / eine Nachbarin / immer / den Hut | Fragesatz (Entscheidungsfrage) | Aussagesatz
 53 | Leiht / ein Onkel / manchmal / einem Lehrer / ein Kissen | Fragesatz (Entscheidungsfrage) | Aussagesatz
-54 | Bald / putzt / ein Nachbar / die Toaster | Aussagesatz | Fragesatz (Entscheidungsfrage)
+54 | Manchmal / schenkt / ein Onkel / dem Kind / die Bäume | Aussagesatz | Fragesatz (Entscheidungsfrage)
 55 | Spielt / der große Frosch | Fragesatz (Entscheidungsfrage) | Aussagesatz
-56 | Eine Schwester / kauft / den Babys / den Kuchen | Aussagesatz | Fragesatz (Entscheidungsfrage)
-57 | Trotz eines Gewitters / sucht / ein Elefant / Bücher | Aussagesatz | Fragesatz (Entscheidungsfrage)
-58 | Eine Tante / repariert / einen Regenschirm | Aussagesatz | Fragesatz (Entscheidungsfrage)
+56 | Die Freundin / kocht / einen Apfel | Aussagesatz | Fragesatz (Entscheidungsfrage)
+57 | Trotz des Schnees / sucht / ein Elefant / Mützen | Aussagesatz | Fragesatz (Entscheidungsfrage)
+58 | Ein starker Onkel / bringt / einem Opa / eine Möhre | Aussagesatz | Fragesatz (Entscheidungsfrage)
 59 | Morgen / liest / das Mädchen / den Brief | Aussagesatz | Fragesatz (Entscheidungsfrage)
 60 | Ein Bruder / liest / die Zeitungen | Aussagesatz | Fragesatz (Entscheidungsfrage)
-61 | Während der Woche / tanzt / die Lehrerin | Aussagesatz | Fragesatz (Entscheidungsfrage)
-62 | Spielt / der Hund / während eines Abends | Fragesatz (Entscheidungsfrage) | Aussagesatz
-63 | Zeigt / das Mädchen / morgen / dem Bruder / den Kaktus | Fragesatz (Entscheidungsfrage) | Aussagesatz
+61 | Während des Spieles / tanzt / die Lehrerin | Aussagesatz | Fragesatz (Entscheidungsfrage)
+62 | Spielt / der Hund / während eines Frühstücks | Fragesatz (Entscheidungsfrage) | Aussagesatz
+63 | Bringt / der große Baum / manchmal / den Opas / die Eier | Fragesatz (Entscheidungsfrage) | Aussagesatz
 64 | Findet / der Bruder / bald / den Onkel | Fragesatz (Entscheidungsfrage) | Aussagesatz
 65 | Morgen / streichelt / ein Baby / einen Frosch | Aussagesatz | Fragesatz (Entscheidungsfrage)
 66 | Schwimmt / ein Tisch | Fragesatz (Entscheidungsfrage) | Aussagesatz
-67 | Eine Maus / spielt | Aussagesatz | Fragesatz (Entscheidungsfrage)
+67 | Eine kleine Freundin / holt / einen Kuchen | Aussagesatz | Fragesatz (Entscheidungsfrage)
 ```
 
 ### Aufgabe pfosten-finden
