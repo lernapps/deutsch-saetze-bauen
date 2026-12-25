@@ -57,19 +57,19 @@ Mit der Umstellprobe hast du einzelne Satzglieder nach vorn geholt. Jetzt zerleg
 
 **Beispiel: Zwei Kinder schneiden denselben Satz (ausgedacht)**
 
-**Ali:** „Der Esel | bringt | dem Onkel ein Buch.“
+**Ali:** „Der Bote | bringt | dem Onkel ein Buch.“
 
-**Juna:** „Der Esel | bringt | dem Onkel | ein Buch.“
+**Juna:** „Der Bote | bringt | dem Onkel | ein Buch.“
 
 - Aufgabe `fund-schnitt` (unten)
 
 ### Die Umstellprobe zeigt die Grenzen
 
-„Dem Onkel bringt der Esel ein Buch.“ ist richtig: „dem Onkel“ wandert allein. Also liegt hinter „Onkel“ eine Grenze, und Juna hat recht.
+„Dem Onkel bringt der Bote ein Buch.“ ist richtig: „dem Onkel“ wandert allein. Also liegt hinter „Onkel“ eine Grenze, und Juna hat recht.
 
-So prüfst du jede Stelle: Lassen sich die Wörter links und rechts getrennt vor den Pfosten holen, liegt dort eine Grenze. Wandern sie nur gemeinsam, gehören sie zu einem Satzglied. Am Pfosten liegt immer eine Grenze. Ein Artikel bleibt bei seinem Nomen, und eine Genitivgruppe dahinter meist auch: „die Lampen des Lehrers“ wandert als Ganzes.
+So prüfst du jede Stelle: Kann die Gruppe links ohne die Wörter rechts vor den Pfosten, liegt dort eine Grenze. Geht das nicht, gehören die Wörter zusammen. Am Pfosten liegt immer eine Grenze. Ein Artikel bleibt bei seinem Nomen, und eine Genitivgruppe dahinter meist auch: „die Lampen des Lehrers“ wandert als Ganzes.
 
-**Merke: Eine Grenze liegt dort, wo sich die Wörter getrennt umstellen lassen.**
+**Merke: Eine Grenze liegt dort, wo eine Gruppe ohne ihren Nachbarn wandern kann.**
 
 ### Übung
 
@@ -293,8 +293,13 @@ Nr. | Satz | Pfosten | Lösung | F3
 
 ### Aufgabe grenze-oder-nicht
 
-- Aufgabe: Satz: „Die kleine Maus zeigt dem Hund einen Käse.“ Ordne jeder Stelle zu: Grenze oder keine Grenze?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: zwischen „kleine“ und „Maus“ – keine Grenze; zwischen „Hund“ und „einen“ – Grenze; zwischen „Maus“ und „zeigt“ – Grenze am Pfosten
-- Erklärung: Die kleine Maus | zeigt | dem Hund | einen Käse. „kleine Maus“ wandert nur mit „die“.
+- Aufgabe: Satz: „Die kleine Maus zeigt dem Hund einen Käse.“ An welchen Stellen liegt eine Grenze?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ zwischen „kleine“ und „Maus“ – „Die kleine“ kann nicht ohne „Maus“ wandern.
+  - ✓ zwischen „Maus“ und „zeigt“ – „zeigt“ ist der Pfosten.
+  - ✗ zwischen „dem“ und „Hund“ – Der Artikel bleibt bei seinem Nomen.
+  - ✓ zwischen „Hund“ und „einen“ – „Dem Hund zeigt die kleine Maus einen Käse.“
+- Lösung: zwischen „Maus“ und „zeigt“; zwischen „Hund“ und „einen“
+- Erklärung: Die kleine Maus | zeigt | dem Hund | einen Käse.
 - Link: [../?via=tutor#grenze-oder-nicht](../?via=tutor#grenze-oder-nicht)

@@ -69,7 +69,7 @@ Jeder Pfosten gehört zu einem eigenen Satz, einem **Teilsatz**: zwei Pfosten, z
 
 „Der Hund holt den Ball“ kann allein stehen, der Pfosten steht an zweiter Stelle: ein **Hauptsatz**. Das „denn“ davor zählt nicht als Karte. „weil der Hund den Ball holt“ kann nicht allein stehen, der Pfosten steht am Ende: ein **Nebensatz**.
 
-**Merke: Ein Komma allein macht noch keinen Nebensatz. Schau, wo der Pfosten steht.**
+**Merke: Zähl die Pfosten. An zweiter Stelle steht er im Hauptsatz, am Ende im Nebensatz.** Ein Komma allein macht noch keinen Nebensatz.
 
 - **Hauptsatz**: Ein Teilsatz, in dem der Pfosten an zweiter Stelle steht (in Fragen und Aufforderungen vorn). Er kann allein stehen.
 

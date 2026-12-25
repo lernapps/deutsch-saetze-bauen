@@ -51,7 +51,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit „Wen oder was?“ und „Wem?“ die Objekte bestimmen.
 
-Du kennst Subjekt und Prädikat. Die übrigen Karten sagen, wen etwas trifft. Liest du sie falsch, gibst du eine Nachricht verdreht weiter: Wer lernt wen kennen?
+Du kennst Subjekt und Prädikat. Viele der übrigen Karten sagen, wen oder was etwas trifft. Liest du sie falsch, gibst du eine Nachricht verdreht weiter: Wer lernt wen kennen?
 
 ### Ein Satz aus dem Klassenbuch
 
@@ -284,7 +284,7 @@ Nr. | Satz | Karte | Lösung | F4
 - Aufgabe: „Die Oma zeigt dem Kind einen Vogel.“ Welche Rolle hat „dem Kind“, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Akkusativobjekt, weil das Kind etwas angeschaut. – „Wen oder was zeigt die Oma?“ – „einen Vogel“.
+  - ✗ Akkusativobjekt, weil das Kind etwas anschaut. – „Wen oder was zeigt die Oma?“ – „einen Vogel“.
   - ✗ Subjekt, weil das Kind eine Person ist. – „Wer oder was zeigt?“ – „die Oma“.
   - ✓ Dativobjekt, weil es auf „Wem zeigt die Oma etwas?“ antwortet. – „Wem?“ fragt nach dem Dativ.
 - Lösung: Dativobjekt, weil es auf „Wem zeigt die Oma etwas?“ antwortet.

@@ -102,7 +102,7 @@ Das **Prädikat** ist der Pfosten, manchmal mit einem Rest am Satzende. Das **Su
   - ✗ Es ist das Subjekt: Es sagt, wer etwas tut. – „Wer oder was lädt?“ – „ich“.
   - ✓ Es gehört zum Verb: Erst am Ende erfährst du, ob Tim kommen darf. – „einladen“ und „ausladen“ sind zwei Verben.
 - Lösung: Es gehört zum Verb: Erst am Ende erfährst du, ob Tim kommen darf.
-- Erklärung: Ein Verb kann aus zwei Teilen bestehen, die weit auseinander stehen.
+- Erklärung: Ein Verb kann aus zwei Teilen bestehen, die weit voneinander entfernt stehen.
 - Link: [../?via=tutor#fund-einladen](../?via=tutor#fund-einladen)
 
 ### Aufgabe rolle-mehrteilig
@@ -413,6 +413,6 @@ Nr. | Satz | Neu | Pfosten (verdeckt) | Lösung | F2
   - P2 (Inhalt) Satz zwei: Subjekt ist „die Rektorin“, nicht „den Siegern“. Darum heißt es „gratuliert“. Quelle: [/subjekt-praedikat/uebereinstimmung/#erklaerung](../../../subjekt-praedikat/uebereinstimmung/#erklaerung)
   - P3 (Inhalt) Satz drei: „die Klasse“ ist Einzahl: „Danach räumt die Klasse den Platz auf.“ Das Prädikat ist „räumt … auf“. Quelle: [/subjekt-praedikat/mehrteilig/#erklaerung](../../../subjekt-praedikat/mehrteilig/#erklaerung)
   - P4 (Inhalt) Timos Regel stimmt nicht: Der Pfosten richtet sich nach dem Subjekt, nicht nach einer anderen Karte in der Mehrzahl. Quelle: [/subjekt-praedikat/uebereinstimmung/#erklaerung](../../../subjekt-praedikat/uebereinstimmung/#erklaerung)
-- Musterantwort: „Satz eins ist richtig: Subjekt ist ‚unsere Staffel‘, Prädikat ‚hat gewonnen‘. In Satz zwei bestimmt nicht ‚den Siegern‘ die Form, sondern das Subjekt ‚die Rektorin‘: ‚Den Siegern gratuliert die Rektorin.‘ Das Prädikat ist ‚gratuliert‘. In Satz drei ist ‚die Klasse‘ das Subjekt und nur eine: ‚Danach räumt die Klasse den Platz auf.‘ Prädikat ist ‚räumt auf‘.“
+- Musterantwort: „Satz eins ist richtig: Subjekt ist ‚unsere Staffel‘, Prädikat ‚hat gewonnen‘. In Satz zwei bestimmt nicht ‚den Siegern‘ die Form, sondern das Subjekt ‚die Rektorin‘: ‚Den Siegern gratuliert die Rektorin.‘ Das Prädikat ist ‚gratuliert‘. In Satz drei ist ‚die Klasse‘ das Subjekt und nur eine: ‚Danach räumt die Klasse den Platz auf.‘ Prädikat ist ‚räumt auf‘. Deine Regel stimmt also nicht: Der Pfosten richtet sich immer nach dem Subjekt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sportbericht-timo](../?via=tutor#sportbericht-timo)

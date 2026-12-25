@@ -51,7 +51,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein Satzglied durch ein Pronomen oder ein Fragewort ersetzen.
 
-Du kannst Sätze in Satzglieder schneiden. Beim Schreiben merkst du oft: Dasselbe lange Satzglied kommt immer wieder. Dafür gibt es kurze Wörter, man muss nur das richtige nehmen.
+Du kannst Sätze in Satzglieder schneiden. Beim Schreiben merkst du oft: Dasselbe lange Satzglied kommt immer wieder. Dafür gibt es kurze Wörter, man muss nur das richtige nehmen. Nebenbei prüfst du damit, ob eine Gruppe wirklich ein Satzglied ist.
 
 ### Paul wiederholt sich
 
@@ -295,7 +295,7 @@ Nr. | Satz | Karte | Lösung | F4
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Falsch. „den Schlüssel“ antwortet auf „Wen oder was?“. Richtig ist „ihn“. – „Wen oder was sucht der Igel? Den Schlüssel.“ Dazu passt „ihn“.
   - ✗ Richtig. „ihm“ steht für alles, was männlich ist. – „ihm“ antwortet auf „Wem?“. Nach „suchen“ fragst du aber „Wen oder was?“.
-  - ✗ Falsch. Richtig ist „er“, weil „Schlüssel“ männlich ist. – „er“ steht für ein Subjekt (Wer oder was?). „den Schlüssel“ ist nicht das Subjekt.
+  - ✗ Falsch. Richtig ist „er“, weil „Schlüssel“ männlich ist. – „er“ antwortet auf „Wer oder was?“. Nach „den Schlüssel“ fragst du aber „Wen oder was?“.
 - Lösung: Falsch. „den Schlüssel“ antwortet auf „Wen oder was?“. Richtig ist „ihn“.
 - Erklärung: Das Pronomen steht im selben Fall wie die Karte. „den Schlüssel“ wird zu „ihn“.
 - Link: [../?via=tutor#fehler-ihm](../?via=tutor#fehler-ihm)

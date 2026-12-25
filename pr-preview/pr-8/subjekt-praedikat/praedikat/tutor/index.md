@@ -63,9 +63,9 @@ Du schneidest Sätze in Karten. Jetzt bekommen die Karten Namen, zuerst die wich
 
 ### Der Pfosten ist das Prädikat
 
-„spielen“ passt sich an die Person an: die Kinder spielen, ein Kind spielt. „Verstecken“ bleibt gleich; es ist hier der Name eines Spiels. Das Wort, das sich anpasst, ist der Pfosten, und er ist das **Prädikat** des Satzes (bei Prädikaten aus zwei Teilen nur der erste Teil; die kommen später).
+„spielen“ passt sich an die Person an: die Kinder spielen, ein Kind spielt. „Verstecken“ bleibt gleich. „ich verstecke“ gibt es zwar auch, aber in diesem Satz ändert sich das Wort nicht, wenn die Person wechselt, und es ist großgeschrieben: Hier ist es ein Nomen, der Name eines Spiels. Das Verb, das sich im Satz nach der Person richtet, ist der Pfosten, und er ist das **Prädikat** des Satzes (bei Prädikaten aus zwei Teilen nur der erste Teil; die kommen später).
 
-Ob ein Wort überhaupt ein Verb ist, zeigt die **Konjugationsprobe**: „ich spiele, du spielst“ geht. Bei „Kinder“ geht es nicht: „ich kinder“ gibt es nicht. Das Verb, das zur Person im Satz passt, ist der Pfosten.
+Ob ein Wort überhaupt ein Verb ist, zeigt die **Konjugationsprobe**: „ich spiele, du spielst“ geht. Bei „Kinder“ geht es nicht: „ich kinder“ gibt es nicht.
 
 **Merke: Das Prädikat kann wie die Grundform aussehen. Entscheidend ist, dass es zur Person passt.**
 

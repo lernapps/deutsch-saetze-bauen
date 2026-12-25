@@ -1,6 +1,6 @@
 # Subjekt und Prädikat passen zusammen
 
-Die Seite lehrt die Übereinstimmungsprobe als zweite Probe für das Subjekt: Setzt du eine Karte in den Plural und ändert sich das Prädikat mit, ist sie das Subjekt, bei jeder anderen Karte bleibt der Pfosten gleich. Beispiel: „Den Kindern schmeckt der Kuchen.“ – „die Kuchen schmecken“, aber „dem Kind schmeckt“. Typischer Fehler: den Pfosten nach der Karte richten, die vorn oder im Plural steht. Auch ein Pronomen kann Subjekt sein („Ihr spielt.“).
+Die Seite lehrt die Übereinstimmungsprobe als zweite Probe für das Subjekt: Änderst du die Zahl einer Karte und ändert sich das Prädikat mit, ist sie das Subjekt, bei jeder anderen Karte bleibt der Pfosten gleich. Beispiel: „Den Kindern schmeckt der Kuchen.“ – „die Kuchen schmecken“, aber „dem Kind schmeckt“. Typischer Fehler: den Pfosten nach der Karte richten, die vorn oder im Plural steht. Auch ein Pronomen kann Subjekt sein („Ihr spielt.“).
 
 ## Gehört nicht dazu
 

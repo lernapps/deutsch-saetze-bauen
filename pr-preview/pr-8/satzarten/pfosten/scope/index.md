@@ -1,6 +1,6 @@
 # Der Pfosten im Satz
 
-Die Seite führt den Pfosten ein: das gebeugte Verb, die Form, die zur Person passt (ich hole, du holst, er holt). Im Aussagesatz steht der Pfosten an zweiter Stelle, vor ihm genau eine Karte; in der Entscheidungsfrage, einer Frage ohne Fragewort, auf die man mit „ja“ oder „nein“ antwortet, steht er ganz vorn. Beispiel: „Oma holt heute den Hund.“ (Aussagesatz) und „Holt Oma heute den Hund?“ (Entscheidungsfrage). Typischer Fehler: Wörter statt Karten zählen; in „Ein kleines Baby repariert …“ stehen drei Wörter, aber nur eine Karte vor dem Pfosten, er steht also an zweiter Stelle.
+Die Seite führt den Pfosten ein: das gebeugte Verb, die Form, die zur Person passt (ich hole, du holst, er holt). Im Aussagesatz steht der Pfosten an zweiter Stelle, vor ihm genau eine Karte; in der Entscheidungsfrage, einer Frage ohne Fragewort, auf die man mit „ja“ oder „nein“ antwortet, steht er ganz vorn. Beispiel: „Oma holt heute den Hund.“ (Aussagesatz) und „Holt Oma heute den Hund?“ (Entscheidungsfrage). Typischer Fehler: Wörter statt Karten zählen; in „Unsere alte Oma holt …“ stehen drei Wörter, aber nur eine Karte vor dem Pfosten, er steht also an zweiter Stelle.
 
 ## Gehört nicht dazu
 

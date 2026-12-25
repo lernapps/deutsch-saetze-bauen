@@ -67,7 +67,7 @@ Bisher lagen die Karten fertig vor dir. Aber wie findet man sie? Das brauchst du
 
 „die Kissen des Hundes“ gehört zusammen. Welche Wörter zusammengehören, prüfst du mit der **Umstellprobe**: Du stellst um und schaust, was mitwandern muss, damit der Satz richtig klingt und dasselbe sagt. So eine Gruppe ist ein **Satzglied**, in der App eine **Karte**.
 
-In einem Satz, der etwas mitteilt, hat vor dem Pfosten genau eine Karte Platz. Holst du eine nach vorn, rückt die alte hinter den Pfosten. Auch der Pfosten ist ein Satzglied, aber ein besonderes: Solange der Satz eine Mitteilung bleibt, wandert er nicht. Er gehört zum **Prädikat**, oft ist er das ganze Prädikat.
+In einem Satz, der etwas mitteilt, hat vor dem Pfosten genau eine Karte Platz. Holst du eine nach vorn, rückt die alte hinter den Pfosten. Auch der Pfosten ist ein Satzglied, aber ein besonderes: Solange der Satz eine Mitteilung bleibt, wandert er nicht.
 
 **Merke: Ein umgestellter Satz muss richtig klingen und dasselbe sagen wie vorher.**
 
@@ -327,6 +327,6 @@ Nr. | Satz | Ziel | Pfosten | Lösung | F1 | F2
 - Erklärung: Während des Winters | bringt | der kleine Igel | dem Opa | ein Buch: Das sind fünf Satzglieder.
 - Typische Fehler und was die App sagt:
   - 4: Hast du den Pfosten „bringt“ vergessen? Er ist auch ein Satzglied, nur ein festes.
-  - 9: Du hast die Wörter gezählt. Zähl die Gruppen, die beim Umstellen zusammen wandern.
+  - 11: Du hast die Wörter gezählt. Zähl die Gruppen, die beim Umstellen zusammen wandern.
   - 3: „dem Opa“ und „ein Buch“ wandern getrennt. Probier: „Dem Opa bringt …“ und „Ein Buch bringt …“.
 - Link: [../?via=tutor#karten-zaehlen](../?via=tutor#karten-zaehlen)

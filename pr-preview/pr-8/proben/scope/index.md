@@ -2,11 +2,11 @@
 
 ## Die Umstellprobe
 
-Die Seite lehrt die Umstellprobe: Du stellst einen Satz um, ohne Wörter wegzulassen oder dazuzunehmen; Wörter, die dabei immer zusammenbleiben, bilden ein Satzglied, in der App eine Karte. Im Aussagesatz hat vor dem Pfosten genau eine Karte Platz; jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen. Der Pfosten ist ebenfalls ein Satzglied, wandert beim Umstellen einer Mitteilung nicht und gehört zum Prädikat. Beispiel: „Der Bruder | leiht | dem Opa | ein schönes Buch.“ hat vier Karten. Typischer Fehler: ein langes Satzglied zerreißen; „Die Kissen wirft der Onkel des Hundes.“ klingt richtig, sagt aber etwas anderes als „Der Onkel wirft die Kissen des Hundes.“
+Die Seite lehrt die Umstellprobe: Du stellst einen Satz um, ohne Wörter wegzulassen oder dazuzunehmen; Wörter, die dabei immer zusammenbleiben, bilden ein Satzglied, in der App eine Karte. Im Aussagesatz hat vor dem Pfosten genau eine Karte Platz; jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen. Der Pfosten ist ebenfalls ein Satzglied und wandert beim Umstellen einer Mitteilung nicht. Beispiel: „Der Bruder | leiht | dem Opa | ein schönes Buch.“ hat vier Karten. Typischer Fehler: ein langes Satzglied zerreißen; „Die Kissen wirft der Onkel des Hundes.“ klingt richtig, sagt aber etwas anderes als „Der Onkel wirft die Kissen des Hundes.“
 
 ## Satzglieder abgrenzen
 
-Die Seite zeigt, wie du mit der Umstellprobe die Grenzen zwischen Satzgliedern findest und einen ganzen Satz in Karten schneidest: Wandern zwei Wörter getrennt vor den Pfosten, liegt eine Grenze zwischen ihnen; wandern sie nur zusammen, gehören sie zu einem Satzglied. Am Pfosten liegt immer eine Grenze. Beispiel: „Der Esel | bringt | dem Onkel | ein Buch.“ – „Dem Onkel bringt der Esel ein Buch.“ zeigt die Grenze nach „Onkel“. Typischer Fehler: eine Grenze zwischen Artikel und Nomen setzen oder einen Genitiv abtrennen; zwischen „der“ und „Esel“ liegt nie eine Grenze, und „die Lampen des Lehrers“ wandert als Ganzes.
+Die Seite zeigt, wie du mit der Umstellprobe die Grenzen zwischen Satzgliedern findest und einen ganzen Satz in Karten schneidest: Wandern zwei Wörter getrennt vor den Pfosten, liegt eine Grenze zwischen ihnen; wandern sie nur zusammen, gehören sie zu einem Satzglied. Am Pfosten liegt immer eine Grenze. Beispiel: „Der Bote | bringt | dem Onkel | ein Buch.“ – „Dem Onkel bringt der Bote ein Buch.“ zeigt die Grenze nach „Onkel“. Typischer Fehler: eine Grenze zwischen Artikel und Nomen setzen oder einen Genitiv abtrennen; zwischen „der“ und „Esel“ liegt nie eine Grenze, und „die Lampen des Lehrers“ wandert als Ganzes.
 
 ## Die Ersatzprobe
 
@@ -14,7 +14,7 @@ Die Seite lehrt die Ersatzprobe: Du ersetzt ein Satzglied durch ein Pronomen wie
 
 ## Die Weglassprobe
 
-Die Seite lehrt die Weglassprobe: Du lässt Satzglieder weg; was der Satz unbedingt braucht, muss bleiben, was ohne Lücke wegfallen kann, ist eine freie Angabe. Der Pfosten bestimmt, was der Satz braucht: „findet“ braucht jemanden, der findet, und etwas, das gefunden wird; „stellen“ braucht auch eine Angabe, wohin („Papa stellt die Suppe in den Kühlschrank.“). Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn. Typischer Fehler: nach Wichtigkeit statt nach dem Bau fragen; „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig.
+Die Seite lehrt die Weglassprobe: Du lässt Satzglieder weg; was der Satz unbedingt braucht, muss bleiben, was ohne Lücke wegfallen kann, ist eine freie Angabe. Der Pfosten bestimmt, was der Satz braucht: „stellen“ braucht jemanden, der stellt, etwas, das gestellt wird, und eine Angabe, wohin („Papa stellt die Suppe in den Kühlschrank.“). Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn. Typischer Fehler: nach Wichtigkeit statt nach dem Bau fragen; „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig.
 
 ## Die Erweiterungsprobe
 

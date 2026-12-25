@@ -6,15 +6,15 @@ Die Wiederholungsseite frischt aus der Wortarten-Lehre auf, dass man Verben konj
 
 ## Das Prädikat finden
 
-Die Seite lehrt, das Prädikat zu finden: Es sagt, was geschieht oder was jemand tut, und sein gebeugtes Verb ist der Pfosten; oft ist das Prädikat nur dieses eine Wort, und um es ordnen sich alle anderen Karten. Die Konjugationsprobe: Setz „ich“, „du“ oder „wir“ vor ein Wort; ändert es sich passend, ist es ein Verb, und das Verb, das zur Person im Satz passt, ist der Pfosten. Beispiel: In „Der warme Toaster hilft einem Hund.“ geht nur „ich helfe, du hilfst“, nicht „ich toaster“ oder „ich warme“. Typischer Fehler: ein Prädikat, das wie die Grundform aussieht, nicht als Prädikat erkennen; in „Die Kinder spielen.“ passt „spielen“ zu „sie“ und ist das Prädikat.
+Die Seite lehrt, das Prädikat zu finden: Es sagt, was geschieht oder was jemand tut, und sein gebeugtes Verb ist der Pfosten; oft ist das Prädikat nur dieses eine Wort, und um es ordnen sich alle anderen Karten. Die Konjugationsprobe: Setz „ich“, „du“ oder „wir“ vor ein Wort; ändert es sich passend, ist es ein Verb, und das Verb, das zur Person im Satz passt, ist der Pfosten. Beispiel: In „In der Pause spielen die Kinder Verstecken.“ richtet sich nur „spielen“ nach der Person. Typischer Fehler: ein Prädikat, das wie die Grundform aussieht, nicht als Prädikat erkennen; in „Die Kinder spielen.“ passt „spielen“ zu „sie“ und ist das Prädikat.
 
 ## Das Subjekt finden
 
-Die Seite lehrt, das Subjekt zu finden: Es antwortet auf die Frage „Wer oder was?“ mit dem Prädikat und steht im Nominativ, oft vorn, aber nicht immer. Beispiel: „Dort hilft der Toaster den Lehrerinnen.“ – „Wer oder was hilft?“ – „der Toaster“; ebenso kann es hinter dem Pfosten stehen („Heute holt der Hund den Ball.“). Alle anderen Karten heißen hier nur „anderes Satzglied“. Typischer Fehler: die erste Karte für das Subjekt halten; in „Den Ball holt der Hund.“ steht „den Ball“ vorn, aber „Wer oder was holt?“ ergibt „der Hund“.
+Die Seite lehrt, das Subjekt zu finden: Es antwortet auf die Frage „Wer oder was?“ mit dem Prädikat und steht im Nominativ, oft vorn, aber nicht immer. Beispiel: „Den Hund jagt die Katze.“ – „Wer oder was jagt?“ – „die Katze“. Alle anderen Karten heißen hier nur „anderes Satzglied“. Typischer Fehler: die erste Karte für das Subjekt halten.
 
 ## Subjekt und Prädikat passen zusammen
 
-Die Seite lehrt die Übereinstimmungsprobe als zweite Probe für das Subjekt: Setzt du eine Karte in den Plural und ändert sich das Prädikat mit, ist sie das Subjekt, bei jeder anderen Karte bleibt der Pfosten gleich. Beispiel: „Den Kindern schmeckt der Kuchen.“ – „die Kuchen schmecken“, aber „dem Kind schmeckt“. Typischer Fehler: den Pfosten nach der Karte richten, die vorn oder im Plural steht. Auch ein Pronomen kann Subjekt sein („Ihr spielt.“).
+Die Seite lehrt die Übereinstimmungsprobe als zweite Probe für das Subjekt: Änderst du die Zahl einer Karte und ändert sich das Prädikat mit, ist sie das Subjekt, bei jeder anderen Karte bleibt der Pfosten gleich. Beispiel: „Den Kindern schmeckt der Kuchen.“ – „die Kuchen schmecken“, aber „dem Kind schmeckt“. Typischer Fehler: den Pfosten nach der Karte richten, die vorn oder im Plural steht. Auch ein Pronomen kann Subjekt sein („Ihr spielt.“).
 
 ## Prädikate aus zwei Teilen
 

@@ -49,7 +49,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Nomen mit Attributen erweitern“
 
-Eine Nominalgruppe um ein Attribut erweitern und die richtige Stelle finden.
+Ein Nomen um ein Attribut erweitern und die richtige Stelle finden.
 
 Du findest Attribute. Nun setzt du sie selbst ein. So beschreibst du genau, wenn du etwas suchst oder wenn in deinem Aufsatz nicht nur „der Hund“ stehen soll.
 
@@ -59,7 +59,9 @@ Du findest Attribute. Nun setzt du sie selbst ein. So beschreibst du genau, wenn
 
 **Zettel 1:** „Wir suchen den Hund.“
 
-**Zettel 2:** „Wir suchen den kleinen Hund des Nachbarn mit dem roten Halsband.“
+**Zettel 2:** „Wir suchen den kleinen Hund mit dem roten Halsband.“
+
+**Zettel 3:** „Wir suchen den Hund des Nachbarn.“
 
 - Aufgabe `fund-zettel-hund` (unten)
 
@@ -69,7 +71,7 @@ Das Adjektivattribut steht zwischen Begleiter (Artikel wie „der“ oder „ein
 
 Die Karte wird länger, bleibt aber eine Karte.
 
-**Merke: Auch mit vielen Unterkarten steht vor dem Pfosten nur ein Satzglied.**
+**Merke: Das Adjektiv steht vor dem Nomen, Genitiv und Gruppe mit Präposition dahinter, und alles bleibt eine Karte.**
 
 ### Übung
 
@@ -85,13 +87,13 @@ Die Karte wird länger, bleibt aber eine Karte.
 
 ### Aufgabe fund-zettel-hund
 
-- Aufgabe: Wo stehen auf Zettel 2 die neuen Angaben zum Hund?
+- Aufgabe: Wo stehen auf Zettel 2 und 3 die neuen Angaben zum Hund?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Alle vor „Hund“. – Lies, was nach „Hund“ kommt.
   - ✗ Alle hinter „Hund“. – Lies, was zwischen „den“ und „Hund“ steht.
-  - ✓ „kleinen“ davor, „des Nachbarn“ und „mit dem roten Halsband“ dahinter. – Jede Art von Attribut hat ihren Platz.
-- Lösung: „kleinen“ davor, „des Nachbarn“ und „mit dem roten Halsband“ dahinter.
+  - ✓ „kleinen“ davor, „mit dem roten Halsband“ und „des Nachbarn“ dahinter. – Jede Art von Attribut hat ihren Platz.
+- Lösung: „kleinen“ davor, „mit dem roten Halsband“ und „des Nachbarn“ dahinter.
 - Erklärung: Die Form einer Angabe entscheidet, wo sie steht.
 - Link: [../?via=tutor#fund-zettel-hund](../?via=tutor#fund-zettel-hund)
 

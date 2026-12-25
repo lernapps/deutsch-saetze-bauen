@@ -60,7 +60,9 @@ Du kannst Sätze kürzen. Oft brauchst du das Gegenteil: In einer Einladung fehl
 **Bisher:** „Die Klasse spielt ein Theaterstück.“
 
 **1:** „Am Freitag die Klasse spielt ein Theaterstück.“
+
 **2:** „Die Klasse spielt am Freitag ein Theaterstück.“
+
 **3:** „Die Klasse spielt ein Theaterstück am Freitag.“
 
 - Aufgabe `fund-einladung` (unten)
@@ -313,13 +315,13 @@ Nr. | Satz | Neu | Pfosten (verdeckt) | Lösung | F2
 
 ### Aufgabe theater-ankuendigung
 
-- Aufgabe: Mia schreibt für die Schulwebsite. Herr Kaya von der Redaktion will: Der Tag soll am Anfang stehen, die Aula soll hinein, für das Plakat braucht er eine ganz kurze, vollständige Fassung. Und Mias zweiter Satz wiederholt zu viel. Schreib Herrn Kaya alle drei Fassungen und den neuen zweiten Satz, je mit einem Wort dazu, welche Probe du benutzt hast.
+- Aufgabe: Mia schreibt für die Schulwebsite. Herr Kaya von der Redaktion will: Der Tag soll am Anfang stehen, in diese Fassung soll auch „in der Aula“, für das Plakat braucht er eine ganz kurze, vollständige Fassung. Und Mias zweiter Satz wiederholt zu viel. Schreib Herrn Kaya alle drei Fassungen und den neuen zweiten Satz, je mit einem Wort dazu, welche Probe du benutzt hast.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Umstellprobe: „Am Freitag zeigt die Theatergruppe den Eltern ein neues Stück.“ Vor „zeigt“ steht nur „am Freitag“. Quelle: [/proben/umstellprobe/#erklaerung](../../../proben/umstellprobe/#erklaerung)
-  - P2 (Inhalt) Erweiterungsprobe: „in der Aula“ steht hinter dem Pfosten, z. B. „… den Eltern in der Aula ein neues Stück.“ Quelle: [/proben/erweiterungsprobe/#erklaerung](../../../proben/erweiterungsprobe/#erklaerung)
+  - P2 (Inhalt) Erweiterungsprobe: „in der Aula“ steht hinter „zeigt“, nicht zusätzlich vor „am Freitag“, z. B. „… den Eltern in der Aula ein neues Stück.“ Quelle: [/proben/erweiterungsprobe/#erklaerung](../../../proben/erweiterungsprobe/#erklaerung)
   - P3 (Inhalt) Weglassprobe: „Die Theatergruppe zeigt ein neues Stück.“ ist vollständig. „den Eltern“ und „am Freitag“ können weg. Quelle: [/proben/weglassprobe/#erklaerung](../../../proben/weglassprobe/#erklaerung)
   - P4 (Inhalt) Ersatzprobe: „Sie probt es seit dem Herbst.“ „sie“ steht für „die Theatergruppe“, „es“ für „das Stück“. Quelle: [/proben/ersatzprobe/#erklaerung](../../../proben/ersatzprobe/#erklaerung)
 - Musterantwort: „Mit der Umstellprobe: ‚Am Freitag zeigt die Theatergruppe den Eltern ein neues Stück.‘ Mit der Erweiterungsprobe: ‚Am Freitag zeigt die Theatergruppe den Eltern in der Aula ein neues Stück.‘ Fürs Plakat mit der Weglassprobe: ‚Die Theatergruppe zeigt ein neues Stück.‘ Den Tag schreiben wir darunter. Zweiter Satz mit der Ersatzprobe: ‚Sie probt es seit dem Herbst.‘“

@@ -59,7 +59,7 @@ Du erkennst jetzt vier Satzarten. Nun baust du sie selbst um. Das brauchst du, w
 
 **Mia:** „Du leihst mir dein Rad?“
 
-**Tom:** „Mach ich das? Davon weiß ich noch gar nichts.“
+**Tom:** „Leihe ich dir mein Rad? Davon weiß ich noch gar nichts.“
 
 - Aufgabe `fund-rad` (unten)
 
@@ -68,7 +68,7 @@ Du erkennst jetzt vier Satzarten. Nun baust du sie selbst um. Das brauchst du, w
 Mias Satz hat den Bau einer Aussage. Mit Fragezeichen fragt man so nach, wenn man etwas kaum glaubt oder schon erwartet. Willst du einfach fragen, baust du um. Du versetzt dafür vor allem den Pfosten:
 
 - **Entscheidungsfrage:** Pfosten nach vorn: „Leihst du mir dein Rad?“
-- **Ergänzungsfrage:** Was du wissen willst, ersetzt du durch ein Fragewort. Es kommt nach vorn, gleich dahinter der Pfosten: „Wann leihst du mir dein Rad?“
+- **Ergänzungsfrage:** Was du wissen willst, ersetzt du durch ein Fragewort. Es kommt nach vorn, gleich dahinter der Pfosten: „Wem leihst du dein Rad?“ („mir“ wird zu „Wem“)
 - **Aufforderung:** Pfosten in die Befehlsform, nach vorn, „du“ weg: „Leih mir dein Rad!“
 
 **Merke: Für die Satzart zählt der Bau, nicht die Absicht.** „Kannst du das Fenster schließen?“ ist eine Bitte, gebaut ist der Satz aber als Frage.
@@ -309,15 +309,15 @@ Nr. | Satz | Auftrag | Lösung | F7
 
 ### Aufgabe jonas-an-oma
 
-- Aufgabe: Jonas zeigt dir seine Nachricht an Oma, bevor er sie abschickt. Hilf ihm in drei bis fünf Sätzen: Was stimmt beim zweiten und beim dritten Satz nicht, und wie heißen sie als Fragen? Was will Jonas mit dem letzten Satz wirklich? Schreib ihn als freundliche Aufforderung.
+- Aufgabe: Jonas zeigt dir seine Nachricht an Oma, bevor er sie abschickt. Hilf ihm in drei bis fünf Sätzen: Was stimmt bei Satz (1) und (2) nicht, und wie heißen sie als Fragen? Was will Jonas mit Satz (3) wirklich? Schreib ihn als freundliche Aufforderung.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Satz zwei: „hilfst“ steht an zweiter Stelle, gebaut ist eine Aussage. Als Frage: „Hilfst du mir am Samstag beim Backen?“ Quelle: [/satzarten/umbauen/#erklaerung](../../../satzarten/umbauen/#erklaerung)
-  - P2 (Inhalt) Satz drei: Nach „Wann“ muss gleich der Pfosten kommen: „Wann hast du Zeit?“ Quelle: [/satzarten/fragen-und-aufforderungen/#erklaerung](../../../satzarten/fragen-und-aufforderungen/#erklaerung)
-  - P3 (Inhalt) „Kannst du … leihen?“ ist als Frage gebaut, Jonas will damit aber um die Form bitten. Quelle: [/satzarten/umbauen/#erklaerung](../../../satzarten/umbauen/#erklaerung)
+  - P1 (Inhalt) Satz (1): „hilfst“ steht an zweiter Stelle, gebaut ist eine Aussage. Als Frage: „Hilfst du mir am Samstag beim Backen?“ Quelle: [/satzarten/umbauen/#erklaerung](../../../satzarten/umbauen/#erklaerung)
+  - P2 (Inhalt) Satz (2): Nach „Wann“ muss gleich der Pfosten kommen: „Wann hast du Zeit?“ Quelle: [/satzarten/fragen-und-aufforderungen/#erklaerung](../../../satzarten/fragen-und-aufforderungen/#erklaerung)
+  - P3 (Inhalt) Satz (3) ist als Frage gebaut, Jonas will damit aber um die Form bitten. Quelle: [/satzarten/umbauen/#erklaerung](../../../satzarten/umbauen/#erklaerung)
   - P4 (Inhalt) Die Aufforderung beginnt mit „Leih“, ohne „du“: „Leih mir bitte deine Kuchenform!“ Quelle: [/satzarten/fragen-und-aufforderungen/#erklaerung](../../../satzarten/fragen-und-aufforderungen/#erklaerung)
-- Musterantwort: „Dein zweiter Satz ist wie eine Aussage gebaut, als hätte Oma schon zugesagt; frag lieber: ‚Hilfst du mir am Samstag beim Backen?‘ Beim dritten gehört der Pfosten gleich hinter das Fragewort: ‚Wann hast du Zeit?‘ Der letzte Satz sieht aus wie eine Frage, du bittest damit aber um die Form. Als Aufforderung: ‚Leih mir bitte deine Kuchenform!‘“
+- Musterantwort: „Dein Satz (1) ist wie eine Aussage gebaut, als hätte Oma schon zugesagt; frag lieber: ‚Hilfst du mir am Samstag beim Backen?‘ Bei (2) gehört der Pfosten gleich hinter das Fragewort: ‚Wann hast du Zeit?‘ Satz (3) ist als Frage gebaut, du bittest damit aber um die Form. Höflich ist er schon; als Aufforderung hieße er: ‚Leih mir bitte deine Kuchenform!‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#jonas-an-oma](../?via=tutor#jonas-an-oma)

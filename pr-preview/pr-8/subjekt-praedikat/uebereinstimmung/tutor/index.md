@@ -67,11 +67,11 @@ Jan sagt: „‚Den Kindern‘ ist Mehrzahl, also ‚schmecken‘.“
 
 Der Pfosten richtet sich nach dem Subjekt, nicht nach der Karte, die vorn steht oder ihm am nächsten ist. Darum heißt es: „Den Kindern schmeckt der Kuchen.“
 
-Das kannst du ausnutzen: Setz eine Karte in den Plural (Mehrzahl). „die Kuchen schmecken“: Der Pfosten ändert sich mit, also ist „der Kuchen“ das Subjekt. „dem Kind schmeckt“: Der Pfosten bleibt, also ist „dem Kind“ nicht das Subjekt. Das ist die **Übereinstimmungsprobe**. Auch ein Pronomen kann Subjekt sein: „Ihr spielt.“, „Du spielst.“
+Das kannst du ausnutzen: Ändere bei einer Karte die Zahl: aus Einzahl wird Mehrzahl (Plural) oder umgekehrt. „die Kuchen schmecken“: Der Pfosten ändert sich mit, also ist „der Kuchen“ das Subjekt. „dem Kind schmeckt“: Der Pfosten bleibt, also ist „dem Kind“ nicht das Subjekt. Das ist die **Übereinstimmungsprobe**. Auch ein Pronomen kann Subjekt sein: „Ihr spielt.“, „Du spielst.“
 
 **Merke: Nur beim Subjekt ändert sich der Pfosten mit.**
 
-- **Übereinstimmungsprobe**: Bei der Übereinstimmungsprobe setzt du eine Karte in den Plural. Ändert sich das Prädikat mit, ist die Karte das Subjekt.
+- **Übereinstimmungsprobe**: Bei der Übereinstimmungsprobe änderst du die Zahl einer Karte (Einzahl oder Mehrzahl). Ändert sich das Prädikat mit, ist die Karte das Subjekt.
 
 ### Übung
 
@@ -88,7 +88,7 @@ Das kannst du ausnutzen: Setz eine Karte in den Plural (Mehrzahl). „die Kuchen
 - Aufgabe: Was stimmt bei Jans Begründung nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Vor dem Pfosten muss immer die Mehrzahl gewinnen, Jan hat also recht. – Welche Karte vorn steht, sagt nichts über die Form des Pfostens.
+  - ✗ Nichts: „Den Kindern“ steht vorn, also richtet sich das Verb danach. – Welche Karte vorn steht, sagt nichts über die Form des Pfostens.
   - ✓ Die Form richtet sich nach „der Kuchen“, und der ist Einzahl: „schmeckt“. – „Wer oder was schmeckt?“ – „der Kuchen“.
   - ✗ Nach „den“ steht immer „schmeckt“. – Die Form hängt nicht an „den“, sondern am Subjekt.
 - Lösung: Die Form richtet sich nach „der Kuchen“, und der ist Einzahl: „schmeckt“.

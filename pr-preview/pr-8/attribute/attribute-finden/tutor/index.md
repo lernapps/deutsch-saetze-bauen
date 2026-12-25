@@ -94,7 +94,7 @@ Hol das Nomen vor den Pfosten. Welche Wörter müssen mit?
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie rücken mit „im Flur“ nach vorn. – „Im Flur rote hängt …“ ist kein richtiger Satz.
   - ✓ Sie bleiben bei „Jacke“: Sie gehören zur selben Karte. – „Im Flur hängt die rote Jacke mit der Kapuze.“
-  - ✗ Sie können wegfallen, weil sie nichts verändern. – Ohne sie weißt du nicht, welche Jacke gemeint ist.
+  - ✗ „mit der Kapuze“ bleibt allein am Satzende stehen. – „Im Flur hängt die rote Jacke mit der Kapuze.“ Es bleibt direkt hinter „Jacke“.
 - Lösung: Sie bleiben bei „Jacke“: Sie gehören zur selben Karte.
 - Erklärung: Manche Wörter gehören fest zu einem Nomen.
 - Link: [../?via=tutor#fund-jacke](../?via=tutor#fund-jacke)
@@ -293,12 +293,12 @@ Nr. | Satz | Auftrag | Lösung | F11
 
 ### Aufgabe attribut-umstellen
 
-- Aufgabe: Satz: „Der Hund des Nachbarn bellt laut.“ Welche Umstellung zeigt, dass „des Nachbarn“ ein Attribut ist?
+- Aufgabe: Satz: „Der Hund des Nachbarn bellt laut.“ Du probierst Umstellungen aus. Welche ist ein richtiger Satz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Laut bellt der Hund des Nachbarn. – „des Nachbarn“ bleibt bei „der Hund“. Es wandert mit.
   - ✗ Des Nachbarn bellt der Hund laut. – Allein vor dem Pfosten klingt „des Nachbarn“ falsch. Es kann nicht allein wandern.
   - ✗ Der Hund bellt laut des Nachbarn. – Hier ist „des Nachbarn“ vom Nomen getrennt. Der Satz klingt falsch.
 - Lösung: Laut bellt der Hund des Nachbarn.
-- Erklärung: Ein Attribut wandert immer mit seinem Nomen.
+- Erklärung: Allein kann „des Nachbarn“ nicht nach vorn, nur zusammen mit „der Hund“. Also ist es ein Attribut.
 - Link: [../?via=tutor#attribut-umstellen](../?via=tutor#attribut-umstellen)

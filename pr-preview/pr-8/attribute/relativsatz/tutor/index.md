@@ -57,9 +57,9 @@ Du beschreibst Nomen mit Attributen. Manchmal reicht ein Wort nicht: „der Freu
 
 **Beispiel: Aus zwei Sätzen wird einer (ausgedacht)**
 
-**Vorher:** „Die Kuh liest die Zeitung. Die Zeitung liegt auf dem Tisch.“
+**Vorher:** „Der Opa liest die Zeitung. Die Zeitung liegt auf dem Tisch.“
 
-**Nachher:** „Die Kuh liest die Zeitung, die auf dem Tisch liegt.“
+**Nachher:** „Der Opa liest die Zeitung, die auf dem Tisch liegt.“
 
 - Aufgabe `fund-zeitung` (unten)
 
@@ -67,7 +67,7 @@ Du beschreibst Nomen mit Attributen. Manchmal reicht ein Wort nicht: „der Freu
 
 Der neue Teil ist ein Nebensatz, sein Pfosten „liegt“ steht am Ende. Er beschreibt ein Nomen, also ist er ein Attribut: ein **Relativsatz**. Er steht direkt hinter dem Nomen und beginnt mit einem **Relativpronomen**, das für das Nomen steht.
 
-Geschlecht (Genus) und Zahl (Numerus) kommen vom Nomen: der Hut, **der** …; die Feder, **die** …; die Hüte, **die** …. Den Fall bestimmt der Relativsatz selbst. Frag in ihm: „der Brief, **den** die Giraffe holt“ – Wen oder was holt sie? Also „den“. „der Freund, **dem** sie hilft“ – Wem hilft sie? Also „dem“. Im Dativ Plural heißt es „**denen**“: die Kinder, denen sie hilft.
+Geschlecht (Genus) und Zahl (Numerus) kommen vom Nomen: der Hut, **der** …; die Feder, **die** …; die Hüte, **die** … Den Fall bestimmt der Relativsatz selbst. Frag in ihm: „der Brief, **den** die Nachbarin holt“ – Wen oder was holt sie? Also „den“. „der Freund, **dem** sie hilft“ – Wem hilft sie? Also „dem“. Im Dativ Plural heißt es „**denen**“: die Kinder, denen sie hilft.
 
 In „das Buch, das dort liegt“ ist das erste „das“ der Artikel, das zweite das Relativpronomen.
 

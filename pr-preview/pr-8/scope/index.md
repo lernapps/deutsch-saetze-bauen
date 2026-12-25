@@ -6,7 +6,7 @@ Die App zeigt, wie ein deutscher Satz gebaut ist, mit dem Kartenmodell: Das gebe
 
 ### Der Pfosten im Satz
 
-Die Seite führt den Pfosten ein: das gebeugte Verb, die Form, die zur Person passt (ich hole, du holst, er holt). Im Aussagesatz steht der Pfosten an zweiter Stelle, vor ihm genau eine Karte; in der Entscheidungsfrage, einer Frage ohne Fragewort, auf die man mit „ja“ oder „nein“ antwortet, steht er ganz vorn. Beispiel: „Oma holt heute den Hund.“ (Aussagesatz) und „Holt Oma heute den Hund?“ (Entscheidungsfrage). Typischer Fehler: Wörter statt Karten zählen; in „Ein kleines Baby repariert …“ stehen drei Wörter, aber nur eine Karte vor dem Pfosten, er steht also an zweiter Stelle.
+Die Seite führt den Pfosten ein: das gebeugte Verb, die Form, die zur Person passt (ich hole, du holst, er holt). Im Aussagesatz steht der Pfosten an zweiter Stelle, vor ihm genau eine Karte; in der Entscheidungsfrage, einer Frage ohne Fragewort, auf die man mit „ja“ oder „nein“ antwortet, steht er ganz vorn. Beispiel: „Oma holt heute den Hund.“ (Aussagesatz) und „Holt Oma heute den Hund?“ (Entscheidungsfrage). Typischer Fehler: Wörter statt Karten zählen; in „Unsere alte Oma holt …“ stehen drei Wörter, aber nur eine Karte vor dem Pfosten, er steht also an zweiter Stelle.
 
 ### Fragen und Aufforderungen
 
@@ -20,11 +20,11 @@ Die Seite zeigt, wie du einen Aussagesatz in eine andere Satzart umbaust, vor al
 
 ### Die Umstellprobe
 
-Die Seite lehrt die Umstellprobe: Du stellst einen Satz um, ohne Wörter wegzulassen oder dazuzunehmen; Wörter, die dabei immer zusammenbleiben, bilden ein Satzglied, in der App eine Karte. Im Aussagesatz hat vor dem Pfosten genau eine Karte Platz; jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen. Der Pfosten ist ebenfalls ein Satzglied, wandert beim Umstellen einer Mitteilung nicht und gehört zum Prädikat. Beispiel: „Der Bruder | leiht | dem Opa | ein schönes Buch.“ hat vier Karten. Typischer Fehler: ein langes Satzglied zerreißen; „Die Kissen wirft der Onkel des Hundes.“ klingt richtig, sagt aber etwas anderes als „Der Onkel wirft die Kissen des Hundes.“
+Die Seite lehrt die Umstellprobe: Du stellst einen Satz um, ohne Wörter wegzulassen oder dazuzunehmen; Wörter, die dabei immer zusammenbleiben, bilden ein Satzglied, in der App eine Karte. Im Aussagesatz hat vor dem Pfosten genau eine Karte Platz; jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen. Der Pfosten ist ebenfalls ein Satzglied und wandert beim Umstellen einer Mitteilung nicht. Beispiel: „Der Bruder | leiht | dem Opa | ein schönes Buch.“ hat vier Karten. Typischer Fehler: ein langes Satzglied zerreißen; „Die Kissen wirft der Onkel des Hundes.“ klingt richtig, sagt aber etwas anderes als „Der Onkel wirft die Kissen des Hundes.“
 
 ### Satzglieder abgrenzen
 
-Die Seite zeigt, wie du mit der Umstellprobe die Grenzen zwischen Satzgliedern findest und einen ganzen Satz in Karten schneidest: Wandern zwei Wörter getrennt vor den Pfosten, liegt eine Grenze zwischen ihnen; wandern sie nur zusammen, gehören sie zu einem Satzglied. Am Pfosten liegt immer eine Grenze. Beispiel: „Der Esel | bringt | dem Onkel | ein Buch.“ – „Dem Onkel bringt der Esel ein Buch.“ zeigt die Grenze nach „Onkel“. Typischer Fehler: eine Grenze zwischen Artikel und Nomen setzen oder einen Genitiv abtrennen; zwischen „der“ und „Esel“ liegt nie eine Grenze, und „die Lampen des Lehrers“ wandert als Ganzes.
+Die Seite zeigt, wie du mit der Umstellprobe die Grenzen zwischen Satzgliedern findest und einen ganzen Satz in Karten schneidest: Wandern zwei Wörter getrennt vor den Pfosten, liegt eine Grenze zwischen ihnen; wandern sie nur zusammen, gehören sie zu einem Satzglied. Am Pfosten liegt immer eine Grenze. Beispiel: „Der Bote | bringt | dem Onkel | ein Buch.“ – „Dem Onkel bringt der Bote ein Buch.“ zeigt die Grenze nach „Onkel“. Typischer Fehler: eine Grenze zwischen Artikel und Nomen setzen oder einen Genitiv abtrennen; zwischen „der“ und „Esel“ liegt nie eine Grenze, und „die Lampen des Lehrers“ wandert als Ganzes.
 
 ### Die Ersatzprobe
 
@@ -32,7 +32,7 @@ Die Seite lehrt die Ersatzprobe: Du ersetzt ein Satzglied durch ein Pronomen wie
 
 ### Die Weglassprobe
 
-Die Seite lehrt die Weglassprobe: Du lässt Satzglieder weg; was der Satz unbedingt braucht, muss bleiben, was ohne Lücke wegfallen kann, ist eine freie Angabe. Der Pfosten bestimmt, was der Satz braucht: „findet“ braucht jemanden, der findet, und etwas, das gefunden wird; „stellen“ braucht auch eine Angabe, wohin („Papa stellt die Suppe in den Kühlschrank.“). Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn. Typischer Fehler: nach Wichtigkeit statt nach dem Bau fragen; „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig.
+Die Seite lehrt die Weglassprobe: Du lässt Satzglieder weg; was der Satz unbedingt braucht, muss bleiben, was ohne Lücke wegfallen kann, ist eine freie Angabe. Der Pfosten bestimmt, was der Satz braucht: „stellen“ braucht jemanden, der stellt, etwas, das gestellt wird, und eine Angabe, wohin („Papa stellt die Suppe in den Kühlschrank.“). Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn. Typischer Fehler: nach Wichtigkeit statt nach dem Bau fragen; „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig.
 
 ### Die Erweiterungsprobe
 
@@ -46,15 +46,15 @@ Die Wiederholungsseite frischt aus der Wortarten-Lehre auf, dass man Verben konj
 
 ### Das Prädikat finden
 
-Die Seite lehrt, das Prädikat zu finden: Es sagt, was geschieht oder was jemand tut, und sein gebeugtes Verb ist der Pfosten; oft ist das Prädikat nur dieses eine Wort, und um es ordnen sich alle anderen Karten. Die Konjugationsprobe: Setz „ich“, „du“ oder „wir“ vor ein Wort; ändert es sich passend, ist es ein Verb, und das Verb, das zur Person im Satz passt, ist der Pfosten. Beispiel: In „Der warme Toaster hilft einem Hund.“ geht nur „ich helfe, du hilfst“, nicht „ich toaster“ oder „ich warme“. Typischer Fehler: ein Prädikat, das wie die Grundform aussieht, nicht als Prädikat erkennen; in „Die Kinder spielen.“ passt „spielen“ zu „sie“ und ist das Prädikat.
+Die Seite lehrt, das Prädikat zu finden: Es sagt, was geschieht oder was jemand tut, und sein gebeugtes Verb ist der Pfosten; oft ist das Prädikat nur dieses eine Wort, und um es ordnen sich alle anderen Karten. Die Konjugationsprobe: Setz „ich“, „du“ oder „wir“ vor ein Wort; ändert es sich passend, ist es ein Verb, und das Verb, das zur Person im Satz passt, ist der Pfosten. Beispiel: In „In der Pause spielen die Kinder Verstecken.“ richtet sich nur „spielen“ nach der Person. Typischer Fehler: ein Prädikat, das wie die Grundform aussieht, nicht als Prädikat erkennen; in „Die Kinder spielen.“ passt „spielen“ zu „sie“ und ist das Prädikat.
 
 ### Das Subjekt finden
 
-Die Seite lehrt, das Subjekt zu finden: Es antwortet auf die Frage „Wer oder was?“ mit dem Prädikat und steht im Nominativ, oft vorn, aber nicht immer. Beispiel: „Dort hilft der Toaster den Lehrerinnen.“ – „Wer oder was hilft?“ – „der Toaster“; ebenso kann es hinter dem Pfosten stehen („Heute holt der Hund den Ball.“). Alle anderen Karten heißen hier nur „anderes Satzglied“. Typischer Fehler: die erste Karte für das Subjekt halten; in „Den Ball holt der Hund.“ steht „den Ball“ vorn, aber „Wer oder was holt?“ ergibt „der Hund“.
+Die Seite lehrt, das Subjekt zu finden: Es antwortet auf die Frage „Wer oder was?“ mit dem Prädikat und steht im Nominativ, oft vorn, aber nicht immer. Beispiel: „Den Hund jagt die Katze.“ – „Wer oder was jagt?“ – „die Katze“. Alle anderen Karten heißen hier nur „anderes Satzglied“. Typischer Fehler: die erste Karte für das Subjekt halten.
 
 ### Subjekt und Prädikat passen zusammen
 
-Die Seite lehrt die Übereinstimmungsprobe als zweite Probe für das Subjekt: Setzt du eine Karte in den Plural und ändert sich das Prädikat mit, ist sie das Subjekt, bei jeder anderen Karte bleibt der Pfosten gleich. Beispiel: „Den Kindern schmeckt der Kuchen.“ – „die Kuchen schmecken“, aber „dem Kind schmeckt“. Typischer Fehler: den Pfosten nach der Karte richten, die vorn oder im Plural steht. Auch ein Pronomen kann Subjekt sein („Ihr spielt.“).
+Die Seite lehrt die Übereinstimmungsprobe als zweite Probe für das Subjekt: Änderst du die Zahl einer Karte und ändert sich das Prädikat mit, ist sie das Subjekt, bei jeder anderen Karte bleibt der Pfosten gleich. Beispiel: „Den Kindern schmeckt der Kuchen.“ – „die Kuchen schmecken“, aber „dem Kind schmeckt“. Typischer Fehler: den Pfosten nach der Karte richten, die vorn oder im Plural steht. Auch ein Pronomen kann Subjekt sein („Ihr spielt.“).
 
 ### Prädikate aus zwei Teilen
 
@@ -80,7 +80,7 @@ Die Seite lehrt adverbiale Bestimmungen, kurz Adverbiale: Karten, die sagen, wan
 
 ### Objekt oder Adverbiale?
 
-Die Seite zeigt, wie du Objekte und Adverbiale unterscheidest, die beide hinter dem Pfosten stehen: Objekte verlangt das Verb, ohne sie fehlt etwas („Der Onkel findet.“), Adverbiale kannst du meist weglassen. Aber nicht immer: In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben und ist trotzdem ein Adverbiale des Ortes, denn es antwortet auf „Wohin?“; die Weglassprobe zeigt, was der Satz braucht, die Frage zeigt die Rolle. Bist du unsicher, stell beide Fragen, etwa „Wen oder was?“ und „Wann?“. Typischer Fehler: nach dem Fall entscheiden; „jeden Abend“ in „Jeden Abend liest der Opa ein Buch.“ steht im Akkusativ, antwortet aber auf „Wann?“ und ist ein Adverbiale der Zeit, kein Akkusativobjekt.
+Die Seite zeigt, wie du Objekte und Adverbiale unterscheidest, die beide hinter dem Pfosten stehen: Objekte verlangt oft das Verb, ohne sie fehlt dann etwas („Der Onkel findet.“), Adverbiale kannst du meist weglassen. Aber nicht immer: In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben und ist trotzdem ein Adverbiale des Ortes, denn es antwortet auf „Wohin?“; die Weglassprobe zeigt, was der Satz braucht, die Frage zeigt die Rolle. Bist du unsicher, stell beide Fragen, etwa „Wen oder was?“ und „Wann?“. Typischer Fehler: nach dem Fall entscheiden; „jeden Abend“ in „Jeden Abend bürstet der Opa den Hund.“ steht im Akkusativ, antwortet aber auf „Wann?“ und ist ein Adverbiale der Zeit, kein Akkusativobjekt.
 
 ## Hauptsatz und Nebensatz
 
@@ -98,7 +98,7 @@ Die Seite lehrt, Sätze nach ihren Teilsätzen zu sortieren: Ein Satz mit nur ei
 
 ### Sätze verbinden
 
-Auf dieser Seite baust du aus gemischten Karten selbst eine Satzreihe und ein Satzgefüge. In einer Satzreihe steht in jedem Hauptsatz genau eine Karte vor dem Pfosten, das Verbindungswort steht dazwischen und zählt nicht mit; im Satzgefüge beginnt der Nebensatz mit der Konjunktion, und sein Pfosten kommt ans Ende. Beispiel: „Die Kuh liest, aber das Sofa schnarcht.“ und „Die Kuh liest, obwohl das Sofa schnarcht.“ Typischer Fehler: den Pfosten nach „weil“ an zweiter Stelle lassen („weil tanzt der Igel“ statt „weil der Igel tanzt“). Das Komma setzt die App beim Bauen selbst: Es steht immer zwischen Hauptsatz und Nebensatz und vor „aber“ und „denn“.
+Auf dieser Seite baust du aus gemischten Karten selbst eine Satzreihe und ein Satzgefüge. In einer Satzreihe steht in jedem Hauptsatz genau eine Karte vor dem Pfosten, das Verbindungswort steht dazwischen und zählt nicht mit; im Satzgefüge beginnt der Nebensatz mit der Konjunktion, und sein Pfosten kommt ans Ende. Beispiel: „Ich bin geschwommen, aber es hat geregnet.“ und „Ich bin geschwommen, obwohl es geregnet hat.“ Typischer Fehler: den Pfosten nach „weil“ an zweiter Stelle lassen („weil tanzt der Igel“ statt „weil der Igel tanzt“). Das Komma setzt die App beim Bauen selbst: Es steht immer zwischen Hauptsatz und Nebensatz und vor „aber“ und „denn“.
 
 ### Den Nebensatz umstellen
 
@@ -120,7 +120,7 @@ Die Seite zeigt, wie du ein Nomen um eine Unterkarte erweiterst: Ein Adjektivatt
 
 ### Der Relativsatz
 
-Die Seite lehrt den Relativsatz: einen Nebensatz, der ein Nomen genauer beschreibt und damit ein Attribut ist; er steht direkt hinter dem Nomen, beginnt mit einem Relativpronomen wie „der“, „die“, „das“, „den“ oder „dem“, und sein Pfosten steht am Ende. Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen (der Hut, der …; die Feder, die …; die Hüte, die …); den Fall bestimmt der Relativsatz selbst, du fragst in ihm („der Brief, den die Giraffe holt“ – Wen oder was holt die Giraffe?; „der Freund, dem sie hilft“; im Dativ Plural „denen“). Beispiel: „Die Kuh liest die Zeitung, die auf dem Tisch liegt.“ – „die“ zeigt auf „Zeitung“, Pfosten „liegt“. Typischer Fehler: „das“ als Artikel und als Relativpronomen verwechseln; in „das Buch, das dort liegt“ ist das zweite „das“ das Relativpronomen.
+Die Seite lehrt den Relativsatz: einen Nebensatz, der ein Nomen genauer beschreibt und damit ein Attribut ist; er steht direkt hinter dem Nomen, beginnt mit einem Relativpronomen wie „der“, „die“, „das“, „den“ oder „dem“, und sein Pfosten steht am Ende. Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen (der Hut, der …; die Feder, die …; die Hüte, die …); den Fall bestimmt der Relativsatz selbst, du fragst in ihm („der Brief, den die Nachbarin holt“ – Wen oder was holt die Nachbarin?; „der Freund, dem sie hilft“; im Dativ Plural „denen“). Beispiel: „Der Opa liest die Zeitung, die auf dem Tisch liegt.“ – „die“ zeigt auf „Zeitung“, Pfosten „liegt“. Typischer Fehler: „das“ als Artikel und als Relativpronomen verwechseln; in „das Buch, das dort liegt“ ist das zweite „das“ das Relativpronomen.
 
 ### Mit Relativsätzen beschreiben
 

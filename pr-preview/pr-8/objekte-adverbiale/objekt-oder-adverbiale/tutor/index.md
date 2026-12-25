@@ -49,7 +49,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Objekt oder Adverbiale?“
 
-Mit der Weglassprobe Objekte und Adverbiale unterscheiden, auch bei „jeden Morgen“.
+Mit der Frage Objekte und Adverbiale unterscheiden, auch bei „jeden Abend“.
 
 Du kennst Objekte und Adverbiale. Beide stehen oft hinter dem Pfosten und sehen ähnlich aus. Willst du prüfen, ob in einer Nachricht etwas fehlt, musst du sie auseinanderhalten.
 
@@ -57,15 +57,15 @@ Du kennst Objekte und Adverbiale. Beide stehen oft hinter dem Pfosten und sehen 
 
 **Beispiel: Ein Satz (ausgedacht)**
 
-„Jeden Abend liest der Opa ein Buch.“
+„Jeden Abend bürstet der Opa den Hund.“
 
 - Aufgabe `fund-abend` (unten)
 
 ### Das Verb verlangt Objekte
 
-„ein Buch“ ist ein Akkusativobjekt. „jeden Abend“ antwortet auf „Wann?“ und ist ein Adverbiale der Zeit, obwohl es im Akkusativ steht.
+„den Hund“ ist ein Akkusativobjekt. „jeden Abend“ antwortet auf „Wann?“ und ist ein Adverbiale der Zeit, obwohl es im Akkusativ steht.
 
-Die Weglassprobe hilft, entscheidet aber nicht allein. Objekte verlangt das Verb: „Der Onkel findet.“ ist nicht vollständig. Adverbiale kann man meist streichen, manche verlangt das Verb trotzdem. In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben. Es antwortet auf „Wohin?“ und bleibt darum ein Adverbiale des Ortes.
+Hilft hier die Weglassprobe? Nur halb. Viele Objekte verlangt das Verb: „Der Onkel findet.“ ist nicht vollständig. Manche Objekte dürfen aber fehlen („Der Opa liest.“). Und Adverbiale kann man meist streichen, manche verlangt das Verb trotzdem. In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben. Es antwortet auf „Wohin?“ und bleibt darum ein Adverbiale des Ortes.
 
 **Merke: Die Weglassprobe zeigt, was der Satz braucht; die Frage zeigt die Rolle.**
 
@@ -89,13 +89,13 @@ Jetzt haben alle Karten eines einfachen Satzes Namen: Subjekt, Prädikat, Objekt
 
 ### Aufgabe fund-abend
 
-- Aufgabe: „jeden Abend“ und „ein Buch“ stehen beide im Akkusativ. Wie zeigst du, dass sie verschieden sind?
+- Aufgabe: „jeden Abend“ und „den Hund“ stehen beide im Akkusativ. Wie zeigst du, dass sie verschieden sind?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich schaue nur auf den Fall: Beide sind Akkusativ, also sind beide Objekte. – Der Fall sagt nicht, was eine Karte tut.
-  - ✓ Ich frage: „Wann liest er?“ und „Wen oder was liest er?“ – „jeden Abend“ sagt, wann; „ein Buch“, was er liest.
+  - ✓ Ich frage: „Wann bürstet er?“ und „Wen oder was bürstet er?“ – „jeden Abend“ sagt, wann; „den Hund“, wen er bürstet.
   - ✗ Ich zähle die Wörter in jeder Karte. – Die Länge sagt nichts über die Rolle.
-- Lösung: Ich frage: „Wann liest er?“ und „Wen oder was liest er?“
+- Lösung: Ich frage: „Wann bürstet er?“ und „Wen oder was bürstet er?“
 - Erklärung: Gleicher Fall, verschiedene Fragen.
 - Link: [../?via=tutor#fund-abend](../?via=tutor#fund-abend)
 
@@ -305,14 +305,14 @@ Nr. | Karten | Lösung | F8
 
 ### Aufgabe nachricht-frau-wolf
 
-- Aufgabe: Ihr seid eine Woche weg, und Frau Wolf aus dem Nachbarhaus hilft euch. Dein kleiner Bruder hat ihr diese Nachricht geschrieben. Verbessere sie und erkläre ihm in vier bis fünf Sätzen: Welche Sätze sind unvollständig, was fehlt, und darf im dritten Satz etwas weg?
+- Aufgabe: Ihr seid eine Woche weg, und Frau Wolf aus dem Nachbarhaus hilft euch. Dein kleiner Bruder hat ihr diese Nachricht geschrieben. Verbessere sie und erkläre ihm in vier bis fünf Sätzen: Welche Sätze sind unvollständig, was fehlt, und welche Karte könnte im dritten Satz nach dem Bau weg, und warum lässt du sie trotzdem stehen?
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Satz eins: Es fehlt ein Akkusativobjekt („Wen oder was?“, z. B. „unseren Kater“). „jeden Tag“ ist nicht das Objekt, sondern ein Adverbiale der Zeit. Quelle: [/objekte-adverbiale/objekt-oder-adverbiale/#erklaerung](../../../objekte-adverbiale/objekt-oder-adverbiale/#erklaerung)
-  - P2 (Inhalt) Satz zwei: Es fehlt, wohin („auf den Küchentisch“). „legen“ verlangt dieses Adverbiale des Ortes. Quelle: [/objekte-adverbiale/objekt-oder-adverbiale/#erklaerung](../../../objekte-adverbiale/objekt-oder-adverbiale/#erklaerung)
+  - P2 (Inhalt) Satz zwei: Es fehlt, wohin (z. B. „auf den Küchentisch“). „legen“ verlangt dieses Adverbiale des Ortes. Quelle: [/objekte-adverbiale/objekt-oder-adverbiale/#erklaerung](../../../objekte-adverbiale/objekt-oder-adverbiale/#erklaerung)
   - P3 (Inhalt) Satz drei ist vollständig: „am Mittwoch“ kann nach dem Bau weg. Für Frau Wolf ist es trotzdem wichtig und soll bleiben. Quelle: [/proben/weglassprobe/#erklaerung](../../../proben/weglassprobe/#erklaerung)
-- Musterantwort: „Im ersten Satz fehlt, wen Frau Wolf füttern soll: ‚Füttern Sie bitte jeden Tag unseren Kater.‘ ‚jeden Tag‘ sagt nur, wann. Im zweiten Satz fehlt, wohin: ‚Den Briefkastenschlüssel legen Sie bitte auf den Küchentisch.‘ ‚legen‘ braucht diese Angabe. Der dritte Satz ist vollständig; man könnte ‚am Mittwoch‘ weglassen, aber dann weiß Frau Wolf nicht, wann sie gießen soll.“
+- Musterantwort: „Im ersten Satz fehlt, wen Frau Wolf füttern soll: ‚Füttern Sie bitte jeden Tag unseren Kater.‘ ‚unseren Kater‘ ist das Akkusativobjekt. ‚jeden Tag‘ ist kein Objekt, sondern ein Adverbiale der Zeit. Im zweiten Satz fehlt, wohin: ‚Den Briefkastenschlüssel legen Sie bitte auf den Küchentisch.‘ ‚legen‘ verlangt dieses Adverbiale des Ortes. Der dritte Satz ist vollständig; man könnte ‚am Mittwoch‘ weglassen, aber dann weiß Frau Wolf nicht, wann sie gießen soll.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#nachricht-frau-wolf](../?via=tutor#nachricht-frau-wolf)

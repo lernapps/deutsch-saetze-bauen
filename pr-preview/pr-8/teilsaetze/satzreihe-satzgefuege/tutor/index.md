@@ -57,9 +57,9 @@ Du unterscheidest Haupt- und Nebensatz. Daraus siehst du, wie Teilsätze zusamme
 
 **Beispiel: Zwei Erzählungen (ausgedacht)**
 
-**A:** „Der Hund bellt, und die Katze schläft, und der Vogel singt.“
+**A:** „Der Hund bellt, und die Katze schläft.“
 
-**B:** „Der Hund bellt, obwohl die Katze schläft, und der Vogel singt.“
+**B:** „Der Hund bellt, obwohl die Katze schläft.“
 
 - Aufgabe `fund-ketten` (unten)
 
@@ -92,7 +92,7 @@ In B steht in „obwohl die Katze schläft“ der Pfosten am Ende. Ein Hauptsatz
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ In beiden. – Lies „obwohl die Katze schläft“ allein: Da fehlt etwas.
   - ✗ Nur in B. – In B gibt es einen Teil, der auf den Rest wartet.
-  - ✓ Nur in A. – „Der Hund bellt.“, „Die Katze schläft.“, „Der Vogel singt.“ gehen allein.
+  - ✓ Nur in A. – „Der Hund bellt.“ und „Die Katze schläft.“ gehen beide allein.
 - Lösung: Nur in A.
 - Erklärung: Ein Wort wie „obwohl“ macht einen Teil vom anderen abhängig.
 - Link: [../?via=tutor#fund-ketten](../?via=tutor#fund-ketten)

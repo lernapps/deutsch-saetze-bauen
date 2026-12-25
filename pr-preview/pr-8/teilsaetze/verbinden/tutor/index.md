@@ -87,7 +87,7 @@ Die Karten liegen gemischt. Leg sie so, dass ein richtiger Satz entsteht.
 
 ### Aufgabe fund-schwimmen
 
-- Aufgabe: Wo steht „hat“ in A, wo in B?
+- Aufgabe: Beide Sätze sagen, dass es trotz Regen ins Wasser ging. Was ist hinter „obwohl“ anders gebaut als hinter „aber“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ In beiden Sätzen ganz am Ende. – In A kommt nach „hat“ noch ein Wort.

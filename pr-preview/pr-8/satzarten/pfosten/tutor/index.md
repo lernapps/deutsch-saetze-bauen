@@ -69,14 +69,14 @@ In beiden Nachrichten steht dasselbe Verb: „holt“. Es passt zur Person (ich 
 
 „Zweite Stelle“ heißt nicht zweites Wort. Wörter, die zusammengehören, liegen in der App auf einer **Karte**, und gezählt werden Karten. Wie du Karten selbst findest, lernst du im Kapitel „Grammatische Proben“.
 
-**Merke: Schau, wo der Pfosten steht: An zweiter Stelle teilt der Satz etwas mit, vorn fragt er.**
+**Merke: Schau, wo der Pfosten steht. Bei diesen beiden Satzarten gilt: An zweiter Stelle teilt der Satz etwas mit, vorn fragt er.**
 
 Karten zählen, nicht Wörter. Der Pfosten ist fett.:
 - Satz | Satzart
-- Ein kleines Baby | **repariert** | den Regenschirm. | Aussagesatz: drei Wörter davor, aber eine Karte
-- **Repariert** | ein kleines Baby | den Regenschirm? | Entscheidungsfrage: Pfosten vorn
+- Unsere alte Oma | **holt** | den Hund. | Aussagesatz: drei Wörter davor, aber eine Karte
+- **Holt** | unsere alte Oma | den Hund? | Entscheidungsfrage: Pfosten vorn
 
-- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes, die Form, die zur Person passt: „repariert“ zu „er“.
+- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes, die Form, die zur Person passt: „holt“ zu „Oma“.
 
 - **Aussagesatz**: Ein Aussagesatz teilt etwas mit. Der Pfosten steht an zweiter Stelle. Am Ende steht ein Punkt.
 

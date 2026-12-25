@@ -82,7 +82,7 @@ Alle vier Satzarten mit denselben Wörtern. Der Pfosten ist fett.:
 
 - **Ergänzungsfrage**: Eine Frage mit einem Fragewort am Anfang. Der Pfosten steht an zweiter Stelle.
 
-- **Aufforderungssatz**: Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein Ausrufezeichen.
+- **Aufforderungssatz**: Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein Ausrufezeichen. Nur in der höflichen Form steht „Sie“ dabei.
 
 ### Übung
 
@@ -99,10 +99,10 @@ Alle vier Satzarten mit denselben Wörtern. Der Pfosten ist fett.:
 - Aufgabe: Vergleiche, wie Linas zwei Sätze anfangen. Was ist verschieden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beim ersten steht vor dem Pfosten ein Wort, nach dem Ben etwas sagen muss. Beim zweiten steht der Pfosten ganz vorn. – „Wann“ steht vor „beginnt“; „Bring“ steht ganz am Anfang.
+  - ✓ Der erste beginnt mit einem Wort, das nach etwas fragt, erst dann kommt der Pfosten. Der zweite beginnt mit dem Pfosten. – „Wann“ steht vor „beginnt“; „Bring“ steht ganz am Anfang.
   - ✗ Nur die Satzzeichen. Gebaut sind beide Sätze gleich. – Lies die ersten Wörter: Vor „beginnt“ steht „Wann“, vor „Bring“ steht nichts.
   - ✗ Beim zweiten steht „du“ vor dem Pfosten. – „du“ kommt in Linas Satz gar nicht vor.
-- Lösung: Beim ersten steht vor dem Pfosten ein Wort, nach dem Ben etwas sagen muss. Beim zweiten steht der Pfosten ganz vorn.
+- Lösung: Der erste beginnt mit einem Wort, das nach etwas fragt, erst dann kommt der Pfosten. Der zweite beginnt mit dem Pfosten.
 - Erklärung: Schon die ersten Wörter zeigen, was Lina will.
 - Link: [../?via=tutor#fund-chat](../?via=tutor#fund-chat)
 

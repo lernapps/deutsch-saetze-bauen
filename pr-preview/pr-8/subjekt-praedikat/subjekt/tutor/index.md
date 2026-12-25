@@ -51,7 +51,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit „Wer oder was?“ das Subjekt finden, auch wenn es nicht vorn steht.
 
-Du findest das Prädikat. Dazu gehört jemand oder etwas, der das tut. Verwechselst du das, verstehst du einen Satz genau verkehrt herum.
+Du findest das Prädikat. Dazu gehört immer, wer oder was das tut. Verwechselst du das, verstehst du einen Satz genau verkehrt herum.
 
 ### Wer jagt wen?
 
@@ -69,7 +69,7 @@ Das Subjekt steht oft vorn, aber nicht immer, denn vor dem Pfosten darf jede Kar
 
 **Merke: Nicht die Stelle, sondern die Frage „Wer oder was?“ findet das Subjekt.**
 
-- **Subjekt**: Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ und das Prädikat antwortet. Es steht im Nominativ.
+- **Subjekt**: Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ zusammen mit dem Prädikat antwortet („Wer oder was jagt?“). Es steht im Nominativ.
 
 ### Übung
 
@@ -293,8 +293,13 @@ Nr. | Karten | Lösung | F8
 
 ### Aufgabe subjekt-zuordnen
 
-- Aufgabe: Welche Karte ist in jedem Satz das Subjekt?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Morgen besucht die Tante den Zoo. – die Tante; Den Zoo besucht der Onkel. – der Onkel; Im Zoo schlafen die Löwen. – die Löwen
-- Erklärung: Die Frage „Wer oder was?“ mit dem Prädikat findet jedes Mal das Subjekt.
+- Aufgabe: In welchen Sätzen ist „der Onkel“ das Subjekt?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Die Tante besucht den Onkel.“ – „Wer oder was besucht?“ – „die Tante“.
+  - ✓ „Die Tante besucht der Onkel.“ – „Wer oder was besucht?“ – „der Onkel“, auch wenn er hinten steht.
+  - ✗ „Den Onkel besucht die Tante.“ – Es heißt „den Onkel“, nicht „der Onkel“.
+  - ✓ „Morgen besucht der Onkel die Tante.“ – „Wer oder was besucht?“ – „der Onkel“, hier hinter dem Pfosten.
+- Lösung: „Die Tante besucht der Onkel.“; „Morgen besucht der Onkel die Tante.“
+- Erklärung: Die Form „der Onkel“ und die Frage „Wer oder was?“ zeigen das Subjekt, nicht die Stelle.
 - Link: [../?via=tutor#subjekt-zuordnen](../?via=tutor#subjekt-zuordnen)

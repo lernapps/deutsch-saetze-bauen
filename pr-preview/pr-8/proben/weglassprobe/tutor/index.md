@@ -67,9 +67,9 @@ Du findest Satzglieder und kannst sie ersetzen. Nun fragst du: Welche braucht ei
 
 ### Was der Pfosten braucht
 
-Zettel B klingt unfertig, weil „stellen“ sagen muss, wohin etwas kommt. „Heute Abend“ und „schnell“ darf man streichen, der Satz bleibt vollständig. So prüfst du mit der **Weglassprobe**, was der Pfosten braucht: „findet“ braucht jemanden, der findet, und etwas, das gefunden wird.
+Zettel B klingt unfertig, weil „stellen“ sagen muss, wohin etwas kommt. „Heute Abend“ und „schnell“ darf man streichen, der Satz bleibt vollständig. So prüfst du mit der **Weglassprobe**, was der Pfosten braucht: „stellt“ braucht, wer stellt („Papa“), was er stellt („die Suppe“) und wohin („in den Kühlschrank“).
 
-Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn: „Heute findet der Onkel einen Schlüssel.“ wird zu „Der Onkel findet einen Schlüssel.“
+Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn: „Heute Abend stellt Papa …“ wird zu „Papa stellt …“.
 
 **Merke: Frag nach dem Bau, nicht nach der Wichtigkeit.** „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig.
 

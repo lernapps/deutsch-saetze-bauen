@@ -303,8 +303,8 @@ Nr. | Karten | Auftrag | Lösung | F10
 
 - Aufgabe: Bring den Relativsatz in die richtige Reihenfolge: „Ich kenne das Mädchen, …“
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. das, 2. dort, 3. Gitarre, 4. spielt
-- Erklärung: „…, das dort Gitarre spielt.“ Das Relativpronomen vorn, der Pfosten am Ende.
+- Lösung: 1. das, 2. Gitarre, 3. spielt
+- Erklärung: „…, das Gitarre spielt.“ Das Relativpronomen vorn, der Pfosten am Ende.
 - Link: [../?via=tutor#relativ-ordnen](../?via=tutor#relativ-ordnen)
 
 ### Aufgabe sportbeutel
@@ -320,7 +320,7 @@ Nr. | Karten | Auftrag | Lösung | F10
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Meine Merkmale treffen nur Beutel 2: „blau“ und „Fuchs“ zusammen, denn jedes allein passt auch auf einen anderen Beutel. Quelle: [/attribute/attribute-ergaenzen/#erklaerung](../../../attribute/attribute-ergaenzen/#erklaerung)
   - P2 (Inhalt) Das Adjektiv steht vor „Beutel“, die Gruppe mit „mit“ dahinter: „den blauen Beutel mit dem Fuchs-Anhänger“. Quelle: [/attribute/attribute-ergaenzen/#erklaerung](../../../attribute/attribute-ergaenzen/#erklaerung)
-  - P3 (Inhalt) Der Relativsatz steht direkt hinter seinem Nomen, das Pronomen passt dazu (der Beutel, der … / den ich …), und der Pfosten steht am Ende. Quelle: [/attribute/relativsatz/#erklaerung](../../../attribute/relativsatz/#erklaerung)
-- Musterantwort: „Liebe Frau Aydin, ich suche meinen blauen Beutel mit dem Fuchs-Anhänger. Der Beutel, den ich meine, hat einen Riss. Ich hole ihn gern bei Ihnen ab.“
+  - P3 (Inhalt) Der Relativsatz steht direkt hinter seinem Nomen, das Pronomen passt dazu (der Beutel, der … / den ich …), der Pfosten steht am Ende, und er sagt etwas über den Beutel. Quelle: [/attribute/relativsatz/#erklaerung](../../../attribute/relativsatz/#erklaerung)
+- Musterantwort: „Liebe Frau Aydin, ich suche meinen blauen Beutel mit dem Fuchs-Anhänger. Der Beutel, den ich am Montag in der Halle vergessen habe, hat einen Riss. Ich hole ihn gern bei Ihnen ab.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sportbeutel](../?via=tutor#sportbeutel)

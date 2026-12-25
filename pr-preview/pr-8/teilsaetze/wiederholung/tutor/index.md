@@ -55,7 +55,7 @@ Kurz wiederholt: nebenordnende und unterordnende Konjunktionen.
 
 Die Karten eines einfachen Satzes kennst du. Nun verbindest du zwei Sätze, um zu sagen, wie zwei Dinge zusammenhängen. Dafür brauchst du die Konjunktionen.
 
-In diesem Kapitel verbindest du Sätze. Das brauchst du aus der Wortarten-Lehre: **Ich kann nebenordnende und
+Das brauchst du aus der Wortarten-Lehre: **Ich kann nebenordnende und
 unterordnende Konjunktionen unterscheiden und Sätze damit verbinden.**
 
 Nach „und“, „oder“, „aber“ und „denn“ bleibt das gebeugte Verb an zweiter Stelle. Nach „weil“, „dass“, „wenn“,
