@@ -1,23 +1,61 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Nomen mit Attributen erweitern
-description: "Eine Nominalgruppe um ein Attribut erweitern und die richtige Stelle finden."
-competencies: [attribut]
-scope: >-
-  Die Seite zeigt, wie du ein Nomen um eine Unterkarte erweiterst und wo sie hingehört: Ein Adjektivattribut steht
-  zwischen Begleiter (Artikel wie „der“ oder „ein“) und Nomen („der kleine Onkel“), ein Genitivattribut und ein
-  Präpositionalattribut stehen hinter dem Nomen („der Onkel des Babys“, „der Onkel mit dem Hut“). Die Karte wird
-  länger, bleibt aber ein Satzglied: „der Onkel“ wird zu „der kleine Onkel des Babys“. Typischer Fehler: Attribute
-  als eigene Satzglieder zählen; „Der kleine Onkel des Babys lacht.“ hat zwei Satzglieder, nicht fünf, und vor dem
-  Pfosten bleibt auch mit vielen Unterkarten nur eine Karte.
+description: Ein Nomen um ein Attribut erweitern und die richtige Stelle finden.
+competencies:
+  - attribut
+scope: "Die Seite zeigt, wie du ein Nomen um eine Unterkarte erweiterst: Ein Adjektivattribut steht zwischen Begleiter
+  und Nomen („der kleine Hund“), Genitiv- und Präpositionalattribut stehen hinter dem Nomen („der Hund des Nachbarn“,
+  „der Hund mit dem roten Halsband“). Die Karte wird länger, bleibt aber ein Satzglied. Typischer Fehler: Attribute als
+  eigene Satzglieder zählen."
 blocks:
+  - type: text
+    text: Du findest Attribute. Nun setzt du sie selbst ein. So beschreibst du genau, wenn du etwas suchst oder wenn in
+      deinem Aufsatz nicht nur „der Hund“ stehen soll.
   - type: section
     id: einstieg
-    title: Eine Unterkarte dazulegen
+    title: Zwei Suchzettel
+    blocks:
+      - type: example
+        title: Am Schwarzen Brett (ausgedacht)
+        blocks:
+          - type: text
+            text: |-
+              **Zettel 1:** „Wir suchen den Hund.“
+
+              **Zettel 2:** „Wir suchen den kleinen Hund mit dem roten Halsband.“
+
+              **Zettel 3:** „Wir suchen den Hund des Nachbarn.“
+      - type: single-choice
+        id: fund-zettel-hund
+        text: Wo stehen auf Zettel 2 und 3 die neuen Angaben zum Hund?
+        options:
+          - text: Alle vor „Hund“.
+            correct: false
+            info: Lies, was nach „Hund“ kommt.
+          - text: Alle hinter „Hund“.
+            correct: false
+            info: Lies, was zwischen „den“ und „Hund“ steht.
+          - text: „kleinen“ davor, „mit dem roten Halsband“ und „des Nachbarn“ dahinter.
+            correct: true
+            info: Jede Art von Attribut hat ihren Platz.
+        explanation: Die Form einer Angabe entscheidet, wo sie steht.
+  - type: section
+    id: erklaerung
+    title: Vor oder hinter dem Nomen
     blocks:
       - type: text
-        text: |
-          Du kannst ein Nomen genauer beschreiben, indem du eine Unterkarte dazulegst. Probier: Wo hat die neue
-          Unterkarte Platz?
+        text: |-
+          Das Adjektivattribut steht zwischen Begleiter (Artikel wie „der“ oder „ein“) und Nomen: „der **kleine** Hund“. Genitiv- und Präpositionalattribut stehen dahinter: „der Hund **des Nachbarn**“, „der Hund **mit dem roten Halsband**“.
+
+          Die Karte wird länger, bleibt aber eine Karte.
+
+          **Merke: Das Adjektiv steht vor dem Nomen, Genitiv und Gruppe mit Präposition dahinter, und alles bleibt eine Karte.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Über dem Satz liegt eine neue Unterkarte. Leg sie an ihren Platz.
       - type: vue-component
         id: ergaenzen-einstieg
         component: SatzKarten
@@ -25,54 +63,33 @@ blocks:
           runde: 42
           modus: attribut
           variante: ergaenzen
-          plaene: [attribute-ohne]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - attribute-ohne
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2], seed: 1 }
+            - answer:
+                - 2
+              seed: 1
           rejected:
-            - { answer: [1], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Vor oder hinter dem Nomen
-    blocks:
-      - type: text
-        text: |
-          Ein Adjektivattribut steht zwischen Begleiter (Artikel wie „der“ oder „ein“) und Nomen: „der **kleine** Onkel“. Ein Genitivattribut und ein
-          Präpositionalattribut stehen hinter dem Nomen: „der Onkel **des Babys**“, „der Onkel **mit dem Hut**“. Die
-          Karte wird länger, bleibt aber ein Satzglied.
-      - type: example
-        title: Eine Karte wächst
-        blocks:
-          - type: table
-            caption: Die Unterkarten sind fett.
-            header: [Schritt, Karte]
-            rows:
-              - [ohne Attribut, der Onkel]
-              - [mit Adjektiv, "der **kleine** Onkel"]
-              - [mit Adjektiv und Genitiv, "der **kleine** Onkel **des Babys**"]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Auch mit vielen Unterkarten bleibt vor dem Pfosten nur eine Karte: „Der kleine Onkel des Babys lacht.“
-              Das sind zwei Satzglieder, nicht fünf.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 1
+              seed: 1
       - type: vue-component
         id: ergaenzen-ueben
         component: SatzKarten
@@ -80,33 +97,50 @@ blocks:
           runde: 43
           modus: attribut
           variante: ergaenzen
-          plaene: [attribute-ohne]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - attribute-ohne
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2], seed: 1 }
+            - answer:
+                - 2
+              seed: 1
           rejected:
-            - { answer: [1], seed: 1 }
+            - answer:
+                - 1
+              seed: 1
       - type: number
         id: satzglieder-mit-attribut
-        text: "Wie viele Satzglieder hat der Satz „Der freche Hamster des Lehrers frisst die süßen Möhren.“? Zähl den Pfosten mit."
+        text:
+          Wie viele Satzglieder hat der Satz „Der freche Hamster des Lehrers frisst die süßen Möhren.“? Zähl den Pfosten
+          mit.
         answer: 3
         tolerance: 0
         mistakes:
           - answer: 5
-            message: "Attribute sind keine eigenen Satzglieder. „der freche Hamster des Lehrers“ ist eine Karte."
+            message: Attribute sind keine eigenen Satzglieder. „der freche Hamster des Lehrers“ ist eine Karte.
           - answer: 4
-            message: "„des Lehrers“ gehört zu „der freche Hamster“. Es wandert mit."
+            message: „des Lehrers“ gehört zu „der freche Hamster“. Es wandert mit.
         explanation: "Der freche Hamster des Lehrers | frisst | die süßen Möhren: drei Satzglieder."
       - type: true-false
         id: attribut-satzglied
         text: Ein Attribut ist ein eigenes Satzglied, weil es etwas Eigenes über das Nomen sagt.
         answer: false
-        explanation: Ein Attribut ist ein Teil eines Satzglieds. Es wandert immer mit seinem Nomen und steht nie allein vor dem Pfosten.
+        explanation:
+          Ein Attribut ist ein Teil eines Satzglieds. Es wandert immer mit seinem Nomen und steht nie allein vor
+          dem Pfosten.

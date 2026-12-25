@@ -1,24 +1,65 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Attribute finden
-description: "Adjektiv-, Genitiv- und Präpositionalattribut als Unterkarten einer Karte erkennen."
-competencies: [attribut]
-scope: >-
-  Die Seite lehrt, Attribute zu erkennen: Ein Attribut beschreibt ein Nomen genauer, ist kein eigenes Satzglied,
-  sondern eine Unterkarte in der Karte, und wandert darum beim Umstellen immer mit seinem Nomen. Drei Arten:
-  Adjektivattribut („der grüne Hut“), Genitivattribut („der Hut des Igels“), Präpositionalattribut („der Hut mit
-  der Feder“). Beispiel: „Laut bellt der Hund des Nachbarn.“ zeigt, dass „des Nachbarn“ mit „der Hund“ wandert.
-  Typischer Fehler: eine Wortgruppe wie „mit der Feder“ ohne Probe einordnen; sie kann Attribut oder eigenes
-  Satzglied sein, die Umstellprobe entscheidet: In „Der Hut mit der Feder liegt dort.“ steht sie mit „der Hut“ vor
-  dem Pfosten, also ist sie ein Attribut.
+description: Adjektiv-, Genitiv- und Präpositionalattribut als Unterkarten einer Karte erkennen.
+competencies:
+  - attribut
+scope: "Die Seite lehrt, Attribute zu erkennen: Ein Attribut beschreibt ein Nomen genauer, ist kein eigenes Satzglied,
+  sondern eine Unterkarte, und wandert beim Umstellen mit seinem Nomen. Drei Arten: Adjektivattribut („die rote Jacke“),
+  Genitivattribut („die Jacke des Onkels“), Präpositionalattribut („die Jacke mit der Kapuze“). Typischer Fehler: eine
+  Gruppe mit Präposition ohne Probe einordnen; in „Die Katze spielt mit der Feder.“ ist „mit der Feder“ ein eigenes Satzglied."
 blocks:
+  - type: text
+    text: Satzglieder und Teilsätze kennst du. Jetzt schaust du in die Karten hinein. „Nimm die Jacke!“ reicht nämlich
+      nicht, wenn drei Jacken am Haken hängen.
   - type: section
     id: einstieg
-    title: Was wandert mit dem Nomen?
+    title: Die richtige Jacke
+    blocks:
+      - type: example
+        title: Ein Satz (ausgedacht)
+        blocks:
+          - type: text
+            text: „Die rote Jacke mit der Kapuze hängt im Flur.“
+      - type: single-choice
+        id: fund-jacke
+        text: Du holst „im Flur“ nach vorn. Was passiert mit „rote“ und „mit der Kapuze“?
+        options:
+          - text: Sie rücken mit „im Flur“ nach vorn.
+            correct: false
+            info: „Im Flur rote hängt …“ ist kein richtiger Satz.
+          - text: "Sie bleiben bei „Jacke“: Sie gehören zur selben Karte."
+            correct: true
+            info: „Im Flur hängt die rote Jacke mit der Kapuze.“
+          - text: „mit der Kapuze“ bleibt allein am Satzende stehen.
+            correct: false
+            info: „Im Flur hängt die rote Jacke mit der Kapuze.“ Es bleibt direkt hinter „Jacke“.
+        explanation: Manche Wörter gehören fest zu einem Nomen.
+  - type: section
+    id: erklaerung
+    title: Unterkarten
     blocks:
       - type: text
-        text: |
-          Manche Karten sind lang, weil ein Nomen genauer beschrieben wird. Probier: Hol das Nomen vor den Pfosten.
-          Welche Wörter müssen mit?
+        text: |-
+          „rote“ und „mit der Kapuze“ sind kein eigenes Satzglied, sondern ein Teil davon: eine **Unterkarte**. Ein Teil, der ein Nomen genauer beschreibt, heißt **Attribut**. Seinen Namen bekommt er von seiner Form:
+
+          - **Adjektivattribut:** „die **rote** Jacke“
+          - **Genitivattribut:** „die Jacke **des Onkels**“
+          - **Präpositionalattribut:** „die Jacke **mit der Kapuze**“
+
+          Vorsicht: Eine Gruppe mit Präposition kann auch ein eigenes Satzglied sein. In „Die Katze spielt mit der Feder.“ wandert „mit der Feder“ allein: „Mit der Feder spielt die Katze.“
+
+          **Merke: Die Umstellprobe entscheidet: Was mit dem Nomen wandern muss, ist ein Attribut.**
+      - type: definition
+        term: Attribut
+        explanation:
+          Ein Attribut beschreibt ein Nomen genauer. Es ist ein Teil eines Satzglieds und wandert beim Umstellen
+          mit seinem Nomen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Hol das Nomen vor den Pfosten. Welche Wörter müssen mit?
       - type: vue-component
         id: umstellen-attribut
         component: SatzKarten
@@ -26,58 +67,48 @@ blocks:
           runde: 40
           modus: umstellen
           einheit: wort
-          plaene: [attribute]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - attribute
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [3, 4, 2, 0, 1], seed: 1 }
+            - answer:
+                - 3
+                - 4
+                - 2
+                - 0
+                - 1
+              seed: 1
           rejected:
-            - { answer: [4, 2, 0, 1, 3], seed: 1 }
-            - { answer: [3, 4, 0, 1, 2], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Unterkarten
-    blocks:
-      - type: text
-        text: |
-          Ein **Attribut** beschreibt ein Nomen genauer. Es ist kein eigenes Satzglied, sondern ein Teil davon: eine
-          **Unterkarte** in der Karte. Darum wandert es immer mit seinem Nomen.
-      - type: table
-        caption: Drei Arten von Attributen. Das Attribut ist fett.
-        header: [Art, Beispiel]
-        rows:
-          - [Adjektivattribut, "der **grüne** Hut"]
-          - [Genitivattribut, "der Hut **des Igels**"]
-          - [Präpositionalattribut, "der Hut **mit der Feder**"]
-      - type: definition
-        term: Attribut
-        explanation: |
-          Ein Attribut beschreibt ein Nomen genauer. Es ist ein Teil eines Satzglieds und wandert beim Umstellen mit
-          seinem Nomen.
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              „mit der Feder“ kann ein Attribut oder ein eigenes Satzglied sein. Die Umstellprobe entscheidet: In „Der
-              Hut mit der Feder liegt dort.“ steht es mit „der Hut“ vor dem Pfosten. Es wandert mit: ein Attribut. In
-              „Die Katze spielt mit der Feder.“ wandert es allein: „Mit der Feder spielt die Katze.“ Hier ist es ein
-              eigenes Satzglied.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 4
+                - 2
+                - 0
+                - 1
+                - 3
+              seed: 1
+            - answer:
+                - 3
+                - 4
+                - 0
+                - 1
+                - 2
+              seed: 1
       - type: vue-component
         id: attribut-markieren
         component: SatzKarten
@@ -85,20 +116,38 @@ blocks:
           runde: 41
           modus: attribut
           praep: ja
-          plaene: [attribute]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - attribute
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2, 3, 4, 7], seed: 1 }
+            - answer:
+                - 2
+                - 3
+                - 4
+                - 7
+              seed: 1
           rejected:
-            - { answer: [2, 3, 4], seed: 1 }
+            - answer:
+                - 2
+                - 3
+                - 4
+              seed: 1
       - type: matching
         id: attribut-art
         text: Welche Art von Attribut ist das Wort oder die Wortgruppe hinter dem Doppelpunkt?
@@ -112,15 +161,15 @@ blocks:
         explanation: Adjektiv vor dem Nomen, Genitiv oder Präposition dahinter.
       - type: single-choice
         id: attribut-umstellen
-        text: "Satz: „Der Hund des Nachbarn bellt laut.“ Welche Umstellung zeigt, dass „des Nachbarn“ ein Attribut ist?"
+        text: "Satz: „Der Hund des Nachbarn bellt laut.“ Du probierst Umstellungen aus. Welche ist ein richtiger Satz?"
         options:
-          - text: "Laut bellt der Hund des Nachbarn."
+          - text: Laut bellt der Hund des Nachbarn.
             correct: true
-            info: "„des Nachbarn“ bleibt bei „der Hund“. Es wandert mit."
-          - text: "Des Nachbarn bellt der Hund laut."
+            info: „des Nachbarn“ bleibt bei „der Hund“. Es wandert mit.
+          - text: Des Nachbarn bellt der Hund laut.
             correct: false
             info: Allein vor dem Pfosten klingt „des Nachbarn“ falsch. Es kann nicht allein wandern.
-          - text: "Der Hund bellt laut des Nachbarn."
+          - text: Der Hund bellt laut des Nachbarn.
             correct: false
-            info: "Hier ist „des Nachbarn“ vom Nomen getrennt. Der Satz klingt falsch."
-        explanation: Ein Attribut wandert immer mit seinem Nomen.
+            info: Hier ist „des Nachbarn“ vom Nomen getrennt. Der Satz klingt falsch.
+        explanation: Allein kann „des Nachbarn“ nicht nach vorn, nur zusammen mit „der Hund“. Also ist es ein Attribut.

@@ -1,84 +1,113 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Der Relativsatz
-description: "Relativsätze als Attribut mit eigenem Pfosten erkennen und das passende Relativpronomen wählen."
-competencies: [relativsatz]
-scope: >-
-  Die Seite lehrt den Relativsatz: einen Nebensatz, der ein Nomen genauer beschreibt und damit ein Attribut ist; er steht direkt hinter dem Nomen, beginnt mit einem Relativpronomen wie „der“, „die“, „das“, „den“ oder „dem“, und sein Pfosten steht am Ende. Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen (der Hut, der …; die Feder, die …; die Hüte, die …); den Fall bestimmt der Relativsatz selbst, du fragst in ihm („der Brief, den die Giraffe holt“ – Wen oder was holt die Giraffe?; „der Freund, dem sie hilft“; im Dativ Plural „denen“). Beispiel: „Die Kuh liest die Zeitung, die auf dem Tisch liegt.“ – „die“ zeigt auf „Zeitung“, Pfosten „liegt“. Typischer Fehler: „das“ als Artikel und als Relativpronomen verwechseln; in „das Buch, das dort liegt“ ist das zweite „das“ das Relativpronomen.
+description: Relativsätze als Attribut mit eigenem Pfosten erkennen und das passende Relativpronomen wählen.
+competencies:
+  - relativsatz
+scope: "Die Seite lehrt den Relativsatz: einen Nebensatz, der ein Nomen genauer beschreibt und damit ein Attribut ist;
+  er steht direkt hinter dem Nomen, beginnt mit einem Relativpronomen wie „der“, „die“, „das“, „den“ oder „dem“, und
+  sein Pfosten steht am Ende. Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen (der Hut, der …; die
+  Feder, die …; die Hüte, die …); den Fall bestimmt der Relativsatz selbst, du fragst in ihm („der Brief, den die Nachbarin
+  holt“ – Wen oder was holt die Nachbarin?; „der Freund, dem sie hilft“; im Dativ Plural „denen“). Beispiel: „Der Opa
+  liest die Zeitung, die auf dem Tisch liegt.“ – „die“ zeigt auf „Zeitung“, Pfosten „liegt“. Typischer Fehler: „das“
+  als Artikel und als Relativpronomen verwechseln; in „das Buch, das dort liegt“ ist das zweite „das“ das Relativpronomen."
 blocks:
+  - type: text
+    text: "Du beschreibst Nomen mit Attributen. Manchmal reicht ein Wort nicht: „der Freund, dem ich mein Rad geliehen
+      habe“. Dann ist ein ganzer Satz das Attribut."
   - type: section
     id: einstieg
-    title: Ein Attribut mit Pfosten
+    title: Aus zwei mach eins
+    blocks:
+      - type: example
+        title: Aus zwei Sätzen wird einer (ausgedacht)
+        blocks:
+          - type: text
+            text: |-
+              **Vorher:** „Der Opa liest die Zeitung. Die Zeitung liegt auf dem Tisch.“
+
+              **Nachher:** „Der Opa liest die Zeitung, die auf dem Tisch liegt.“
+      - type: single-choice
+        id: fund-zeitung
+        text: Was ist aus dem zweiten Satz geworden?
+        options:
+          - text: Aus „die Zeitung“ wurde „die“, und „liegt“ wanderte ans Ende.
+            correct: true
+            info: „die“ steht jetzt für die Zeitung.
+          - text: „die Zeitung“ fiel weg, und „liegt“ blieb an zweiter Stelle.
+            correct: false
+            info: Nach dem Komma steht ein neues Wort, und „liegt“ kommt zuletzt.
+          - text: Aus „die Zeitung“ wurde „weil“.
+            correct: false
+            info: „weil“ nennt einen Grund; hier wird die Zeitung beschrieben.
+        explanation: Der zweite Satz beschreibt jetzt die Zeitung.
+  - type: section
+    id: erklaerung
+    title: Das Relativpronomen zeigt auf das Nomen
     blocks:
       - type: text
-        text: |
-          Ein Nomen kann auch durch einen ganzen Satz beschrieben werden. Probier: Welche Wörter beschreiben ein Nomen
-          genauer?
+        text: |-
+          Der neue Teil ist ein Nebensatz, sein Pfosten „liegt“ steht am Ende. Er beschreibt ein Nomen, also ist er ein Attribut: ein **Relativsatz**. Er steht direkt hinter dem Nomen und beginnt mit einem **Relativpronomen**, das für das Nomen steht.
+
+          Geschlecht (Genus) und Zahl (Numerus) kommen vom Nomen: der Hut, **der** …; die Feder, **die** …; die Hüte, **die** … Den Fall bestimmt der Relativsatz selbst. Frag in ihm: „der Brief, **den** die Nachbarin holt“ – Wen oder was holt sie? Also „den“. „der Freund, **dem** sie hilft“ – Wem hilft sie? Also „dem“. Im Dativ Plural heißt es „**denen**“: die Kinder, denen sie hilft.
+
+          In „das Buch, das dort liegt“ ist das erste „das“ der Artikel, das zweite das Relativpronomen.
+
+          **Merke: Genus und Numerus kommen vom Nomen, der Fall aus dem Relativsatz.**
+      - type: definition
+        term: Relativsatz
+        explanation: Ein Nebensatz, der ein Nomen genauer beschreibt. Er beginnt mit einem Relativpronomen und ist ein Attribut.
+      - type: definition
+        term: Relativpronomen
+        explanation:
+          Ein Pronomen am Anfang des Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt
+          auf das Nomen davor.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Welche Wörter beschreiben ein Nomen genauer? Tipp sie an.
       - type: vue-component
         id: relativ-markieren
         component: SatzKarten
         props:
           runde: 44
           modus: attribut
-          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt, relativsatz-dativ]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - relativsatz-akk
+            - relativsatz-dat
+            - relativsatz-objekt
+            - relativsatz-dativ
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [5, 6, 7, 8], seed: 1 }
+            - answer:
+                - 5
+                - 6
+                - 7
+                - 8
+              seed: 1
           rejected:
-            - { answer: [5, 6, 7], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Das Relativpronomen zeigt auf das Nomen
-    blocks:
-      - type: text
-        text: |
-          Ein **Relativsatz** ist ein Nebensatz, der ein Nomen genauer beschreibt. Er steht direkt hinter dem Nomen und
-          beginnt mit einem **Relativpronomen** wie „der“, „die“, „das“ oder „den“. Sein Pfosten steht am Ende.
-
-          Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen: der Hut, **der** …; die Feder, **die** …;
-          die Hüte, **die** … Den Fall bestimmt der Relativsatz selbst. Frag in ihm: „der Brief, **den** die Giraffe
-          holt“ – Wen oder was holt die Giraffe? Den Brief, also „den“. „der Freund, **dem** sie hilft“ – Wem hilft
-          sie? Also „dem“. Im Dativ Plural heißt es „**denen**“: die Kinder, denen sie hilft.
-      - type: example
-        title: "Der Satz „Die Kuh liest die Zeitung, die auf dem Tisch liegt.“"
-        blocks:
-          - type: table
-            caption: Der Pfeil zeigt, worauf sich das Relativpronomen bezieht.
-            header: [Teil, Beispiel]
-            rows:
-              - [Nomen, die Zeitung]
-              - [Relativpronomen, "die → Zeitung"]
-              - [Pfosten des Relativsatzes, liegt]
-      - type: definition
-        term: Relativsatz
-        explanation: Ein Nebensatz, der ein Nomen genauer beschreibt. Er beginnt mit einem Relativpronomen und ist ein Attribut.
-      - type: definition
-        term: Relativpronomen
-        explanation: |
-          Ein Pronomen am Anfang des Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt auf
-          das Nomen davor und richtet sich in Genus und Numerus nach ihm.
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              „das“ kann Artikel oder Relativpronomen sein. In „das Buch, das dort liegt“ ist das erste „das“ der
-              Artikel, das zweite das Relativpronomen: Es leitet den Nebensatz ein und steht für „das Buch“.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 5
+                - 6
+                - 7
+              seed: 1
       - type: vue-component
         id: relativpronomen-waehlen
         component: SatzKarten
@@ -86,34 +115,50 @@ blocks:
           runde: 45
           modus: attribut
           variante: relativpronomen
-          plaene: [relativsatz-akk, relativsatz-dat, relativsatz-objekt, relativsatz-dativ]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - relativsatz-akk
+            - relativsatz-dat
+            - relativsatz-objekt
+            - relativsatz-dativ
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [5], seed: 1 }
+            - answer:
+                - 5
+              seed: 1
           rejected:
-            - { answer: [1], seed: 1 }
+            - answer:
+                - 1
+              seed: 1
       - type: multiple-choice
         id: relativ-genus
         text: Welche Relativpronomen passen? Achte auf das Nomen und auf den Fall im Relativsatz.
         options:
-          - text: "der Hund, den ich sehe"
+          - text: der Hund, den ich sehe
             correct: true
             info: "„Hund“ ist maskulin. Im Relativsatz fragst du: Wen oder was sehe ich? Akkusativ: den."
-          - text: "die Kinder, denen ich helfe"
+          - text: die Kinder, denen ich helfe
             correct: true
             info: "„Kinder“ steht im Plural. Im Relativsatz fragst du: Wem helfe ich? Dativ Plural: denen."
-          - text: "der Hund, der ich sehe"
+          - text: der Hund, der ich sehe
             correct: false
             info: "Genus und Numerus stimmen, aber nicht der Fall: Wen oder was sehe ich? Es heißt: der Hund, den ich sehe."
-          - text: "die Ziege, die ich helfe"
+          - text: die Ziege, die ich helfe
             correct: false
             info: "„helfen“ verlangt den Dativ: Wem helfe ich? Es heißt: die Ziege, der ich helfe."
         explanation: Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen. Den Fall bestimmt der Relativsatz.
@@ -123,11 +168,11 @@ blocks:
         options:
           - text: ein Relativpronomen
             correct: true
-            info: "Es leitet den Nebensatz ein und steht für „das Buch“."
+            info: Es leitet den Nebensatz ein und steht für „das Buch“.
           - text: ein Artikel
             correct: false
-            info: "Ein Artikel steht vor einem Nomen. Hinter dem zweiten „das“ steht aber kein Nomen."
+            info: Ein Artikel steht vor einem Nomen. Hinter dem zweiten „das“ steht aber kein Nomen.
           - text: eine Konjunktion
             correct: false
-            info: "Die Konjunktion heißt „dass“, mit zwei s. Sie steht nicht für ein Nomen."
+            info: Die Konjunktion heißt „dass“, mit zwei s. Sie steht nicht für ein Nomen.
         explanation: Das zweite „das“ ist ein Relativpronomen. Es bezieht sich auf „das Buch“.

@@ -38,24 +38,32 @@ Voraussetzungen außerhalb (E01 Wortarten): je eine Wiederholungsseite `wiederho
 
 ## Content structure
 
-- Seite: Abschnitte mit festen ids in dieser Reihenfolge, Titel passend zur Seite:
-  1. `einstieg`: ein Satz, was du danach kannst, dann sofort eine SatzKarten-Aufgabe (vor der Erklärung).
-  2. `erklaerung`: höchstens zwei Textblöcke, eine Definition, ein Beispiel als Tabelle mit Kartengrenzen.
-  3. `merke`: ein `note` „Merke“ mit dem typischen Fehler der Seite.
-  4. `uebung`: zwei SatzKarten-Blöcke (vom Erkennen zum Anwenden) und eine bis zwei feste Fragen mit `info` je
-     Option (Pflichtübung, Regeln Nachtrag 2). Mindestens vier Übungen je Seite, nicht alle einer Art. Der
-     Übungsblock ist schwerer als der Einstieg (anderer Bauplan, Pfosten verdeckt, Ziel vorgegeben), nie derselbe.
-     Die letzte Seite jedes Kapitels endet mit einem `open-task` (eigener Satz, 4 Prüfpunkte mit `source` auf
-     `#erklaerung` der lehrenden Seite, Musterlösung; Regeln Nachtrag 4).
-  5. `rueckblick` (nur letzte Seite eines Kapitels): was das Kartenmodell jetzt kann, was als Nächstes kommt.
-- Wiederholungsseite: `recap: deutsch/<id>`, kein `competencies`, höchstens zwei Fragen, nur Wiederholtes.
+Aufbau nach Nachtrag 7 der Epic-Regeln (Vorbild: Kapitel „Wandel“ in lernapps/deutsch-sprache-und-wirkung).
+
+- Seite, in dieser Reihenfolge:
+  1. erster Textblock: knüpft an die vorige Seite an und sagt in einem Satz, wozu das Kind das braucht, an einer Lage
+     aus seinem Leben. Nicht „Auf dieser Seite lernst du …“.
+  2. `einstieg`: ein ausgedachter Fund (Nachricht, Zettel, Satzpaar) als `example` und eine Frage, bei der das Kind
+     selbst etwas bemerkt. Kein Fachwort, das erst die Erklärung einführt.
+  3. `erklaerung`: ein zusammenhängender Text, der genau diesen Fund erklärt, mit genau einem fett gesetzten
+     „**Merke: …**“; eine Tabelle nur, wenn sie mehr zeigt als der Text; die `definition`-Blöcke neuer Fachwörter
+     zuletzt. Keine `note` „Merke“, nichts doppelt.
+  4. `uebung`: die generierten Blöcke (vom Erkennen zum Anwenden) und feste Fragen, mindestens vier Übungen, nicht
+     alle einer Art. Feste Fragen verlangen den Grund („…, weil …“), nicht nur ein Etikett. Kein Arbeitshinweis
+     nennt die Lösung.
+  5. `selbst` (nur letzte Seite eines Kapitels): `open-task` mit Lage, Adressat und abgedrucktem `material` (`text`
+     oder `table`; `example` geht dort nicht), das mehr verlangt als die Aufgaben davor; 3 bis 4 Prüfpunkte, die den
+     Inhalt an diesem Material nennen, mit `source` auf `#erklaerung`; Musterlösung, die genau diese Punkte erfüllt.
+  6. `rueckblick` (nur letzte Seite eines Kapitels): was das Kartenmodell jetzt kann, was als Nächstes kommt.
+- Wiederholungsseite: erster Absatz mit Anschluss und Wozu; `recap: deutsch/<id>`, kein `competencies`, höchstens
+  zwei Fragen, nur Wiederholtes.
 - `scope`: in `src/app.yaml` (`text`, `out`) und auf jeder Seite (die Runtime verlangt es, sobald es ein `open-task`
-  gibt). Fließtext: Regel oder Probe der Seite, ein Beispielsatz der Seite, der typische Fehler aus dem Merke. Eine
-  neue Seite braucht ihren `scope`, eine geänderte Seite einen angepassten.
+  gibt). Fließtext: Regel oder Probe der Seite, ein Beispielsatz der Seite, der typische Fehler. Eine neue Seite
+  braucht ihren `scope`, eine geänderte Seite einen angepassten.
 - Länge: höchstens 350 Wörter Lesetext und 350 in Aufgaben je Seite.
-- Keine Geschichte, keine Figuren (Prämisse 3 des Epics). Die Sätze sind generiert, meist alltagsnah, manchmal absurd
-  („Am Montag schenkt der Pinguin dem Kaktus einen Wollschal.“). Der Text sagt einmal (Startseite, Kap. 2), dass die
-  Proben den Bau prüfen, nicht den Sinn.
+- Keine durchgehende Geschichte, keine wiederkehrenden Figuren; Fund und Lage spielen je Seite für sich. Die
+  Übungssätze sind generiert, meist alltagsnah, manchmal absurd („Am Montag schenkt der Pinguin dem Kaktus einen
+  Wollschal.“). Der Text sagt einmal (Startseite), dass die Proben den Bau prüfen, nicht den Sinn.
 
 ## Terminology
 
@@ -158,13 +166,15 @@ kann den Satzbaukasten nicht laden. Jeder Modus steht in `src/components/SatzKar
 
 ## Rules learned from mistakes
 
+- „Du leihst mir dein Rad?“ ist kein Fehler: eine Nachfrage im Bau der Aussage. Nicht „falsch“ nennen; falsch ist
+  nur, sie als Entscheidungsfrage mit Pfosten vorn auszugeben.
 - Gleich aussehende Fälle machen eine richtige Antwort „falsch“: Subjekt und Akkusativobjekt im Femininum/Neutrum,
   „der“/„einer“ als Genitiv oder Dativ, Plural nach „während/wegen/trotz“. Baupläne dann im Singular halten oder
   filtern (siehe Eindeutigkeit).
 - Ein Relativsatz-Bauplan mit beliebigen Verben ergibt zu viele ungewollt unsinnige Sätze (Grenze im Kerntest 30 %):
   `verb.ids` auf Verben mit belebtem Objekt beschränken, Bezugsnomen `gruppe: [person, tier]`.
 - „leider“ ist ein Kommentaradverb, keine Art und Weise; „gern“ ebenfalls meiden.
-- Das Prädikat ist ein Satzglied, das beim Umstellen nie wandert: so in Text und Merke sagen, sonst denken Kinder, der Pfosten sei
+- Das Prädikat ist ein Satzglied, das beim Umstellen nie wandert: so im Text sagen, sonst denken Kinder, der Pfosten sei
   kein Satzglied (Lernprüfung der Musterseite).
 - Die Wahl des Kindes leert nur `watch(() => props.seed, …)`, nie `watch(task, …)`: Sonst kann „Prüfen“ die Antwort
   löschen (Fund aus E04, Regel im README der Konzepte). `generate` liest kein `checked`.

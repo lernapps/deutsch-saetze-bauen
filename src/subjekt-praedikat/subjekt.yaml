@@ -1,22 +1,60 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das Subjekt finden
-description: "Mit „Wer oder was?“ das Subjekt finden, auch wenn es nicht vorn steht."
-competencies: [subjekt-und-praedikat]
-scope: >-
-  Die Seite lehrt, das Subjekt zu finden: Es antwortet auf die Frage „Wer oder was?“ mit dem Prädikat und steht im
-  Nominativ, oft vorn, aber nicht immer. Beispiel: „Dort hilft der Toaster den Lehrerinnen.“ – „Wer oder was
-  hilft?“ – „der Toaster“; ebenso kann es hinter dem Pfosten stehen („Heute holt der Hund den Ball.“). Alle
-  anderen Karten heißen hier nur „anderes Satzglied“. Typischer Fehler: die erste Karte für das Subjekt halten; in
-  „Den Ball holt der Hund.“ steht „den Ball“ vorn, aber „Wer oder was holt?“ ergibt „der Hund“.
+description: Mit „Wer oder was?“ das Subjekt finden, auch wenn es nicht vorn steht.
+competencies:
+  - subjekt-und-praedikat
+scope: "Die Seite lehrt, das Subjekt zu finden: Es antwortet auf die Frage „Wer oder was?“ mit dem Prädikat und steht
+  im Nominativ, oft vorn, aber nicht immer. Beispiel: „Den Hund jagt die Katze.“ – „Wer oder was jagt?“ – „die Katze“.
+  Alle anderen Karten heißen hier nur „anderes Satzglied“. Typischer Fehler: die erste Karte für das Subjekt halten."
 blocks:
+  - type: text
+    text: Du findest das Prädikat. Dazu gehört immer, wer oder was das tut. Verwechselst du das, verstehst du einen Satz
+      genau verkehrt herum.
   - type: section
     id: einstieg
-    title: Wer tut etwas?
+    title: Wer jagt wen?
+    blocks:
+      - type: example
+        title: Aus einer Erzählung (ausgedacht)
+        blocks:
+          - type: text
+            text: „Den Hund jagt die Katze.“
+      - type: single-choice
+        id: fund-jagd
+        text: Wer rennt hier hinter wem her?
+        options:
+          - text: Der Hund jagt die Katze, er steht ja vorn.
+            correct: false
+            info: Es heißt „den Hund“, nicht „der Hund“.
+          - text: Die Katze jagt den Hund.
+            correct: true
+            info: „die Katze“ tut etwas, „den Hund“ trifft es.
+          - text: Das kann man nicht wissen.
+            correct: false
+            info: Die Form „den“ verrät es.
+        explanation: Wer vorn steht, muss nicht der sein, der etwas tut.
+  - type: section
+    id: erklaerung
+    title: Frag mit dem Prädikat
     blocks:
       - type: text
-        text: |
-          Auf dieser Seite findest du die zweite wichtige Karte: das Subjekt. Probier erst: Welche Karte ist das
-          Subjekt, welche das Prädikat? Alle anderen Karten bekommen „anderes Satzglied“.
+        text: |-
+          „den Hund“ steht vorn, tut aber nichts. Frag mit dem Prädikat: „Wer oder was jagt?“ Die Antwort ist „die Katze“. Diese Karte ist das **Subjekt**. Es steht im Nominativ, das ist der Fall, nach dem du mit „Wer oder was?“ fragst. „den Hund“ steht nicht im Nominativ, sonst hieße es „der Hund“.
+
+          Das Subjekt steht oft vorn, aber nicht immer, denn vor dem Pfosten darf jede Karte stehen.
+
+          **Merke: Nicht die Stelle, sondern die Frage „Wer oder was?“ findet das Subjekt.**
+      - type: definition
+        term: Subjekt
+        explanation:
+          Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ zusammen mit dem Prädikat antwortet
+          („Wer oder was jagt?“). Es steht im Nominativ.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Alle Karten, die weder Subjekt noch Prädikat sind, bekommen „anderes Satzglied“.
       - type: vue-component
         id: rolle-subjekt
         component: SatzKarten
@@ -24,64 +62,43 @@ blocks:
           runde: 18
           modus: rolle
           pfosten: verdeckt
-          rollen: [subjekt, praedikat, anderes]
-          plaene: [rollen-subjekt-vorn, rollen-subjekt-hinten, rollen-objekt-vorn]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          rollen:
+            - subjekt
+            - praedikat
+            - anderes
+          plaene:
+            - rollen-subjekt-vorn
+            - rollen-subjekt-hinten
+            - rollen-objekt-vorn
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2, 1, 0], seed: 1 }
+            - answer:
+                - 2
+                - 1
+                - 0
+              seed: 1
           rejected:
-            - { answer: [0, 1, 2], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Frag mit dem Prädikat
-    blocks:
-      - type: text
-        text: |
-          Das **Subjekt** findest du mit einer Frage: „Wer oder was“ und das Prädikat. Im Satz „Dort hilft der
-          Toaster den Lehrerinnen.“ fragst du: „Wer oder was hilft?“ Die Antwort ist „der Toaster“. Das ist das
-          Subjekt.
-
-          Das Subjekt steht im Nominativ. Es steht oft vorn, aber nicht immer.
-      - type: definition
-        term: Subjekt
-        explanation: |
-          Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ und das Prädikat antwortet. Es steht im
-          Nominativ.
-      - type: example
-        title: "Das Subjekt an drei Stellen"
-        blocks:
-          - type: table
-            caption: "Das Subjekt ist fett. Gefragt wird immer: „Wer oder was holt?“"
-            header: [Satz, Stelle des Subjekts]
-            rows:
-              - ["**Der Hund** | holt | den Ball.", vorn]
-              - ["Heute | holt | **der Hund** | den Ball.", hinter dem Pfosten]
-              - ["Den Ball | holt | **der Hund**.", hinter dem Pfosten]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Das Subjekt ist nicht einfach die erste Karte. In „Den Ball holt der Hund.“ steht „den Ball“ vorn. Frag:
-              „Wer oder was holt?“ – „der Hund“. Der Ball holt ja nichts.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
-      - type: text
-        text: In diesen Sätzen steht das Subjekt nie vorn. Frag immer mit dem Prädikat.
+            - answer:
+                - 0
+                - 1
+                - 2
+              seed: 1
       - type: vue-component
         id: rolle-subjekt-hinten
         component: SatzKarten
@@ -89,44 +106,70 @@ blocks:
           runde: 19
           modus: rolle
           pfosten: verdeckt
-          rollen: [subjekt, praedikat, anderes]
-          plaene: [rollen-subjekt-hinten, rollen-objekt-vorn]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          rollen:
+            - subjekt
+            - praedikat
+            - anderes
+          plaene:
+            - rollen-subjekt-hinten
+            - rollen-objekt-vorn
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2, 1, 0], seed: 1 }
+            - answer:
+                - 2
+                - 1
+                - 0
+              seed: 1
           rejected:
-            - { answer: [0, 1, 2], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 2
+              seed: 1
       - type: single-choice
         id: subjekt-fehler
         text: "Lea sagt: Im Satz „Den Kuchen isst die Maus.“ ist „den Kuchen“ das Subjekt, weil es vorn steht. Was stimmt?"
         options:
-          - text: "Lea irrt. „Wer oder was isst?“ – „die Maus“. Die Maus ist das Subjekt."
+          - text: Lea irrt. „Wer oder was isst?“ – „die Maus“. Die Maus ist das Subjekt.
             correct: true
             info: Das Subjekt antwortet auf „Wer oder was?“, egal wo es steht.
           - text: Lea hat recht. Das Subjekt steht immer an erster Stelle.
             correct: false
-            info: "Vor dem Pfosten kann jedes Satzglied stehen. Die Frage entscheidet, nicht die Stelle."
-          - text: "Lea irrt. „isst“ ist das Subjekt, denn es sagt, was passiert."
+            info: Vor dem Pfosten kann jedes Satzglied stehen. Die Frage entscheidet, nicht die Stelle.
+          - text: Lea irrt. „isst“ ist das Subjekt, denn es sagt, was passiert.
             correct: false
-            info: "„isst“ ist das Prädikat. Das Subjekt ist die Karte, die auf „Wer oder was isst?“ antwortet."
+            info: „isst“ ist das Prädikat. Das Subjekt ist die Karte, die auf „Wer oder was isst?“ antwortet.
         explanation: Frag mit dem Prädikat nach dem Subjekt. Hier antwortet „die Maus“.
-      - type: matching
+      - type: multiple-choice
         id: subjekt-zuordnen
-        text: Welche Karte ist in jedem Satz das Subjekt?
-        pairs:
-          - left: "Morgen besucht die Tante den Zoo."
-            right: die Tante
-          - left: "Den Zoo besucht der Onkel."
-            right: der Onkel
-          - left: "Im Zoo schlafen die Löwen."
-            right: die Löwen
-        distractors: [den Zoo]
-        explanation: "Die Frage „Wer oder was?“ mit dem Prädikat findet jedes Mal das Subjekt."
+        text: In welchen Sätzen ist „der Onkel“ das Subjekt?
+        options:
+          - text: „Die Tante besucht den Onkel.“
+            correct: false
+            info: „Wer oder was besucht?“ – „die Tante“.
+          - text: „Die Tante besucht der Onkel.“
+            correct: true
+            info: „Wer oder was besucht?“ – „der Onkel“, auch wenn er hinten steht.
+          - text: „Den Onkel besucht die Tante.“
+            correct: false
+            info: Es heißt „den Onkel“, nicht „der Onkel“.
+          - text: „Morgen besucht der Onkel die Tante.“
+            correct: true
+            info: „Wer oder was besucht?“ – „der Onkel“, hier hinter dem Pfosten.
+        explanation: Die Form „der Onkel“ und die Frage „Wer oder was?“ zeigen das Subjekt, nicht die Stelle.

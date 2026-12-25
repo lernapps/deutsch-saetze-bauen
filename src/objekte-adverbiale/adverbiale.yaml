@@ -1,17 +1,78 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Adverbiale Bestimmungen
-description: "Wann? Wo? Wie? Warum? Mit vier Fragen die Adverbiale bestimmen."
-competencies: [adverbiale]
-scope: >-
-  Die Seite lehrt adverbiale Bestimmungen, kurz Adverbiale: Karten, die sagen, wann, wo, wie oder warum etwas geschieht; die freien Angaben aus der Weglassprobe wie „heute“ oder „dort“ sind Adverbiale, und meist kannst du sie weglassen. Die vier Fragen sind „Wann? Wie lange? Wie oft?“ (der Zeit: „heute“, „während des Spiels“, „oft“), „Wo? Wohin? Woher?“ (des Ortes: „dort“, „unter dem Tisch“), „Wie?“ (der Art und Weise: „laut“, „schnell“) und „Warum?“ (des Grundes: „wegen des Regens“). Beispiel: In „Wegen des Regens spielen die Kinder drinnen.“ antwortet „drinnen“ auf „Wo?“ und ist ein Adverbiale des Ortes. Typischer Fehler: die Rolle am Nomen oder an der Präposition ablesen; ein Adverbiale kann ein Wort oder eine Wortgruppe sein, die ganze Gruppe ist eine Karte, und die Frage entscheidet („in der Pause“ Zeit, „in der Küche“ Ort, „vor Freude“ Grund, „mit Freude“ Art und Weise).
+description: Wann? Wo? Wie? Warum? Mit vier Fragen die Adverbiale bestimmen.
+competencies:
+  - adverbiale
+scope:
+  "Die Seite lehrt adverbiale Bestimmungen, kurz Adverbiale: Karten, die sagen, wann, wo, wie oder warum etwas geschieht;
+  die freien Angaben aus der Weglassprobe wie „heute“ oder „dort“ sind Adverbiale, und meist kannst du sie weglassen.
+  Die vier Fragen sind „Wann? Wie lange? Wie oft?“ (der Zeit: „heute“, „während des Spiels“, „oft“), „Wo? Wohin? Woher?“
+  (des Ortes: „dort“, „unter dem Tisch“), „Wie?“ (der Art und Weise: „laut“, „schnell“) und „Warum?“ (des Grundes: „wegen
+  des Regens“). Beispiel: In „Wegen des Regens spielen die Kinder drinnen.“ antwortet „drinnen“ auf „Wo?“ und ist ein
+  Adverbiale des Ortes. Typischer Fehler: die Rolle am Nomen oder an der Präposition ablesen; ein Adverbiale kann ein
+  Wort oder eine Wortgruppe sein, die ganze Gruppe ist eine Karte, und die Frage entscheidet („in der Pause“ Zeit, „in
+  der Küche“ Ort, „vor Freude“ Grund, „mit Freude“ Art und Weise)."
 blocks:
+  - type: text
+    text: "Objekte sagen, wen oder was es trifft. Erzählt dir aber jemand „Wir treffen uns“, fehlt das Wichtigste: wann
+      und wo. Dafür gibt es eigene Karten."
   - type: section
     id: einstieg
-    title: Wann, wo und warum?
+    title: Zwei Nachrichten zum Training
+    blocks:
+      - type: example
+        title: Nachrichten (ausgedacht)
+        blocks:
+          - type: text
+            text: |-
+              **Erst:** „Die Mannschaft trainiert.“
+
+              **Dann:** „Wegen des Turniers trainiert die Mannschaft abends in der Halle hart.“
+      - type: multiple-choice
+        id: fund-training
+        text: Welche Fragen beantwortet dir erst die zweite Nachricht?
+        options:
+          - text: Wann?
+            correct: true
+            info: „abends“.
+          - text: Wo?
+            correct: true
+            info: „in der Halle“.
+          - text: Wer?
+            correct: false
+            info: „die Mannschaft“ steht schon in der ersten Nachricht.
+          - text: Warum?
+            correct: true
+            info: „wegen des Turniers“.
+          - text: Wie?
+            correct: true
+            info: „hart“.
+        explanation: Die neuen Karten beschreiben die Umstände.
+  - type: section
+    id: erklaerung
+    title: Vier Fragen, vier Adverbiale
     blocks:
       - type: text
-        text: |
-          Manche Karten sagen, wann, wo, wie oder warum etwas geschieht. Probier: Welche Rolle hat jede Karte?
+        text: |-
+          Solche Karten heißen **adverbiale Bestimmungen**, kurz **Adverbiale**. Die Frage, auf die sie antworten, gibt ihnen den Namen:
+
+          - „abends“ antwortet auf „Wann? Wie lange? Wie oft?“: ein Adverbiale **der Zeit**
+          - „in der Halle“ antwortet auf „Wo? Wohin? Woher?“: ein Adverbiale **des Ortes**
+          - „hart“ antwortet auf „Wie?“: ein Adverbiale **der Art und Weise**
+          - „wegen des Turniers“ antwortet auf „Warum?“: ein Adverbiale **des Grundes**
+
+          Ein Adverbiale kann ein Wort sein oder eine ganze Gruppe, die zusammen wandert.
+
+          **Merke: Nicht die Präposition, sondern die Frage bestimmt die Art:** „vor dem Essen“ (Wann?) ist Zeit, „vor dem Haus“ (Wo?) ist Ort.
+      - type: definition
+        term: Adverbiale
+        explanation:
+          Eine adverbiale Bestimmung (kurz Adverbiale) sagt, wann, wo, wie oder warum etwas geschieht. Meist kannst
+          du sie weglassen, ohne dass dem Satz etwas fehlt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: rolle-adverbiale
         component: SatzKarten
@@ -20,60 +81,47 @@ blocks:
           modus: rolle
           pfosten: verdeckt
           rollen:
-            [subjekt, praedikat, akkusativobjekt, adverbiale-zeit, adverbiale-ort, adverbiale-art, adverbiale-grund]
-          plaene: [rollen-adverbiale, rollen-adverbiale-mitte]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+            - subjekt
+            - praedikat
+            - akkusativobjekt
+            - adverbiale-zeit
+            - adverbiale-ort
+            - adverbiale-art
+            - adverbiale-grund
+          plaene:
+            - rollen-adverbiale
+            - rollen-adverbiale-mitte
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 4, 4], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 4
+                - 4
+              seed: 1
           rejected:
-            - { answer: [1, 1, 4, 4], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Vier Fragen, vier Adverbiale
-    blocks:
-      - type: text
-        text: |
-          Karten, die sagen, unter welchen Umständen etwas geschieht, heißen **adverbiale Bestimmungen**, kurz
-          **Adverbiale**. Du kennst sie schon: Die freien Angaben aus der Weglassprobe, etwa „heute“ oder „dort“, sind
-          Adverbiale. Du findest sie mit vier Fragen.
-      - type: table
-        caption: Die Adverbiale und ihre Fragen
-        header: [Frage, Adverbiale, Beispiel]
-        rows:
-          - ["Wann? Wie lange? Wie oft?", der Zeit, "heute, während des Spiels, oft"]
-          - ["Wo? Wohin? Woher?", des Ortes, "dort, unter dem Tisch"]
-          - [Wie?, der Art und Weise, "laut, schnell"]
-          - [Warum?, des Grundes, "wegen des Regens"]
-      - type: definition
-        term: Adverbiale
-        explanation: |
-          Eine adverbiale Bestimmung (kurz Adverbiale) sagt, wann, wo, wie oder warum etwas geschieht. Meist kannst du
-          sie weglassen, ohne dass dem Satz etwas fehlt.
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Ein Adverbiale kann ein Wort sein („dort“) oder eine Wortgruppe („wegen des Regens“). Die ganze Gruppe
-              ist eine Karte. Das Nomen darin bestimmt nicht die Rolle, die Frage tut es.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
-      - type: text
-        text: Jetzt kommt manchmal eine Karte dazu, die sagt, wie etwas geschieht.
+            - answer:
+                - 1
+                - 1
+                - 4
+                - 4
+              seed: 1
       - type: vue-component
         id: rolle-adverbiale-art
         component: SatzKarten
@@ -82,22 +130,52 @@ blocks:
           modus: rolle
           pfosten: verdeckt
           rollen:
-            [subjekt, praedikat, akkusativobjekt, adverbiale-zeit, adverbiale-ort, adverbiale-art, adverbiale-grund]
+            - subjekt
+            - praedikat
+            - akkusativobjekt
+            - adverbiale-zeit
+            - adverbiale-ort
+            - adverbiale-art
+            - adverbiale-grund
           angabe: art
-          plaene: [rollen-adverbiale, rollen-adverbiale-mitte, rollen-objekte, rollen-objekte-vorn]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - rollen-adverbiale
+            - rollen-adverbiale-mitte
+            - rollen-objekte
+            - rollen-objekte-vorn
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 3, 5, 2], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 3
+                - 5
+                - 2
+              seed: 1
           rejected:
-            - { answer: [1, 1, 3, 5, 2], seed: 1 }
+            - answer:
+                - 1
+                - 1
+                - 3
+                - 5
+                - 2
+              seed: 1
       - type: matching
         id: adverbiale-zuordnen
         text: Welche Art von Adverbiale ist jede Karte?
@@ -120,8 +198,8 @@ blocks:
             info: "„drinnen“ sagt, wo: Adverbiale des Ortes."
           - text: Warum spielen die Kinder?
             correct: false
-            info: "Auf „Warum?“ antwortet „wegen des Regens“, nicht „drinnen“."
+            info: Auf „Warum?“ antwortet „wegen des Regens“, nicht „drinnen“.
           - text: Wen oder was spielen die Kinder?
             correct: false
-            info: "„Wen oder was?“ fragt nach einem Akkusativobjekt. „drinnen“ ist kein Objekt."
-        explanation: "„drinnen“ antwortet auf „Wo?“. Es ist ein Adverbiale des Ortes."
+            info: „Wen oder was?“ fragt nach einem Akkusativobjekt. „drinnen“ ist kein Objekt.
+        explanation: „drinnen“ antwortet auf „Wo?“. Es ist ein Adverbiale des Ortes.

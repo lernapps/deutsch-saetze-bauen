@@ -1,76 +1,97 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Objekt oder Adverbiale?
-description: "Mit der Weglassprobe Objekte und Adverbiale unterscheiden, auch bei „jeden Morgen“."
-competencies: [adverbiale]
-scope: >-
-  Die Seite zeigt, wie du Objekte und Adverbiale unterscheidest, die beide hinter dem Pfosten stehen: Objekte verlangt das Verb, ohne sie fehlt etwas („Der Onkel findet.“), Adverbiale kannst du meist weglassen. Aber nicht immer: In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben und ist trotzdem ein Adverbiale des Ortes, denn es antwortet auf „Wohin?“; die Weglassprobe zeigt, was der Satz braucht, die Frage zeigt die Rolle. Bist du unsicher, stell beide Fragen, etwa „Wen oder was?“ und „Wann?“. Typischer Fehler: nach dem Fall entscheiden; „jeden Abend“ in „Jeden Abend liest der Opa ein Buch.“ steht im Akkusativ, antwortet aber auf „Wann?“ und ist ein Adverbiale der Zeit, kein Akkusativobjekt.
+description: Mit der Frage Objekte und Adverbiale unterscheiden, auch bei „jeden Abend“.
+competencies:
+  - adverbiale
+scope:
+  "Die Seite zeigt, wie du Objekte und Adverbiale unterscheidest, die beide hinter dem Pfosten stehen: Objekte verlangt
+  oft das Verb, ohne sie fehlt dann etwas („Der Onkel findet.“), Adverbiale kannst du meist weglassen. Aber nicht immer:
+  In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben und ist trotzdem ein Adverbiale des Ortes,
+  denn es antwortet auf „Wohin?“; die Weglassprobe zeigt, was der Satz braucht, die Frage zeigt die Rolle. Bist du unsicher,
+  stell beide Fragen, etwa „Wen oder was?“ und „Wann?“. Typischer Fehler: nach dem Fall entscheiden; „jeden Abend“ in
+  „Jeden Abend bürstet der Opa den Hund.“ steht im Akkusativ, antwortet aber auf „Wann?“ und ist ein Adverbiale der Zeit,
+  kein Akkusativobjekt."
 blocks:
+  - type: text
+    text: Du kennst Objekte und Adverbiale. Beide stehen oft hinter dem Pfosten und sehen ähnlich aus. Willst du prüfen,
+      ob in einer Nachricht etwas fehlt, musst du sie auseinanderhalten.
   - type: section
     id: einstieg
-    title: Was braucht der Satz?
+    title: Gleiche Form, andere Aufgabe
+    blocks:
+      - type: example
+        title: Ein Satz (ausgedacht)
+        blocks:
+          - type: text
+            text: „Jeden Abend bürstet der Opa den Hund.“
+      - type: single-choice
+        id: fund-abend
+        text: „jeden Abend“ und „den Hund“ stehen beide im Akkusativ. Wie zeigst du, dass sie verschieden sind?
+        options:
+          - text: "Ich schaue nur auf den Fall: Beide sind Akkusativ, also sind beide Objekte."
+            correct: false
+            info: Der Fall sagt nicht, was eine Karte tut.
+          - text: "Ich frage: „Wann bürstet er?“ und „Wen oder was bürstet er?“"
+            correct: true
+            info: „jeden Abend“ sagt, wann; „den Hund“, wen er bürstet.
+          - text: Ich zähle die Wörter in jeder Karte.
+            correct: false
+            info: Die Länge sagt nichts über die Rolle.
+        explanation: Gleicher Fall, verschiedene Fragen.
+  - type: section
+    id: erklaerung
+    title: Das Verb verlangt Objekte
     blocks:
       - type: text
-        text: |
-          Objekte und Adverbiale stehen beide hinter dem Pfosten. Wie unterscheidest du sie? Probier die Weglassprobe
-          aus dem zweiten Kapitel: Lass so viele Karten weg wie möglich.
+        text: |-
+          „den Hund“ ist ein Akkusativobjekt. „jeden Abend“ antwortet auf „Wann?“ und ist ein Adverbiale der Zeit, obwohl es im Akkusativ steht.
+
+          Hilft hier die Weglassprobe? Nur halb. Viele Objekte verlangt das Verb: „Der Onkel findet.“ ist nicht vollständig. Manche Objekte dürfen aber fehlen („Der Opa liest.“). Und Adverbiale kann man meist streichen, manche verlangt das Verb trotzdem. In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben. Es antwortet auf „Wohin?“ und bleibt darum ein Adverbiale des Ortes.
+
+          **Merke: Die Weglassprobe zeigt, was der Satz braucht; die Frage zeigt die Rolle.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: weglassen-objekt-adverbiale
         component: SatzKarten
         props:
           runde: 30
           modus: weglassen
-          plaene: [weglassen-akk-mitte, weglassen-dat-mitte, weglassen-ort-mitte, weglassen-ort]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - weglassen-akk-mitte
+            - weglassen-dat-mitte
+            - weglassen-ort-mitte
+            - weglassen-ort
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2], seed: 1 }
+            - answer:
+                - 2
+              seed: 1
           rejected:
-            - { answer: [0, 2], seed: 1 }
-            - { answer: [], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Das Verb verlangt Objekte
-    blocks:
-      - type: text
-        text: |
-          Objekte verlangt das Verb: Ohne sie fehlt dem Satz etwas. „Der Onkel findet.“ ist nicht vollständig.
-          Adverbiale kannst du meist weglassen: „Der Onkel findet heute einen Schlüssel.“ wird zu „Der Onkel findet
-          einen Schlüssel.“ Aber nicht immer: In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“
-          bleiben. Es antwortet trotzdem auf „Wohin?“ und ist ein Adverbiale des Ortes. Die Weglassprobe zeigt, was der
-          Satz braucht. Die Frage zeigt die Rolle.
-
-          Bist du unsicher, stell beide Fragen: „Wen oder was?“ und „Wann?“. Die passende Frage zeigt die Rolle.
-      - type: example
-        title: "Ein Grenzfall: „jeden Abend“"
-        blocks:
-          - type: table
-            caption: "Beide Karten stehen im Akkusativ."
-            header: [Karte, Frage, Rolle]
-            rows:
-              - [jeden Abend, Wann liest der Opa?, Adverbiale der Zeit]
-              - [ein Buch, Wen oder was liest der Opa?, Akkusativobjekt]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              „jeden Abend“ steht im Akkusativ, ist aber kein Objekt. Es antwortet auf „Wann?“. Die Frage entscheidet,
-              nicht der Fall.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 0
+                - 2
+              seed: 1
+            - answer: []
+              seed: 1
       - type: vue-component
         id: rolle-grenzfall
         component: SatzKarten
@@ -79,78 +100,112 @@ blocks:
           modus: rolle
           pfosten: verdeckt
           rollen:
-            [
-              subjekt,
-              praedikat,
-              akkusativobjekt,
-              dativobjekt,
-              adverbiale-zeit,
-              adverbiale-ort,
-              adverbiale-art,
-              adverbiale-grund,
-            ]
+            - subjekt
+            - praedikat
+            - akkusativobjekt
+            - dativobjekt
+            - adverbiale-zeit
+            - adverbiale-ort
+            - adverbiale-art
+            - adverbiale-grund
           angabe: zeit-akk
-          plaene: [rollen-objekte, rollen-adverbiale, rollen-objekte-vorn, rollen-adverbiale-mitte]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - rollen-objekte
+            - rollen-adverbiale
+            - rollen-objekte-vorn
+            - rollen-adverbiale-mitte
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2, 1, 4, 0, 3], seed: 1 }
+            - answer:
+                - 2
+                - 1
+                - 4
+                - 0
+                - 3
+              seed: 1
           rejected:
-            - { answer: [0, 1, 4, 2, 3], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 4
+                - 2
+                - 3
+              seed: 1
       - type: single-choice
         id: jeden-morgen
-        text: "Satz: „Jeden Morgen füttert die Oma den Hund.“ Welche Rolle hat „jeden Morgen“?"
+        text: „Jeden Morgen füttert die Oma den Hund.“ Welche Rolle hat „jeden Morgen“, und warum?
         options:
-          - text: Adverbiale der Zeit
+          - text: Akkusativobjekt, weil es im Akkusativ steht.
+            correct: false
+            info: Der Fall allein macht keine Rolle. „Wen oder was füttert sie?“ – „den Hund“.
+          - text: Subjekt, weil es vorn steht.
+            correct: false
+            info: „Wer oder was füttert?“ – „die Oma“.
+          - text: Adverbiale der Zeit, weil es auf „Wann?“ antwortet.
             correct: true
-            info: "„Wann füttert die Oma den Hund?“ – „jeden Morgen“."
-          - text: Akkusativobjekt
-            correct: false
-            info: "„jeden Morgen“ steht im Akkusativ. Aber „Wen oder was füttert die Oma?“ – „den Hund“."
-          - text: Subjekt
-            correct: false
-            info: "„Wer oder was füttert?“ – „die Oma“. Das Subjekt ist eine andere Karte."
-        explanation: Die Frage „Wann?“ entscheidet. „jeden Morgen“ ist ein Adverbiale der Zeit.
+            info: Die Frage entscheidet.
+        explanation: Ein Akkusativ kann auch die Zeit angeben.
       - type: true-false
         id: weglassen-objekt
-        text: "„Der Igel bringt der Maus jeden Tag einen Apfel.“ Ohne „jeden Tag“ ist der Satz nicht mehr vollständig."
+        text: „Der Igel bringt der Maus jeden Tag einen Apfel.“ Ohne „jeden Tag“ ist der Satz nicht mehr vollständig.
         answer: false
-        explanation: >-
-          „Der Igel bringt der Maus einen Apfel.“ ist vollständig. „jeden Tag“ ist ein Adverbiale, das man weglassen kann.
+        explanation:
+          „Der Igel bringt der Maus einen Apfel.“ ist vollständig. „jeden Tag“ ist ein Adverbiale, das man weglassen
+          kann.
+  - type: section
+    id: selbst
+    title: Die Nachricht an Frau Wolf
+    blocks:
       - type: open-task
-        id: eigener-satz-rollen
-        task: "Schreib einen eigenen Satz mit Subjekt, Prädikat, Dativobjekt, Akkusativobjekt und zwei Adverbialen: eins der Zeit und eins des Ortes oder des Grundes. Schreib zu jeder Karte die Frage auf, mit der du ihre Rolle findest."
+        id: nachricht-frau-wolf
+        task:
+          "Ihr seid eine Woche weg, und Frau Wolf aus dem Nachbarhaus hilft euch. Dein kleiner Bruder hat ihr diese Nachricht
+          geschrieben. Verbessere sie und erkläre ihm in vier bis fünf Sätzen: Welche Sätze sind unvollständig, was fehlt,
+          und welche Karte könnte im dritten Satz nach dem Bau weg, und warum lässt du sie trotzdem stehen?"
+        material:
+          - type: text
+            text: |-
+              **Die Nachricht (ausgedacht)**
+
+              „Liebe Frau Wolf, füttern Sie bitte jeden Tag. Den Briefkastenschlüssel legen Sie bitte. Am Mittwoch gießen Sie bitte die Blumen.“
         points:
-          - {
-              text: "Das Dativobjekt antwortet auf „Wem?“, das Akkusativobjekt auf „Wen oder was?“.",
-              source: /objekte-adverbiale/akkusativ-dativ/#erklaerung,
-            }
-          - {
-              text: "Jedes Adverbiale antwortet auf „Wann?“, „Wo?“, „Wie?“ oder „Warum?“.",
-              source: /objekte-adverbiale/adverbiale/#erklaerung,
-            }
-          - {
-              text: "Ohne die beiden Adverbiale ist der Satz noch vollständig, ohne ein Objekt nicht.",
-              source: /objekte-adverbiale/objekt-oder-adverbiale/#erklaerung,
-            }
-          - {
-              text: "Jede Karte ist ein ganzes Satzglied: Sie kann allein vor den Pfosten wandern.",
-              source: /proben/umstellprobe/#erklaerung,
-            }
-        solution: "Zum Beispiel: „Am Sonntag schenkt die Tante dem Jungen im Park einen Drachen.“ – „am Sonntag“: Wann? (Adverbiale der Zeit); „schenkt“: Prädikat; „die Tante“: Wer oder was schenkt? (Subjekt); „dem Jungen“: Wem? (Dativobjekt); „im Park“: Wo? (Adverbiale des Ortes); „einen Drachen“: Wen oder was? (Akkusativobjekt). Ohne „am Sonntag“ und „im Park“ ist der Satz noch vollständig."
+          - text:
+              "Satz eins: Es fehlt ein Akkusativobjekt („Wen oder was?“, z. B. „unseren Kater“). „jeden Tag“ ist nicht
+              das Objekt, sondern ein Adverbiale der Zeit."
+            source: /objekte-adverbiale/objekt-oder-adverbiale/#erklaerung
+          - text: "Satz zwei: Es fehlt, wohin (z. B. „auf den Küchentisch“). „legen“ verlangt dieses Adverbiale des Ortes."
+            source: /objekte-adverbiale/objekt-oder-adverbiale/#erklaerung
+          - text:
+              "Satz drei ist vollständig: „am Mittwoch“ kann nach dem Bau weg. Für Frau Wolf ist es trotzdem wichtig und
+              soll bleiben."
+            source: /proben/weglassprobe/#erklaerung
+        solution:
+          "„Im ersten Satz fehlt, wen Frau Wolf füttern soll: ‚Füttern Sie bitte jeden Tag unseren Kater.‘ ‚unseren
+          Kater‘ ist das Akkusativobjekt. ‚jeden Tag‘ ist kein Objekt, sondern ein Adverbiale der Zeit. Im zweiten Satz fehlt,
+          wohin: ‚Den Briefkastenschlüssel legen Sie bitte auf den Küchentisch.‘ ‚legen‘ verlangt dieses Adverbiale des Ortes.
+          Der dritte Satz ist vollständig; man könnte ‚am Mittwoch‘ weglassen, aber dann weiß Frau Wolf nicht, wann sie gießen
+          soll.“"
   - type: section
     id: rueckblick
     title: Rückblick
     blocks:
       - type: text
-        text: |
-          Jetzt kennst du alle Rollen der Karten in einem einfachen Satz: Subjekt, Prädikat, Objekte und Adverbiale.
-          Objekte verlangt das Verb, Adverbiale sagen, wann, wo, wie und warum. Im nächsten Kapitel stehen zwei Pfosten
-          in einem Satz.
+        text:
+          "Jetzt haben alle Karten eines einfachen Satzes Namen: Subjekt, Prädikat, Objekte und Adverbiale. Im nächsten
+          Kapitel stehen zwei Pfosten in einem Satz."

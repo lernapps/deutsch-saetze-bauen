@@ -1,24 +1,61 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Satzarten umbauen
-description: "Einen Aussagesatz in eine Frage oder eine Aufforderung umbauen, indem du den Pfosten versetzt."
-competencies: [satzarten]
-scope: >-
-  Die Seite zeigt, wie du einen Aussagesatz in eine andere Satzart umbaust, vor allem indem du den Pfosten
-  versetzt: Für die Entscheidungsfrage holst du ihn nach vorn; für die Ergänzungsfrage ersetzt du eine Karte durch
-  ein Fragewort und stellst es vor den Pfosten; für die Aufforderung setzt du ihn in die Befehlsform, stellst ihn
-  nach vorn und lässt „du“ weg. Ein anderes Satzzeichen allein reicht nie („Der Hund schläft?“ ist falsch, richtig
-  ist „Schläft der Hund?“). Beispiel: „Die Katze fängt eine Maus.“ wird zu „Fängt die Katze eine Maus?“, „Was
-  fängt die Katze?“, „Fang eine Maus!“. Typischer Fehler: nach der Absicht statt nach dem Bau urteilen; „Kannst du
-  das Fenster schließen?“ ist eine Bitte, aber als Frage gebaut (Pfosten vorn, „du“ im Satz).
+description: Einen Aussagesatz in eine Frage oder eine Aufforderung umbauen, indem du den Pfosten versetzt.
+competencies:
+  - satzarten
+scope:
+  "Die Seite zeigt, wie du einen Aussagesatz in eine andere Satzart umbaust, vor allem indem du den Pfosten versetzt:
+  Für die Entscheidungsfrage holst du ihn nach vorn; für die Ergänzungsfrage steht ein Fragewort vor dem Pfosten; für
+  die Aufforderung steht der Pfosten in der Befehlsform vorn, ohne „du“. Ein Fragezeichen ändert den Bau nicht: „Du leihst
+  mir dein Rad?“ ist als Aussage gebaut, so fragt man nach, wenn man etwas kaum glaubt oder erwartet. Typischer Fehler:
+  nach der Absicht statt nach dem Bau urteilen; „Kannst du das Fenster schließen?“ ist eine Bitte, aber als Frage gebaut."
 blocks:
+  - type: text
+    text: "Du erkennst jetzt vier Satzarten. Nun baust du sie selbst um. Das brauchst du, wenn du um etwas bittest: Der
+      andere soll sofort merken, ob du fragst oder etwas behauptest."
   - type: section
     id: einstieg
-    title: Aus einer Aussage wird eine Frage
+    title: Tom ist verwundert
+    blocks:
+      - type: example
+        title: Zwei Nachrichten (ausgedacht)
+        blocks:
+          - type: text
+            text: |-
+              **Mia:** „Du leihst mir dein Rad?“
+
+              **Tom:** „Leihe ich dir mein Rad? Davon weiß ich noch gar nichts.“
+      - type: single-choice
+        id: fund-rad
+        text: Mia wollte nur fragen. Warum klingt ihr Satz für Tom, als wäre schon alles abgemacht?
+        options:
+          - text: Weil „dein Rad“ ganz am Ende steht.
+            correct: false
+            info: In „Leihst du mir dein Rad?“ steht es auch am Ende.
+          - text: Weil jede Frage ein Fragewort braucht.
+            correct: false
+            info: „Kommst du?“ ist eine Frage ohne Fragewort.
+          - text: "Weil „leihst“ an zweiter Stelle steht: Gebaut ist der Satz als Aussage."
+            correct: true
+            info: Nur das Fragezeichen sagt „Frage“, der Bau sagt „so ist es“.
+        explanation: Das Satzzeichen ändert den Bau eines Satzes nicht.
+  - type: section
+    id: erklaerung
+    title: Den Pfosten versetzen
     blocks:
       - type: text
-        text: |
-          Du kannst einen Satz in eine andere Satzart umbauen. Dafür versetzt du vor allem den Pfosten. Probier: Welche
-          Fassung ist richtig gebaut?
+        text: |-
+          Mias Satz hat den Bau einer Aussage. Mit Fragezeichen fragt man so nach, wenn man etwas kaum glaubt oder schon erwartet. Willst du einfach fragen, baust du um. Du versetzt dafür vor allem den Pfosten:
+
+          - **Entscheidungsfrage:** Pfosten nach vorn: „Leihst du mir dein Rad?“
+          - **Ergänzungsfrage:** Was du wissen willst, ersetzt du durch ein Fragewort. Es kommt nach vorn, gleich dahinter der Pfosten: „Wem leihst du dein Rad?“ („mir“ wird zu „Wem“)
+          - **Aufforderung:** Pfosten in die Befehlsform, nach vorn, „du“ weg: „Leih mir dein Rad!“
+
+          **Merke: Für die Satzart zählt der Bau, nicht die Absicht.** „Kannst du das Fenster schließen?“ ist eine Bitte, gebaut ist der Satz aber als Frage.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: umbauen-einstieg
         component: SatzKarten
@@ -26,54 +63,33 @@ blocks:
           runde: 5
           modus: satzart
           variante: umbauen
-          plaene: [satzarten]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - satzarten
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1], seed: 1 }
+            - answer:
+                - 1
+              seed: 1
           rejected:
-            - { answer: [2], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Den Pfosten versetzen
-    blocks:
-      - type: text
-        text: |
-          Für eine Entscheidungsfrage holst du den Pfosten nach vorn. Für eine Ergänzungsfrage ersetzt du eine Karte
-          durch ein Fragewort und stellst es vor den Pfosten. Für eine Aufforderung setzt du den Pfosten in die
-          Befehlsform, stellst ihn nach vorn und lässt „du“ weg. Ein anderes Satzzeichen allein reicht nie.
-      - type: example
-        title: Ein Satz, vier Satzarten
-        blocks:
-          - type: table
-            caption: Ausgangssatz „Die Katze fängt eine Maus.“
-            header: [Satzart, Satz]
-            rows:
-              - [Entscheidungsfrage, "**Fängt** die Katze eine Maus?"]
-              - [Ergänzungsfrage, "Was **fängt** die Katze?"]
-              - [Aufforderung, "**Fang** eine Maus!"]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              „Kannst du das Fenster schließen?“ ist eine Bitte. Gebaut ist der Satz aber als Frage: Der Pfosten
-              „kannst“ steht vorn, und „du“ steht im Satz. Für die Satzart zählt der Bau, nicht die Absicht.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 2
+              seed: 1
       - type: vue-component
         id: umbauen-fragen
         component: SatzKarten
@@ -81,30 +97,48 @@ blocks:
           runde: 6
           modus: satzart
           variante: umbauen
-          arten: [entscheidungsfrage, ergaenzungsfrage, aufforderung]
-          plaene: [satzarten]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          arten:
+            - entscheidungsfrage
+            - ergaenzungsfrage
+            - aufforderung
+          plaene:
+            - satzarten
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1], seed: 1 }
+            - answer:
+                - 1
+              seed: 1
           rejected:
-            - { answer: [2], seed: 1 }
+            - answer:
+                - 2
+              seed: 1
       - type: true-false
         id: bitte-als-frage
-        text: "„Hilfst du mir beim Tragen?“ Weil der Satz um Hilfe bittet, ist er ein Aufforderungssatz."
+        text: „Hilfst du mir beim Tragen?“ Weil der Satz um Hilfe bittet, ist er ein Aufforderungssatz.
         answer: false
-        explanation: >-
-          Der Satz bittet, ist aber als Frage gebaut: Der Pfosten „hilfst“ steht vorn, und „du“ steht im Satz. Es ist eine Entscheidungsfrage.
+        explanation:
+          "Der Satz bittet, ist aber als Frage gebaut: Der Pfosten „hilfst“ steht vorn, und „du“ steht im Satz.
+          Es ist eine Entscheidungsfrage."
       - type: single-choice
         id: nur-zeichen
-        text: "Mia baut „Der Hund schläft.“ in eine Entscheidungsfrage um und schreibt: „Der Hund schläft?“ Was sagst du ihr?"
+        text: "Mia baut „Der Hund schläft.“ in eine Entscheidungsfrage um und schreibt: „Der Hund schläft?“ Was sagst du
+          ihr?"
         options:
           - text: Das Fragezeichen reicht nicht. Der Pfosten muss nach vorn – „Schläft der Hund?“
             correct: true
@@ -116,33 +150,49 @@ blocks:
             correct: false
             info: Das ist eine Aufforderung, keine Frage.
         explanation: Satzarten baut man mit dem Pfosten. Das Satzzeichen kommt dazu.
+  - type: section
+    id: selbst
+    title: Jonas schreibt an Oma
+    blocks:
       - type: open-task
-        id: eigener-satz-umbauen
-        task: "Schreib einen eigenen Aussagesatz mit mindestens drei Karten. Bau ihn dann dreimal um: in eine Entscheidungsfrage, in eine Ergänzungsfrage und in eine Aufforderung an „du“. Schreib alle vier Sätze auf."
+        id: jonas-an-oma
+        task:
+          "Jonas zeigt dir seine Nachricht an Oma, bevor er sie abschickt. Hilf ihm in drei bis fünf Sätzen: Was stimmt
+          bei Satz (1) und (2) nicht, und wie heißen sie als Fragen? Was will Jonas mit Satz (3) wirklich? Schreib ihn als
+          freundliche Aufforderung."
+        material:
+          - type: text
+            text: |-
+              **Jonas’ Entwurf (ausgedacht)**
+
+              „Hallo Oma!“
+
+              (1) „Du hilfst mir am Samstag beim Backen?“
+
+              (2) „Wann du hast Zeit?“
+
+              (3) „Kannst du mir deine Kuchenform leihen?“
         points:
-          - {
-              text: "Im Aussagesatz und in der Ergänzungsfrage steht der Pfosten an zweiter Stelle.",
-              source: /satzarten/fragen-und-aufforderungen/#erklaerung,
-            }
-          - {
-              text: "In der Entscheidungsfrage und in der Aufforderung steht der Pfosten vorn.",
-              source: /satzarten/umbauen/#erklaerung,
-            }
-          - {
-              text: "Die Aufforderung hat die Befehlsform, und „du“ steht nicht im Satz.",
-              source: /satzarten/fragen-und-aufforderungen/#erklaerung,
-            }
-          - {
-              text: "Jeder Satz hat das passende Zeichen am Ende: Punkt, Fragezeichen oder Ausrufezeichen.",
-              kind: form,
-            }
-        solution: "Zum Beispiel: „Der Hund holt am Morgen die Zeitung.“ – „Holt der Hund am Morgen die Zeitung?“ – „Was holt der Hund am Morgen?“ – „Hol am Morgen die Zeitung!“"
+          - text:
+              "Satz (1): „hilfst“ steht an zweiter Stelle, gebaut ist eine Aussage. Als Frage: „Hilfst du mir am Samstag
+              beim Backen?“"
+            source: /satzarten/umbauen/#erklaerung
+          - text: "Satz (2): Nach „Wann“ muss gleich der Pfosten kommen: „Wann hast du Zeit?“"
+            source: /satzarten/fragen-und-aufforderungen/#erklaerung
+          - text: Satz (3) ist als Frage gebaut, Jonas will damit aber um die Form bitten.
+            source: /satzarten/umbauen/#erklaerung
+          - text: "Die Aufforderung beginnt mit „Leih“, ohne „du“: „Leih mir bitte deine Kuchenform!“"
+            source: /satzarten/fragen-und-aufforderungen/#erklaerung
+        solution: "„Dein Satz (1) ist wie eine Aussage gebaut, als hätte Oma schon zugesagt; frag lieber: ‚Hilfst du mir
+          am Samstag beim Backen?‘ Bei (2) gehört der Pfosten gleich hinter das Fragewort: ‚Wann hast du Zeit?‘ Satz (3)
+          ist als Frage gebaut, du bittest damit aber um die Form. Höflich ist er schon; als Aufforderung hieße er: ‚Leih
+          mir bitte deine Kuchenform!‘“"
   - type: section
     id: rueckblick
     title: Rückblick
     blocks:
       - type: text
-        text: |
-          Du kennst jetzt den Pfosten und weißt: Wo er steht, zeigt die Satzart. An zweiter Stelle steht er im
-          Aussagesatz und in der Ergänzungsfrage, vorn in der Entscheidungsfrage und in der Aufforderung. Im nächsten
-          Kapitel lernst du, wie du die anderen Karten eines Satzes findest.
+        text:
+          "Wo der Pfosten steht, zeigt die Satzart: an zweiter Stelle im Aussagesatz und in der Ergänzungsfrage, vorn
+          in der Entscheidungsfrage und in der Aufforderung. Bisher lagen die Karten fertig vor dir. Im nächsten Kapitel
+          findest du sie selbst."

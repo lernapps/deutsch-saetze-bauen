@@ -1,18 +1,58 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das Genitivobjekt
-description: "Mit „Wessen?“ das seltene Genitivobjekt finden."
-competencies: [objekte]
-scope: >-
-  Die Seite lehrt das seltene Genitivobjekt: Nur wenige Verben verlangen ein Objekt im Genitiv, zum Beispiel „bedürfen“ (brauchen) und „gedenken“ (an etwas denken); du findest es mit „Wessen?“. Beispiel: „Die Pflanze bedarf des Lichts.“ – „Wessen bedarf die Pflanze?“ – „des Lichts“; ebenso „Die Oma gedenkt des Sommers.“ Typischer Fehler: jedes „des“ für ein Genitivobjekt halten; in „Ich sehe das Haus des Opas.“ gehört „des Opas“ zu „das Haus“ und wandert mit ihm, ein Genitivobjekt ist dagegen eine eigene Karte, die das Verb verlangt.
+description: Mit „Wessen?“ das seltene Genitivobjekt finden.
+competencies:
+  - objekte
+scope:
+  "Die Seite lehrt das seltene Genitivobjekt: Nur wenige Verben verlangen ein Objekt im Genitiv, zum Beispiel „bedürfen“
+  (brauchen) und „gedenken“ (an etwas denken); du findest es mit „Wessen?“. Beispiel: „Die Pflanze bedarf des Lichts.“
+  – „Wessen bedarf die Pflanze?“ Typischer Fehler: jedes „des“ für ein Genitivobjekt halten; in „Ich sehe das Haus des
+  Opas.“ gehört „des Opas“ zu „das Haus“ und wandert mit ihm."
 blocks:
+  - type: text
+    text: Du findest Akkusativ- und Dativobjekt. In Reden und alten Geschichten begegnen dir Sätze, in denen keine der
+      beiden Fragen passt. Damit du sie nicht falsch liest, gibt es eine dritte.
   - type: section
     id: einstieg
-    title: Ein seltenes Objekt
+    title: Zwei Sätze, fast gleich
+    blocks:
+      - type: example
+        title: Zwei Sätze (ausgedacht)
+        blocks:
+          - type: text
+            text: |-
+              **1:** „Die Pflanze braucht das Licht.“
+
+              **2:** „Die Pflanze bedarf des Lichts.“
+      - type: single-choice
+        id: fund-licht
+        text: Beide Sätze sagen fast dasselbe. Was ist bei Satz 2 anders?
+        options:
+          - text: „des Lichts“ gehört zu „die Pflanze“.
+            correct: false
+            info: "Du kannst „des Lichts“ allein nach vorn holen: „Des Lichts bedarf die Pflanze.“"
+          - text: Nichts, „bedarf“ ist nur ein seltenes Wort.
+            correct: false
+            info: "Schau auf die Karte dahinter: „das Licht“ und „des Lichts“."
+          - text: "Die Karte hat eine andere Form: „des Lichts“ statt „das Licht“."
+            correct: true
+            info: Das Verb „bedarf“ verlangt einen anderen Fall als „braucht“.
+        explanation: Welchen Fall eine Karte hat, bestimmt das Verb.
+  - type: section
+    id: erklaerung
+    title: Die Frage „Wessen?“
     blocks:
       - type: text
-        text: |
-          Es gibt noch ein drittes Objekt. Es kommt selten vor, nur bei wenigen Verben. Probier: Welche Rolle hat jede
-          Karte? Achte auf „des“.
+        text: |-
+          „bedürfen“ (brauchen) verlangt ein Objekt im Genitiv, ein **Genitivobjekt**. Du findest es mit „Wessen?“: „Wessen bedarf die Pflanze?“ – „des Lichts“. Nur wenige Verben tun das, zum Beispiel auch „gedenken“ (an etwas denken): „Die Oma gedenkt des Sommers.“
+
+          Viel häufiger steht „des …“ hinter einem Nomen. In „Ich sehe das Haus des Opas.“ gehört „des Opas“ zu „das Haus“ und wandert mit ihm.
+
+          **Merke: Ein Genitivobjekt ist eine eigene Karte, die das Verb verlangt.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: rolle-genitiv
         component: SatzKarten
@@ -20,53 +60,44 @@ blocks:
           runde: 26
           modus: rolle
           pfosten: verdeckt
-          rollen: [subjekt, praedikat, genitivobjekt, anderes]
-          plaene: [rollen-genitiv]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          rollen:
+            - subjekt
+            - praedikat
+            - genitivobjekt
+            - anderes
+          plaene:
+            - rollen-genitiv
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [3, 1, 0, 2], seed: 1 }
+            - answer:
+                - 3
+                - 1
+                - 0
+                - 2
+              seed: 1
           rejected:
-            - { answer: [0, 1, 3, 2], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Die Frage „Wessen?“
-    blocks:
-      - type: text
-        text: |
-          Manche Verben verlangen ein Objekt im Genitiv, ein **Genitivobjekt**. Dazu gehören „bedürfen“ (brauchen) und
-          „gedenken“ (an etwas denken). Du findest es mit „Wessen?“: „Wessen bedarf die Pflanze?“ – „des Lichts“.
-      - type: example
-        title: Zwei Verben mit Genitivobjekt
-        blocks:
-          - type: table
-            caption: Das Genitivobjekt ist fett.
-            header: [Satz, Frage]
-            rows:
-              - ["Die Pflanze bedarf **des Lichts**.", Wessen bedarf die Pflanze?]
-              - ["Die Oma gedenkt **des Sommers**.", Wessen gedenkt die Oma?]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Nicht jedes „des“ gehört zu einem Genitivobjekt. In „Ich sehe das Haus des Opas.“ gehört „des Opas“ zu
-              „das Haus“ und wandert mit ihm. Ein Genitivobjekt ist eine eigene Karte, die das Verb verlangt.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 0
+                - 1
+                - 3
+                - 2
+              seed: 1
       - type: vue-component
         id: frage-genitiv
         component: SatzKarten
@@ -74,36 +105,53 @@ blocks:
           runde: 27
           modus: ersetzen
           ersatz: fragewort
-          plaene: [rollen-genitiv, rollen-dativ, rollen-objekte]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - rollen-genitiv
+            - rollen-dativ
+            - rollen-objekte
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1], seed: 1 }
+            - answer:
+                - 1
+              seed: 1
           rejected:
-            - { answer: [2], seed: 1 }
+            - answer:
+                - 2
+              seed: 1
       - type: single-choice
         id: genitiv-oder-nicht
-        text: "In welchem Satz ist „des Hundes“ ein Genitivobjekt?"
+        text: In welchem Satz ist „des Hundes“ ein Genitivobjekt?
         options:
           - text: Das Kind bedarf des Hundes.
             correct: true
-            info: "„bedürfen“ verlangt ein Genitivobjekt. „Wessen bedarf das Kind?“ – „des Hundes“."
+            info: „bedürfen“ verlangt ein Genitivobjekt. „Wessen bedarf das Kind?“ – „des Hundes“.
           - text: Das Kind streichelt den Kopf des Hundes.
             correct: false
-            info: "„des Hundes“ gehört zu „den Kopf“. „Den Kopf des Hundes streichelt das Kind.“ Es wandert mit."
+            info: „des Hundes“ gehört zu „den Kopf“. „Den Kopf des Hundes streichelt das Kind.“ Es wandert mit.
           - text: Das Kind sieht den Ball des Hundes.
             correct: false
-            info: "„des Hundes“ gehört zu „den Ball“ und wandert mit ihm. Es ist kein eigenes Satzglied."
+            info: „des Hundes“ gehört zu „den Ball“ und wandert mit ihm. Es ist kein eigenes Satzglied.
         explanation: Ein Genitivobjekt ist eine eigene Karte, die das Verb verlangt. Sonst gehört der Genitiv zu einem Nomen.
       - type: true-false
         id: genitiv-haeufig
         text: Fast jedes Verb kann ein Genitivobjekt haben.
         answer: false
-        explanation: Nur wenige Verben verlangen ein Genitivobjekt, zum Beispiel „bedürfen“ und „gedenken“. Viel häufiger sind Akkusativ- und Dativobjekt.
+        explanation:
+          Nur wenige Verben verlangen ein Genitivobjekt, zum Beispiel „bedürfen“ und „gedenken“. Viel häufiger
+          sind Akkusativ- und Dativobjekt.

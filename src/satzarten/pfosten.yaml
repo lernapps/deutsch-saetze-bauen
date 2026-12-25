@@ -1,94 +1,115 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Der Pfosten im Satz
-description: "Das gebeugte Verb finden und an seiner Stelle Aussagesatz und Fragesatz unterscheiden."
-competencies: [satzarten]
-scope: >-
-  Die Seite führt den Pfosten ein: das gebeugte Verb, die Form, die zur Person passt (ich repariere, du
-  reparierst, er repariert); beim Umstellen wandern andere Wörter um ihn herum, er bleibt fest. Im Aussagesatz
-  steht der Pfosten an zweiter Stelle, vor ihm genau eine Karte, am Ende ein Punkt; in der Entscheidungsfrage,
-  einer Frage ohne Fragewort, auf die man mit „ja“ oder „nein“ antwortet, steht er ganz vorn. Beispiel: „Ein Baby
-  | repariert | den Regenschirm.“ (Aussagesatz) und „Repariert | ein Baby | den Regenschirm?“
-  (Entscheidungsfrage). Typischer Fehler: Wörter statt Karten zählen; in „Ein kleines Baby repariert …“ stehen
-  drei Wörter, aber nur eine Karte vor dem Pfosten, er steht also an zweiter Stelle.
+description: Das gebeugte Verb finden und an seiner Stelle Aussagesatz und Fragesatz unterscheiden.
+competencies:
+  - satzarten
+scope:
+  "Die Seite führt den Pfosten ein: das gebeugte Verb, die Form, die zur Person passt (ich hole, du holst, er holt).
+  Im Aussagesatz steht der Pfosten an zweiter Stelle, vor ihm genau eine Karte; in der Entscheidungsfrage, einer Frage
+  ohne Fragewort, auf die man mit „ja“ oder „nein“ antwortet, steht er ganz vorn. Beispiel: „Oma holt heute den Hund.“
+  (Aussagesatz) und „Holt Oma heute den Hund?“ (Entscheidungsfrage). Typischer Fehler: Wörter statt Karten zählen; in
+  „Unsere alte Oma holt …“ stehen drei Wörter, aber nur eine Karte vor dem Pfosten, er steht also an zweiter Stelle."
 blocks:
+  - type: text
+    text:
+      "Du kennst Punkt und Fragezeichen. In vielen Nachrichten fehlen sie aber, und du sollst trotzdem sofort merken:
+      Will jemand etwas von dir wissen oder sagt er dir nur etwas? Das steht im Bau des Satzes."
   - type: section
     id: einstieg
-    title: Teilt der Satz etwas mit oder fragt er?
+    title: Zwei Nachrichten ohne Satzzeichen
     blocks:
-      - type: text
-        text: |
-          Auf dieser Seite lernst du, woran du einen Fragesatz erkennst, auch ohne Fragezeichen. Unten liegt ein Satz
-          als Reihe von Karten. Wörter, die zusammengehören, liegen auf einer Karte. Wie du sie findest, lernst du im
-          Kapitel „Grammatische Proben“. Das Satzzeichen am Ende fehlt. Eine Karte hat einen dicken Rahmen. Probier: Ist es
-          ein Aussagesatz oder ein Fragesatz?
-      - type: vue-component
-        id: satzart-einstieg
-        component: SatzKarten
-        props:
-          runde: 1
-          modus: satzart
-          arten: [aussage, entscheidungsfrage]
-          plaene: [satzarten]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: [1], seed: 1 }
-          rejected:
-            - { answer: [0], seed: 1 }
+      - type: example
+        title: Zwei Nachrichten (ausgedacht)
+        blocks:
+          - type: text
+            text: |-
+              **An Papa:** „Oma holt heute den Hund“
+
+              **An Mama:** „Holt Oma heute den Hund“
+      - type: single-choice
+        id: fund-nachricht
+        text: Beide Nachrichten haben dieselben Wörter. Woran merkst du, welche eine Frage ist?
+        options:
+          - text: "Am Wort „heute“: In der Frage ist es wichtiger."
+            correct: false
+            info: „heute“ steht in beiden Nachrichten an derselben Stelle.
+          - text: "An der Stelle von „holt“: Bei der Frage steht es ganz vorn."
+            correct: true
+            info: Nur „holt“ hat seinen Platz gewechselt.
+          - text: "An „Oma“: Steht der Name vorn, ist es eine Frage."
+            correct: false
+            info: Vorn steht „Oma“ in der Nachricht, die nur etwas mitteilt.
+        explanation: "Die Stelle eines Wortes entscheidet: „holt“, das Verb."
   - type: section
     id: erklaerung
     title: Der Pfosten zeigt die Satzart
     blocks:
       - type: text
-        text: |
-          Die Karte mit dem dicken Rahmen ist das **gebeugte Verb**. Das ist die Form, die zur Person passt: ich
-          repariere, du reparierst, er repariert. In dieser App heißt es **Pfosten**.
+        text: |-
+          In beiden Nachrichten steht dasselbe Verb: „holt“. Es passt zur Person (ich hole, du holst, Oma holt). Dieses **gebeugte Verb** heißt in der App **Pfosten**, denn an ihm liest du ab, was der Satz will. Steht er an zweiter Stelle, teilt der Satz etwas mit: ein **Aussagesatz**. Steht er ganz vorn, fragt der Satz, und du antwortest mit „ja“ oder „nein“: eine **Entscheidungsfrage**.
 
-          Im **Aussagesatz** steht der Pfosten an zweiter Stelle. Vor ihm steht genau eine Karte. Im **Fragesatz**,
-          auf den man mit „ja“ oder „nein“ antwortet, steht der Pfosten ganz vorn. So eine Frage heißt
-          **Entscheidungsfrage**.
+          „Zweite Stelle“ heißt nicht zweites Wort. Wörter, die zusammengehören, liegen in der App auf einer **Karte**, und gezählt werden Karten. Wie du Karten selbst findest, lernst du im Kapitel „Grammatische Proben“.
+
+          **Merke: Schau, wo der Pfosten steht. Bei diesen beiden Satzarten gilt: An zweiter Stelle teilt der Satz etwas mit, vorn fragt er.**
+      - type: table
+        caption: Karten zählen, nicht Wörter. Der Pfosten ist fett.
+        header:
+          - Satz
+          - Satzart
+        rows:
+          - - Unsere alte Oma | **holt** | den Hund.
+            - "Aussagesatz: drei Wörter davor, aber eine Karte"
+          - - "**Holt** | unsere alte Oma | den Hund?"
+            - "Entscheidungsfrage: Pfosten vorn"
       - type: definition
         term: Pfosten
-        explanation: |
-          Der Pfosten ist das gebeugte Verb eines Satzes. Es passt zur Person, zum Beispiel „repariert“ zu „er“.
-          Andere Wörter wandern um den Pfosten herum, er selbst bleibt fest.
+        explanation: "Der Pfosten ist das gebeugte Verb eines Satzes, die Form, die zur Person passt: „holt“ zu „Oma“."
       - type: definition
         term: Aussagesatz
         explanation: Ein Aussagesatz teilt etwas mit. Der Pfosten steht an zweiter Stelle. Am Ende steht ein Punkt.
       - type: definition
         term: Entscheidungsfrage
         explanation: Eine Frage ohne Fragewort, auf die du mit „ja“ oder „nein“ antwortest. Der Pfosten steht vorn.
-      - type: example
-        title: Dieselben Karten, zwei Satzarten
-        blocks:
-          - type: table
-            caption: Die Stelle zählt Karten, nicht Wörter. Der Pfosten ist fett.
-            header: [Satz, Satzart]
-            rows:
-              - ["Ein Baby | **repariert** | den Regenschirm.", "Aussagesatz: Pfosten an zweiter Stelle"]
-              - ["**Repariert** | ein Baby | den Regenschirm?", "Entscheidungsfrage: Pfosten vorn"]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              „Stelle“ zählt Karten, nicht Wörter. In „Ein kleines Baby repariert …“ stehen drei Wörter vor dem
-              Pfosten, aber nur eine Karte. Der Pfosten steht also an zweiter Stelle.
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: vue-component
+        id: satzart-einstieg
+        component: SatzKarten
+        props:
+          runde: 1
+          modus: satzart
+          arten:
+            - aussage
+            - entscheidungsfrage
+          plaene:
+            - satzarten
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 1
+              seed: 1
+          rejected:
+            - answer:
+                - 0
+              seed: 1
       - type: vue-component
         id: satzart-ueben
         component: SatzKarten
@@ -96,41 +117,54 @@ blocks:
           runde: 2
           modus: satzart
           pfosten: verdeckt
-          arten: [aussage, entscheidungsfrage]
-          plaene: [satzarten]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          arten:
+            - aussage
+            - entscheidungsfrage
+          plaene:
+            - satzarten
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0], seed: 1 }
+            - answer:
+                - 0
+              seed: 1
           rejected:
-            - { answer: [1], seed: 1 }
+            - answer:
+                - 1
+              seed: 1
       - type: single-choice
         id: pfosten-finden
-        text: "Welches Wort ist der Pfosten im Satz „Am Abend kocht der Opa eine Suppe.“?"
+        text: "Satz: „Am Abend kocht der Opa eine Suppe.“ Welches Wort ist der Pfosten, und warum?"
         options:
-          - text: kocht
+          - text: „Opa“, weil der Opa hier etwas tut.
+            correct: false
+            info: Der Opa tut etwas, aber das Wort „Opa“ ändert sich nicht mit der Person.
+          - text: „Abend“, weil es weit vorn steht.
+            correct: false
+            info: „Abend“ ist ein Nomen. Es lässt sich nicht beugen wie ein Verb.
+          - text: "„kocht“, weil es sich mit der Person ändert: ich koche, er kocht."
             correct: true
-            info: "„kocht“ passt zu „er“: er kocht. Es ist das gebeugte Verb."
-          - text: Abend
-            correct: false
-            info: "„Abend“ ist ein Nomen. Es lässt sich nicht beugen wie ein Verb."
-          - text: Opa
-            correct: false
-            info: "„Opa“ ist ein Nomen. Der Opa macht etwas, aber das Wort dafür ist „kocht“."
-          - text: Suppe
-            correct: false
-            info: "„Suppe“ ist ein Nomen. Der Pfosten ist ein Verb."
-        explanation: Der Pfosten ist das gebeugte Verb. Hier ist es „kocht“, an zweiter Stelle.
+            info: Das ist das gebeugte Verb, hier an zweiter Stelle.
+        explanation: Den Pfosten erkennst du daran, dass er sich mit der Person ändert.
       - type: true-false
         id: drei-woerter-vorn
-        text: "Im Satz „Die freche kleine Ziege frisst das Gras.“ stehen drei Wörter vor dem Pfosten. Also ist es kein Aussagesatz."
+        text: Im Satz „Die freche kleine Ziege frisst das Gras.“ stehen drei Wörter vor dem Pfosten. Also ist es kein Aussagesatz.
         answer: false
-        explanation: >-
-          Die Stelle zählt Karten. „die freche kleine Ziege“ ist eine Karte. Der Pfosten „frisst“ steht an zweiter Stelle: ein Aussagesatz.
+        explanation:
+          "Die Stelle zählt Karten. „die freche kleine Ziege“ ist eine Karte. Der Pfosten „frisst“ steht an zweiter
+          Stelle: ein Aussagesatz."

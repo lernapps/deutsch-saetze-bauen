@@ -1,17 +1,56 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Den Nebensatz umstellen
-description: "Den Nebensatz vor, hinter und in den Hauptsatz stellen."
-competencies: [satzreihe-und-satzgefuege]
-scope: >-
-  Die Seite zeigt, dass der ganze Nebensatz wie eine Karte wandert: Er kann hinten, vorn oder mitten im Hauptsatz direkt hinter dem Pfosten stehen (das klingt etwas steif, ist aber richtig, mit Komma davor und dahinter). Steht er vorn, besetzt er den Platz vor dem Pfosten des Hauptsatzes, und sofort folgt der Pfosten. Beispiel: „Die Kuh liest die Zeitung, weil das Sofa schnarcht.“, „Weil das Sofa schnarcht, liest die Kuh die Zeitung.“, „Die Kuh liest, weil das Sofa schnarcht, die Zeitung.“ Typischer Fehler: nach einem vorangestellten Nebensatz noch eine Karte vor den Pfosten stellen; „Weil das Sofa schnarcht, die Kuh liest.“ ist falsch.
+description: Den Nebensatz vor, hinter und in den Hauptsatz stellen.
+competencies:
+  - satzreihe-und-satzgefuege
+scope: "Die Seite zeigt, dass der ganze Nebensatz wie eine Karte wandert: Er kann hinten, vorn oder mitten im Hauptsatz
+  direkt hinter dem Pfosten stehen. Steht er vorn, besetzt er den Platz vor dem Pfosten des Hauptsatzes, und sofort folgt
+  der Pfosten. Beispiel: „Wenn es dunkel ist, mache ich Licht.“ Typischer Fehler: nach einem vorangestellten Nebensatz
+  noch eine Karte vor den Pfosten stellen; „Wenn es dunkel ist, ich mache Licht.“ ist falsch."
 blocks:
+  - type: text
+    text: "Du baust Satzgefüge. In Geschichten und Nachrichten beginnst du oft mit der Bedingung oder dem Grund: „Wenn
+      …“, „Weil …“. Dabei passiert vielen derselbe Fehler."
   - type: section
     id: einstieg
-    title: Der Nebensatz wandert
+    title: Karims erster Satz
+    blocks:
+      - type: example
+        title: Aus Karims Text (ausgedacht)
+        blocks:
+          - type: text
+            text: „Wenn es dunkel ist, ich mache Licht.“
+      - type: single-choice
+        id: fund-dunkel
+        text: Karims Satz klingt falsch. Woran liegt es?
+        options:
+          - text: Nach „Wenn“ gehört „ist“ an die zweite Stelle.
+            correct: false
+            info: Im Nebensatz steht der Pfosten am Ende, so wie hier.
+          - text: Ein Nebensatz darf nie vorn stehen.
+            correct: false
+            info: „Weil es regnet, bleibe ich hier.“ ist richtig.
+          - text: "Vor „mache“ stehen zwei Karten: der Nebensatz und „ich“."
+            correct: true
+            info: Nur eine Karte hat vor dem Pfosten Platz.
+        explanation: Der ganze Nebensatz besetzt den Platz vor dem Pfosten.
+  - type: section
+    id: erklaerung
+    title: Der Nebensatz ist eine Karte
     blocks:
       - type: text
-        text: |
-          Ein Nebensatz kann vorn oder hinten stehen. Probier: Stell ihn an den Anfang. Er ist hier eine einzige Karte.
+        text: |-
+          Der ganze Nebensatz wandert wie eine Karte. Steht er vorn, besetzt er den Platz vor dem Pfosten des Hauptsatzes. Dann kommt sofort der Pfosten: „Wenn es dunkel ist, **mache** ich Licht.“
+
+          Er kann auch hinten stehen („Ich mache Licht, wenn es dunkel ist.“) oder mitten im Hauptsatz direkt hinter dem Pfosten („Ich mache, wenn es dunkel ist, Licht.“). Das klingt etwas steif, ist aber richtig.
+
+          **Merke: Vor dem Pfosten ist Platz für genau eine Karte, und ein ganzer Nebensatz zählt als eine.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Stell den Nebensatz an den Anfang. Er ist hier eine einzige Karte.
       - type: vue-component
         id: umstellen-nebensatz
         component: SatzKarten
@@ -19,57 +58,45 @@ blocks:
           runde: 38
           modus: umstellen
           nebensatz: karte
-          plaene: [satzgefuege]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - satzgefuege
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [3, 1, 0, 2], seed: 1 }
-            - { answer: [3, 1, 2, 0], seed: 1 }
+            - answer:
+                - 3
+                - 1
+                - 0
+                - 2
+              seed: 1
+            - answer:
+                - 3
+                - 1
+                - 2
+                - 0
+              seed: 1
           rejected:
-            - { answer: [3, 0, 1, 2], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Der Nebensatz ist eine Karte
-    blocks:
-      - type: text
-        text: |
-          Der ganze Nebensatz wandert wie eine Karte. Steht er vorn, besetzt er den Platz vor dem Pfosten des
-          Hauptsatzes. Dann kommt sofort der Pfosten: „Weil das Sofa schnarcht, **liest** die Kuh.“
-
-          Der Nebensatz kann auch mitten im Hauptsatz stehen, direkt hinter dem Pfosten: „Die Kuh liest, weil das Sofa
-          schnarcht, die Zeitung.“ Das klingt etwas steif, ist aber richtig.
-      - type: example
-        title: Drei Stellen für den Nebensatz
-        blocks:
-          - type: table
-            caption: Der Pfosten des Hauptsatzes ist fett.
-            header: [Stelle, Satz]
-            rows:
-              - [hinten, "Die Kuh **liest** die Zeitung, weil das Sofa schnarcht."]
-              - [vorn, "Weil das Sofa schnarcht, **liest** die Kuh die Zeitung."]
-              - [Mitte, "Die Kuh **liest**, weil das Sofa schnarcht, die Zeitung."]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Steht der Nebensatz vorn, darf keine weitere Karte vor dem Pfosten stehen. „Weil das Sofa schnarcht, die
-              Kuh liest.“ ist falsch.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 3
+                - 0
+                - 1
+                - 2
+              seed: 1
       - type: vue-component
         id: bauen-gefuege-frei
         component: SatzKarten
@@ -77,63 +104,100 @@ blocks:
           runde: 39
           modus: bauen
           stelle: wechselnd
-          plaene: [satzgefuege]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - satzgefuege
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 3, 4, 5, 2], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 3
+                - 4
+                - 5
+                - 2
+              seed: 1
           rejected:
-            - { answer: [0, 1, 3, 5, 4, 2], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 3
+                - 5
+                - 4
+                - 2
+              seed: 1
       - type: single-choice
         id: vorn-pfosten
-        text: "Welcher Satz ist richtig gebaut?"
+        text: Welcher Satz ist richtig gebaut?
         options:
-          - text: "Wenn es regnet, bleibt der Opa zu Hause."
+          - text: Wenn es regnet, bleibt der Opa zu Hause.
             correct: true
-            info: "Der Nebensatz steht vorn, dann kommt sofort der Pfosten „bleibt“."
-          - text: "Wenn es regnet, der Opa bleibt zu Hause."
+            info: Der Nebensatz steht vorn, dann kommt sofort der Pfosten „bleibt“.
+          - text: Wenn es regnet, der Opa bleibt zu Hause.
             correct: false
             info: "Vor dem Pfosten „bleibt“ stehen hier zwei Karten: der Nebensatz und „der Opa“."
-          - text: "Wenn regnet es, bleibt der Opa zu Hause."
+          - text: Wenn regnet es, bleibt der Opa zu Hause.
             correct: false
-            info: "Im Nebensatz gehört der Pfosten „regnet“ ans Ende."
+            info: Im Nebensatz gehört der Pfosten „regnet“ ans Ende.
         explanation: Steht der Nebensatz vorn, folgt direkt der Pfosten des Hauptsatzes.
       - type: true-false
         id: mitte-erlaubt
-        text: "„Der Hund bellt, weil die Katze faucht, laut.“ Ein Nebensatz darf auch mitten im Hauptsatz stehen."
+        text: „Der Hund bellt, weil die Katze faucht, laut.“ Ein Nebensatz darf auch mitten im Hauptsatz stehen.
         answer: true
         explanation: Der Nebensatz kann hinter dem Pfosten mitten im Hauptsatz stehen. Davor und dahinter steht ein Komma.
+  - type: section
+    id: selbst
+    title: Eine Nachricht an den Trainer
+    blocks:
       - type: open-task
-        id: eigene-saetze-verbinden
-        task: Schreib zwei kurze eigene Sätze, die zusammenpassen. Verbinde sie einmal mit „denn“ und einmal mit „weil“. Stell den weil-Satz danach an den Anfang.
+        id: nachricht-trainer
+        task:
+          "Du kannst heute nicht zum Training. Deine Nachricht an Trainer Demir klingt noch wie eine Liste. Schreib sie
+          neu: mit einem Satzgefüge, das mit „Weil“ beginnt, und einer Satzreihe. Dein Freund schlägt vor: „Weil ich habe
+          Zahnschmerzen, ich komme nicht.“ Erkläre ihm in zwei Sätzen, was daran falsch ist."
+        material:
+          - type: text
+            text: |-
+              **Dein Entwurf (ausgedacht)**
+
+              „Ich komme heute nicht. Ich habe Zahnschmerzen. Am Freitag komme ich wieder. Der Zahnarzt erlaubt es.“
         points:
-          - {
-              text: "Nach „denn“ steht der Pfosten an zweiter Stelle: Das ist eine Satzreihe.",
-              source: /teilsaetze/satzreihe-satzgefuege/#erklaerung,
-            }
-          - {
-              text: "Im weil-Satz steht der Pfosten am Ende: Das ist ein Satzgefüge.",
-              source: /teilsaetze/satzreihe-satzgefuege/#erklaerung,
-            }
-          - {
-              text: "Steht der weil-Satz vorn, folgt direkt danach der Pfosten des Hauptsatzes.",
-              source: /teilsaetze/nebensatz-umstellen/#erklaerung,
-            }
-          - { text: "Zwischen den Teilsätzen steht ein Komma.", kind: form }
-        solution: "Zum Beispiel: „Der Hund bellt. Der Briefträger kommt.“ – „Der Hund bellt, denn der Briefträger kommt.“ – „Der Hund bellt, weil der Briefträger kommt.“ – „Weil der Briefträger kommt, bellt der Hund.“"
+          - text:
+              "Das „Weil“-Gefüge: „habe“ steht im Nebensatz am Ende, gleich danach der Pfosten „komme“: „Weil ich Zahnschmerzen
+              habe, komme ich heute nicht.“"
+            source: /teilsaetze/nebensatz-umstellen/#erklaerung
+          - text:
+              "Die Satzreihe aus den letzten zwei Sätzen: „Am Freitag komme ich wieder, denn der Zahnarzt erlaubt es.“
+              „komme“ und „erlaubt“ stehen an zweiter Stelle, „denn“ zählt nicht mit."
+            source: /teilsaetze/satzreihe-satzgefuege/#erklaerung
+          - text:
+              "Fehler 1: Im Nebensatz gehört „habe“ ans Ende. Fehler 2: Vor „komme“ stehen zwei Karten, der Nebensatz und
+              „ich“."
+            source: /teilsaetze/nebensatz-umstellen/#erklaerung
+        solution:
+          "„Hallo Herr Demir! Weil ich Zahnschmerzen habe, komme ich heute nicht. Am Freitag komme ich wieder, denn
+          der Zahnarzt erlaubt es.“ – „In deinem Satz stecken zwei Fehler: ‚habe‘ gehört im weil-Satz ans Ende. Und vor ‚komme‘
+          darf nur der weil-Satz stehen, nicht auch noch ‚ich‘.“"
   - type: section
     id: rueckblick
     title: Rückblick
     blocks:
       - type: text
-        text: |
+        text:
           Zwei Pfosten heißen zwei Teilsätze. Im Hauptsatz steht der Pfosten an zweiter Stelle, im Nebensatz am Ende.
-          Zwei Hauptsätze bilden eine Satzreihe, Hauptsatz und Nebensatz ein Satzgefüge. Im letzten Kapitel bekommen
-          Karten Unterkarten, und ein Nebensatz hängt an einem Nomen.
+          Im letzten Kapitel bekommen Karten Unterkarten, und ein Nebensatz hängt an einem Nomen.
