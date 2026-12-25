@@ -63,13 +63,13 @@ Du findest das Prädikat. Dazu gehört jemand oder etwas, der das tut. Verwechse
 
 ### Frag mit dem Prädikat
 
-- **Subjekt**: Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ und das Prädikat antwortet. Es steht im Nominativ.
-
 „den Hund“ steht vorn, tut aber nichts. Frag mit dem Prädikat: „Wer oder was jagt?“ Die Antwort ist „die Katze“. Diese Karte ist das **Subjekt**. Es steht im Nominativ, das ist der Fall, nach dem du mit „Wer oder was?“ fragst. „den Hund“ steht nicht im Nominativ, sonst hieße es „der Hund“.
 
 Das Subjekt steht oft vorn, aber nicht immer, denn vor dem Pfosten darf jede Karte stehen.
 
 **Merke: Nicht die Stelle, sondern die Frage „Wer oder was?“ findet das Subjekt.**
+
+- **Subjekt**: Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ und das Prädikat antwortet. Es steht im Nominativ.
 
 ### Übung
 

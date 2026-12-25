@@ -65,12 +65,6 @@ Bisher lagen die Karten fertig vor dir. Aber wie findet man sie? Das brauchst du
 
 ### Was zusammen wandert, ist ein Satzglied
 
-- **Umstellprobe**: Bei der Umstellprobe stellst du einen Satz um, ohne Wörter wegzulassen oder neue dazuzunehmen. Wörter, die dabei immer zusammenbleiben, bilden ein Satzglied.
-
-- **Satzglied**: Ein Satzglied ist ein Wort oder eine Wortgruppe, die du beim Umstellen nur als Ganzes verschieben kannst. Jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen.
-
-- **Karte**: So heißt in dieser App ein Satzglied. Beim Umstellen wandert sie als Ganzes.
-
 „die Kissen des Hundes“ gehört zusammen. Welche Wörter zusammengehören, prüfst du mit der **Umstellprobe**: Du stellst um und schaust, was mitwandern muss, damit der Satz richtig klingt und dasselbe sagt. So eine Gruppe ist ein **Satzglied**, in der App eine **Karte**.
 
 In einem Satz, der etwas mitteilt, hat vor dem Pfosten genau eine Karte Platz. Holst du eine nach vorn, rückt die alte hinter den Pfosten. Auch der Pfosten ist ein Satzglied, aber ein besonderes: Solange der Satz eine Mitteilung bleibt, wandert er nicht. Er gehört zum **Prädikat**, oft ist er das ganze Prädikat.
@@ -82,6 +76,12 @@ Drei Fassungen eines Satzes: Vor dem Pfosten „leiht“ steht immer genau eine 
 - Der Bruder | leiht | dem Opa | ein schönes Buch.
 - Ein schönes Buch | leiht | der Bruder | dem Opa.
 - Dem Opa | leiht | der Bruder | ein schönes Buch.
+
+- **Umstellprobe**: Bei der Umstellprobe stellst du einen Satz um, ohne Wörter wegzulassen oder neue dazuzunehmen. Wörter, die dabei immer zusammenbleiben, bilden ein Satzglied.
+
+- **Satzglied**: Ein Satzglied ist ein Wort oder eine Wortgruppe, die du beim Umstellen nur als Ganzes verschieben kannst. Jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen.
+
+- **Karte**: So heißt in dieser App ein Satzglied. Beim Umstellen wandert sie als Ganzes.
 
 ### Übung
 

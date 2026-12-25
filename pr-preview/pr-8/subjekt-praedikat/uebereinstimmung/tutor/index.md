@@ -65,13 +65,13 @@ Jan sagt: „‚Den Kindern‘ ist Mehrzahl, also ‚schmecken‘.“
 
 ### Die Übereinstimmungsprobe
 
-- **Übereinstimmungsprobe**: Bei der Übereinstimmungsprobe setzt du eine Karte in den Plural. Ändert sich das Prädikat mit, ist die Karte das Subjekt.
-
 Der Pfosten richtet sich nach dem Subjekt, nicht nach der Karte, die vorn steht oder ihm am nächsten ist. Darum heißt es: „Den Kindern schmeckt der Kuchen.“
 
 Das kannst du ausnutzen: Setz eine Karte in den Plural (Mehrzahl). „die Kuchen schmecken“: Der Pfosten ändert sich mit, also ist „der Kuchen“ das Subjekt. „dem Kind schmeckt“: Der Pfosten bleibt, also ist „dem Kind“ nicht das Subjekt. Das ist die **Übereinstimmungsprobe**. Auch ein Pronomen kann Subjekt sein: „Ihr spielt.“, „Du spielst.“
 
 **Merke: Nur beim Subjekt ändert sich der Pfosten mit.**
+
+- **Übereinstimmungsprobe**: Bei der Übereinstimmungsprobe setzt du eine Karte in den Plural. Ändert sich das Prädikat mit, ist die Karte das Subjekt.
 
 ### Übung
 

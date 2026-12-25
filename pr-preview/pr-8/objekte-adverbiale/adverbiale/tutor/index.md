@@ -65,8 +65,6 @@ Objekte sagen, wen oder was es trifft. Erzählt dir aber jemand „Wir treffen u
 
 ### Vier Fragen, vier Adverbiale
 
-- **Adverbiale**: Eine adverbiale Bestimmung (kurz Adverbiale) sagt, wann, wo, wie oder warum etwas geschieht. Meist kannst du sie weglassen, ohne dass dem Satz etwas fehlt.
-
 Solche Karten heißen **adverbiale Bestimmungen**, kurz **Adverbiale**. Die Frage, auf die sie antworten, gibt ihnen den Namen:
 
 - „abends“ antwortet auf „Wann? Wie lange? Wie oft?“: ein Adverbiale **der Zeit**
@@ -77,6 +75,8 @@ Solche Karten heißen **adverbiale Bestimmungen**, kurz **Adverbiale**. Die Frag
 Ein Adverbiale kann ein Wort sein oder eine ganze Gruppe, die zusammen wandert.
 
 **Merke: Nicht die Präposition, sondern die Frage bestimmt die Art:** „vor dem Essen“ (Wann?) ist Zeit, „vor dem Haus“ (Wo?) ist Ort.
+
+- **Adverbiale**: Eine adverbiale Bestimmung (kurz Adverbiale) sagt, wann, wo, wie oder warum etwas geschieht. Meist kannst du sie weglassen, ohne dass dem Satz etwas fehlt.
 
 ### Übung
 

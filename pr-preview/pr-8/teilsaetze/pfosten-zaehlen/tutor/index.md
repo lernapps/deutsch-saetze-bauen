@@ -65,15 +65,15 @@ Die Karten eines Satzes kennst du. Viele Sätze, die du liest, haben aber zwei P
 
 ### Zwei Pfosten, zwei Sätze
 
-- **Hauptsatz**: Ein Teilsatz, in dem der Pfosten an zweiter Stelle steht (in Fragen und Aufforderungen vorn). Er kann allein stehen.
-
-- **Nebensatz**: Ein Teilsatz, in dem der Pfosten am Ende steht. Er beginnt oft mit einer Konjunktion wie „weil“ und kann nicht allein stehen.
-
 Jeder Pfosten gehört zu einem eigenen Satz, einem **Teilsatz**: zwei Pfosten, zwei Teilsätze.
 
 „Der Hund holt den Ball“ kann allein stehen, der Pfosten steht an zweiter Stelle: ein **Hauptsatz**. Das „denn“ davor zählt nicht als Karte. „weil der Hund den Ball holt“ kann nicht allein stehen, der Pfosten steht am Ende: ein **Nebensatz**.
 
 **Merke: Ein Komma allein macht noch keinen Nebensatz. Schau, wo der Pfosten steht.**
+
+- **Hauptsatz**: Ein Teilsatz, in dem der Pfosten an zweiter Stelle steht (in Fragen und Aufforderungen vorn). Er kann allein stehen.
+
+- **Nebensatz**: Ein Teilsatz, in dem der Pfosten am Ende steht. Er beginnt oft mit einer Konjunktion wie „weil“ und kann nicht allein stehen.
 
 ### Übung
 

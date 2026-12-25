@@ -65,15 +65,15 @@ Du unterscheidest Haupt- und Nebensatz. Daraus siehst du, wie Teilsätze zusamme
 
 ### Satzreihe und Satzgefüge
 
-- **Satzreihe**: Ein Satz aus zwei oder mehr Hauptsätzen.
-
-- **Satzgefüge**: Ein Satz aus einem Hauptsatz und mindestens einem Nebensatz.
-
 In A stehen alle Pfosten an zweiter Stelle: lauter Hauptsätze. Eine solche Folge heißt **Satzreihe**. Zwischen den Teilen steht oft „und“, „oder“, „aber“ oder „denn“, manchmal nur ein Komma.
 
 In B steht in „obwohl die Katze schläft“ der Pfosten am Ende. Ein Hauptsatz mit mindestens einem Nebensatz ist ein **Satzgefüge**. Ein Satz mit nur einem Pfosten ist ein **einfacher Satz**.
 
 **Merke: Zähl die Pfosten und schau, ob einer am Ende steht.** „denn“ und „weil“ nennen beide einen Grund, bauen aber verschieden.
+
+- **Satzreihe**: Ein Satz aus zwei oder mehr Hauptsätzen.
+
+- **Satzgefüge**: Ein Satz aus einem Hauptsatz und mindestens einem Nebensatz.
 
 ### Übung
 

@@ -63,13 +63,13 @@ Du kennst Subjekt und Prädikat. Die übrigen Karten sagen, wen etwas trifft. Li
 
 ### Jedes Objekt hat seine Frage
 
-- **Objekt**: Ein Objekt ist ein Satzglied, das das Verb verlangt. Es heißt nach seinem Fall: Akkusativobjekt (Wen oder was?), Dativobjekt (Wem?), Genitivobjekt (Wessen?).
-
 Jemand stellt **jemandem** **jemanden** vor. Außer dem Subjekt verlangt „vorstellen“ also zwei Karten. Solche Karten heißen **Objekte**, und ihr Name kommt vom Fall.
 
 „Wen oder was stellt der Lehrer vor?“ – „den Direktor“: **Akkusativobjekt**. „Wem stellt der Lehrer ihn vor?“ – „der neuen Schülerin“: **Dativobjekt**. Bist du unsicher, ersetz die Karte durch ein Pronomen: „ihm“ oder „ihr“ steht für ein Dativobjekt, „ihn“ für ein Akkusativobjekt.
 
 **Merke: Frag mit dem Prädikat. Die Frage, nicht die Stelle, sagt dir das Objekt.**
+
+- **Objekt**: Ein Objekt ist ein Satzglied, das das Verb verlangt. Es heißt nach seinem Fall: Akkusativobjekt (Wen oder was?), Dativobjekt (Wem?), Genitivobjekt (Wessen?).
 
 ### Übung
 

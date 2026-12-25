@@ -67,10 +67,6 @@ Aussagesatz und Entscheidungsfrage erkennst du schon. Wenn du aber wissen willst
 
 ### Fragewort vorn, Befehlsform vorn
 
-- **Ergänzungsfrage**: Eine Frage mit einem Fragewort am Anfang. Der Pfosten steht an zweiter Stelle.
-
-- **Aufforderungssatz**: Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein Ausrufezeichen.
-
 „Wann“ ist ein **Fragewort**. Es steht für das, was Lina nicht weiß, und Ben füllt die Lücke: „um fünf“. Darum heißt so ein Satz **Ergänzungsfrage**. Der Pfosten bleibt an zweiter Stelle, direkt hinter dem Fragewort.
 
 Mit „Bring“ will Lina nichts wissen. Ben soll etwas tun: ein **Aufforderungssatz**. Der Pfosten steht vorn in der **Befehlsform**, und „du“ fehlt, denn Ben ist ja angesprochen. Die Befehlsform hat kein „-st“. An mehrere heißt es „Bringt den Ball!“, höflich „Bringen Sie den Ball!“.
@@ -83,6 +79,10 @@ Alle vier Satzarten mit denselben Wörtern. Der Pfosten ist fett.:
 - **Holt** der Hund den Ball? | Entscheidungsfrage
 - Was **holt** der Hund? | Ergänzungsfrage
 - **Hol** den Ball! | Aufforderungssatz
+
+- **Ergänzungsfrage**: Eine Frage mit einem Fragewort am Anfang. Der Pfosten steht an zweiter Stelle.
+
+- **Aufforderungssatz**: Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein Ausrufezeichen.
 
 ### Übung
 

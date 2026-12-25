@@ -63,13 +63,13 @@ Du kannst Sätze in Satzglieder schneiden. Beim Schreiben merkst du oft: Dasselb
 
 ### Die Ersatzprobe
 
-- **Ersatzprobe**: Bei der Ersatzprobe ersetzt du ein Satzglied durch ein anderes Wort, zum Beispiel durch ein Pronomen oder ein Fragewort. Der Satz muss dabei richtig bleiben.
-
 Es ist immer derselbe Mann, aber das Pronomen richtet sich nach dem Fall der Gruppe, die es ersetzt: Wer? „er“. Wen? „ihn“. Wem? „ihm“. Dass du eine ganze Gruppe durch ein Wort ersetzen kannst, zeigt noch einmal: Sie ist ein Satzglied. Das ist die **Ersatzprobe**.
 
 Du kannst auch mit einem Fragewort nach der Gruppe fragen, das dann vorn steht: „Wem gibt die Kapitänin den Ball?“ Nach Menschen und Tieren fragst du mit „wer“, „wen“, „wem“, nach Sachen mit „was“.
 
 **Merke: Erst fragen (Wer? Wen? Wem?), dann das Pronomen nehmen, das zum Fall passt.**
+
+- **Ersatzprobe**: Bei der Ersatzprobe ersetzt du ein Satzglied durch ein anderes Wort, zum Beispiel durch ein Pronomen oder ein Fragewort. Der Satz muss dabei richtig bleiben.
 
 ### Übung
 

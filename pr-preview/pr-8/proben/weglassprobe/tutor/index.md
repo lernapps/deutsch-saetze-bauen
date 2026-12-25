@@ -67,13 +67,13 @@ Du findest Satzglieder und kannst sie ersetzen. Nun fragst du: Welche braucht ei
 
 ### Was der Pfosten braucht
 
-- **Weglassprobe**: Bei der Weglassprobe lässt du Satzglieder weg. Was der Satz unbedingt braucht, muss bleiben. Was du weglassen kannst, ohne dass etwas fehlt, ist eine freie Angabe.
-
 Zettel B klingt unfertig, weil „stellen“ sagen muss, wohin etwas kommt. „Heute Abend“ und „schnell“ darf man streichen, der Satz bleibt vollständig. So prüfst du mit der **Weglassprobe**, was der Pfosten braucht: „findet“ braucht jemanden, der findet, und etwas, das gefunden wird.
 
 Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn: „Heute findet der Onkel einen Schlüssel.“ wird zu „Der Onkel findet einen Schlüssel.“
 
 **Merke: Frag nach dem Bau, nicht nach der Wichtigkeit.** „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig.
+
+- **Weglassprobe**: Bei der Weglassprobe lässt du Satzglieder weg. Was der Satz unbedingt braucht, muss bleiben. Was du weglassen kannst, ohne dass etwas fehlt, ist eine freie Angabe.
 
 ### Übung
 

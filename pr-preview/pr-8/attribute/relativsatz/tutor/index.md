@@ -65,10 +65,6 @@ Du beschreibst Nomen mit Attributen. Manchmal reicht ein Wort nicht: „der Freu
 
 ### Das Relativpronomen zeigt auf das Nomen
 
-- **Relativsatz**: Ein Nebensatz, der ein Nomen genauer beschreibt. Er beginnt mit einem Relativpronomen und ist ein Attribut.
-
-- **Relativpronomen**: Ein Pronomen am Anfang des Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt auf das Nomen davor.
-
 Der neue Teil ist ein Nebensatz, sein Pfosten „liegt“ steht am Ende. Er beschreibt ein Nomen, also ist er ein Attribut: ein **Relativsatz**. Er steht direkt hinter dem Nomen und beginnt mit einem **Relativpronomen**, das für das Nomen steht.
 
 Geschlecht (Genus) und Zahl (Numerus) kommen vom Nomen: der Hut, **der** …; die Feder, **die** …; die Hüte, **die** …. Den Fall bestimmt der Relativsatz selbst. Frag in ihm: „der Brief, **den** die Giraffe holt“ – Wen oder was holt sie? Also „den“. „der Freund, **dem** sie hilft“ – Wem hilft sie? Also „dem“. Im Dativ Plural heißt es „**denen**“: die Kinder, denen sie hilft.
@@ -76,6 +72,10 @@ Geschlecht (Genus) und Zahl (Numerus) kommen vom Nomen: der Hut, **der** …; di
 In „das Buch, das dort liegt“ ist das erste „das“ der Artikel, das zweite das Relativpronomen.
 
 **Merke: Genus und Numerus kommen vom Nomen, der Fall aus dem Relativsatz.**
+
+- **Relativsatz**: Ein Nebensatz, der ein Nomen genauer beschreibt. Er beginnt mit einem Relativpronomen und ist ein Attribut.
+
+- **Relativpronomen**: Ein Pronomen am Anfang des Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt auf das Nomen davor.
 
 ### Übung
 

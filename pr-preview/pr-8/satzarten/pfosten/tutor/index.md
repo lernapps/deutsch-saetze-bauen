@@ -65,12 +65,6 @@ Du kennst Punkt und Fragezeichen. In vielen Nachrichten fehlen sie aber, und du 
 
 ### Der Pfosten zeigt die Satzart
 
-- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes, die Form, die zur Person passt: „repariert“ zu „er“.
-
-- **Aussagesatz**: Ein Aussagesatz teilt etwas mit. Der Pfosten steht an zweiter Stelle. Am Ende steht ein Punkt.
-
-- **Entscheidungsfrage**: Eine Frage ohne Fragewort, auf die du mit „ja“ oder „nein“ antwortest. Der Pfosten steht vorn.
-
 In beiden Nachrichten steht dasselbe Verb: „holt“. Es passt zur Person (ich hole, du holst, Oma holt). Dieses **gebeugte Verb** heißt in der App **Pfosten**, denn an ihm liest du ab, was der Satz will. Steht er an zweiter Stelle, teilt der Satz etwas mit: ein **Aussagesatz**. Steht er ganz vorn, fragt der Satz, und du antwortest mit „ja“ oder „nein“: eine **Entscheidungsfrage**.
 
 „Zweite Stelle“ heißt nicht zweites Wort. Wörter, die zusammengehören, liegen in der App auf einer **Karte**, und gezählt werden Karten. Wie du Karten selbst findest, lernst du im Kapitel „Grammatische Proben“.
@@ -81,6 +75,12 @@ Karten zählen, nicht Wörter. Der Pfosten ist fett.:
 - Satz | Satzart
 - Ein kleines Baby | **repariert** | den Regenschirm. | Aussagesatz: drei Wörter davor, aber eine Karte
 - **Repariert** | ein kleines Baby | den Regenschirm? | Entscheidungsfrage: Pfosten vorn
+
+- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes, die Form, die zur Person passt: „repariert“ zu „er“.
+
+- **Aussagesatz**: Ein Aussagesatz teilt etwas mit. Der Pfosten steht an zweiter Stelle. Am Ende steht ein Punkt.
+
+- **Entscheidungsfrage**: Eine Frage ohne Fragewort, auf die du mit „ja“ oder „nein“ antwortest. Der Pfosten steht vorn.
 
 ### Übung
 

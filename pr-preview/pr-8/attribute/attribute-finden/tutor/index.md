@@ -63,8 +63,6 @@ Satzglieder und Teilsätze kennst du. Jetzt schaust du in die Karten hinein. „
 
 ### Unterkarten
 
-- **Attribut**: Ein Attribut beschreibt ein Nomen genauer. Es ist ein Teil eines Satzglieds und wandert beim Umstellen mit seinem Nomen.
-
 „rote“ und „mit der Kapuze“ sind kein eigenes Satzglied, sondern ein Teil davon: eine **Unterkarte**. Ein Teil, der ein Nomen genauer beschreibt, heißt **Attribut**. Seinen Namen bekommt er von seiner Form:
 
 - **Adjektivattribut:** „die **rote** Jacke“
@@ -74,6 +72,8 @@ Satzglieder und Teilsätze kennst du. Jetzt schaust du in die Karten hinein. „
 Vorsicht: Eine Gruppe mit Präposition kann auch ein eigenes Satzglied sein. In „Die Katze spielt mit der Feder.“ wandert „mit der Feder“ allein: „Mit der Feder spielt die Katze.“
 
 **Merke: Die Umstellprobe entscheidet: Was mit dem Nomen wandern muss, ist ein Attribut.**
+
+- **Attribut**: Ein Attribut beschreibt ein Nomen genauer. Es ist ein Teil eines Satzglieds und wandert beim Umstellen mit seinem Nomen.
 
 ### Übung
 

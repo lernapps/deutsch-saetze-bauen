@@ -67,13 +67,13 @@ Du kannst Sätze kürzen. Oft brauchst du das Gegenteil: In einer Einladung fehl
 
 ### Platz hinter dem Pfosten
 
-- **Erweiterungsprobe**: Bei der Erweiterungsprobe fügst du ein neues Satzglied in einen Satz ein. So siehst du, an welchen Stellen der Satz wachsen kann.
-
 Versuch 1 scheitert, weil vor dem Pfosten nur eine Karte Platz hat, und dort steht schon „die Klasse“. Hinter dem Pfosten ist mehr Platz: Eine Angabe passt zwischen die Karten und auch ans Ende. Fügst du so ein neues Satzglied ein und schaust, wo der Satz wachsen kann, ist das die **Erweiterungsprobe**.
 
 Soll „am Freitag“ nach vorn, muss „die Klasse“ hinter den Pfosten: „Am Freitag spielt die Klasse ein Theaterstück.“ Das ist zugleich eine Umstellprobe.
 
 **Merke: Vor den Pfosten darf die neue Karte nur, wenn die alte ihren Platz räumt.**
+
+- **Erweiterungsprobe**: Bei der Erweiterungsprobe fügst du ein neues Satzglied in einen Satz ein. So siehst du, an welchen Stellen der Satz wachsen kann.
 
 ### Übung
 

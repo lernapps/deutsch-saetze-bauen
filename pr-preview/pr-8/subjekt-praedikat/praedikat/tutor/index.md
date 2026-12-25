@@ -63,15 +63,15 @@ Du schneidest Sätze in Karten. Jetzt bekommen die Karten Namen, zuerst die wich
 
 ### Der Pfosten ist das Prädikat
 
-- **Prädikat**: Das Prädikat sagt, was geschieht oder was jemand tut. Sein gebeugtes Verb ist der Pfosten. Hat das Prädikat mehrere Teile, steht der Rest am Satzende. Du findest es mit der Konjugationsprobe.
-
-- **Konjugationsprobe**: Bei der Konjugationsprobe setzt du „ich“, „du“ oder „wir“ vor ein Wort. Lässt es sich passend verändern (ich helfe, du hilfst), ist es ein Verb.
-
 „spielen“ passt sich an die Person an: die Kinder spielen, ein Kind spielt. „Verstecken“ bleibt gleich; es ist hier der Name eines Spiels. Das Wort, das sich anpasst, ist der Pfosten, und er ist das **Prädikat** des Satzes (bei Prädikaten aus zwei Teilen nur der erste Teil; die kommen später).
 
 Ob ein Wort überhaupt ein Verb ist, zeigt die **Konjugationsprobe**: „ich spiele, du spielst“ geht. Bei „Kinder“ geht es nicht: „ich kinder“ gibt es nicht. Das Verb, das zur Person im Satz passt, ist der Pfosten.
 
 **Merke: Das Prädikat kann wie die Grundform aussehen. Entscheidend ist, dass es zur Person passt.**
+
+- **Prädikat**: Das Prädikat sagt, was geschieht oder was jemand tut. Sein gebeugtes Verb ist der Pfosten. Hat das Prädikat mehrere Teile, steht der Rest am Satzende. Du findest es mit der Konjugationsprobe.
+
+- **Konjugationsprobe**: Bei der Konjugationsprobe setzt du „ich“, „du“ oder „wir“ vor ein Wort. Lässt es sich passend verändern (ich helfe, du hilfst), ist es ein Verb.
 
 ### Übung
 
