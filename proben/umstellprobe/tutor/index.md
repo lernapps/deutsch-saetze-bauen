@@ -51,60 +51,43 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wörter umstellen und sehen, was zusammenbleibt: So findest du die Satzglieder.
 
-### Was wandert mit?
+Bisher lagen die Karten fertig vor dir. Aber wie findet man sie? Das brauchst du, wenn jeder Satz in deinem Bericht gleich anfängt und du umstellen willst, ohne den Sinn zu verdrehen.
 
-Auf dieser Seite lernst du die **Umstellprobe**. Mit ihr findest du heraus, welche Wörter in einem Satz
-zusammengehören.
+### Nele stellt um
 
-Aus dem ersten Kapitel kennst du den **Pfosten**: das gebeugte Verb mit dem dicken Rahmen. Ihn kannst du nicht
-verschieben.
+**Beispiel: Aus Neles Bericht (ausgedacht)**
 
-Probier es gleich aus: Hol das genannte Wort vor den Pfosten. Was vorher davor stand, kommt dahinter. Lies den
-Satz dann laut: Stimmt er noch? Wenn nicht, hol noch mehr Wörter dazu.
+**Vorher:** „Der Onkel wirft die Kissen des Hundes.“
 
-- Aufgabe `umstellen-einstieg` (unten)
+**Nele will die Kissen betonen:** „Die Kissen wirft der Onkel des Hundes.“
+
+- Aufgabe `fund-kissen` (unten)
 
 ### Was zusammen wandert, ist ein Satzglied
 
-Manche Wörter kannst du nicht allein umstellen. „Buch“ allein vor dem Pfosten ergibt keinen richtigen Satz.
-„ein schönes Buch“ wandert nur als Ganzes. In der Übung siehst du einzelne Wörter. Was davon zusammen
-wandert, ist ein **Satzglied**. In dieser App wird jedes Satzglied zu einer **Karte**.
+„die Kissen des Hundes“ gehört zusammen. Welche Wörter zusammengehören, prüfst du mit der **Umstellprobe**: Du stellst um und schaust, was mitwandern muss, damit der Satz richtig klingt und dasselbe sagt. So eine Gruppe ist ein **Satzglied**, in der App eine **Karte**.
 
-In einem Satz, der etwas mitteilt, hat vor dem Pfosten genau eine Karte Platz. Was vorher vorn stand, rückt
-nach hinten.
+In einem Satz, der etwas mitteilt, hat vor dem Pfosten genau eine Karte Platz. Holst du eine nach vorn, rückt die alte hinter den Pfosten. Auch der Pfosten ist ein Satzglied, aber ein besonderes: Solange der Satz eine Mitteilung bleibt, wandert er nicht.
 
-Auch der Pfosten ist ein Satzglied, aber ein besonderes: Beim Umstellen wandert er nie. Er
-gehört zum **Prädikat**, oft ist er das ganze Prädikat. Um ihn ordnen sich die anderen Satzglieder.
+**Merke: Ein umgestellter Satz muss richtig klingen und dasselbe sagen wie vorher.**
 
-- **Umstellprobe**: Bei der Umstellprobe stellst du einen Satz um, ohne Wörter wegzulassen oder neue dazuzunehmen. Wörter, die dabei immer zusammenbleiben, bilden ein Satzglied.
-
-- **Satzglied**: Ein Satzglied ist ein Wort oder eine Wortgruppe, die du beim Umstellen nur als Ganzes verschieben kannst. Jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen.
-
-- **Karte**: So heißt in dieser App ein Satzglied. Eine Karte kann aus einem Wort oder aus mehreren Wörtern bestehen. Beim Umstellen wandert sie als Ganzes.
-
-**Beispiel: Die Umstellprobe am Satz „Der Bruder leiht dem Opa ein schönes Buch.“**
-
-Drei Fassungen desselben Satzes. Vor dem Pfosten „leiht“ steht immer genau eine Karte.:
+Drei Fassungen eines Satzes: Vor dem Pfosten „leiht“ steht immer genau eine Karte.:
 - Vor dem Pfosten | Pfosten | Danach
 - Der Bruder | leiht | dem Opa | ein schönes Buch.
 - Ein schönes Buch | leiht | der Bruder | dem Opa.
 - Dem Opa | leiht | der Bruder | ein schönes Buch.
 
-Der Satz hat also vier Satzglieder, also vier Karten: Der Bruder | leiht | dem Opa | ein schönes Buch.
+- **Umstellprobe**: Bei der Umstellprobe stellst du einen Satz um, ohne Wörter wegzulassen oder neue dazuzunehmen. Wörter, die dabei immer zusammenbleiben, bilden ein Satzglied.
 
-### Worauf du achten musst
+- **Satzglied**: Ein Satzglied ist ein Wort oder eine Wortgruppe, die du beim Umstellen nur als Ganzes verschieben kannst. Jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen.
 
-**Merke: Merke**
-
-Ein Satzglied kann lang sein. In „Der Onkel wirft die Kissen des Hundes.“ gehören „die Kissen des Hundes“
-zusammen. Holst du nur „die Kissen“ nach vorn, klingt „Die Kissen wirft der Onkel des Hundes.“ zwar
-richtig. Aber jetzt gehört der Hund zum Onkel, nicht zu den Kissen. Der Satz sagt etwas anderes.
-
-Ein umgestellter Satz muss also richtig klingen **und** dasselbe sagen wie vorher.
+- **Karte**: So heißt in dieser App ein Satzglied. Beim Umstellen wandert sie als Ganzes.
 
 ### Übung
 
-Jetzt werden die Satzglieder länger. Hol jedes Mal das ganze Satzglied vor den Pfosten.
+Hol das genannte Wort vor den Pfosten. Lies den Satz dann laut: Stimmt er noch? Wenn nicht, müssen mehr Wörter mit.
+
+- Aufgabe `umstellen-einstieg` (unten)
 
 - Aufgabe `umstellen-lang` (unten)
 
@@ -113,6 +96,18 @@ Jetzt werden die Satzglieder länger. Hol jedes Mal das ganze Satzglied vor den 
 - Aufgabe `ein-satzglied` (unten)
 
 - Aufgabe `karten-zaehlen` (unten)
+
+### Aufgabe fund-kissen
+
+- Aufgabe: Neles neuer Satz klingt richtig. Was ist passiert?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nichts: Beide Sätze sagen dasselbe. – Lies genau: Wessen Onkel wirft im zweiten Satz?
+  - ✓ Jetzt gehört der Hund zum Onkel und nicht mehr zu den Kissen. – „des Hundes“ ist von „die Kissen“ getrennt worden.
+  - ✗ Das Verb „wirft“ steht an einer anderen Stelle als vorher. – „wirft“ steht in beiden Sätzen an zweiter Stelle.
+- Lösung: Jetzt gehört der Hund zum Onkel und nicht mehr zu den Kissen.
+- Erklärung: Nele hat Wörter getrennt, die zusammengehören.
+- Link: [../?via=tutor#fund-kissen](../?via=tutor#fund-kissen)
 
 ### Aufgabe umstellen-einstieg
 
@@ -332,6 +327,6 @@ Nr. | Satz | Ziel | Pfosten | Lösung | F1 | F2
 - Erklärung: Während des Winters | bringt | der kleine Igel | dem Opa | ein Buch: Das sind fünf Satzglieder.
 - Typische Fehler und was die App sagt:
   - 4: Hast du den Pfosten „bringt“ vergessen? Er ist auch ein Satzglied, nur ein festes.
-  - 9: Du hast die Wörter gezählt. Zähl die Gruppen, die beim Umstellen zusammen wandern.
+  - 11: Du hast die Wörter gezählt. Zähl die Gruppen, die beim Umstellen zusammen wandern.
   - 3: „dem Opa“ und „ein Buch“ wandern getrennt. Probier: „Dem Opa bringt …“ und „Ein Buch bringt …“.
 - Link: [../?via=tutor#karten-zaehlen](../?via=tutor#karten-zaehlen)

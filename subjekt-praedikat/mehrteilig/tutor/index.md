@@ -51,34 +51,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mehrteilige Prädikate: Der Pfosten steht vorn, der Rest am Satzende.
 
-### Ein Prädikat, zwei Karten
+Bisher war das Prädikat ein einziges Wort. Beim Erzählen sagst du aber „Ich habe gespielt“ oder „Er holt mich ab“. Überliest du den zweiten Teil, verstehst du eine Nachricht falsch.
 
-Manchmal besteht das Prädikat aus zwei Teilen. Probier: Gib jeder Karte ihre Rolle. Achte auf die letzte
-Karte.
+### Ein Wort am Ende
 
-- Aufgabe `rolle-mehrteilig` (unten)
+**Beispiel: Zwei Nachrichten (ausgedacht)**
+
+**A:** „Ich lade Tim zu meinem Geburtstag ein.“
+
+**B:** „Ich lade Tim zu meinem Geburtstag aus.“
+
+- Aufgabe `fund-einladen` (unten)
 
 ### Pfosten vorn, Rest hinten
 
-Im Satz „Der Opa **holt** das Kind **ab**.“ gehören „holt“ und „ab“ zusammen: „abholen“. In „Die Kinder
-**haben** Fußball **gespielt**.“ gehören „haben“ und „gespielt“ zusammen. Beide Teile sind das Prädikat. Der
-gebeugte Teil ist der Pfosten. Der Rest steht am Satzende.
+„lade“ und „ein“ gehören zusammen: „einladen“. Beide Teile sind das Prädikat. Nur der gebeugte Teil ist der Pfosten; der Rest steht am Satzende.
 
-**Beispiel: Zwei Arten von mehrteiligen Prädikaten**
+So ist es auch beim Perfekt: „Die Kinder **haben** Fußball **gespielt**.“ Setzt du „ein Kind“ ein, heißt es „hat … gespielt“. Nur „haben“ richtet sich nach dem Subjekt, „gespielt“ bleibt.
 
-Die Teile des Prädikats sind fett.:
-- Satz | Prädikat
-- Der Opa **holt** das Kind **ab**. | abholen
-- Die Kinder **haben** Fußball **gespielt**. | Perfekt von spielen
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Nur der gebeugte Teil ist der Pfosten. Er richtet sich nach dem Subjekt: „ich habe gespielt“, „wir
-haben gespielt“. Der Rest bleibt gleich.
+**Merke: Lies bis zum Satzende, bevor du das Prädikat nennst.**
 
 ### Übung
+
+- Aufgabe `rolle-mehrteilig` (unten)
 
 - Aufgabe `rolle-mehrteilig-ueben` (unten)
 
@@ -90,13 +85,25 @@ Auch die Erweiterungsprobe kennt jetzt den Rest des Prädikats: Wo hat die neue 
 
 - Aufgabe `rest-subjekt` (unten)
 
-- Aufgabe `eigene-saetze-praedikat` (unten)
+### Timos Sportbericht
+
+- Aufgabe `sportbericht-timo` (unten)
 
 ### Rückblick
 
-Zwei Karten haben jetzt Namen. Das **Prädikat** ist der Pfosten, manchmal mit einem Rest am Satzende. Das
-**Subjekt** antwortet auf „Wer oder was?“ und bestimmt die Form des Pfostens. Im nächsten Kapitel bekommen
-die übrigen Karten ihre Namen: Objekte und Adverbiale.
+Das **Prädikat** ist der Pfosten, manchmal mit einem Rest am Satzende. Das **Subjekt** antwortet auf „Wer oder was?“ und bestimmt die Form des Pfostens. Im nächsten Kapitel bekommen die übrigen Karten Namen.
+
+### Aufgabe fund-einladen
+
+- Aufgabe: Nur ein Wort ist verschieden, und es steht ganz am Ende. Was bewirkt es?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Es gehört zum Geburtstag und beschreibt ihn. – Der Geburtstag ist in beiden Nachrichten derselbe.
+  - ✗ Es ist das Subjekt: Es sagt, wer etwas tut. – „Wer oder was lädt?“ – „ich“.
+  - ✓ Es gehört zum Verb: Erst am Ende erfährst du, ob Tim kommen darf. – „einladen“ und „ausladen“ sind zwei Verben.
+- Lösung: Es gehört zum Verb: Erst am Ende erfährst du, ob Tim kommen darf.
+- Erklärung: Ein Verb kann aus zwei Teilen bestehen, die weit voneinander entfernt stehen.
+- Link: [../?via=tutor#fund-einladen](../?via=tutor#fund-einladen)
 
 ### Aufgabe rolle-mehrteilig
 
@@ -395,15 +402,17 @@ Nr. | Satz | Neu | Pfosten (verdeckt) | Lösung | F2
 - Erklärung: Nach dem Subjekt richtet sich nur der Pfosten „haben“. „getanzt“ bleibt gleich: „die Ziege hat getanzt“, „die Ziegen haben getanzt“.
 - Link: [../?via=tutor#rest-subjekt](../?via=tutor#rest-subjekt)
 
-### Aufgabe eigene-saetze-praedikat
+### Aufgabe sportbericht-timo
 
-- Aufgabe: Schreib zwei eigene Sätze: einen mit einem Verb wie „abholen“ oder „aufräumen“ und einen im Perfekt. Stell in einem Satz eine andere Karte als das Subjekt an den Anfang. Schreib zu jedem Satz auf, was das Subjekt und was das Prädikat ist.
+- Aufgabe: Timo will seinen Bericht an die Schülerzeitung schicken und sagt: „Im zweiten Satz steht ‚den Siegern‘, das ist Mehrzahl, also ‚gratulieren‘.“ Antworte ihm in vier bis sechs Sätzen: Nenne in jedem Satz Subjekt und Prädikat, verbessere, was falsch ist, und erkläre, warum.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Das Subjekt antwortet auf die Frage „Wer oder was?“ mit dem Prädikat. Quelle: [/subjekt-praedikat/subjekt/#erklaerung](../../../subjekt-praedikat/subjekt/#erklaerung)
-  - P2 (Inhalt) Zum Prädikat gehören beide Teile: der Pfosten und der Rest am Satzende. Quelle: [/subjekt-praedikat/mehrteilig/#erklaerung](../../../subjekt-praedikat/mehrteilig/#erklaerung)
-  - P3 (Inhalt) Setzt du das Subjekt in den Plural, ändert sich der Pfosten mit, der Rest bleibt gleich. Quelle: [/subjekt-praedikat/uebereinstimmung/#erklaerung](../../../subjekt-praedikat/uebereinstimmung/#erklaerung)
-  - P4 (Inhalt) Vor dem Pfosten steht in jedem Satz genau eine Karte. Quelle: [/proben/umstellprobe/#erklaerung](../../../proben/umstellprobe/#erklaerung)
-- Musterantwort: Zum Beispiel: „Am Nachmittag holt der Opa das Kind ab.“ Subjekt: „der Opa“ (Wer oder was holt ab?), Prädikat: „holt … ab“. Im Plural: „Am Nachmittag holen die Opas das Kind ab.“ – „Die Kinder haben im Garten Fußball gespielt.“ Subjekt: „die Kinder“, Prädikat: „haben … gespielt“.
+  - P1 (Inhalt) Satz eins: Subjekt „unsere Staffel“, Prädikat „hat … gewonnen“ mit beiden Teilen. Er ist richtig. Quelle: [/subjekt-praedikat/mehrteilig/#erklaerung](../../../subjekt-praedikat/mehrteilig/#erklaerung)
+  - P2 (Inhalt) Satz zwei: Subjekt ist „die Rektorin“, nicht „den Siegern“. Darum heißt es „gratuliert“. Quelle: [/subjekt-praedikat/uebereinstimmung/#erklaerung](../../../subjekt-praedikat/uebereinstimmung/#erklaerung)
+  - P3 (Inhalt) Satz drei: „die Klasse“ ist Einzahl: „Danach räumt die Klasse den Platz auf.“ Das Prädikat ist „räumt … auf“. Quelle: [/subjekt-praedikat/mehrteilig/#erklaerung](../../../subjekt-praedikat/mehrteilig/#erklaerung)
+  - P4 (Inhalt) Timos Regel stimmt nicht: Der Pfosten richtet sich nach dem Subjekt, nicht nach einer anderen Karte in der Mehrzahl. Quelle: [/subjekt-praedikat/uebereinstimmung/#erklaerung](../../../subjekt-praedikat/uebereinstimmung/#erklaerung)
+- Musterantwort: „Satz eins ist richtig: Subjekt ist ‚unsere Staffel‘, Prädikat ‚hat gewonnen‘. In Satz zwei bestimmt nicht ‚den Siegern‘ die Form, sondern das Subjekt ‚die Rektorin‘: ‚Den Siegern gratuliert die Rektorin.‘ Das Prädikat ist ‚gratuliert‘. In Satz drei ist ‚die Klasse‘ das Subjekt und nur eine: ‚Danach räumt die Klasse den Platz auf.‘ Prädikat ist ‚räumt auf‘. Deine Regel stimmt also nicht: Der Pfosten richtet sich immer nach dem Subjekt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigene-saetze-praedikat](../?via=tutor#eigene-saetze-praedikat)
+- Link: [../?via=tutor#sportbericht-timo](../?via=tutor#sportbericht-timo)

@@ -51,49 +51,55 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Relativsätze als Attribut mit eigenem Pfosten erkennen und das passende Relativpronomen wählen.
 
-### Ein Attribut mit Pfosten
+Du beschreibst Nomen mit Attributen. Manchmal reicht ein Wort nicht: „der Freund, dem ich mein Rad geliehen habe“. Dann ist ein ganzer Satz das Attribut.
 
-Ein Nomen kann auch durch einen ganzen Satz beschrieben werden. Probier: Welche Wörter beschreiben ein Nomen
-genauer?
+### Aus zwei mach eins
 
-- Aufgabe `relativ-markieren` (unten)
+**Beispiel: Aus zwei Sätzen wird einer (ausgedacht)**
+
+**Vorher:** „Der Opa liest die Zeitung. Die Zeitung liegt auf dem Tisch.“
+
+**Nachher:** „Der Opa liest die Zeitung, die auf dem Tisch liegt.“
+
+- Aufgabe `fund-zeitung` (unten)
 
 ### Das Relativpronomen zeigt auf das Nomen
 
-Ein **Relativsatz** ist ein Nebensatz, der ein Nomen genauer beschreibt. Er steht direkt hinter dem Nomen und
-beginnt mit einem **Relativpronomen** wie „der“, „die“, „das“ oder „den“. Sein Pfosten steht am Ende.
+Der neue Teil ist ein Nebensatz, sein Pfosten „liegt“ steht am Ende. Er beschreibt ein Nomen, also ist er ein Attribut: ein **Relativsatz**. Er steht direkt hinter dem Nomen und beginnt mit einem **Relativpronomen**, das für das Nomen steht.
 
-Das Relativpronomen richtet sich in Genus und Numerus nach dem Nomen: der Hut, **der** …; die Feder, **die** …;
-die Hüte, **die** … Den Fall bestimmt der Relativsatz selbst. Frag in ihm: „der Brief, **den** die Giraffe
-holt“ – Wen oder was holt die Giraffe? Den Brief, also „den“. „der Freund, **dem** sie hilft“ – Wem hilft
-sie? Also „dem“. Im Dativ Plural heißt es „**denen**“: die Kinder, denen sie hilft.
+Geschlecht (Genus) und Zahl (Numerus) kommen vom Nomen: der Hut, **der** …; die Feder, **die** …; die Hüte, **die** … Den Fall bestimmt der Relativsatz selbst. Frag in ihm: „der Brief, **den** die Nachbarin holt“ – Wen oder was holt sie? Also „den“. „der Freund, **dem** sie hilft“ – Wem hilft sie? Also „dem“. Im Dativ Plural heißt es „**denen**“: die Kinder, denen sie hilft.
 
-**Beispiel: Der Satz „Die Kuh liest die Zeitung, die auf dem Tisch liegt.“**
+In „das Buch, das dort liegt“ ist das erste „das“ der Artikel, das zweite das Relativpronomen.
 
-Der Pfeil zeigt, worauf sich das Relativpronomen bezieht.:
-- Teil | Beispiel
-- Nomen | die Zeitung
-- Relativpronomen | die → Zeitung
-- Pfosten des Relativsatzes | liegt
+**Merke: Genus und Numerus kommen vom Nomen, der Fall aus dem Relativsatz.**
 
 - **Relativsatz**: Ein Nebensatz, der ein Nomen genauer beschreibt. Er beginnt mit einem Relativpronomen und ist ein Attribut.
 
-- **Relativpronomen**: Ein Pronomen am Anfang des Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt auf das Nomen davor und richtet sich in Genus und Numerus nach ihm.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„das“ kann Artikel oder Relativpronomen sein. In „das Buch, das dort liegt“ ist das erste „das“ der
-Artikel, das zweite das Relativpronomen: Es leitet den Nebensatz ein und steht für „das Buch“.
+- **Relativpronomen**: Ein Pronomen am Anfang des Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt auf das Nomen davor.
 
 ### Übung
+
+Welche Wörter beschreiben ein Nomen genauer? Tipp sie an.
+
+- Aufgabe `relativ-markieren` (unten)
 
 - Aufgabe `relativpronomen-waehlen` (unten)
 
 - Aufgabe `relativ-genus` (unten)
 
 - Aufgabe `das-relativ` (unten)
+
+### Aufgabe fund-zeitung
+
+- Aufgabe: Was ist aus dem zweiten Satz geworden?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Aus „die Zeitung“ wurde „die“, und „liegt“ wanderte ans Ende. – „die“ steht jetzt für die Zeitung.
+  - ✗ „die Zeitung“ fiel weg, und „liegt“ blieb an zweiter Stelle. – Nach dem Komma steht ein neues Wort, und „liegt“ kommt zuletzt.
+  - ✗ Aus „die Zeitung“ wurde „weil“. – „weil“ nennt einen Grund; hier wird die Zeitung beschrieben.
+- Lösung: Aus „die Zeitung“ wurde „die“, und „liegt“ wanderte ans Ende.
+- Erklärung: Der zweite Satz beschreibt jetzt die Zeitung.
+- Link: [../?via=tutor#fund-zeitung](../?via=tutor#fund-zeitung)
 
 ### Aufgabe relativ-markieren
 

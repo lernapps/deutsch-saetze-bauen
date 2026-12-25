@@ -51,35 +51,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Einen Aussagesatz in eine Frage oder eine Aufforderung umbauen, indem du den Pfosten versetzt.
 
-### Aus einer Aussage wird eine Frage
+Du erkennst jetzt vier Satzarten. Nun baust du sie selbst um. Das brauchst du, wenn du um etwas bittest: Der andere soll sofort merken, ob du fragst oder etwas behauptest.
 
-Du kannst einen Satz in eine andere Satzart umbauen. Dafür versetzt du vor allem den Pfosten. Probier: Welche
-Fassung ist richtig gebaut?
+### Tom ist verwundert
 
-- Aufgabe `umbauen-einstieg` (unten)
+**Beispiel: Zwei Nachrichten (ausgedacht)**
+
+**Mia:** „Du leihst mir dein Rad?“
+
+**Tom:** „Leihe ich dir mein Rad? Davon weiß ich noch gar nichts.“
+
+- Aufgabe `fund-rad` (unten)
 
 ### Den Pfosten versetzen
 
-Für eine Entscheidungsfrage holst du den Pfosten nach vorn. Für eine Ergänzungsfrage ersetzt du eine Karte
-durch ein Fragewort und stellst es vor den Pfosten. Für eine Aufforderung setzt du den Pfosten in die
-Befehlsform, stellst ihn nach vorn und lässt „du“ weg. Ein anderes Satzzeichen allein reicht nie.
+Mias Satz hat den Bau einer Aussage. Mit Fragezeichen fragt man so nach, wenn man etwas kaum glaubt oder schon erwartet. Willst du einfach fragen, baust du um. Du versetzt dafür vor allem den Pfosten:
 
-**Beispiel: Ein Satz, vier Satzarten**
+- **Entscheidungsfrage:** Pfosten nach vorn: „Leihst du mir dein Rad?“
+- **Ergänzungsfrage:** Was du wissen willst, ersetzt du durch ein Fragewort. Es kommt nach vorn, gleich dahinter der Pfosten: „Wem leihst du dein Rad?“ („mir“ wird zu „Wem“)
+- **Aufforderung:** Pfosten in die Befehlsform, nach vorn, „du“ weg: „Leih mir dein Rad!“
 
-Ausgangssatz „Die Katze fängt eine Maus.“:
-- Satzart | Satz
-- Entscheidungsfrage | **Fängt** die Katze eine Maus?
-- Ergänzungsfrage | Was **fängt** die Katze?
-- Aufforderung | **Fang** eine Maus!
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„Kannst du das Fenster schließen?“ ist eine Bitte. Gebaut ist der Satz aber als Frage: Der Pfosten
-„kannst“ steht vorn, und „du“ steht im Satz. Für die Satzart zählt der Bau, nicht die Absicht.
+**Merke: Für die Satzart zählt der Bau, nicht die Absicht.** „Kannst du das Fenster schließen?“ ist eine Bitte, gebaut ist der Satz aber als Frage.
 
 ### Übung
+
+- Aufgabe `umbauen-einstieg` (unten)
 
 - Aufgabe `umbauen-fragen` (unten)
 
@@ -87,13 +83,25 @@ Ausgangssatz „Die Katze fängt eine Maus.“:
 
 - Aufgabe `nur-zeichen` (unten)
 
-- Aufgabe `eigener-satz-umbauen` (unten)
+### Jonas schreibt an Oma
+
+- Aufgabe `jonas-an-oma` (unten)
 
 ### Rückblick
 
-Du kennst jetzt den Pfosten und weißt: Wo er steht, zeigt die Satzart. An zweiter Stelle steht er im
-Aussagesatz und in der Ergänzungsfrage, vorn in der Entscheidungsfrage und in der Aufforderung. Im nächsten
-Kapitel lernst du, wie du die anderen Karten eines Satzes findest.
+Wo der Pfosten steht, zeigt die Satzart: an zweiter Stelle im Aussagesatz und in der Ergänzungsfrage, vorn in der Entscheidungsfrage und in der Aufforderung. Bisher lagen die Karten fertig vor dir. Im nächsten Kapitel findest du sie selbst.
+
+### Aufgabe fund-rad
+
+- Aufgabe: Mia wollte nur fragen. Warum klingt ihr Satz für Tom, als wäre schon alles abgemacht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Weil „dein Rad“ ganz am Ende steht. – In „Leihst du mir dein Rad?“ steht es auch am Ende.
+  - ✗ Weil jede Frage ein Fragewort braucht. – „Kommst du?“ ist eine Frage ohne Fragewort.
+  - ✓ Weil „leihst“ an zweiter Stelle steht: Gebaut ist der Satz als Aussage. – Nur das Fragezeichen sagt „Frage“, der Bau sagt „so ist es“.
+- Lösung: Weil „leihst“ an zweiter Stelle steht: Gebaut ist der Satz als Aussage.
+- Erklärung: Das Satzzeichen ändert den Bau eines Satzes nicht.
+- Link: [../?via=tutor#fund-rad](../?via=tutor#fund-rad)
 
 ### Aufgabe umbauen-einstieg
 
@@ -299,15 +307,17 @@ Nr. | Satz | Auftrag | Lösung | F7
 - Erklärung: Satzarten baut man mit dem Pfosten. Das Satzzeichen kommt dazu.
 - Link: [../?via=tutor#nur-zeichen](../?via=tutor#nur-zeichen)
 
-### Aufgabe eigener-satz-umbauen
+### Aufgabe jonas-an-oma
 
-- Aufgabe: Schreib einen eigenen Aussagesatz mit mindestens drei Karten. Bau ihn dann dreimal um: in eine Entscheidungsfrage, in eine Ergänzungsfrage und in eine Aufforderung an „du“. Schreib alle vier Sätze auf.
+- Aufgabe: Jonas zeigt dir seine Nachricht an Oma, bevor er sie abschickt. Hilf ihm in drei bis fünf Sätzen: Was stimmt bei Satz (1) und (2) nicht, und wie heißen sie als Fragen? Was will Jonas mit Satz (3) wirklich? Schreib ihn als freundliche Aufforderung.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Im Aussagesatz und in der Ergänzungsfrage steht der Pfosten an zweiter Stelle. Quelle: [/satzarten/fragen-und-aufforderungen/#erklaerung](../../../satzarten/fragen-und-aufforderungen/#erklaerung)
-  - P2 (Inhalt) In der Entscheidungsfrage und in der Aufforderung steht der Pfosten vorn. Quelle: [/satzarten/umbauen/#erklaerung](../../../satzarten/umbauen/#erklaerung)
-  - P3 (Inhalt) Die Aufforderung hat die Befehlsform, und „du“ steht nicht im Satz. Quelle: [/satzarten/fragen-und-aufforderungen/#erklaerung](../../../satzarten/fragen-und-aufforderungen/#erklaerung)
-  - P4 (Form) Jeder Satz hat das passende Zeichen am Ende: Punkt, Fragezeichen oder Ausrufezeichen.
-- Musterantwort: Zum Beispiel: „Der Hund holt am Morgen die Zeitung.“ – „Holt der Hund am Morgen die Zeitung?“ – „Was holt der Hund am Morgen?“ – „Hol am Morgen die Zeitung!“
+  - P1 (Inhalt) Satz (1): „hilfst“ steht an zweiter Stelle, gebaut ist eine Aussage. Als Frage: „Hilfst du mir am Samstag beim Backen?“ Quelle: [/satzarten/umbauen/#erklaerung](../../../satzarten/umbauen/#erklaerung)
+  - P2 (Inhalt) Satz (2): Nach „Wann“ muss gleich der Pfosten kommen: „Wann hast du Zeit?“ Quelle: [/satzarten/fragen-und-aufforderungen/#erklaerung](../../../satzarten/fragen-und-aufforderungen/#erklaerung)
+  - P3 (Inhalt) Satz (3) ist als Frage gebaut, Jonas will damit aber um die Form bitten. Quelle: [/satzarten/umbauen/#erklaerung](../../../satzarten/umbauen/#erklaerung)
+  - P4 (Inhalt) Die Aufforderung beginnt mit „Leih“, ohne „du“: „Leih mir bitte deine Kuchenform!“ Quelle: [/satzarten/fragen-und-aufforderungen/#erklaerung](../../../satzarten/fragen-und-aufforderungen/#erklaerung)
+- Musterantwort: „Dein Satz (1) ist wie eine Aussage gebaut, als hätte Oma schon zugesagt; frag lieber: ‚Hilfst du mir am Samstag beim Backen?‘ Bei (2) gehört der Pfosten gleich hinter das Fragewort: ‚Wann hast du Zeit?‘ Satz (3) ist als Frage gebaut, du bittest damit aber um die Form. Höflich ist er schon; als Aufforderung hieße er: ‚Leih mir bitte deine Kuchenform!‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigener-satz-umbauen](../?via=tutor#eigener-satz-umbauen)
+- Link: [../?via=tutor#jonas-an-oma](../?via=tutor#jonas-an-oma)

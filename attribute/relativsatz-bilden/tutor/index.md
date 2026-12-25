@@ -51,33 +51,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein Nomen mit einem Relativsatz genauer beschreiben: den Satz selbst bauen.
 
-### Ein Nomen genauer beschreiben
+Du wählst das richtige Relativpronomen. Jetzt baust du den ganzen Satz. Wo der Relativsatz steht, entscheidet, wen du meinst.
 
-Jetzt baust du selbst einen Satz mit Relativsatz. Leg die Karten so, dass der Relativsatz das richtige Nomen
-beschreibt.
+### Wer liegt im Garten?
 
-- Aufgabe `bauen-relativ` (unten)
+**Beispiel: Zwei Sätze (ausgedacht)**
+
+**1:** „Der Junge holt den Ball, der im Garten liegt.“
+
+**2:** „Der Junge, der im Garten liegt, holt den Ball.“
+
+- Aufgabe `fund-garten` (unten)
 
 ### Direkt hinter dem Nomen
 
-Der Relativsatz steht direkt hinter dem Nomen, das er beschreibt. Sonst bezieht er sich auf ein falsches Nomen.
-Wie in jedem Nebensatz steht sein Pfosten am Ende.
+Der Relativsatz steht direkt hinter dem Nomen, das er beschreibt. Rückt er hinter ein anderes Nomen, beschreibt er auf einmal dieses.
 
-**Beispiel: Aus zwei Sätzen wird einer**
+So wird aus zwei Sätzen einer: „Der Opa malt den Hund. Der Hund schläft.“ wird zu „Der Opa malt den Hund, der schläft.“ Wie in jedem Nebensatz steht der Pfosten am Ende, und Kommas trennen den Relativsatz ab. Weil er ein Attribut ist, wandert er mit: „Den Hund, der schläft, malt der Opa.“
 
-Der zweite Satz wird zum Relativsatz.:
-- vorher | nachher
-- Der Opa malt den Hund. Der Hund schläft. | Der Opa malt den Hund, der schläft.
-- Die Kuh sucht die Brille. Die Brille ist rund. | Die Kuh sucht die Brille, die rund ist.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Der Relativsatz ist ein Attribut. Wanderst du mit dem Nomen, wandert er mit: „Den Hund, der schläft,
-malt der Opa.“
+**Merke: Setz den Relativsatz direkt hinter das Nomen, das du meinst.**
 
 ### Übung
+
+Leg die Karten so, dass der Relativsatz das richtige Nomen beschreibt.
+
+- Aufgabe `bauen-relativ` (unten)
 
 - Aufgabe `bauen-relativ-ueben` (unten)
 
@@ -85,14 +83,25 @@ malt der Opa.“
 
 - Aufgabe `relativ-ordnen` (unten)
 
-- Aufgabe `eigenes-nomen-beschreiben` (unten)
+### Der Sportbeutel im Fundbüro
+
+- Aufgabe `sportbeutel` (unten)
 
 ### Rückblick
 
-Du kennst jetzt das ganze Kartenmodell: Der Pfosten zeigt die Satzart und trennt Haupt- und Nebensatz. Mit
-den Proben schneidest du einen Satz in Karten. Jede Karte hat eine Rolle, und manche Karten tragen
-Unterkarten: Attribute und Relativsätze. Damit kannst du jeden Satz dieser App auseinandernehmen und neu
-bauen.
+Jetzt kennst du das ganze Kartenmodell: Der Pfosten zeigt die Satzart und trennt Haupt- und Nebensatz. Mit den Proben schneidest du einen Satz in Karten. Jede Karte hat eine Rolle, und manche tragen Unterkarten: Attribute und Relativsätze.
+
+### Aufgabe fund-garten
+
+- Aufgabe: Wer liegt in Satz 2 im Garten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Ball. – In Satz 2 steht der Relativsatz direkt hinter „Der Junge“.
+  - ✗ Beide, der Junge und der Ball. – Ein Relativsatz beschreibt hier nur ein Nomen.
+  - ✓ Der Junge. – Der Relativsatz steht hinter „Der Junge“.
+- Lösung: Der Junge.
+- Erklärung: Die Stelle entscheidet, welches Nomen beschrieben wird.
+- Link: [../?via=tutor#fund-garten](../?via=tutor#fund-garten)
 
 ### Aufgabe bauen-relativ
 
@@ -280,13 +289,13 @@ Nr. | Karten | Auftrag | Lösung | F10
 
 ### Aufgabe relativ-stelle
 
-- Aufgabe: Welcher Satz beschreibt den Ball mit einem Relativsatz?
+- Aufgabe: Du willst sagen, dass der Hund bellt, nicht die Frau. Welcher Satz tut das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Junge holt den Ball, der im Garten liegt. – „der“ steht direkt hinter „den Ball“ und bezieht sich auf ihn.
-  - ✗ Der Junge, der im Garten liegt, holt den Ball. – Hier beschreibt der Relativsatz „der Junge“, nicht den Ball.
-  - ✗ Der Junge holt den Ball, weil er im Garten liegt. – „weil“ leitet keinen Relativsatz ein, sondern einen Grund.
-- Lösung: Der Junge holt den Ball, der im Garten liegt.
+  - ✗ „Die Frau, die bellt, ruft den Hund.“ – Hier beschreibt der Relativsatz die Frau.
+  - ✗ „Die Frau ruft den Hund, weil er bellt.“ – „weil“ leitet keinen Relativsatz ein, sondern nennt einen Grund.
+  - ✓ „Die Frau ruft den Hund, der bellt.“ – „der“ steht direkt hinter „den Hund“.
+- Lösung: „Die Frau ruft den Hund, der bellt.“
 - Erklärung: Der Relativsatz steht direkt hinter dem Nomen, das er beschreibt.
 - Link: [../?via=tutor#relativ-stelle](../?via=tutor#relativ-stelle)
 
@@ -294,19 +303,24 @@ Nr. | Karten | Auftrag | Lösung | F10
 
 - Aufgabe: Bring den Relativsatz in die richtige Reihenfolge: „Ich kenne das Mädchen, …“
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. das, 2. dort, 3. Gitarre, 4. spielt
-- Erklärung: „…, das dort Gitarre spielt.“ Das Relativpronomen vorn, der Pfosten am Ende.
+- Lösung: 1. das, 2. Gitarre, 3. spielt
+- Erklärung: „…, das Gitarre spielt.“ Das Relativpronomen vorn, der Pfosten am Ende.
 - Link: [../?via=tutor#relativ-ordnen](../?via=tutor#relativ-ordnen)
 
-### Aufgabe eigenes-nomen-beschreiben
+### Aufgabe sportbeutel
 
-- Aufgabe: Wähl ein Nomen, zum Beispiel einen Gegenstand aus deinem Zimmer. Schreib zwei Sätze darüber: Im ersten beschreibst du es mit einem Adjektivattribut und einem Genitiv- oder Präpositionalattribut, im zweiten mit einem Relativsatz.
+- Aufgabe: Dein Sportbeutel ist weg. Bei Hausmeisterin Aydin liegen drei ähnliche. Deiner ist Beutel 2. Schreib ihr zwei bis drei Sätze, mit denen sie genau deinen findet. Benutze ein Adjektivattribut, ein Präpositionalattribut und einen Relativsatz.
+- Material:
+  - Die drei Beutel im Fundbüro (ausgedacht):
+  - - Beutel | Farbe | Anhänger | Riss
+  - - 1 | blau | Stern | ja
+  - - 2 | blau | Fuchs | ja
+  - - 3 | grün | Fuchs | nein
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Das Adjektivattribut steht zwischen Begleiter und Nomen, das Genitiv- oder Präpositionalattribut hinter dem Nomen. Quelle: [/attribute/attribute-ergaenzen/#erklaerung](../../../attribute/attribute-ergaenzen/#erklaerung)
-  - P2 (Inhalt) Der Relativsatz steht direkt hinter dem Nomen und beginnt mit dem Relativpronomen. Quelle: [/attribute/relativsatz/#erklaerung](../../../attribute/relativsatz/#erklaerung)
-  - P3 (Inhalt) Das Relativpronomen passt in Genus und Numerus zum Nomen, sein Fall zum Relativsatz. Quelle: [/attribute/relativsatz/#erklaerung](../../../attribute/relativsatz/#erklaerung)
-  - P4 (Inhalt) Im Relativsatz steht der Pfosten am Ende, und Kommas trennen ihn vom Hauptsatz ab. Quelle: [/attribute/relativsatz-bilden/#erklaerung](../../../attribute/relativsatz-bilden/#erklaerung)
-- Musterantwort: Zum Beispiel: „Auf meinem Regal steht die alte Lampe meiner Oma.“ – „Ich mag die Lampe, die nachts leuchtet.“ Adjektivattribut „alte“, Genitivattribut „meiner Oma“, Relativsatz „die nachts leuchtet“: „die“ passt zu „Lampe“ (weiblich, Singular) und ist im Relativsatz das Subjekt (Wer oder was leuchtet?).
+  - P1 (Inhalt) Meine Merkmale treffen nur Beutel 2: „blau“ und „Fuchs“ zusammen, denn jedes allein passt auch auf einen anderen Beutel. Quelle: [/attribute/attribute-ergaenzen/#erklaerung](../../../attribute/attribute-ergaenzen/#erklaerung)
+  - P2 (Inhalt) Das Adjektiv steht vor „Beutel“, die Gruppe mit „mit“ dahinter: „den blauen Beutel mit dem Fuchs-Anhänger“. Quelle: [/attribute/attribute-ergaenzen/#erklaerung](../../../attribute/attribute-ergaenzen/#erklaerung)
+  - P3 (Inhalt) Der Relativsatz steht direkt hinter seinem Nomen, das Pronomen passt dazu (der Beutel, der … / den ich …), der Pfosten steht am Ende, und er sagt etwas über den Beutel. Quelle: [/attribute/relativsatz/#erklaerung](../../../attribute/relativsatz/#erklaerung)
+- Musterantwort: „Liebe Frau Aydin, ich suche meinen blauen Beutel mit dem Fuchs-Anhänger. Der Beutel, den ich am Montag in der Halle vergessen habe, hat einen Riss. Ich hole ihn gern bei Ihnen ab.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigenes-nomen-beschreiben](../?via=tutor#eigenes-nomen-beschreiben)
+- Link: [../?via=tutor#sportbeutel](../?via=tutor#sportbeutel)

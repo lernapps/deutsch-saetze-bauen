@@ -51,39 +51,47 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit „Wessen?“ das seltene Genitivobjekt finden.
 
-### Ein seltenes Objekt
+Du findest Akkusativ- und Dativobjekt. In Reden und alten Geschichten begegnen dir Sätze, in denen keine der beiden Fragen passt. Damit du sie nicht falsch liest, gibt es eine dritte.
 
-Es gibt noch ein drittes Objekt. Es kommt selten vor, nur bei wenigen Verben. Probier: Welche Rolle hat jede
-Karte? Achte auf „des“.
+### Zwei Sätze, fast gleich
 
-- Aufgabe `rolle-genitiv` (unten)
+**Beispiel: Zwei Sätze (ausgedacht)**
+
+**1:** „Die Pflanze braucht das Licht.“
+
+**2:** „Die Pflanze bedarf des Lichts.“
+
+- Aufgabe `fund-licht` (unten)
 
 ### Die Frage „Wessen?“
 
-Manche Verben verlangen ein Objekt im Genitiv, ein **Genitivobjekt**. Dazu gehören „bedürfen“ (brauchen) und
-„gedenken“ (an etwas denken). Du findest es mit „Wessen?“: „Wessen bedarf die Pflanze?“ – „des Lichts“.
+„bedürfen“ (brauchen) verlangt ein Objekt im Genitiv, ein **Genitivobjekt**. Du findest es mit „Wessen?“: „Wessen bedarf die Pflanze?“ – „des Lichts“. Nur wenige Verben tun das, zum Beispiel auch „gedenken“ (an etwas denken): „Die Oma gedenkt des Sommers.“
 
-**Beispiel: Zwei Verben mit Genitivobjekt**
+Viel häufiger steht „des …“ hinter einem Nomen. In „Ich sehe das Haus des Opas.“ gehört „des Opas“ zu „das Haus“ und wandert mit ihm.
 
-Das Genitivobjekt ist fett.:
-- Satz | Frage
-- Die Pflanze bedarf **des Lichts**. | Wessen bedarf die Pflanze?
-- Die Oma gedenkt **des Sommers**. | Wessen gedenkt die Oma?
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Nicht jedes „des“ gehört zu einem Genitivobjekt. In „Ich sehe das Haus des Opas.“ gehört „des Opas“ zu
-„das Haus“ und wandert mit ihm. Ein Genitivobjekt ist eine eigene Karte, die das Verb verlangt.
+**Merke: Ein Genitivobjekt ist eine eigene Karte, die das Verb verlangt.**
 
 ### Übung
+
+- Aufgabe `rolle-genitiv` (unten)
 
 - Aufgabe `frage-genitiv` (unten)
 
 - Aufgabe `genitiv-oder-nicht` (unten)
 
 - Aufgabe `genitiv-haeufig` (unten)
+
+### Aufgabe fund-licht
+
+- Aufgabe: Beide Sätze sagen fast dasselbe. Was ist bei Satz 2 anders?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „des Lichts“ gehört zu „die Pflanze“. – Du kannst „des Lichts“ allein nach vorn holen: „Des Lichts bedarf die Pflanze.“
+  - ✗ Nichts, „bedarf“ ist nur ein seltenes Wort. – Schau auf die Karte dahinter: „das Licht“ und „des Lichts“.
+  - ✓ Die Karte hat eine andere Form: „des Lichts“ statt „das Licht“. – Das Verb „bedarf“ verlangt einen anderen Fall als „braucht“.
+- Lösung: Die Karte hat eine andere Form: „des Lichts“ statt „das Licht“.
+- Erklärung: Welchen Fall eine Karte hat, bestimmt das Verb.
+- Link: [../?via=tutor#fund-licht](../?via=tutor#fund-licht)
 
 ### Aufgabe rolle-genitiv
 

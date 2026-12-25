@@ -51,47 +51,49 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit „Wer oder was?“ das Subjekt finden, auch wenn es nicht vorn steht.
 
-### Wer tut etwas?
+Du findest das Prädikat. Dazu gehört immer, wer oder was das tut. Verwechselst du das, verstehst du einen Satz genau verkehrt herum.
 
-Auf dieser Seite findest du die zweite wichtige Karte: das Subjekt. Probier erst: Welche Karte ist das
-Subjekt, welche das Prädikat? Alle anderen Karten bekommen „anderes Satzglied“.
+### Wer jagt wen?
 
-- Aufgabe `rolle-subjekt` (unten)
+**Beispiel: Aus einer Erzählung (ausgedacht)**
+
+„Den Hund jagt die Katze.“
+
+- Aufgabe `fund-jagd` (unten)
 
 ### Frag mit dem Prädikat
 
-Das **Subjekt** findest du mit einer Frage: „Wer oder was“ und das Prädikat. Im Satz „Dort hilft der
-Toaster den Lehrerinnen.“ fragst du: „Wer oder was hilft?“ Die Antwort ist „der Toaster“. Das ist das
-Subjekt.
+„den Hund“ steht vorn, tut aber nichts. Frag mit dem Prädikat: „Wer oder was jagt?“ Die Antwort ist „die Katze“. Diese Karte ist das **Subjekt**. Es steht im Nominativ, das ist der Fall, nach dem du mit „Wer oder was?“ fragst. „den Hund“ steht nicht im Nominativ, sonst hieße es „der Hund“.
 
-Das Subjekt steht im Nominativ. Es steht oft vorn, aber nicht immer.
+Das Subjekt steht oft vorn, aber nicht immer, denn vor dem Pfosten darf jede Karte stehen.
 
-- **Subjekt**: Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ und das Prädikat antwortet. Es steht im Nominativ.
+**Merke: Nicht die Stelle, sondern die Frage „Wer oder was?“ findet das Subjekt.**
 
-**Beispiel: Das Subjekt an drei Stellen**
-
-Das Subjekt ist fett. Gefragt wird immer: „Wer oder was holt?“:
-- Satz | Stelle des Subjekts
-- **Der Hund** | holt | den Ball. | vorn
-- Heute | holt | **der Hund** | den Ball. | hinter dem Pfosten
-- Den Ball | holt | **der Hund**. | hinter dem Pfosten
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Das Subjekt ist nicht einfach die erste Karte. In „Den Ball holt der Hund.“ steht „den Ball“ vorn. Frag:
-„Wer oder was holt?“ – „der Hund“. Der Ball holt ja nichts.
+- **Subjekt**: Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ zusammen mit dem Prädikat antwortet („Wer oder was jagt?“). Es steht im Nominativ.
 
 ### Übung
 
-In diesen Sätzen steht das Subjekt nie vorn. Frag immer mit dem Prädikat.
+Alle Karten, die weder Subjekt noch Prädikat sind, bekommen „anderes Satzglied“.
+
+- Aufgabe `rolle-subjekt` (unten)
 
 - Aufgabe `rolle-subjekt-hinten` (unten)
 
 - Aufgabe `subjekt-fehler` (unten)
 
 - Aufgabe `subjekt-zuordnen` (unten)
+
+### Aufgabe fund-jagd
+
+- Aufgabe: Wer rennt hier hinter wem her?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Hund jagt die Katze, er steht ja vorn. – Es heißt „den Hund“, nicht „der Hund“.
+  - ✓ Die Katze jagt den Hund. – „die Katze“ tut etwas, „den Hund“ trifft es.
+  - ✗ Das kann man nicht wissen. – Die Form „den“ verrät es.
+- Lösung: Die Katze jagt den Hund.
+- Erklärung: Wer vorn steht, muss nicht der sein, der etwas tut.
+- Link: [../?via=tutor#fund-jagd](../?via=tutor#fund-jagd)
 
 ### Aufgabe rolle-subjekt
 
@@ -291,8 +293,13 @@ Nr. | Karten | Lösung | F8
 
 ### Aufgabe subjekt-zuordnen
 
-- Aufgabe: Welche Karte ist in jedem Satz das Subjekt?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Morgen besucht die Tante den Zoo. – die Tante; Den Zoo besucht der Onkel. – der Onkel; Im Zoo schlafen die Löwen. – die Löwen
-- Erklärung: Die Frage „Wer oder was?“ mit dem Prädikat findet jedes Mal das Subjekt.
+- Aufgabe: In welchen Sätzen ist „der Onkel“ das Subjekt?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Die Tante besucht den Onkel.“ – „Wer oder was besucht?“ – „die Tante“.
+  - ✓ „Die Tante besucht der Onkel.“ – „Wer oder was besucht?“ – „der Onkel“, auch wenn er hinten steht.
+  - ✗ „Den Onkel besucht die Tante.“ – Es heißt „den Onkel“, nicht „der Onkel“.
+  - ✓ „Morgen besucht der Onkel die Tante.“ – „Wer oder was besucht?“ – „der Onkel“, hier hinter dem Pfosten.
+- Lösung: „Die Tante besucht der Onkel.“; „Morgen besucht der Onkel die Tante.“
+- Erklärung: Die Form „der Onkel“ und die Frage „Wer oder was?“ zeigen das Subjekt, nicht die Stelle.
 - Link: [../?via=tutor#subjekt-zuordnen](../?via=tutor#subjekt-zuordnen)

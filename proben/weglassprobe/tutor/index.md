@@ -51,41 +51,53 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Satzglieder weglassen und sehen, was der Satz unbedingt braucht.
 
-### Was kann weg?
+Du findest Satzglieder und kannst sie ersetzen. Nun fragst du: Welche braucht ein Satz überhaupt? Das hilft, wenn du kürzen musst, etwa auf einem kleinen Zettel, ohne dass die Nachricht unverständlich wird.
 
-Nicht jedes Satzglied ist gleich wichtig. Probier aus, wie kurz der Satz werden kann: Hak die Karten an, die
-weg sollen. Unter dem Satz steht, was übrig bleibt. Ist der Satz dann noch vollständig?
+### Zwei gekürzte Zettel
 
-- Aufgabe `weglassen-einstieg` (unten)
+**Beispiel: Ein Zettel ist zu lang (ausgedacht)**
+
+**Ganz:** „Heute Abend stellt Papa die Suppe schnell in den Kühlschrank.“
+
+**Zettel A:** „Papa stellt die Suppe in den Kühlschrank.“
+
+**Zettel B:** „Heute Abend stellt Papa schnell die Suppe.“
+
+- Aufgabe `fund-zettel` (unten)
 
 ### Was der Pfosten braucht
 
-Der Pfosten bestimmt, was ein Satz braucht. „findet“ braucht jemanden, der findet, und etwas, das gefunden
-wird. „Der Onkel findet.“ ist nicht vollständig. Angaben zu Zeit und Ort wie „heute“ oder „unten“ kannst du
-dagegen meist weglassen.
+Zettel B klingt unfertig, weil „stellen“ sagen muss, wohin etwas kommt. „Heute Abend“ und „schnell“ darf man streichen, der Satz bleibt vollständig. So prüfst du mit der **Weglassprobe**, was der Pfosten braucht: „stellt“ braucht, wer stellt („Papa“), was er stellt („die Suppe“) und wohin („in den Kühlschrank“).
 
-Fällt die Karte vor dem Pfosten weg, rückt eine andere Karte nach vorn: „Heute findet der Onkel einen
-Schlüssel.“ wird zu „Der Onkel findet einen Schlüssel.“
+Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn: „Heute Abend stellt Papa …“ wird zu „Papa stellt …“.
+
+**Merke: Frag nach dem Bau, nicht nach der Wichtigkeit.** „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig.
 
 - **Weglassprobe**: Bei der Weglassprobe lässt du Satzglieder weg. Was der Satz unbedingt braucht, muss bleiben. Was du weglassen kannst, ohne dass etwas fehlt, ist eine freie Angabe.
 
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Frag nach dem Bau, nicht nach der Wichtigkeit. „heute“ kann für dich wichtig sein. Der Satz ist ohne
-„heute“ aber trotzdem vollständig. Manche Verben brauchen wenig: „Der Opa liest.“ ist ein vollständiger
-Satz.
-
 ### Übung
 
-In diesen Sätzen braucht der Pfosten auch eine Angabe zum Ort. Prüf genau, was bleiben muss.
+Hak die Karten an, die weg können. Unter dem Satz steht, was übrig bleibt: Ist er noch vollständig?
+
+- Aufgabe `weglassen-einstieg` (unten)
 
 - Aufgabe `weglassen-ort` (unten)
 
 - Aufgabe `was-muss-bleiben` (unten)
 
 - Aufgabe `absurd-vollstaendig` (unten)
+
+### Aufgabe fund-zettel
+
+- Aufgabe: Welcher gekürzte Zettel ist noch ein vollständiger Satz?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nur Zettel B. – Lies Zettel B: Wohin stellt Papa die Suppe?
+  - ✗ Beide. – Lies beide laut. Bei einem wartest du auf den Rest.
+  - ✓ Nur Zettel A. – Zettel A ist kurz, und es fehlt nichts.
+- Lösung: Nur Zettel A.
+- Erklärung: Kurz ist nicht gleich vollständig: Manche Satzglieder müssen bleiben.
+- Link: [../?via=tutor#fund-zettel](../?via=tutor#fund-zettel)
 
 ### Aufgabe weglassen-einstieg
 

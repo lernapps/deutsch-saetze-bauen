@@ -51,25 +51,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ergänzungsfrage, Entscheidungsfrage und Aufforderung an der Stellung des Pfostens erkennen.
 
-### Vier Satzarten
+Aussagesatz und Entscheidungsfrage erkennst du schon. Wenn du aber wissen willst, **wann** das Training beginnt, reicht „ja“ oder „nein“ nicht. Und wenn jemand den Ball mitnehmen soll, willst du gar nichts wissen. Dafür gibt es zwei weitere Satzarten.
 
-Du kennst jetzt den Aussagesatz und die Entscheidungsfrage. Es gibt noch zwei Satzarten. Probier, ob du sie
-schon erkennst: Welche Satzart ist es? Achte auf den Pfosten und auf das, was vor ihm steht.
+### Zwei Sätze von Lina
 
-- Aufgabe `satzart-alle` (unten)
+**Beispiel: Ein Chat (ausgedacht)**
+
+**Lina:** „Wann beginnt das Training?“
+
+**Ben:** „Um fünf.“
+
+**Lina:** „Bring mir bitte den Ball!“
+
+- Aufgabe `fund-chat` (unten)
 
 ### Fragewort vorn, Befehlsform vorn
 
-Eine **Ergänzungsfrage** beginnt mit einem Fragewort wie „wer“, „was“, „wann“ oder „wem“. Der Pfosten steht
-an zweiter Stelle, direkt hinter dem Fragewort. Die Antwort ist nicht „ja“ oder „nein“, sondern ergänzt
-etwas: „Wann kommt der Bus?“ – „Um acht.“
+„Wann“ ist ein **Fragewort**. Es steht für das, was Lina nicht weiß, und Ben füllt die Lücke: „um fünf“. Darum heißt so ein Satz **Ergänzungsfrage**. Der Pfosten bleibt an zweiter Stelle, direkt hinter dem Fragewort.
 
-Ein **Aufforderungssatz** fordert jemanden auf, etwas zu tun. Der Pfosten steht vorn, in der
-**Befehlsform**: „Gib mir den Ball!“ „du“ steht nicht im Satz, denn du wirst angesprochen.
+Mit „Bring“ will Lina nichts wissen. Ben soll etwas tun: ein **Aufforderungssatz**. Der Pfosten steht vorn in der **Befehlsform**, und „du“ fehlt, denn Ben ist ja angesprochen. Die Befehlsform hat kein „-st“. An mehrere heißt es „Bringt den Ball!“, höflich „Bringen Sie den Ball!“.
 
-**Beispiel: Vier Satzarten mit dem Pfosten**
+**Merke: Steht der Pfosten vorn, entscheidet seine Form: „Holst du …?“ fragt, „Hol …!“ fordert auf.**
 
-Der Pfosten ist fett.:
+Alle vier Satzarten mit denselben Wörtern. Der Pfosten ist fett.:
 - Satz | Satzart
 - Der Hund **holt** den Ball. | Aussagesatz
 - **Holt** der Hund den Ball? | Entscheidungsfrage
@@ -78,23 +82,29 @@ Der Pfosten ist fett.:
 
 - **Ergänzungsfrage**: Eine Frage mit einem Fragewort am Anfang. Der Pfosten steht an zweiter Stelle.
 
-- **Aufforderungssatz**: Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein Ausrufezeichen.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Pfosten vorn heißt: Entscheidungsfrage oder Aufforderung. Den Unterschied zeigt die Form. „Holst du …?“
-fragt, „Hol …!“ fordert auf. Die Befehlsform hat kein „-st“ am Ende. An mehrere Personen heißt sie wie
-die ihr-Form: „Holt den Ball!“ Höflich steht „Sie“ hinter dem Pfosten: „Holen Sie den Ball!“
+- **Aufforderungssatz**: Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein Ausrufezeichen. Nur in der höflichen Form steht „Sie“ dabei.
 
 ### Übung
+
+- Aufgabe `satzart-alle` (unten)
 
 - Aufgabe `satzart-alle-ueben` (unten)
 
 - Aufgabe `satzart-zuordnen` (unten)
 
 - Aufgabe `befehlsform` (unten)
+
+### Aufgabe fund-chat
+
+- Aufgabe: Vergleiche, wie Linas zwei Sätze anfangen. Was ist verschieden?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der erste beginnt mit einem Wort, das nach etwas fragt, erst dann kommt der Pfosten. Der zweite beginnt mit dem Pfosten. – „Wann“ steht vor „beginnt“; „Bring“ steht ganz am Anfang.
+  - ✗ Nur die Satzzeichen. Gebaut sind beide Sätze gleich. – Lies die ersten Wörter: Vor „beginnt“ steht „Wann“, vor „Bring“ steht nichts.
+  - ✗ Beim zweiten steht „du“ vor dem Pfosten. – „du“ kommt in Linas Satz gar nicht vor.
+- Lösung: Der erste beginnt mit einem Wort, das nach etwas fragt, erst dann kommt der Pfosten. Der zweite beginnt mit dem Pfosten.
+- Erklärung: Schon die ersten Wörter zeigen, was Lina will.
+- Link: [../?via=tutor#fund-chat](../?via=tutor#fund-chat)
 
 ### Aufgabe satzart-alle
 

@@ -51,40 +51,51 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus Karten selbst eine Satzreihe und ein Satzgefüge bauen.
 
-### Baumeister für Sätze
+Du erkennst Satzreihe und Satzgefüge. Jetzt baust du sie selbst. So wird aus zwei kurzen Sätzen einer, der auch sagt, wie beides zusammenhängt.
 
-Jetzt baust du selbst. Die Karten liegen gemischt. Leg sie in eine Reihe, sodass ein richtiger Satz entsteht.
+### Neles Schwimmtag
 
-- Aufgabe `bauen-reihe` (unten)
+**Beispiel: Aus Neles Tagebuch (ausgedacht)**
+
+**Vorher:** „Ich bin geschwommen. Es hat geregnet.“
+
+**A:** „Ich bin geschwommen, aber es hat geregnet.“
+
+**B:** „Ich bin geschwommen, obwohl es geregnet hat.“
+
+- Aufgabe `fund-schwimmen` (unten)
 
 ### Wo der Pfosten hinkommt
 
-In einer Satzreihe baust du zwei Hauptsätze: In jedem steht genau eine Karte vor dem Pfosten. Das
-Verbindungswort steht dazwischen und zählt nicht mit.
+Das Verbindungswort entscheidet den Bau. „und“, „oder“, „aber“, „denn“ verbinden zwei Hauptsätze: In jedem steht genau eine Karte vor dem Pfosten, das Verbindungswort zählt nicht mit. „weil“, „obwohl“, „wenn“, „dass“ leiten einen Nebensatz ein: Die Konjunktion steht vorn, der Pfosten kommt ans Ende.
 
-In einem Satzgefüge beginnt der Nebensatz mit der Konjunktion, und sein Pfosten kommt ans Ende.
+Wähl das Wort nach dem Zusammenhang: „weil“ nennt einen Grund, „obwohl“ etwas, das dagegen spricht, „wenn“ eine Bedingung.
 
-**Beispiel: Zwei Sätze aus denselben Teilen**
-
-Die Pfosten sind fett.:
-- gebaut mit | Satz
-- aber | Die Kuh **liest**, aber das Sofa **schnarcht**.
-- obwohl | Die Kuh **liest**, obwohl das Sofa **schnarcht**.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Das Komma setzt die App beim Bauen selbst. Es steht immer zwischen Hauptsatz und Nebensatz und vor „aber“
-und „denn“.
+**Merke: Erst wählst du das Wort, dann bestimmt es die Stelle des Pfostens.** Beim Bauen setzt die App das Komma für dich. Schreibst du selbst, steht es zwischen Haupt- und Nebensatz und vor „aber“ und „denn“.
 
 ### Übung
+
+Die Karten liegen gemischt. Leg sie so, dass ein richtiger Satz entsteht.
+
+- Aufgabe `bauen-reihe` (unten)
 
 - Aufgabe `bauen-gefuege` (unten)
 
 - Aufgabe `nebensatz-fehler` (unten)
 
 - Aufgabe `nebensatz-ordnen` (unten)
+
+### Aufgabe fund-schwimmen
+
+- Aufgabe: Beide Sätze sagen, dass es trotz Regen ins Wasser ging. Was ist hinter „obwohl“ anders gebaut als hinter „aber“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ In beiden Sätzen ganz am Ende. – In A kommt nach „hat“ noch ein Wort.
+  - ✓ In A an zweiter Stelle hinter „es“, in B ganz am Ende. – Das Verbindungswort bestimmt die Stelle.
+  - ✗ In beiden Sätzen an zweiter Stelle. – In B steht „geregnet“ vor „hat“.
+- Lösung: In A an zweiter Stelle hinter „es“, in B ganz am Ende.
+- Erklärung: „aber“ und „obwohl“ bauen verschieden.
+- Link: [../?via=tutor#fund-schwimmen](../?via=tutor#fund-schwimmen)
 
 ### Aufgabe bauen-reihe
 

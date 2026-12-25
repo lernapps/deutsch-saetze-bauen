@@ -51,49 +51,53 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Gebeugte Verben zählen und an ihrer Stelle Hauptsatz und Nebensatz unterscheiden.
 
-### Wie viele Pfosten?
+Die Karten eines Satzes kennst du. Viele Sätze, die du liest, haben aber zwei Pfosten. Siehst du, wo sie stehen, behältst du auch in langen Sätzen den Überblick.
 
-Manche Sätze haben mehr als einen Pfosten. Probier: Tipp jedes gebeugte Verb an. Die Konjugationsprobe hilft
-dir.
+### „weil“ gegen „denn“
 
-- Aufgabe `pfosten-einstieg` (unten)
+**Beispiel: Zwei Sätze (ausgedacht)**
+
+**1:** „Die Katze versteckt sich, weil der Hund den Ball holt.“
+
+**2:** „Die Katze versteckt sich, denn der Hund holt den Ball.“
+
+- Aufgabe `fund-weil` (unten)
 
 ### Zwei Pfosten, zwei Sätze
 
-Jeder Pfosten gehört zu einem eigenen Satz, einem **Teilsatz**. Zwei Pfosten bedeuten zwei Teilsätze.
+Jeder Pfosten gehört zu einem eigenen Satz, einem **Teilsatz**: zwei Pfosten, zwei Teilsätze.
 
-Steht der Pfosten an zweiter Stelle, ist der Teilsatz ein **Hauptsatz**. Er kann allein stehen. Steht der
-Pfosten am Ende, ist der Teilsatz ein **Nebensatz**. Er beginnt meist mit einer Konjunktion wie „weil“ oder
-„wenn“ und kann nicht allein stehen.
+„Der Hund holt den Ball“ kann allein stehen, der Pfosten steht an zweiter Stelle: ein **Hauptsatz**. Das „denn“ davor zählt nicht als Karte. „weil der Hund den Ball holt“ kann nicht allein stehen, der Pfosten steht am Ende: ein **Nebensatz**.
 
-**Beispiel: Der Satz „Die Katze schläft, weil der Hund bellt.“**
-
-Die Pfosten sind fett.:
-- Teilsatz | Stelle des Pfostens
-- Die Katze **schläft** | zweite Stelle: Hauptsatz
-- weil der Hund **bellt** | am Ende: Nebensatz
+**Merke: Zähl die Pfosten. An zweiter Stelle steht er im Hauptsatz, am Ende im Nebensatz.** Ein Komma allein macht noch keinen Nebensatz.
 
 - **Hauptsatz**: Ein Teilsatz, in dem der Pfosten an zweiter Stelle steht (in Fragen und Aufforderungen vorn). Er kann allein stehen.
 
 - **Nebensatz**: Ein Teilsatz, in dem der Pfosten am Ende steht. Er beginnt oft mit einer Konjunktion wie „weil“ und kann nicht allein stehen.
 
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Ein Komma allein macht noch keinen Nebensatz. In „Die Kuh liest, denn das Sofa schnarcht.“ stehen beide
-Pfosten an zweiter Stelle: zwei Hauptsätze. Entscheidend ist, wo der Pfosten steht.
-
 ### Übung
 
-Denk an Prädikate aus zwei Teilen wie „hat … gespielt“ oder „holt … ab“: Nur der gebeugte Teil ist ein
-Pfosten.
+Tipp jedes gebeugte Verb an. Die Konjugationsprobe hilft dir.
+
+- Aufgabe `pfosten-einstieg` (unten)
 
 - Aufgabe `pfosten-ueben` (unten)
 
 - Aufgabe `welcher-nebensatz` (unten)
 
 - Aufgabe `pfosten-anzahl` (unten)
+
+### Aufgabe fund-weil
+
+- Aufgabe: Beide Sätze nennen denselben Grund. Wo steht „holt“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ In beiden Sätzen an derselben Stelle. – Lies, was nach „holt“ noch kommt.
+  - ✓ Nach „weil“ ganz am Ende, nach „denn“ gleich hinter „der Hund“. – Nach „denn“ folgt noch „den Ball“, nach „weil“ nicht.
+  - ✗ Nach „weil“ vorn, nach „denn“ am Ende. – Nach „weil“ steht vorn „der Hund“, nicht „holt“.
+- Lösung: Nach „weil“ ganz am Ende, nach „denn“ gleich hinter „der Hund“.
+- Erklärung: Das Wort davor, „weil“ oder „denn“, ändert die Stelle des Pfostens.
+- Link: [../?via=tutor#fund-weil](../?via=tutor#fund-weil)
 
 ### Aufgabe pfosten-einstieg
 

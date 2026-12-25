@@ -51,36 +51,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Den Nebensatz vor, hinter und in den Hauptsatz stellen.
 
-### Der Nebensatz wandert
+Du baust Satzgefüge. In Geschichten und Nachrichten beginnst du oft mit der Bedingung oder dem Grund: „Wenn …“, „Weil …“. Dabei passiert vielen derselbe Fehler.
 
-Ein Nebensatz kann vorn oder hinten stehen. Probier: Stell ihn an den Anfang. Er ist hier eine einzige Karte.
+### Karims erster Satz
 
-- Aufgabe `umstellen-nebensatz` (unten)
+**Beispiel: Aus Karims Text (ausgedacht)**
+
+„Wenn es dunkel ist, ich mache Licht.“
+
+- Aufgabe `fund-dunkel` (unten)
 
 ### Der Nebensatz ist eine Karte
 
-Der ganze Nebensatz wandert wie eine Karte. Steht er vorn, besetzt er den Platz vor dem Pfosten des
-Hauptsatzes. Dann kommt sofort der Pfosten: „Weil das Sofa schnarcht, **liest** die Kuh.“
+Der ganze Nebensatz wandert wie eine Karte. Steht er vorn, besetzt er den Platz vor dem Pfosten des Hauptsatzes. Dann kommt sofort der Pfosten: „Wenn es dunkel ist, **mache** ich Licht.“
 
-Der Nebensatz kann auch mitten im Hauptsatz stehen, direkt hinter dem Pfosten: „Die Kuh liest, weil das Sofa
-schnarcht, die Zeitung.“ Das klingt etwas steif, ist aber richtig.
+Er kann auch hinten stehen („Ich mache Licht, wenn es dunkel ist.“) oder mitten im Hauptsatz direkt hinter dem Pfosten („Ich mache, wenn es dunkel ist, Licht.“). Das klingt etwas steif, ist aber richtig.
 
-**Beispiel: Drei Stellen für den Nebensatz**
-
-Der Pfosten des Hauptsatzes ist fett.:
-- Stelle | Satz
-- hinten | Die Kuh **liest** die Zeitung, weil das Sofa schnarcht.
-- vorn | Weil das Sofa schnarcht, **liest** die Kuh die Zeitung.
-- Mitte | Die Kuh **liest**, weil das Sofa schnarcht, die Zeitung.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Steht der Nebensatz vorn, darf keine weitere Karte vor dem Pfosten stehen. „Weil das Sofa schnarcht, die
-Kuh liest.“ ist falsch.
+**Merke: Vor dem Pfosten ist Platz für genau eine Karte, und ein ganzer Nebensatz zählt als eine.**
 
 ### Übung
+
+Stell den Nebensatz an den Anfang. Er ist hier eine einzige Karte.
+
+- Aufgabe `umstellen-nebensatz` (unten)
 
 - Aufgabe `bauen-gefuege-frei` (unten)
 
@@ -88,13 +81,25 @@ Kuh liest.“ ist falsch.
 
 - Aufgabe `mitte-erlaubt` (unten)
 
-- Aufgabe `eigene-saetze-verbinden` (unten)
+### Eine Nachricht an den Trainer
+
+- Aufgabe `nachricht-trainer` (unten)
 
 ### Rückblick
 
-Zwei Pfosten heißen zwei Teilsätze. Im Hauptsatz steht der Pfosten an zweiter Stelle, im Nebensatz am Ende.
-Zwei Hauptsätze bilden eine Satzreihe, Hauptsatz und Nebensatz ein Satzgefüge. Im letzten Kapitel bekommen
-Karten Unterkarten, und ein Nebensatz hängt an einem Nomen.
+Zwei Pfosten heißen zwei Teilsätze. Im Hauptsatz steht der Pfosten an zweiter Stelle, im Nebensatz am Ende. Im letzten Kapitel bekommen Karten Unterkarten, und ein Nebensatz hängt an einem Nomen.
+
+### Aufgabe fund-dunkel
+
+- Aufgabe: Karims Satz klingt falsch. Woran liegt es?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nach „Wenn“ gehört „ist“ an die zweite Stelle. – Im Nebensatz steht der Pfosten am Ende, so wie hier.
+  - ✗ Ein Nebensatz darf nie vorn stehen. – „Weil es regnet, bleibe ich hier.“ ist richtig.
+  - ✓ Vor „mache“ stehen zwei Karten: der Nebensatz und „ich“. – Nur eine Karte hat vor dem Pfosten Platz.
+- Lösung: Vor „mache“ stehen zwei Karten: der Nebensatz und „ich“.
+- Erklärung: Der ganze Nebensatz besetzt den Platz vor dem Pfosten.
+- Link: [../?via=tutor#fund-dunkel](../?via=tutor#fund-dunkel)
 
 ### Aufgabe umstellen-nebensatz
 
@@ -300,15 +305,16 @@ Nr. | Karten | Auftrag | Lösung | F10
 - Erklärung: Der Nebensatz kann hinter dem Pfosten mitten im Hauptsatz stehen. Davor und dahinter steht ein Komma.
 - Link: [../?via=tutor#mitte-erlaubt](../?via=tutor#mitte-erlaubt)
 
-### Aufgabe eigene-saetze-verbinden
+### Aufgabe nachricht-trainer
 
-- Aufgabe: Schreib zwei kurze eigene Sätze, die zusammenpassen. Verbinde sie einmal mit „denn“ und einmal mit „weil“. Stell den weil-Satz danach an den Anfang.
+- Aufgabe: Du kannst heute nicht zum Training. Deine Nachricht an Trainer Demir klingt noch wie eine Liste. Schreib sie neu: mit einem Satzgefüge, das mit „Weil“ beginnt, und einer Satzreihe. Dein Freund schlägt vor: „Weil ich habe Zahnschmerzen, ich komme nicht.“ Erkläre ihm in zwei Sätzen, was daran falsch ist.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Nach „denn“ steht der Pfosten an zweiter Stelle: Das ist eine Satzreihe. Quelle: [/teilsaetze/satzreihe-satzgefuege/#erklaerung](../../../teilsaetze/satzreihe-satzgefuege/#erklaerung)
-  - P2 (Inhalt) Im weil-Satz steht der Pfosten am Ende: Das ist ein Satzgefüge. Quelle: [/teilsaetze/satzreihe-satzgefuege/#erklaerung](../../../teilsaetze/satzreihe-satzgefuege/#erklaerung)
-  - P3 (Inhalt) Steht der weil-Satz vorn, folgt direkt danach der Pfosten des Hauptsatzes. Quelle: [/teilsaetze/nebensatz-umstellen/#erklaerung](../../../teilsaetze/nebensatz-umstellen/#erklaerung)
-  - P4 (Form) Zwischen den Teilsätzen steht ein Komma.
-- Musterantwort: Zum Beispiel: „Der Hund bellt. Der Briefträger kommt.“ – „Der Hund bellt, denn der Briefträger kommt.“ – „Der Hund bellt, weil der Briefträger kommt.“ – „Weil der Briefträger kommt, bellt der Hund.“
+  - P1 (Inhalt) Das „Weil“-Gefüge: „habe“ steht im Nebensatz am Ende, gleich danach der Pfosten „komme“: „Weil ich Zahnschmerzen habe, komme ich heute nicht.“ Quelle: [/teilsaetze/nebensatz-umstellen/#erklaerung](../../../teilsaetze/nebensatz-umstellen/#erklaerung)
+  - P2 (Inhalt) Die Satzreihe aus den letzten zwei Sätzen: „Am Freitag komme ich wieder, denn der Zahnarzt erlaubt es.“ „komme“ und „erlaubt“ stehen an zweiter Stelle, „denn“ zählt nicht mit. Quelle: [/teilsaetze/satzreihe-satzgefuege/#erklaerung](../../../teilsaetze/satzreihe-satzgefuege/#erklaerung)
+  - P3 (Inhalt) Fehler 1: Im Nebensatz gehört „habe“ ans Ende. Fehler 2: Vor „komme“ stehen zwei Karten, der Nebensatz und „ich“. Quelle: [/teilsaetze/nebensatz-umstellen/#erklaerung](../../../teilsaetze/nebensatz-umstellen/#erklaerung)
+- Musterantwort: „Hallo Herr Demir! Weil ich Zahnschmerzen habe, komme ich heute nicht. Am Freitag komme ich wieder, denn der Zahnarzt erlaubt es.“ – „In deinem Satz stecken zwei Fehler: ‚habe‘ gehört im weil-Satz ans Ende. Und vor ‚komme‘ darf nur der weil-Satz stehen, nicht auch noch ‚ich‘.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigene-saetze-verbinden](../?via=tutor#eigene-saetze-verbinden)
+- Link: [../?via=tutor#nachricht-trainer](../?via=tutor#nachricht-trainer)

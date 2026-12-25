@@ -51,44 +51,49 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Übereinstimmungsprobe: Steht das Subjekt im Plural, ändert sich das Prädikat mit.
 
-### Wer bestimmt die Form des Pfostens?
+Du findest das Subjekt mit „Wer oder was?“. Beim Korrigieren eigener Texte stolperst du trotzdem über Sätze, die seltsam klingen. Dann hilft eine zweite Probe.
 
-Auf dieser Seite lernst du eine zweite Probe für das Subjekt. Probier erst wie bisher: Welche Karte ist das
-Subjekt?
+### Jans Satz
 
-- Aufgabe `rolle-uebereinstimmung` (unten)
+**Beispiel: Aus Jans Text (ausgedacht)**
+
+„Den Kindern schmecken der Kuchen.“
+
+Jan sagt: „‚Den Kindern‘ ist Mehrzahl, also ‚schmecken‘.“
+
+- Aufgabe `fund-kuchen` (unten)
 
 ### Die Übereinstimmungsprobe
 
-Subjekt und Prädikat passen zusammen. Setzt du das Subjekt in den Plural, ändert sich das Prädikat mit:
-„Das Sofa spielt.“ wird zu „Die Sofas spielen.“ Setzt du eine andere Karte in den Plural, bleibt das
-Prädikat gleich. So prüfst du, welche Karte das Subjekt ist.
+Der Pfosten richtet sich nach dem Subjekt, nicht nach der Karte, die vorn steht oder ihm am nächsten ist. Darum heißt es: „Den Kindern schmeckt der Kuchen.“
 
-- **Übereinstimmungsprobe**: Bei der Übereinstimmungsprobe setzt du eine Karte in den Plural. Ändert sich das Prädikat mit, ist die Karte das Subjekt.
+Das kannst du ausnutzen: Ändere bei einer Karte die Zahl: aus Einzahl wird Mehrzahl (Plural) oder umgekehrt. „die Kuchen schmecken“: Der Pfosten ändert sich mit, also ist „der Kuchen“ das Subjekt. „dem Kind schmeckt“: Der Pfosten bleibt, also ist „dem Kind“ nicht das Subjekt. Das ist die **Übereinstimmungsprobe**. Auch ein Pronomen kann Subjekt sein: „Ihr spielt.“, „Du spielst.“
 
-**Beispiel: Die Probe am Satz „Jeden Abend spielt das Sofa Trompete.“**
+**Merke: Nur beim Subjekt ändert sich der Pfosten mit.**
 
-Nur beim Subjekt ändert sich der Pfosten.:
-- Karte im Plural | Satz
-- das Sofa → die Sofas | Jeden Abend **spielen** die Sofas Trompete.
-- Trompete → Trompeten | Jeden Abend **spielt** das Sofa Trompeten.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Der Pfosten richtet sich nach dem Subjekt, nicht nach der Karte, die ihm am nächsten steht: „Den Kindern
-**bringt** der Bote ein Paket.“ Hier steht „den Kindern“ vorn und im Plural, das Subjekt „der Bote“ aber
-im Singular. Auch ein Pronomen kann Subjekt sein: „Ihr spielt.“ Setz es in eine andere Person: „Du
-spielst.“ Das Prädikat ändert sich mit.
+- **Übereinstimmungsprobe**: Bei der Übereinstimmungsprobe änderst du die Zahl einer Karte (Einzahl oder Mehrzahl). Ändert sich das Prädikat mit, ist die Karte das Subjekt.
 
 ### Übung
+
+- Aufgabe `rolle-uebereinstimmung` (unten)
 
 - Aufgabe `verbform-ueben` (unten)
 
 - Aufgabe `plural-probe` (unten)
 
 - Aufgabe `form-passend` (unten)
+
+### Aufgabe fund-kuchen
+
+- Aufgabe: Was stimmt bei Jans Begründung nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nichts: „Den Kindern“ steht vorn, also richtet sich das Verb danach. – Welche Karte vorn steht, sagt nichts über die Form des Pfostens.
+  - ✓ Die Form richtet sich nach „der Kuchen“, und der ist Einzahl: „schmeckt“. – „Wer oder was schmeckt?“ – „der Kuchen“.
+  - ✗ Nach „den“ steht immer „schmeckt“. – Die Form hängt nicht an „den“, sondern am Subjekt.
+- Lösung: Die Form richtet sich nach „der Kuchen“, und der ist Einzahl: „schmeckt“.
+- Erklärung: Der Pfosten richtet sich nach dem Subjekt.
+- Link: [../?via=tutor#fund-kuchen](../?via=tutor#fund-kuchen)
 
 ### Aufgabe rolle-uebereinstimmung
 

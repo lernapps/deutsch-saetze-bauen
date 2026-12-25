@@ -51,46 +51,51 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Sätze aus zwei Teilsätzen sortieren: zwei Hauptsätze oder Hauptsatz und Nebensatz.
 
-### Was für ein Satz ist es?
+Du unterscheidest Haupt- und Nebensatz. Daraus siehst du, wie Teilsätze zusammengehören. Das hilft beim Überarbeiten, wenn eine Erzählung nur aus „und dann … und dann“ besteht.
 
-Ein Satz kann ein einziger Satz sein oder aus zwei Teilsätzen bestehen. Probier: Was für ein Satz ist es?
-Zähl die Pfosten.
+### Zwei Erzählungen
 
-- Aufgabe `verbindung-einstieg` (unten)
+**Beispiel: Zwei Erzählungen (ausgedacht)**
+
+**A:** „Der Hund bellt, und die Katze schläft.“
+
+**B:** „Der Hund bellt, obwohl die Katze schläft.“
+
+- Aufgabe `fund-ketten` (unten)
 
 ### Satzreihe und Satzgefüge
 
-Ein Satz mit nur einem Pfosten ist ein **einfacher Satz**. Eine **Satzreihe** besteht aus zwei Hauptsätzen.
-Beide Pfosten stehen an zweiter Stelle. Oft steht „und“, „oder“, „aber“ oder „denn“ dazwischen, manchmal nur
-ein Komma.
+In A stehen alle Pfosten an zweiter Stelle: lauter Hauptsätze. Eine solche Folge heißt **Satzreihe**. Zwischen den Teilen steht oft „und“, „oder“, „aber“ oder „denn“, manchmal nur ein Komma.
 
-Ein **Satzgefüge** besteht aus Hauptsatz und Nebensatz. Im Nebensatz steht der Pfosten am Ende.
+In B steht in „obwohl die Katze schläft“ der Pfosten am Ende. Ein Hauptsatz mit mindestens einem Nebensatz ist ein **Satzgefüge**. Ein Satz mit nur einem Pfosten ist ein **einfacher Satz**.
 
-**Beispiel: Zwei Sätze im Vergleich**
-
-Die Pfosten sind fett.:
-- Satz | Art
-- Die Kuh **liest**, denn das Sofa **schnarcht**. | Satzreihe
-- Die Kuh **liest**, weil das Sofa **schnarcht**. | Satzgefüge
+**Merke: Zähl die Pfosten und schau, ob einer am Ende steht.** „denn“ und „weil“ nennen beide einen Grund, bauen aber verschieden.
 
 - **Satzreihe**: Ein Satz aus zwei oder mehr Hauptsätzen.
 
 - **Satzgefüge**: Ein Satz aus einem Hauptsatz und mindestens einem Nebensatz.
 
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„denn“ und „weil“ sagen beide einen Grund. Trotzdem bauen sie verschiedene Sätze: Nach „denn“ steht der
-Pfosten an zweiter Stelle, nach „weil“ am Ende.
-
 ### Übung
+
+- Aufgabe `verbindung-einstieg` (unten)
 
 - Aufgabe `verbindung-ueben` (unten)
 
 - Aufgabe `reihe-oder-gefuege` (unten)
 
 - Aufgabe `und-satzreihe` (unten)
+
+### Aufgabe fund-ketten
+
+- Aufgabe: In welcher Erzählung könnte jeder Teil ganz allein als Satz stehen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ In beiden. – Lies „obwohl die Katze schläft“ allein: Da fehlt etwas.
+  - ✗ Nur in B. – In B gibt es einen Teil, der auf den Rest wartet.
+  - ✓ Nur in A. – „Der Hund bellt.“ und „Die Katze schläft.“ gehen beide allein.
+- Lösung: Nur in A.
+- Erklärung: Ein Wort wie „obwohl“ macht einen Teil vom anderen abhängig.
+- Link: [../?via=tutor#fund-ketten](../?via=tutor#fund-ketten)
 
 ### Aufgabe verbindung-einstieg
 

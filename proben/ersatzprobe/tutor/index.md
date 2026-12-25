@@ -51,39 +51,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein Satzglied durch ein Pronomen oder ein Fragewort ersetzen.
 
-### Ein kurzes Wort für eine ganze Karte
+Du kannst Sätze in Satzglieder schneiden. Beim Schreiben merkst du oft: Dasselbe lange Satzglied kommt immer wieder. Dafür gibt es kurze Wörter, man muss nur das richtige nehmen. Nebenbei prüfst du damit, ob eine Gruppe wirklich ein Satzglied ist.
 
-Ein Satzglied kann lang sein. Trotzdem kannst du es oft durch ein einziges kurzes Wort ersetzen. Probier es:
-Welches Wort passt an die Stelle der markierten Karte? Unter dem Satz siehst du, wie er dann heißt.
+### Paul wiederholt sich
 
-- Aufgabe `ersetzen-einstieg` (unten)
+**Beispiel: Aus Pauls Bericht (ausgedacht)**
+
+„Der neue Trainer kommt um vier. Alle begrüßen den neuen Trainer. Die Kapitänin gibt dem neuen Trainer den Ball.“
+
+- Aufgabe `fund-trainer` (unten)
 
 ### Die Ersatzprobe
 
-Wenn du ein Satzglied durch ein **Pronomen** wie „er“, „ihn“ oder „ihm“ ersetzt, bleibt der Satz richtig. So
-siehst du noch einmal: Die ganze Gruppe ist ein Satzglied. Das Pronomen muss genau passen. Es steht im
-selben Fall wie die Karte.
+Es ist immer derselbe Mann, aber das Pronomen richtet sich nach dem Fall der Gruppe, die es ersetzt: Wer? „er“. Wen? „ihn“. Wem? „ihm“. Dass du eine ganze Gruppe durch ein Wort ersetzen kannst, zeigt noch einmal: Sie ist ein Satzglied. Das ist die **Ersatzprobe**.
 
-Du kannst auch mit einem **Fragewort** nach der Karte fragen. Das Fragewort steht dann vorn.
+Du kannst auch mit einem Fragewort nach der Gruppe fragen, das dann vorn steht: „Wem gibt die Kapitänin den Ball?“ Nach Menschen und Tieren fragst du mit „wer“, „wen“, „wem“, nach Sachen mit „was“.
+
+**Merke: Erst fragen (Wer? Wen? Wem?), dann das Pronomen nehmen, das zum Fall passt.**
 
 - **Ersatzprobe**: Bei der Ersatzprobe ersetzt du ein Satzglied durch ein anderes Wort, zum Beispiel durch ein Pronomen oder ein Fragewort. Der Satz muss dabei richtig bleiben.
 
-**Beispiel: Ersatzprobe am Satz „Der Pinguin schenkt dem Kaktus einen Wollschal.“**
-
-Jede Karte bekommt ihr eigenes Ersatzwort.:
-- Karte | Pronomen | Fragewort
-- der Pinguin | er | wer?
-- dem Kaktus | ihm | wem?
-- einen Wollschal | ihn | wen oder was?
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„ihm“ und „ihn“ sehen fast gleich aus, sind aber verschieden: „ihm“ steht für „dem Kaktus“ (Wem?),
-„ihn“ für „einen Wollschal“ (Wen oder was?). „wer“ fragt nach Menschen und Tieren, „was“ nach Sachen.
-
 ### Übung
+
+- Aufgabe `ersetzen-einstieg` (unten)
 
 Jetzt fragst du nach der Karte. Das Fragewort kommt an den Anfang.
 
@@ -92,6 +82,19 @@ Jetzt fragst du nach der Karte. Das Fragewort kommt an den Anfang.
 - Aufgabe `pronomen-zuordnen` (unten)
 
 - Aufgabe `fehler-ihm` (unten)
+
+### Aufgabe fund-trainer
+
+- Aufgabe: Paul will nicht dreimal „Trainer“ schreiben. Welche neuen Sätze klingen richtig?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Er kommt um vier.“ – Hier passt „er“.
+  - ✗ „Alle begrüßen ihm.“ – Frag: Wen begrüßen alle? Nach „Wen?“ passt „ihm“ nicht.
+  - ✓ „Alle begrüßen ihn.“ – Hier passt „ihn“.
+  - ✓ „Die Kapitänin gibt ihm den Ball.“ – Hier passt „ihm“.
+- Lösung: „Er kommt um vier.“; „Alle begrüßen ihn.“; „Die Kapitänin gibt ihm den Ball.“
+- Erklärung: Derselbe Trainer, und doch passt jedes Mal ein anderes Wort.
+- Link: [../?via=tutor#fund-trainer](../?via=tutor#fund-trainer)
 
 ### Aufgabe ersetzen-einstieg
 
@@ -292,7 +295,7 @@ Nr. | Satz | Karte | Lösung | F4
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Falsch. „den Schlüssel“ antwortet auf „Wen oder was?“. Richtig ist „ihn“. – „Wen oder was sucht der Igel? Den Schlüssel.“ Dazu passt „ihn“.
   - ✗ Richtig. „ihm“ steht für alles, was männlich ist. – „ihm“ antwortet auf „Wem?“. Nach „suchen“ fragst du aber „Wen oder was?“.
-  - ✗ Falsch. Richtig ist „er“, weil „Schlüssel“ männlich ist. – „er“ steht für ein Subjekt (Wer oder was?). „den Schlüssel“ ist nicht das Subjekt.
+  - ✗ Falsch. Richtig ist „er“, weil „Schlüssel“ männlich ist. – „er“ antwortet auf „Wer oder was?“. Nach „den Schlüssel“ fragst du aber „Wen oder was?“.
 - Lösung: Falsch. „den Schlüssel“ antwortet auf „Wen oder was?“. Richtig ist „ihn“.
 - Erklärung: Das Pronomen steht im selben Fall wie die Karte. „den Schlüssel“ wird zu „ihn“.
 - Link: [../?via=tutor#fehler-ihm](../?via=tutor#fehler-ihm)

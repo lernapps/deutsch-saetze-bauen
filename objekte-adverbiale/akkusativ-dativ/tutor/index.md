@@ -51,37 +51,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit „Wen oder was?“ und „Wem?“ die Objekte bestimmen.
 
-### Die Karten hinter dem Pfosten
+Du kennst Subjekt und Prädikat. Viele der übrigen Karten sagen, wen oder was etwas trifft. Liest du sie falsch, gibst du eine Nachricht verdreht weiter: Wer lernt wen kennen?
 
-Subjekt und Prädikat kennst du. Jetzt bekommen weitere Karten Namen. Probier: Welche Rolle hat jede Karte?
-Frag mit dem Prädikat.
+### Ein Satz aus dem Klassenbuch
 
-- Aufgabe `rolle-objekte` (unten)
+**Beispiel: Ein Satz (ausgedacht)**
+
+„Der Lehrer stellt der neuen Schülerin den Direktor vor.“
+
+- Aufgabe `fund-vorstellen` (unten)
 
 ### Jedes Objekt hat seine Frage
 
-Viele Verben brauchen außer dem Subjekt noch eine Karte, ein **Objekt**. Es heißt nach seinem Fall. Frag mit
-Prädikat und Subjekt: „Wen oder was gibt der Lehrer?“ – „ein Fahrrad“: **Akkusativobjekt**. „Wem gibt der
-Lehrer ein Fahrrad?“ – „den Kindern“: **Dativobjekt**.
+Jemand stellt **jemandem** **jemanden** vor. Außer dem Subjekt verlangt „vorstellen“ also zwei Karten. Solche Karten heißen **Objekte**, und ihr Name kommt vom Fall.
+
+„Wen oder was stellt der Lehrer vor?“ – „den Direktor“: **Akkusativobjekt**. „Wem stellt der Lehrer ihn vor?“ – „der neuen Schülerin“: **Dativobjekt**. Bist du unsicher, ersetz die Karte durch ein Pronomen: „ihm“ oder „ihr“ steht für ein Dativobjekt, „ihn“ für ein Akkusativobjekt.
+
+**Merke: Frag mit dem Prädikat. Die Frage, nicht die Stelle, sagt dir das Objekt.**
 
 - **Objekt**: Ein Objekt ist ein Satzglied, das das Verb verlangt. Es heißt nach seinem Fall: Akkusativobjekt (Wen oder was?), Dativobjekt (Wem?), Genitivobjekt (Wessen?).
 
-**Beispiel: Fragen an den Satz „Der Lehrer gibt den Kindern ein Fahrrad.“**
-
-Jede Frage findet eine Karte.:
-- Frage | Karte | Rolle
-- Wer oder was gibt? | der Lehrer | Subjekt
-- Wem gibt er etwas? | den Kindern | Dativobjekt
-- Wen oder was gibt er? | ein Fahrrad | Akkusativobjekt
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„Wem?“ und „Wen?“ klingen ähnlich. Ersetz die Karte durch ein Pronomen: „ihm“ steht für ein Dativobjekt,
-„ihn“ für ein Akkusativobjekt. So hörst du den Unterschied.
-
 ### Übung
+
+- Aufgabe `rolle-objekte` (unten)
 
 Ersetz die markierte Karte durch ein Pronomen. Der Fall hilft dir.
 
@@ -90,6 +82,18 @@ Ersetz die markierte Karte durch ein Pronomen. Der Fall hilft dir.
 - Aufgabe `wem-oder-wen` (unten)
 
 - Aufgabe `frage-objekt` (unten)
+
+### Aufgabe fund-vorstellen
+
+- Aufgabe: Wer wird hier wem vorgestellt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die neue Schülerin wird dem Direktor vorgestellt. – Dann hieße es „die neue Schülerin“ und „dem Direktor“.
+  - ✓ Der Direktor wird der neuen Schülerin vorgestellt. – „den Direktor“ ist der, den man vorstellt; „der neuen Schülerin“ bekommt ihn vorgestellt.
+  - ✗ Der Lehrer wird dem Direktor vorgestellt. – Der Lehrer stellt selbst vor.
+- Lösung: Der Direktor wird der neuen Schülerin vorgestellt.
+- Erklärung: Zwei Karten hinter dem Pfosten, und ihre Form sagt, wer welche Rolle hat.
+- Link: [../?via=tutor#fund-vorstellen](../?via=tutor#fund-vorstellen)
 
 ### Aufgabe rolle-objekte
 
@@ -277,14 +281,14 @@ Nr. | Satz | Karte | Lösung | F4
 
 ### Aufgabe wem-oder-wen
 
-- Aufgabe: Satz: „Die Oma zeigt dem Kind einen Vogel.“ Welche Rolle hat „dem Kind“?
+- Aufgabe: „Die Oma zeigt dem Kind einen Vogel.“ Welche Rolle hat „dem Kind“, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dativobjekt – „Wem zeigt die Oma einen Vogel?“ – „dem Kind“. Das ist der Dativ.
-  - ✗ Akkusativobjekt – „Wen oder was zeigt die Oma?“ – „einen Vogel“. Das Akkusativobjekt ist eine andere Karte.
-  - ✗ Subjekt – „Wer oder was zeigt?“ – „die Oma“. Das Kind zeigt nichts.
-- Lösung: Dativobjekt
-- Erklärung: Die Frage „Wem?“ führt zum Dativobjekt.
+  - ✗ Akkusativobjekt, weil das Kind etwas anschaut. – „Wen oder was zeigt die Oma?“ – „einen Vogel“.
+  - ✗ Subjekt, weil das Kind eine Person ist. – „Wer oder was zeigt?“ – „die Oma“.
+  - ✓ Dativobjekt, weil es auf „Wem zeigt die Oma etwas?“ antwortet. – „Wem?“ fragt nach dem Dativ.
+- Lösung: Dativobjekt, weil es auf „Wem zeigt die Oma etwas?“ antwortet.
+- Erklärung: Die Frage entscheidet, nicht, ob eine Karte eine Person meint.
 - Link: [../?via=tutor#wem-oder-wen](../?via=tutor#wem-oder-wen)
 
 ### Aufgabe frage-objekt

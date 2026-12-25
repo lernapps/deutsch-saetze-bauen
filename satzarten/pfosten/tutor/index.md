@@ -51,51 +51,58 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Das gebeugte Verb finden und an seiner Stelle Aussagesatz und Fragesatz unterscheiden.
 
-### Teilt der Satz etwas mit oder fragt er?
+Du kennst Punkt und Fragezeichen. In vielen Nachrichten fehlen sie aber, und du sollst trotzdem sofort merken: Will jemand etwas von dir wissen oder sagt er dir nur etwas? Das steht im Bau des Satzes.
 
-Auf dieser Seite lernst du, woran du einen Fragesatz erkennst, auch ohne Fragezeichen. Unten liegt ein Satz
-als Reihe von Karten. Wörter, die zusammengehören, liegen auf einer Karte. Wie du sie findest, lernst du im
-Kapitel „Grammatische Proben“. Das Satzzeichen am Ende fehlt. Eine Karte hat einen dicken Rahmen. Probier: Ist es
-ein Aussagesatz oder ein Fragesatz?
+### Zwei Nachrichten ohne Satzzeichen
 
-- Aufgabe `satzart-einstieg` (unten)
+**Beispiel: Zwei Nachrichten (ausgedacht)**
+
+**An Papa:** „Oma holt heute den Hund“
+
+**An Mama:** „Holt Oma heute den Hund“
+
+- Aufgabe `fund-nachricht` (unten)
 
 ### Der Pfosten zeigt die Satzart
 
-Die Karte mit dem dicken Rahmen ist das **gebeugte Verb**. Das ist die Form, die zur Person passt: ich
-repariere, du reparierst, er repariert. In dieser App heißt es **Pfosten**.
+In beiden Nachrichten steht dasselbe Verb: „holt“. Es passt zur Person (ich hole, du holst, Oma holt). Dieses **gebeugte Verb** heißt in der App **Pfosten**, denn an ihm liest du ab, was der Satz will. Steht er an zweiter Stelle, teilt der Satz etwas mit: ein **Aussagesatz**. Steht er ganz vorn, fragt der Satz, und du antwortest mit „ja“ oder „nein“: eine **Entscheidungsfrage**.
 
-Im **Aussagesatz** steht der Pfosten an zweiter Stelle. Vor ihm steht genau eine Karte. Im **Fragesatz**,
-auf den man mit „ja“ oder „nein“ antwortet, steht der Pfosten ganz vorn. So eine Frage heißt
-**Entscheidungsfrage**.
+„Zweite Stelle“ heißt nicht zweites Wort. Wörter, die zusammengehören, liegen in der App auf einer **Karte**, und gezählt werden Karten. Wie du Karten selbst findest, lernst du im Kapitel „Grammatische Proben“.
 
-- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes. Es passt zur Person, zum Beispiel „repariert“ zu „er“. Andere Wörter wandern um den Pfosten herum, er selbst bleibt fest.
+**Merke: Schau, wo der Pfosten steht. Bei diesen beiden Satzarten gilt: An zweiter Stelle teilt der Satz etwas mit, vorn fragt er.**
+
+Karten zählen, nicht Wörter. Der Pfosten ist fett.:
+- Satz | Satzart
+- Unsere alte Oma | **holt** | den Hund. | Aussagesatz: drei Wörter davor, aber eine Karte
+- **Holt** | unsere alte Oma | den Hund? | Entscheidungsfrage: Pfosten vorn
+
+- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes, die Form, die zur Person passt: „holt“ zu „Oma“.
 
 - **Aussagesatz**: Ein Aussagesatz teilt etwas mit. Der Pfosten steht an zweiter Stelle. Am Ende steht ein Punkt.
 
 - **Entscheidungsfrage**: Eine Frage ohne Fragewort, auf die du mit „ja“ oder „nein“ antwortest. Der Pfosten steht vorn.
 
-**Beispiel: Dieselben Karten, zwei Satzarten**
-
-Die Stelle zählt Karten, nicht Wörter. Der Pfosten ist fett.:
-- Satz | Satzart
-- Ein Baby | **repariert** | den Regenschirm. | Aussagesatz: Pfosten an zweiter Stelle
-- **Repariert** | ein Baby | den Regenschirm? | Entscheidungsfrage: Pfosten vorn
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„Stelle“ zählt Karten, nicht Wörter. In „Ein kleines Baby repariert …“ stehen drei Wörter vor dem
-Pfosten, aber nur eine Karte. Der Pfosten steht also an zweiter Stelle.
-
 ### Übung
+
+- Aufgabe `satzart-einstieg` (unten)
 
 - Aufgabe `satzart-ueben` (unten)
 
 - Aufgabe `pfosten-finden` (unten)
 
 - Aufgabe `drei-woerter-vorn` (unten)
+
+### Aufgabe fund-nachricht
+
+- Aufgabe: Beide Nachrichten haben dieselben Wörter. Woran merkst du, welche eine Frage ist?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Am Wort „heute“: In der Frage ist es wichtiger. – „heute“ steht in beiden Nachrichten an derselben Stelle.
+  - ✓ An der Stelle von „holt“: Bei der Frage steht es ganz vorn. – Nur „holt“ hat seinen Platz gewechselt.
+  - ✗ An „Oma“: Steht der Name vorn, ist es eine Frage. – Vorn steht „Oma“ in der Nachricht, die nur etwas mitteilt.
+- Lösung: An der Stelle von „holt“: Bei der Frage steht es ganz vorn.
+- Erklärung: Die Stelle eines Wortes entscheidet: „holt“, das Verb.
+- Link: [../?via=tutor#fund-nachricht](../?via=tutor#fund-nachricht)
 
 ### Aufgabe satzart-einstieg
 
@@ -283,15 +290,14 @@ Nr. | Karten | Lösung | F7
 
 ### Aufgabe pfosten-finden
 
-- Aufgabe: Welches Wort ist der Pfosten im Satz „Am Abend kocht der Opa eine Suppe.“?
+- Aufgabe: Satz: „Am Abend kocht der Opa eine Suppe.“ Welches Wort ist der Pfosten, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ kocht – „kocht“ passt zu „er“: er kocht. Es ist das gebeugte Verb.
-  - ✗ Abend – „Abend“ ist ein Nomen. Es lässt sich nicht beugen wie ein Verb.
-  - ✗ Opa – „Opa“ ist ein Nomen. Der Opa macht etwas, aber das Wort dafür ist „kocht“.
-  - ✗ Suppe – „Suppe“ ist ein Nomen. Der Pfosten ist ein Verb.
-- Lösung: kocht
-- Erklärung: Der Pfosten ist das gebeugte Verb. Hier ist es „kocht“, an zweiter Stelle.
+  - ✗ „Opa“, weil der Opa hier etwas tut. – Der Opa tut etwas, aber das Wort „Opa“ ändert sich nicht mit der Person.
+  - ✗ „Abend“, weil es weit vorn steht. – „Abend“ ist ein Nomen. Es lässt sich nicht beugen wie ein Verb.
+  - ✓ „kocht“, weil es sich mit der Person ändert: ich koche, er kocht. – Das ist das gebeugte Verb, hier an zweiter Stelle.
+- Lösung: „kocht“, weil es sich mit der Person ändert: ich koche, er kocht.
+- Erklärung: Den Pfosten erkennst du daran, dass er sich mit der Person ändert.
 - Link: [../?via=tutor#pfosten-finden](../?via=tutor#pfosten-finden)
 
 ### Aufgabe drei-woerter-vorn

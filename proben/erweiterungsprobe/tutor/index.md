@@ -51,36 +51,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine neue Karte in den Satz legen und die Stellen finden, an denen sie Platz hat.
 
-### Wo ist noch Platz?
+Du kannst Sätze kürzen. Oft brauchst du das Gegenteil: In einer Einladung fehlt noch, wann oder wo. Dann musst du wissen, an welche Stelle die neue Angabe darf.
 
-Ein Satz kann wachsen. Über dem Satz liegt eine neue Karte. Leg sie an eine Stelle, an der sie gut passt.
-Unter dem Satz steht, wie er dann heißt.
+### Leas Einladung
 
-- Aufgabe `erweitern-einstieg` (unten)
+**Beispiel: Lea merkt: „am Freitag“ fehlt (ausgedacht)**
+
+**Bisher:** „Die Klasse spielt ein Theaterstück.“
+
+**1:** „Am Freitag die Klasse spielt ein Theaterstück.“
+
+**2:** „Die Klasse spielt am Freitag ein Theaterstück.“
+
+**3:** „Die Klasse spielt ein Theaterstück am Freitag.“
+
+- Aufgabe `fund-einladung` (unten)
 
 ### Platz hinter dem Pfosten
 
-Vor dem Pfosten hat nur eine Karte Platz, und dort steht schon eine. Hinter dem Pfosten ist mehr Platz.
-Eine Angabe wie „heute“ passt dort zwischen alle Karten und auch ganz ans Ende.
+Versuch 1 scheitert, weil vor dem Pfosten nur eine Karte Platz hat, und dort steht schon „die Klasse“. Hinter dem Pfosten ist mehr Platz: Eine Angabe passt zwischen die Karten und auch ans Ende. Fügst du so ein neues Satzglied ein und schaust, wo der Satz wachsen kann, ist das die **Erweiterungsprobe**.
+
+Soll „am Freitag“ nach vorn, muss „die Klasse“ hinter den Pfosten: „Am Freitag spielt die Klasse ein Theaterstück.“ Das ist zugleich eine Umstellprobe.
+
+**Merke: Vor den Pfosten darf die neue Karte nur, wenn die alte ihren Platz räumt.**
 
 - **Erweiterungsprobe**: Bei der Erweiterungsprobe fügst du ein neues Satzglied in einen Satz ein. So siehst du, an welchen Stellen der Satz wachsen kann.
 
-**Beispiel: „heute“ im Satz „Der Opa kauft dem Kind ein Eis.“**
-
-Drei Stellen für die neue Karte „heute“.:
-- Satz | passt?
-- Der Opa kauft heute dem Kind ein Eis. | ja
-- Der Opa kauft dem Kind heute ein Eis. | ja
-- Heute der Opa kauft dem Kind ein Eis. | nein: zwei Karten vor dem Pfosten
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Willst du die neue Karte doch nach vorn stellen, muss die alte nach hinten: „Heute kauft der Opa dem
-Kind ein Eis.“ Das ist die Umstellprobe.
-
 ### Übung
+
+Über dem Satz liegt eine neue Karte. Leg sie an eine Stelle, an der sie passt. Unter dem Satz steht, wie er dann heißt.
+
+- Aufgabe `erweitern-einstieg` (unten)
 
 - Aufgabe `erweitern-ueben` (unten)
 
@@ -88,14 +89,25 @@ Kind ein Eis.“ Das ist die Umstellprobe.
 
 - Aufgabe `probe-waehlen` (unten)
 
-- Aufgabe `eigener-satz-proben` (unten)
+### Ein Satz für die Schulwebsite
+
+- Aufgabe `theater-ankuendigung` (unten)
 
 ### Rückblick
 
-Du hast jetzt vier Werkzeuge. Mit der **Umstellprobe** findest du die Karten eines Satzes. Mit der
-**Ersatzprobe** zeigst du, dass eine Gruppe ein Satzglied ist, und fragst nach ihr. Die **Weglassprobe**
-zeigt, was der Pfosten braucht. Die **Erweiterungsprobe** zeigt, wo der Satz wachsen kann. Im nächsten
-Kapitel bekommen die anderen Karten Namen. Zuerst das Subjekt, das zum Prädikat passt.
+Mit vier Proben findest du Satzglieder und prüfst, was ein Satz braucht und wo er wachsen kann. Im nächsten Kapitel bekommen die Karten Namen: zuerst das Prädikat und das Subjekt.
+
+### Aufgabe fund-einladung
+
+- Aufgabe: Welche Versuche sind richtig gebaute Sätze?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Versuch 1 – Schau, was vor „spielt“ steht: zwei Stücke.
+  - ✓ Versuch 2 – Hinter dem Pfosten ist Platz.
+  - ✓ Versuch 3 – Auch am Ende ist Platz.
+- Lösung: Versuch 2; Versuch 3
+- Erklärung: Nicht jede Stelle ist erlaubt.
+- Link: [../?via=tutor#fund-einladung](../?via=tutor#fund-einladung)
 
 ### Aufgabe erweitern-einstieg
 
@@ -301,15 +313,17 @@ Nr. | Satz | Neu | Pfosten (verdeckt) | Lösung | F2
 - Erklärung: Jede Probe beantwortet eine andere Frage. Wähl das Werkzeug nach der Frage.
 - Link: [../?via=tutor#probe-waehlen](../?via=tutor#probe-waehlen)
 
-### Aufgabe eigener-satz-proben
+### Aufgabe theater-ankuendigung
 
-- Aufgabe: Schreib einen eigenen Aussagesatz mit drei oder vier Karten. Wende dann jede Probe einmal an: Stell ihn um. Ersetz eine Karte durch ein Pronomen. Lass eine Karte weg, die weg kann. Erweitere ihn um eine Zeit- oder Ortskarte. Schreib jeden neuen Satz auf.
+- Aufgabe: Mia schreibt für die Schulwebsite. Herr Kaya von der Redaktion will: Der Tag soll am Anfang stehen, in diese Fassung soll auch „in der Aula“, für das Plakat braucht er eine ganz kurze, vollständige Fassung. Und Mias zweiter Satz wiederholt zu viel. Schreib Herrn Kaya alle drei Fassungen und den neuen zweiten Satz, je mit einem Wort dazu, welche Probe du benutzt hast.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Beim Umstellen steht genau eine Karte vor dem Pfosten, und der Satz sagt dasselbe. Quelle: [/proben/umstellprobe/#erklaerung](../../../proben/umstellprobe/#erklaerung)
-  - P2 (Inhalt) Das Pronomen steht im selben Fall wie die Karte, die es ersetzt (er, ihn, ihm). Quelle: [/proben/ersatzprobe/#erklaerung](../../../proben/ersatzprobe/#erklaerung)
-  - P3 (Inhalt) Weggelassen ist nur eine Karte, ohne die der Satz noch vollständig ist. Quelle: [/proben/weglassprobe/#erklaerung](../../../proben/weglassprobe/#erklaerung)
-  - P4 (Inhalt) Die neue Karte steht hinter dem Pfosten, oder sie steht vorn und die alte Karte ist nach hinten gerückt. Quelle: [/proben/erweiterungsprobe/#erklaerung](../../../proben/erweiterungsprobe/#erklaerung)
-- Musterantwort: Zum Beispiel mit „Heute schenkt die Oma dem Kind ein Buch.“: umgestellt „Die Oma schenkt heute dem Kind ein Buch.“; ersetzt „Heute schenkt sie dem Kind ein Buch.“; weggelassen „Die Oma schenkt dem Kind ein Buch.“; erweitert „Heute schenkt die Oma dem Kind im Garten ein Buch.“
+  - P1 (Inhalt) Umstellprobe: „Am Freitag zeigt die Theatergruppe den Eltern ein neues Stück.“ Vor „zeigt“ steht nur „am Freitag“. Quelle: [/proben/umstellprobe/#erklaerung](../../../proben/umstellprobe/#erklaerung)
+  - P2 (Inhalt) Erweiterungsprobe: „in der Aula“ steht hinter „zeigt“, nicht zusätzlich vor „am Freitag“, z. B. „… den Eltern in der Aula ein neues Stück.“ Quelle: [/proben/erweiterungsprobe/#erklaerung](../../../proben/erweiterungsprobe/#erklaerung)
+  - P3 (Inhalt) Weglassprobe: „Die Theatergruppe zeigt ein neues Stück.“ ist vollständig. „den Eltern“ und „am Freitag“ können weg. Quelle: [/proben/weglassprobe/#erklaerung](../../../proben/weglassprobe/#erklaerung)
+  - P4 (Inhalt) Ersatzprobe: „Sie probt es seit dem Herbst.“ „sie“ steht für „die Theatergruppe“, „es“ für „das Stück“. Quelle: [/proben/ersatzprobe/#erklaerung](../../../proben/ersatzprobe/#erklaerung)
+- Musterantwort: „Mit der Umstellprobe: ‚Am Freitag zeigt die Theatergruppe den Eltern ein neues Stück.‘ Mit der Erweiterungsprobe: ‚Am Freitag zeigt die Theatergruppe den Eltern in der Aula ein neues Stück.‘ Fürs Plakat mit der Weglassprobe: ‚Die Theatergruppe zeigt ein neues Stück.‘ Den Tag schreiben wir darunter. Zweiter Satz mit der Ersatzprobe: ‚Sie probt es seit dem Herbst.‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigener-satz-proben](../?via=tutor#eigener-satz-proben)
+- Link: [../?via=tutor#theater-ankuendigung](../?via=tutor#theater-ankuendigung)

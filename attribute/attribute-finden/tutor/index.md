@@ -51,42 +51,53 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Adjektiv-, Genitiv- und Präpositionalattribut als Unterkarten einer Karte erkennen.
 
-### Was wandert mit dem Nomen?
+Satzglieder und Teilsätze kennst du. Jetzt schaust du in die Karten hinein. „Nimm die Jacke!“ reicht nämlich nicht, wenn drei Jacken am Haken hängen.
 
-Manche Karten sind lang, weil ein Nomen genauer beschrieben wird. Probier: Hol das Nomen vor den Pfosten.
-Welche Wörter müssen mit?
+### Die richtige Jacke
 
-- Aufgabe `umstellen-attribut` (unten)
+**Beispiel: Ein Satz (ausgedacht)**
+
+„Die rote Jacke mit der Kapuze hängt im Flur.“
+
+- Aufgabe `fund-jacke` (unten)
 
 ### Unterkarten
 
-Ein **Attribut** beschreibt ein Nomen genauer. Es ist kein eigenes Satzglied, sondern ein Teil davon: eine
-**Unterkarte** in der Karte. Darum wandert es immer mit seinem Nomen.
+„rote“ und „mit der Kapuze“ sind kein eigenes Satzglied, sondern ein Teil davon: eine **Unterkarte**. Ein Teil, der ein Nomen genauer beschreibt, heißt **Attribut**. Seinen Namen bekommt er von seiner Form:
 
-Drei Arten von Attributen. Das Attribut ist fett.:
-- Art | Beispiel
-- Adjektivattribut | der **grüne** Hut
-- Genitivattribut | der Hut **des Igels**
-- Präpositionalattribut | der Hut **mit der Feder**
+- **Adjektivattribut:** „die **rote** Jacke“
+- **Genitivattribut:** „die Jacke **des Onkels**“
+- **Präpositionalattribut:** „die Jacke **mit der Kapuze**“
+
+Vorsicht: Eine Gruppe mit Präposition kann auch ein eigenes Satzglied sein. In „Die Katze spielt mit der Feder.“ wandert „mit der Feder“ allein: „Mit der Feder spielt die Katze.“
+
+**Merke: Die Umstellprobe entscheidet: Was mit dem Nomen wandern muss, ist ein Attribut.**
 
 - **Attribut**: Ein Attribut beschreibt ein Nomen genauer. Es ist ein Teil eines Satzglieds und wandert beim Umstellen mit seinem Nomen.
 
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„mit der Feder“ kann ein Attribut oder ein eigenes Satzglied sein. Die Umstellprobe entscheidet: In „Der
-Hut mit der Feder liegt dort.“ steht es mit „der Hut“ vor dem Pfosten. Es wandert mit: ein Attribut. In
-„Die Katze spielt mit der Feder.“ wandert es allein: „Mit der Feder spielt die Katze.“ Hier ist es ein
-eigenes Satzglied.
-
 ### Übung
+
+Hol das Nomen vor den Pfosten. Welche Wörter müssen mit?
+
+- Aufgabe `umstellen-attribut` (unten)
 
 - Aufgabe `attribut-markieren` (unten)
 
 - Aufgabe `attribut-art` (unten)
 
 - Aufgabe `attribut-umstellen` (unten)
+
+### Aufgabe fund-jacke
+
+- Aufgabe: Du holst „im Flur“ nach vorn. Was passiert mit „rote“ und „mit der Kapuze“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Sie rücken mit „im Flur“ nach vorn. – „Im Flur rote hängt …“ ist kein richtiger Satz.
+  - ✓ Sie bleiben bei „Jacke“: Sie gehören zur selben Karte. – „Im Flur hängt die rote Jacke mit der Kapuze.“
+  - ✗ „mit der Kapuze“ bleibt allein am Satzende stehen. – „Im Flur hängt die rote Jacke mit der Kapuze.“ Es bleibt direkt hinter „Jacke“.
+- Lösung: Sie bleiben bei „Jacke“: Sie gehören zur selben Karte.
+- Erklärung: Manche Wörter gehören fest zu einem Nomen.
+- Link: [../?via=tutor#fund-jacke](../?via=tutor#fund-jacke)
 
 ### Aufgabe umstellen-attribut
 
@@ -282,12 +293,12 @@ Nr. | Satz | Auftrag | Lösung | F11
 
 ### Aufgabe attribut-umstellen
 
-- Aufgabe: Satz: „Der Hund des Nachbarn bellt laut.“ Welche Umstellung zeigt, dass „des Nachbarn“ ein Attribut ist?
+- Aufgabe: Satz: „Der Hund des Nachbarn bellt laut.“ Du probierst Umstellungen aus. Welche ist ein richtiger Satz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Laut bellt der Hund des Nachbarn. – „des Nachbarn“ bleibt bei „der Hund“. Es wandert mit.
   - ✗ Des Nachbarn bellt der Hund laut. – Allein vor dem Pfosten klingt „des Nachbarn“ falsch. Es kann nicht allein wandern.
   - ✗ Der Hund bellt laut des Nachbarn. – Hier ist „des Nachbarn“ vom Nomen getrennt. Der Satz klingt falsch.
 - Lösung: Laut bellt der Hund des Nachbarn.
-- Erklärung: Ein Attribut wandert immer mit seinem Nomen.
+- Erklärung: Allein kann „des Nachbarn“ nicht nach vorn, nur zusammen mit „der Hund“. Also ist es ein Attribut.
 - Link: [../?via=tutor#attribut-umstellen](../?via=tutor#attribut-umstellen)

@@ -51,43 +51,56 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wann? Wo? Wie? Warum? Mit vier Fragen die Adverbiale bestimmen.
 
-### Wann, wo und warum?
+Objekte sagen, wen oder was es trifft. Erzählt dir aber jemand „Wir treffen uns“, fehlt das Wichtigste: wann und wo. Dafür gibt es eigene Karten.
 
-Manche Karten sagen, wann, wo, wie oder warum etwas geschieht. Probier: Welche Rolle hat jede Karte?
+### Zwei Nachrichten zum Training
 
-- Aufgabe `rolle-adverbiale` (unten)
+**Beispiel: Nachrichten (ausgedacht)**
+
+**Erst:** „Die Mannschaft trainiert.“
+
+**Dann:** „Wegen des Turniers trainiert die Mannschaft abends in der Halle hart.“
+
+- Aufgabe `fund-training` (unten)
 
 ### Vier Fragen, vier Adverbiale
 
-Karten, die sagen, unter welchen Umständen etwas geschieht, heißen **adverbiale Bestimmungen**, kurz
-**Adverbiale**. Du kennst sie schon: Die freien Angaben aus der Weglassprobe, etwa „heute“ oder „dort“, sind
-Adverbiale. Du findest sie mit vier Fragen.
+Solche Karten heißen **adverbiale Bestimmungen**, kurz **Adverbiale**. Die Frage, auf die sie antworten, gibt ihnen den Namen:
 
-Die Adverbiale und ihre Fragen:
-- Frage | Adverbiale | Beispiel
-- Wann? Wie lange? Wie oft? | der Zeit | heute, während des Spiels, oft
-- Wo? Wohin? Woher? | des Ortes | dort, unter dem Tisch
-- Wie? | der Art und Weise | laut, schnell
-- Warum? | des Grundes | wegen des Regens
+- „abends“ antwortet auf „Wann? Wie lange? Wie oft?“: ein Adverbiale **der Zeit**
+- „in der Halle“ antwortet auf „Wo? Wohin? Woher?“: ein Adverbiale **des Ortes**
+- „hart“ antwortet auf „Wie?“: ein Adverbiale **der Art und Weise**
+- „wegen des Turniers“ antwortet auf „Warum?“: ein Adverbiale **des Grundes**
+
+Ein Adverbiale kann ein Wort sein oder eine ganze Gruppe, die zusammen wandert.
+
+**Merke: Nicht die Präposition, sondern die Frage bestimmt die Art:** „vor dem Essen“ (Wann?) ist Zeit, „vor dem Haus“ (Wo?) ist Ort.
 
 - **Adverbiale**: Eine adverbiale Bestimmung (kurz Adverbiale) sagt, wann, wo, wie oder warum etwas geschieht. Meist kannst du sie weglassen, ohne dass dem Satz etwas fehlt.
 
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Ein Adverbiale kann ein Wort sein („dort“) oder eine Wortgruppe („wegen des Regens“). Die ganze Gruppe
-ist eine Karte. Das Nomen darin bestimmt nicht die Rolle, die Frage tut es.
-
 ### Übung
 
-Jetzt kommt manchmal eine Karte dazu, die sagt, wie etwas geschieht.
+- Aufgabe `rolle-adverbiale` (unten)
 
 - Aufgabe `rolle-adverbiale-art` (unten)
 
 - Aufgabe `adverbiale-zuordnen` (unten)
 
 - Aufgabe `frage-adverbiale` (unten)
+
+### Aufgabe fund-training
+
+- Aufgabe: Welche Fragen beantwortet dir erst die zweite Nachricht?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wann? – „abends“.
+  - ✓ Wo? – „in der Halle“.
+  - ✗ Wer? – „die Mannschaft“ steht schon in der ersten Nachricht.
+  - ✓ Warum? – „wegen des Turniers“.
+  - ✓ Wie? – „hart“.
+- Lösung: Wann?; Wo?; Warum?; Wie?
+- Erklärung: Die neuen Karten beschreiben die Umstände.
+- Link: [../?via=tutor#fund-training](../?via=tutor#fund-training)
 
 ### Aufgabe rolle-adverbiale
 

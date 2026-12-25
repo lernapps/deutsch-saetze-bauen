@@ -49,43 +49,53 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Nomen mit Attributen erweitern“
 
-Eine Nominalgruppe um ein Attribut erweitern und die richtige Stelle finden.
+Ein Nomen um ein Attribut erweitern und die richtige Stelle finden.
 
-### Eine Unterkarte dazulegen
+Du findest Attribute. Nun setzt du sie selbst ein. So beschreibst du genau, wenn du etwas suchst oder wenn in deinem Aufsatz nicht nur „der Hund“ stehen soll.
 
-Du kannst ein Nomen genauer beschreiben, indem du eine Unterkarte dazulegst. Probier: Wo hat die neue
-Unterkarte Platz?
+### Zwei Suchzettel
 
-- Aufgabe `ergaenzen-einstieg` (unten)
+**Beispiel: Am Schwarzen Brett (ausgedacht)**
+
+**Zettel 1:** „Wir suchen den Hund.“
+
+**Zettel 2:** „Wir suchen den kleinen Hund mit dem roten Halsband.“
+
+**Zettel 3:** „Wir suchen den Hund des Nachbarn.“
+
+- Aufgabe `fund-zettel-hund` (unten)
 
 ### Vor oder hinter dem Nomen
 
-Ein Adjektivattribut steht zwischen Begleiter (Artikel wie „der“ oder „ein“) und Nomen: „der **kleine** Onkel“. Ein Genitivattribut und ein
-Präpositionalattribut stehen hinter dem Nomen: „der Onkel **des Babys**“, „der Onkel **mit dem Hut**“. Die
-Karte wird länger, bleibt aber ein Satzglied.
+Das Adjektivattribut steht zwischen Begleiter (Artikel wie „der“ oder „ein“) und Nomen: „der **kleine** Hund“. Genitiv- und Präpositionalattribut stehen dahinter: „der Hund **des Nachbarn**“, „der Hund **mit dem roten Halsband**“.
 
-**Beispiel: Eine Karte wächst**
+Die Karte wird länger, bleibt aber eine Karte.
 
-Die Unterkarten sind fett.:
-- Schritt | Karte
-- ohne Attribut | der Onkel
-- mit Adjektiv | der **kleine** Onkel
-- mit Adjektiv und Genitiv | der **kleine** Onkel **des Babys**
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Auch mit vielen Unterkarten bleibt vor dem Pfosten nur eine Karte: „Der kleine Onkel des Babys lacht.“
-Das sind zwei Satzglieder, nicht fünf.
+**Merke: Das Adjektiv steht vor dem Nomen, Genitiv und Gruppe mit Präposition dahinter, und alles bleibt eine Karte.**
 
 ### Übung
+
+Über dem Satz liegt eine neue Unterkarte. Leg sie an ihren Platz.
+
+- Aufgabe `ergaenzen-einstieg` (unten)
 
 - Aufgabe `ergaenzen-ueben` (unten)
 
 - Aufgabe `satzglieder-mit-attribut` (unten)
 
 - Aufgabe `attribut-satzglied` (unten)
+
+### Aufgabe fund-zettel-hund
+
+- Aufgabe: Wo stehen auf Zettel 2 und 3 die neuen Angaben zum Hund?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Alle vor „Hund“. – Lies, was nach „Hund“ kommt.
+  - ✗ Alle hinter „Hund“. – Lies, was zwischen „den“ und „Hund“ steht.
+  - ✓ „kleinen“ davor, „mit dem roten Halsband“ und „des Nachbarn“ dahinter. – Jede Art von Attribut hat ihren Platz.
+- Lösung: „kleinen“ davor, „mit dem roten Halsband“ und „des Nachbarn“ dahinter.
+- Erklärung: Die Form einer Angabe entscheidet, wo sie steht.
+- Link: [../?via=tutor#fund-zettel-hund](../?via=tutor#fund-zettel-hund)
 
 ### Aufgabe ergaenzen-einstieg
 

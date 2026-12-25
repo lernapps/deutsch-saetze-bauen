@@ -51,42 +51,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit der Konjugationsprobe das Prädikat finden: Sein gebeugtes Verb ist der Pfosten des Satzes.
 
-### Welches Wort lässt sich konjugieren?
+Du schneidest Sätze in Karten. Jetzt bekommen die Karten Namen, zuerst die wichtigste. Sie hilft dir bei langen Aufgabentexten: Findest du sie, weißt du, was überhaupt passiert oder was du tun sollst.
 
-Du weißt schon: Der Pfosten ist das Prädikat. Hier lernst du, wie du ihn sicher findest. Erst prüfst du ein
-Wort: Kannst du „ich“ davorsetzen und es passend verändern? Dann ist es ein Verb.
+### Zwei Wörter auf -en
 
-- Aufgabe `probe-konjugation` (unten)
+**Beispiel: Ein Satz (ausgedacht)**
+
+„In der Pause spielen die Kinder Verstecken.“
+
+- Aufgabe `fund-pause` (unten)
 
 ### Der Pfosten ist das Prädikat
 
-Das **Prädikat** sagt, was geschieht. Sein gebeugtes Verb ist der Pfosten. Oft ist das Prädikat nur dieses eine
-Wort. Ein zweiter Teil am Satzende kommt auf der Seite „Prädikate aus zwei Teilen“. Den Pfosten findest du mit
-der **Konjugationsprobe**: Setz „ich“, „du“ oder „wir“ davor. Ändert sich das Wort passend, ist es ein Verb.
-Das Verb, das zur Person im Satz passt, ist der Pfosten.
+„spielen“ passt sich an die Person an: die Kinder spielen, ein Kind spielt. „Verstecken“ bleibt gleich. „ich verstecke“ gibt es zwar auch, aber in diesem Satz ändert sich das Wort nicht, wenn die Person wechselt, und es ist großgeschrieben: Hier ist es ein Nomen, der Name eines Spiels. Das Verb, das sich im Satz nach der Person richtet, ist der Pfosten, und er ist das **Prädikat** des Satzes (bei Prädikaten aus zwei Teilen nur der erste Teil; die kommen später).
 
-Das Prädikat ist ein Satzglied, aber ein besonderes: Um es ordnen sich alle anderen Karten.
+Ob ein Wort überhaupt ein Verb ist, zeigt die **Konjugationsprobe**: „ich spiele, du spielst“ geht. Bei „Kinder“ geht es nicht: „ich kinder“ gibt es nicht.
 
-**Beispiel: Die Konjugationsprobe im Satz „Der warme Toaster hilft einem Hund.“**
-
-Nur „hilft“ lässt sich konjugieren.:
-- Wort | Probe
-- hilft | ich helfe, du hilfst: geht
-- Toaster | ich toaster: geht nicht
-- warme | ich warme: geht nicht
+**Merke: Das Prädikat kann wie die Grundform aussehen. Entscheidend ist, dass es zur Person passt.**
 
 - **Prädikat**: Das Prädikat sagt, was geschieht oder was jemand tut. Sein gebeugtes Verb ist der Pfosten. Hat das Prädikat mehrere Teile, steht der Rest am Satzende. Du findest es mit der Konjugationsprobe.
 
 - **Konjugationsprobe**: Bei der Konjugationsprobe setzt du „ich“, „du“ oder „wir“ vor ein Wort. Lässt es sich passend verändern (ich helfe, du hilfst), ist es ein Verb.
 
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Das Prädikat sieht manchmal aus wie die Grundform: „Die Kinder **spielen**.“ Es passt aber zu „sie“ (die
-Kinder). Darum ist es trotzdem das Prädikat.
-
 ### Übung
+
+Prüf zuerst ein einzelnes Wort mit der Konjugationsprobe.
+
+- Aufgabe `probe-konjugation` (unten)
 
 Jetzt gibst du den Karten Rollen. Welche Karte ist das Prädikat?
 
@@ -95,6 +86,18 @@ Jetzt gibst du den Karten Rollen. Welche Karte ist das Prädikat?
 - Aufgabe `praedikat-grundform` (unten)
 
 - Aufgabe `grundform-kein-praedikat` (unten)
+
+### Aufgabe fund-pause
+
+- Aufgabe: „spielen“ und „Verstecken“ sehen beide wie eine Grundform aus. Sag statt „die Kinder“ nur „ein Kind“. Welches Wort ändert sich?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Verstecken“ – „ein Kind spielt Verstecken“: „Verstecken“ bleibt, wie es ist.
+  - ✓ „spielen“ – „ein Kind spielt Verstecken“: Das Wort passt sich an.
+  - ✗ beide – Sag den neuen Satz laut: Nur eines der zwei Wörter klingt danach anders.
+- Lösung: „spielen“
+- Erklärung: Nur eines der Wörter richtet sich nach der Person.
+- Link: [../?via=tutor#fund-pause](../?via=tutor#fund-pause)
 
 ### Aufgabe probe-konjugation
 
@@ -268,15 +271,14 @@ Nr. | Karten | Lösung
 
 ### Aufgabe praedikat-grundform
 
-- Aufgabe: Im Satz „Heute spielen die Kinder Fußball.“ – welches Wort ist das Prädikat?
+- Aufgabe: „Heute spielen die Kinder Fußball.“ Welches Wort ist das Prädikat, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ spielen – „spielen“ passt zu „die Kinder“ (sie spielen). Es ist das gebeugte Verb.
-  - ✗ Heute – „heute“ lässt sich nicht konjugieren. Es ist kein Verb.
-  - ✗ Kinder – „Kinder“ ist ein Nomen. Die Kinder tun etwas, aber das Prädikat ist das Verb.
-  - ✗ Fußball – „Fußball“ ist ein Nomen. Ein Prädikat ist immer ein Verb.
-- Lösung: spielen
-- Erklärung: „spielen“ steht an zweiter Stelle und passt zum Subjekt. Es ist das Prädikat.
+  - ✗ „Fußball“, weil man beim Spielen einen Ball braucht. – „Fußball“ ist ein Nomen. Es richtet sich nicht nach der Person.
+  - ✓ „spielen“, weil es sich ändert, wenn nur ein Kind spielt. – „ein Kind spielt“: Das Wort passt zur Person, es ist das gebeugte Verb.
+  - ✗ „Heute“, weil es an erster Stelle steht. – An erster Stelle kann jedes Satzglied stehen. „heute“ lässt sich nicht beugen.
+- Lösung: „spielen“, weil es sich ändert, wenn nur ein Kind spielt.
+- Erklärung: Das Prädikat ist das Verb, das zur Person im Satz passt.
 - Link: [../?via=tutor#praedikat-grundform](../?via=tutor#praedikat-grundform)
 
 ### Aufgabe grundform-kein-praedikat
