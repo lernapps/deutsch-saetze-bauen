@@ -44,19 +44,6 @@ blocks:
     id: erklaerung
     title: Was zusammen wandert, ist ein Satzglied
     blocks:
-      - type: definition
-        term: Umstellprobe
-        explanation:
-          Bei der Umstellprobe stellst du einen Satz um, ohne Wörter wegzulassen oder neue dazuzunehmen. Wörter,
-          die dabei immer zusammenbleiben, bilden ein Satzglied.
-      - type: definition
-        term: Satzglied
-        explanation:
-          Ein Satzglied ist ein Wort oder eine Wortgruppe, die du beim Umstellen nur als Ganzes verschieben kannst.
-          Jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen.
-      - type: definition
-        term: Karte
-        explanation: So heißt in dieser App ein Satzglied. Beim Umstellen wandert sie als Ganzes.
       - type: text
         text: |-
           „die Kissen des Hundes“ gehört zusammen. Welche Wörter zusammengehören, prüfst du mit der **Umstellprobe**: Du stellst um und schaust, was mitwandern muss, damit der Satz richtig klingt und dasselbe sagt. So eine Gruppe ist ein **Satzglied**, in der App eine **Karte**.
@@ -80,6 +67,19 @@ blocks:
           - - Dem Opa
             - leiht
             - der Bruder | ein schönes Buch.
+      - type: definition
+        term: Umstellprobe
+        explanation:
+          Bei der Umstellprobe stellst du einen Satz um, ohne Wörter wegzulassen oder neue dazuzunehmen. Wörter,
+          die dabei immer zusammenbleiben, bilden ein Satzglied.
+      - type: definition
+        term: Satzglied
+        explanation:
+          Ein Satzglied ist ein Wort oder eine Wortgruppe, die du beim Umstellen nur als Ganzes verschieben kannst.
+          Jedes Satzglied außer dem Pfosten kann allein vor dem gebeugten Verb stehen.
+      - type: definition
+        term: Karte
+        explanation: So heißt in dieser App ein Satzglied. Beim Umstellen wandert sie als Ganzes.
   - type: section
     id: uebung
     title: Übung

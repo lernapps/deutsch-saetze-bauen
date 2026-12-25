@@ -49,14 +49,6 @@ blocks:
     id: erklaerung
     title: Fragewort vorn, Befehlsform vorn
     blocks:
-      - type: definition
-        term: Ergänzungsfrage
-        explanation: Eine Frage mit einem Fragewort am Anfang. Der Pfosten steht an zweiter Stelle.
-      - type: definition
-        term: Aufforderungssatz
-        explanation:
-          Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein
-          Ausrufezeichen.
       - type: text
         text: |-
           „Wann“ ist ein **Fragewort**. Es steht für das, was Lina nicht weiß, und Ben füllt die Lücke: „um fünf“. Darum heißt so ein Satz **Ergänzungsfrage**. Der Pfosten bleibt an zweiter Stelle, direkt hinter dem Fragewort.
@@ -78,6 +70,14 @@ blocks:
             - Ergänzungsfrage
           - - "**Hol** den Ball!"
             - Aufforderungssatz
+      - type: definition
+        term: Ergänzungsfrage
+        explanation: Eine Frage mit einem Fragewort am Anfang. Der Pfosten steht an zweiter Stelle.
+      - type: definition
+        term: Aufforderungssatz
+        explanation:
+          Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein
+          Ausrufezeichen.
   - type: section
     id: uebung
     title: Übung

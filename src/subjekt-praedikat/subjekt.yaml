@@ -39,11 +39,6 @@ blocks:
     id: erklaerung
     title: Frag mit dem Prädikat
     blocks:
-      - type: definition
-        term: Subjekt
-        explanation:
-          Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ und das Prädikat antwortet. Es steht
-          im Nominativ.
       - type: text
         text: |-
           „den Hund“ steht vorn, tut aber nichts. Frag mit dem Prädikat: „Wer oder was jagt?“ Die Antwort ist „die Katze“. Diese Karte ist das **Subjekt**. Es steht im Nominativ, das ist der Fall, nach dem du mit „Wer oder was?“ fragst. „den Hund“ steht nicht im Nominativ, sonst hieße es „der Hund“.
@@ -51,6 +46,11 @@ blocks:
           Das Subjekt steht oft vorn, aber nicht immer, denn vor dem Pfosten darf jede Karte stehen.
 
           **Merke: Nicht die Stelle, sondern die Frage „Wer oder was?“ findet das Subjekt.**
+      - type: definition
+        term: Subjekt
+        explanation:
+          Das Subjekt ist das Satzglied, das auf die Frage „Wer oder was?“ und das Prädikat antwortet. Es steht
+          im Nominativ.
   - type: section
     id: uebung
     title: Übung

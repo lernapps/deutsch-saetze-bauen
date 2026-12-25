@@ -44,14 +44,6 @@ blocks:
     id: erklaerung
     title: Das Relativpronomen zeigt auf das Nomen
     blocks:
-      - type: definition
-        term: Relativsatz
-        explanation: Ein Nebensatz, der ein Nomen genauer beschreibt. Er beginnt mit einem Relativpronomen und ist ein Attribut.
-      - type: definition
-        term: Relativpronomen
-        explanation:
-          Ein Pronomen am Anfang des Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt
-          auf das Nomen davor.
       - type: text
         text: |-
           Der neue Teil ist ein Nebensatz, sein Pfosten „liegt“ steht am Ende. Er beschreibt ein Nomen, also ist er ein Attribut: ein **Relativsatz**. Er steht direkt hinter dem Nomen und beginnt mit einem **Relativpronomen**, das für das Nomen steht.
@@ -61,6 +53,14 @@ blocks:
           In „das Buch, das dort liegt“ ist das erste „das“ der Artikel, das zweite das Relativpronomen.
 
           **Merke: Genus und Numerus kommen vom Nomen, der Fall aus dem Relativsatz.**
+      - type: definition
+        term: Relativsatz
+        explanation: Ein Nebensatz, der ein Nomen genauer beschreibt. Er beginnt mit einem Relativpronomen und ist ein Attribut.
+      - type: definition
+        term: Relativpronomen
+        explanation:
+          Ein Pronomen am Anfang des Relativsatzes, zum Beispiel „der“, „die“, „das“, „den“ oder „dem“. Es zeigt
+          auf das Nomen davor.
   - type: section
     id: uebung
     title: Übung

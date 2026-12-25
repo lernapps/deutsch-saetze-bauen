@@ -38,11 +38,6 @@ blocks:
     id: erklaerung
     title: Unterkarten
     blocks:
-      - type: definition
-        term: Attribut
-        explanation:
-          Ein Attribut beschreibt ein Nomen genauer. Es ist ein Teil eines Satzglieds und wandert beim Umstellen
-          mit seinem Nomen.
       - type: text
         text: |-
           „rote“ und „mit der Kapuze“ sind kein eigenes Satzglied, sondern ein Teil davon: eine **Unterkarte**. Ein Teil, der ein Nomen genauer beschreibt, heißt **Attribut**. Seinen Namen bekommt er von seiner Form:
@@ -54,6 +49,11 @@ blocks:
           Vorsicht: Eine Gruppe mit Präposition kann auch ein eigenes Satzglied sein. In „Die Katze spielt mit der Feder.“ wandert „mit der Feder“ allein: „Mit der Feder spielt die Katze.“
 
           **Merke: Die Umstellprobe entscheidet: Was mit dem Nomen wandern muss, ist ein Attribut.**
+      - type: definition
+        term: Attribut
+        explanation:
+          Ein Attribut beschreibt ein Nomen genauer. Es ist ein Teil eines Satzglieds und wandert beim Umstellen
+          mit seinem Nomen.
   - type: section
     id: uebung
     title: Übung

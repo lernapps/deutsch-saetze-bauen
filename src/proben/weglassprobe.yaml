@@ -44,10 +44,6 @@ blocks:
     id: erklaerung
     title: Was der Pfosten braucht
     blocks:
-      - type: definition
-        term: Weglassprobe
-        explanation: Bei der Weglassprobe lässt du Satzglieder weg. Was der Satz unbedingt braucht, muss bleiben. Was du
-          weglassen kannst, ohne dass etwas fehlt, ist eine freie Angabe.
       - type: text
         text: |-
           Zettel B klingt unfertig, weil „stellen“ sagen muss, wohin etwas kommt. „Heute Abend“ und „schnell“ darf man streichen, der Satz bleibt vollständig. So prüfst du mit der **Weglassprobe**, was der Pfosten braucht: „findet“ braucht jemanden, der findet, und etwas, das gefunden wird.
@@ -55,6 +51,10 @@ blocks:
           Fällt die Karte vor dem Pfosten weg, rückt eine andere nach vorn: „Heute findet der Onkel einen Schlüssel.“ wird zu „Der Onkel findet einen Schlüssel.“
 
           **Merke: Frag nach dem Bau, nicht nach der Wichtigkeit.** „Heute Abend“ kann wichtig sein, der Satz ist ohne die Angabe trotzdem vollständig.
+      - type: definition
+        term: Weglassprobe
+        explanation: Bei der Weglassprobe lässt du Satzglieder weg. Was der Satz unbedingt braucht, muss bleiben. Was du
+          weglassen kannst, ohne dass etwas fehlt, ist eine freie Angabe.
   - type: section
     id: uebung
     title: Übung

@@ -52,11 +52,6 @@ blocks:
     id: erklaerung
     title: Vier Fragen, vier Adverbiale
     blocks:
-      - type: definition
-        term: Adverbiale
-        explanation:
-          Eine adverbiale Bestimmung (kurz Adverbiale) sagt, wann, wo, wie oder warum etwas geschieht. Meist kannst
-          du sie weglassen, ohne dass dem Satz etwas fehlt.
       - type: text
         text: |-
           Solche Karten heißen **adverbiale Bestimmungen**, kurz **Adverbiale**. Die Frage, auf die sie antworten, gibt ihnen den Namen:
@@ -69,6 +64,11 @@ blocks:
           Ein Adverbiale kann ein Wort sein oder eine ganze Gruppe, die zusammen wandert.
 
           **Merke: Nicht die Präposition, sondern die Frage bestimmt die Art:** „vor dem Essen“ (Wann?) ist Zeit, „vor dem Haus“ (Wo?) ist Ort.
+      - type: definition
+        term: Adverbiale
+        explanation:
+          Eine adverbiale Bestimmung (kurz Adverbiale) sagt, wann, wo, wie oder warum etwas geschieht. Meist kannst
+          du sie weglassen, ohne dass dem Satz etwas fehlt.
   - type: section
     id: uebung
     title: Übung
