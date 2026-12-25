@@ -17,11 +17,11 @@
 - { id: alt, grund: alt, komp: älter, sup: am ältesten, gruppen: [tier, ding, person, moebel, papier, pflanze] }
 - { id: jung, grund: jung, komp: jünger, sup: am jüngsten, gruppen: [tier, person] }
 - { id: lang, grund: lang, komp: länger, sup: am längsten, gruppen: [ding, papier, tier] }
-- { id: kurz, grund: kurz, komp: kürzer, sup: am kürzesten, gruppen: [ding, papier, zeit] }
-- { id: warm, grund: warm, komp: wärmer, sup: am wärmsten, gruppen: [essen, ding, wetter] }
-- { id: kalt, grund: kalt, komp: kälter, sup: am kältesten, gruppen: [essen, wetter, ort] }
+- { id: kurz, grund: kurz, komp: kürzer, sup: am kürzesten, gruppen: [ding, papier, zeit, anlass] }
+- { id: warm, grund: warm, komp: wärmer, sup: am wärmsten, gruppen: [essen, ding, wetter, getraenk] }
+- { id: kalt, grund: kalt, komp: kälter, sup: am kältesten, gruppen: [essen, wetter, ort, getraenk] }
 - { id: hoch, grund: hoch, komp: höher, sup: am höchsten, attr: hoh, gruppen: [pflanze, moebel] }
-- { id: gut, grund: gut, komp: besser, sup: am besten, gruppen: [person, essen, papier, ding] }
+- { id: gut, grund: gut, komp: besser, sup: am besten, gruppen: [person, essen, papier, ding, getraenk] }
 - { id: schnell, grund: schnell, komp: schneller, sup: am schnellsten, gruppen: [tier, person] }
 - { id: langsam, grund: langsam, komp: langsamer, sup: am langsamsten, gruppen: [tier, person] }
 - { id: laut, grund: laut, komp: lauter, sup: am lautesten, gruppen: [tier, person, ding] }
@@ -34,10 +34,10 @@
 - { id: dunkel, grund: dunkel, komp: dunkler, sup: am dunkelsten, attr: dunkl, gruppen: [ort, ding, wetter] }
 - { id: teuer, grund: teuer, komp: teurer, sup: am teuersten, attr: teur, gruppen: [ding, moebel, essen] }
 - { id: schoen, grund: schön, komp: schöner, sup: am schönsten, gruppen: [ding, pflanze, ort, papier, moebel] }
-- { id: suess, grund: süß, komp: süßer, sup: am süßesten, gruppen: [essen, tier] }
-- { id: heiss, grund: heiß, komp: heißer, sup: am heißesten, gruppen: [essen, wetter] }
+- { id: suess, grund: süß, komp: süßer, sup: am süßesten, gruppen: [essen, tier, getraenk] }
+- { id: heiss, grund: heiß, komp: heißer, sup: am heißesten, gruppen: [essen, wetter, getraenk] }
 - { id: klug, grund: klug, komp: klüger, sup: am klügsten, gruppen: [tier, person] }
 - { id: stark, grund: stark, komp: stärker, sup: am stärksten, gruppen: [tier, person, wetter] }
 - { id: sauber, grund: sauber, komp: sauberer, sup: am saubersten, gruppen: [ding, moebel, ort] }
-- { id: lecker, grund: lecker, komp: leckerer, sup: am leckersten, gruppen: [essen] }
+- { id: lecker, grund: lecker, komp: leckerer, sup: am leckersten, gruppen: [essen, getraenk] }
 - { id: viel, grund: viel, komp: mehr, sup: am meisten, attributiv: false, gruppen: [] }

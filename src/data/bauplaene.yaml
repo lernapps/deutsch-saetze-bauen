@@ -509,7 +509,7 @@
   absurd: 0.05
   verb: { ids: [gehoeren] }
   glieder:
-    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit] }
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
@@ -758,15 +758,34 @@
     - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
     - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel], vielleicht: 0.5 }
 # Kapitel 5 (Haupt- und Nebensatz, Satzreihe und Satzgefüge): zwei kurze Teilsätze.
+# Beide Teilsätze erzählen Alltägliches von Menschen, damit auch die Verbindung Sinn ergibt: im Hauptsatz eine
+# Tätigkeit, im Nebensatz etwas, das nebenher geschieht („Die Oma kocht eine Suppe, während/weil/wenn das Kind singt“).
 - id: teil-kurz
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  absurd: 0.05
+  absurd: 0.03
+  verb: { ids: [lesen, kochen, backen, putzen, malen, lachen, singen, tanzen, warten, spielen] }
   glieder:
-    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], gruppe: [person] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+- id: teil-neben
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.03
+  verb: { ids: [lachen, singen, tanzen, spielen, schlafen, warten] }
+  glieder:
+    - {
+        rolle: subjekt,
+        form: [nominalgruppe],
+        begleiter: [bestimmt, unbestimmt],
+        numerus: [sg],
+        gruppe: [person],
+        adjektiv: 0.5,
+      }
+    - { rolle: praedikat, form: [verb] }
 - id: satzreihe
   satzart: aussage
   verbstellung: zweit
@@ -779,7 +798,7 @@
   verbstellung: zweit
   zeitform: praesens
   absurd: 0.05
-  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [teil-kurz, teil-kurz] }
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [teil-kurz, teil-neben] }
   glieder: []
 # Kapitel 6 (Attribute und Relativsatz). Relativsatz mit Subjekt-Relativpronomen: Bezugsnomen Mensch oder Tier, sonst
 # passt fast kein Verb, und der Satz wird ungewollt absurd.

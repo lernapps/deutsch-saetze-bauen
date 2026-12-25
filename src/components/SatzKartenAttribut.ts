@@ -252,7 +252,8 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): st
   if (task.variante === "markieren") {
     const zuviel = answer.filter((i) => !task.ziel.includes(i)).map((i) => wortText(task, i));
     if (zuviel.length > 0) return t(d, "sk.attribut.zuviel", { woerter: zuviel.join("“, „") });
-    return t(d, "sk.attribut.fehlt");
+    // Vom Nebensatz erst, wenn der Satz einen Relativsatz hat (die Seiten davor kennen ihn noch nicht)
+    return t(d, task.pfeil ? "sk.attribut.fehlt.relativ" : "sk.attribut.fehlt");
   }
   if (task.variante === "ergaenzen") return t(d, "sk.attribut.stelle", { neu: task.neu });
   return t(d, "sk.attribut.relativpronomen", { nomen: task.pfeil?.zu ?? "" });

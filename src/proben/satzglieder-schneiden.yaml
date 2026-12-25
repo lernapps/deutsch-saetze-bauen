@@ -121,12 +121,12 @@ blocks:
         examples:
           accepted:
             - answer:
-                - 6
+                - 7
               seed: 1
           rejected:
             - answer:
                 - 0
-                - 6
+                - 7
               seed: 1
       - type: single-choice
         id: grenze-pruefen

@@ -68,7 +68,7 @@
 - { id: kissen, grund: Kissen, genus: n, plural: Kissen, genSg: Kissens, gruppe: ding }
 - { id: rucksack, grund: Rucksack, genus: m, plural: Rucksäcke, genSg: Rucksackes|Rucksacks, gruppe: ding }
 - { id: bild, grund: Bild, genus: n, plural: Bilder, genSg: Bildes|Bilds, gruppe: ding }
-- { id: wolke, grund: Wolke, genus: f, plural: Wolken, genSg: Wolke, gruppe: wetter }
+- { id: wolke, grund: Wolke, genus: f, plural: Wolken, genSg: Wolke, gruppe: himmel }
 # Möbel
 - { id: tisch, grund: Tisch, genus: m, plural: Tische, genSg: Tisches|Tischs, gruppe: moebel }
 - { id: sofa, grund: Sofa, genus: n, plural: Sofas, genSg: Sofas, gruppe: moebel }
@@ -95,7 +95,7 @@
 - { id: moehre, grund: Möhre, genus: f, plural: Möhren, genSg: Möhre, gruppe: essen }
 - { id: nudel, grund: Nudel, genus: f, plural: Nudeln, genSg: Nudel, gruppe: essen }
 - { id: ei, grund: Ei, genus: n, plural: Eier, genSg: Eies|Eis, gruppe: essen }
-- { id: kakao, grund: Kakao, genus: m, genSg: Kakaos, gruppe: essen }
+- { id: kakao, grund: Kakao, genus: m, genSg: Kakaos, gruppe: getraenk }
 # Pflanzen
 - { id: blume, grund: Blume, genus: f, plural: Blumen, genSg: Blume, gruppe: pflanze }
 - { id: baum, grund: Baum, genus: m, plural: Bäume, genSg: Baumes|Baums, gruppe: pflanze }
@@ -113,19 +113,20 @@
 - { id: see, grund: See, genus: m, plural: Seen, genSg: Sees, gruppe: ort }
 - { id: zoo, grund: Zoo, genus: m, plural: Zoos, genSg: Zoos, gruppe: ort }
 # Zeit, Wetter, Ereignisse
+# E02: anlass (nach „während“, „nach“, „seit“), himmel (nicht nach „wegen“ und „trotz“).
 - { id: regen, grund: Regen, genus: m, genSg: Regens, gruppe: wetter }
 - { id: gewitter, grund: Gewitter, genus: n, plural: Gewitter, genSg: Gewitters, gruppe: wetter }
 - { id: schnee, grund: Schnee, genus: m, genSg: Schnees, gruppe: wetter }
 - { id: wind, grund: Wind, genus: m, plural: Winde, genSg: Windes|Winds, gruppe: wetter }
-- { id: pause, grund: Pause, genus: f, plural: Pausen, genSg: Pause, gruppe: zeit }
-- { id: spiel, grund: Spiel, genus: n, plural: Spiele, genSg: Spieles|Spiels, gruppe: zeit }
-- { id: konzert, grund: Konzert, genus: n, plural: Konzerte, genSg: Konzertes|Konzerts, gruppe: zeit }
+- { id: pause, grund: Pause, genus: f, plural: Pausen, genSg: Pause, gruppe: anlass }
+- { id: spiel, grund: Spiel, genus: n, plural: Spiele, genSg: Spieles|Spiels, gruppe: anlass }
+- { id: konzert, grund: Konzert, genus: n, plural: Konzerte, genSg: Konzertes|Konzerts, gruppe: anlass }
 - { id: woche, grund: Woche, genus: f, plural: Wochen, genSg: Woche, gruppe: zeit }
 - { id: sommer, grund: Sommer, genus: m, plural: Sommer, genSg: Sommers, gruppe: zeit }
 - { id: winter, grund: Winter, genus: m, plural: Winter, genSg: Winters, gruppe: zeit }
 - { id: abend, grund: Abend, genus: m, plural: Abende, genSg: Abends, gruppe: zeit }
 - { id: laerm, grund: Lärm, genus: m, genSg: Lärms|Lärmes, gruppe: wetter }
-- { id: fruehstueck, grund: Frühstück, genus: n, plural: Frühstücke, genSg: Frühstücks, gruppe: zeit }
+- { id: fruehstueck, grund: Frühstück, genus: n, plural: Frühstücke, genSg: Frühstücks, gruppe: anlass }
 # E02 Sätze bauen: Nomen für das Genitivobjekt nach „bedürfen“ (Sachgruppe bedarf), nur im Singular; an Wiktionary geprüft.
 - { id: wasser, grund: Wasser, genus: n, genSg: Wassers, gruppe: bedarf }
 - { id: licht, grund: Licht, genus: n, plural: Lichter, genSg: Lichts|Lichtes, gruppe: bedarf }

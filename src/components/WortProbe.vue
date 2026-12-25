@@ -29,6 +29,7 @@ const props = defineProps<{
     valenz: string[];
     subjekt: string[];
     akk?: string[];
+    ohne?: string[];
     dat?: string[];
     lage?: string;
     satz?: string;
