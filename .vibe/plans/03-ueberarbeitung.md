@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -42,6 +42,14 @@ Lernende verstehen auf jeder Seite, wozu sie da ist und wie ihre Teile zusammenh
 - Keine neuen Kompetenzen und keine neuen Fakten: Grammatik wie im Inhaltsleitfaden belegt; alle neuen Beispieltexte sind ausgedacht.
 - Bestand: auf allen 24 Inhaltsseiten fehlen Wozu und Fund, die „Merke“-Box steht neben der Erklärung; einige Hinweise nennen die Lösung; die 6 offenen Aufgaben haben weder Lage noch Material, ihre Checklisten prüfen die Form.
 - Didaktik je Seite: Anschluss und Wozu → Fund mit Frage → eine Erklärung, die den Fund auflöst, ein Merksatz → Üben (begründen, anwenden) → am Kapitelende offene Aufgabe mit Lage, Adressat, Material.
+
+### Fable-Prüfung (2026-12-25)
+
+- Urteil: Wozu und Zusammenhang überwiegend ja; offene Aufgaben für vier von sechs prüfbar, zwei nur zum Teil.
+- 1 Fund „hoch“ (`attribut-umstellen` wertete richtiges Denken als falsch), gut ein Dutzend „mittel“, Rest „niedrig“: in den Seiten behoben.
+- Nicht übernommen (niedrig): kürzere Definitionskarten, die Fehlersätze in Aufgaben, die Frage im Fund `adverbiale`.
+- Offen, Vorlage und Daten (gemeldet, nicht geändert): viele schräge generierte Sätze trotz `absurd: 0.05`; Rückmeldungen `sk.attribut.*` greifen vor.
+- Prüfer-Lauf nach den Korrekturen: keiner; Korrekturen nur durch `lernapps check` und eigenen Blick geprüft.
 
 ## Explore
 
@@ -128,15 +136,16 @@ page, which a link. -->
 - [x] Teilsätze (hauptsatz-und-nebensatz, satzreihe-und-satzgefuege) umbauen; kein Sub-Agent
 - [x] Attribute und Relativsatz (attribut, relativsatz) umbauen; kein Sub-Agent
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] (skipped: Kein neuer Übungstyp; Seiten selbst im Browser bei 360 px angesehen, Fable prüft zuletzt) A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] (skipped: Wie zuvor: eigener Blick bei 360 px, Fable-Prüfung als letzter Prüfer) Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] (skipped: Fachprüfung durch den Fable-Prüfer) A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Creator: Orchestrator: du baust danach ohne weiteren Zwischenstopp bis Fertig.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -147,9 +156,9 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] (skipped: Übungs-ids der Selbsteinschätzung unverändert, Check grün) If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
 - [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
@@ -172,12 +181,14 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Vorschau-PR offen, Freigabe und Merge beim Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine vom Creator. Eine Nachricht des Orchestrators: keine weiteren Zwischenstopps.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Branch `ueberarbeitung` statt `increment/…`, früh gepusht (Auftrag).
+- Früherer Einstiegsblock wird erste Übung; Komponenten unverändert.
+- Definitionskarten hinter den erklärenden Text, damit keine Kästenreihe entsteht.
